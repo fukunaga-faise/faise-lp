@@ -7,8 +7,7 @@ import { clients } from '@/lib/clients'
 import { container } from './ui'
 
 // ヒーロー直下の取引先ロゴ帯（データは src/lib/clients.ts。CLIENTS セクションと共通）。
-// ・全社が横幅に収まるあいだは、流さずに静止表示（すべてのロゴがずっと見える）
-// ・収まらなくなったら、ゆっくり流す。帯が画面に入ってから動き出すので、先頭のロゴから見られる
+// 常に横へゆっくり流す。帯が画面に入ってから動き出すので、先頭のロゴから見られる
 const SPEED = 20 // px / 秒（ゆっくり）
 
 const t = {
@@ -21,7 +20,7 @@ export default function ClientStrip() {
   const wrapRef = useRef<HTMLDivElement>(null)
   const trackRef = useRef<HTMLUListElement>(null)
   const inView = useInView(sectionRef, { once: true, amount: 0.6 })
-  const [mode, setMode] = useState<'static' | 'marquee'>('static')
+  const [mode, setMode] = useState<'static' | 'marquee'>('marquee')
   const [duration, setDuration] = useState(60)
   const measureRef = useRef<() => void>(() => {})
 
@@ -34,13 +33,9 @@ export default function ClientStrip() {
       const items = Array.from(track.children) as HTMLElement[]
       const set = items.slice(0, clients.length)
       const setWidth = set.reduce((sum, el) => sum + el.offsetWidth, 0)
-      if (setWidth <= wrap.clientWidth) {
-        setMode('static')
-      } else {
-        setMode('marquee')
-        // 2セット分（=-50%移動）を一定の速さで流す
-        setDuration(Math.max((setWidth * 2) / SPEED, 30))
-      }
+      setMode('marquee')
+      // 2セット分（=-50%移動）を一定の速さで流す
+      setDuration(Math.max((setWidth * 2) / SPEED, 30))
     }
     measureRef.current = measure
     measure()
