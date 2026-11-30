@@ -14,12 +14,6 @@ const products = [
     body: '美容クリニック向けの成果報酬型集客サービスです。美容インフルエンサーが来院・施術の様子を紹介する投稿を広告に活用し、新規患者の獲得を支援します。初期費用・キャスティング費・月額固定費は0円です。',
   },
   {
-    name: '受付ネコの手',
-    href: '/uketsuke-neko',
-    img: '/images/products/uketsuke-neko.jpg',
-    body: 'クリニックのLINE返信をAIが下書きするサービスです。Lステップ・エルメ・LINE公式アカウントを乗り換えずにそのまま使え、返信はスタッフが確認して送信します。',
-  },
-  {
     name: 'LAUNCH NINJA',
     href: '/en/launch-ninja',
     img: '/images/products/launch-ninja.jpg',
