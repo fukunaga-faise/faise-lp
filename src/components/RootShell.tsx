@@ -20,7 +20,7 @@ const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
     {
-      '@type': 'Organization',
+      '@type': ['Organization', 'ProfessionalService'],
       '@id': ORG_ID,
       name: '株式会社Faise',
       alternateName: 'Faise Inc.',
@@ -38,7 +38,27 @@ const jsonLd = {
         addressRegion: '東京都',
         addressCountry: 'JP',
       },
-      knowsAbout: ['美容クリニックの集客支援', '美容インフルエンサーのキャスティング', 'SNS広告運用', 'ブランド設計', '体験設計', 'マーケティング'],
+      slogan: '人が集まる理由を、設計する。',
+      image: `${SITE_URL}/og/home.jpg`,
+      areaServed: { '@type': 'Country', name: '日本' },
+      knowsAbout: [
+        'マーケティング',
+        'マーケティング戦略',
+        '集客戦略',
+        '事業プロデュース',
+        'ブランディング',
+        '体験設計',
+        'インフルエンサーマーケティング',
+        'インフルエンサーキャスティング',
+        'コンテンツマーケティング',
+        'SNSマーケティング',
+        'ショート動画・UGC制作',
+        'デジタル広告運用',
+        'SNS広告運用',
+        'EC・D2Cのマーケティング',
+        '美容クリニックの集客支援',
+        '海外ブランドの日本進出支援',
+      ],
       makesOffer: [
         { '@type': 'Offer', itemOffered: { '@id': `${SITE_URL}/clinic#service` } },
         { '@type': 'Offer', itemOffered: { '@id': `${SITE_URL}/services/strategy#service` } },
@@ -47,7 +67,7 @@ const jsonLd = {
         { '@type': 'Offer', itemOffered: { '@id': `${SITE_URL}/en/launch-ninja#service` } },
       ],
       description:
-        '人が集まる理由は、設計できる。誰が、何に価値を感じ、なぜ選ぶのか。株式会社Faiseは、ブランド・体験・マーケティングを通じて、事業が選ばれる仕組みを戦略から実行まで設計します。',
+        '株式会社Faiseは東京・品川のマーケティング会社です。集客戦略・事業プロデュース、インフルエンサー・コンテンツマーケティング、デジタル集客・広告運用の3つの領域で、事業が選ばれる仕組みを戦略から実行まで一貫して設計・支援します。',
     },
     {
       '@type': 'Person',

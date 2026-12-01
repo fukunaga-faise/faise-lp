@@ -84,6 +84,11 @@ export function Footer() {
           )}
           {/* 英語サイトは Japan Launch LP のみなので、クリニック集客の案内は日本語サイトだけ */}
           {lang === 'ja' && (
+            <Link href="/guide" className="text-[12.5px] tracking-[0.04em] text-[#555] transition-colors hover:text-brand">
+              マーケティングガイド（依頼先の選び方）
+            </Link>
+          )}
+          {lang === 'ja' && (
             <Link href="/clinic" className="text-[12.5px] tracking-[0.04em] text-[#555] transition-colors hover:text-brand">
               {t.clinicLink[lang]}
             </Link>

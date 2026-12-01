@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next'
 import { SITE_URL } from '@/lib/site'
 import { guides } from '@/lib/clinic-guides'
+import { MARKETING_GUIDE_BASE, marketingGuides } from '@/lib/marketing-guides'
 import { services } from '@/lib/services'
 import { cases } from '@/lib/cases'
 import { GUIDE_BASE, japanGuides } from '@/lib/japan-guides'
@@ -39,6 +40,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(g.updated),
       changeFrequency: 'monthly' as const,
       priority: 0.6,
+    })),
+    { url: `${SITE_URL}${MARKETING_GUIDE_BASE}`, lastModified: now, changeFrequency: 'weekly', priority: 0.7 },
+    ...marketingGuides.map((g) => ({
+      url: `${SITE_URL}${MARKETING_GUIDE_BASE}/${g.slug}`,
+      lastModified: new Date(g.updated),
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
     })),
     { url: `${SITE_URL}/clinic/guide`, lastModified: now, changeFrequency: 'weekly', priority: 0.6 },
     ...guides.map((g) => ({
