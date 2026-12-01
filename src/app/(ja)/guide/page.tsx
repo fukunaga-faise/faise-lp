@@ -54,7 +54,7 @@ export default function GuideIndex() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Nav base="/" />
       <section className="pt-28 pb-16 md:pt-40 md:pb-24">
-        <div className="mx-auto w-full max-w-[860px] px-6 md:px-10">
+        <div className="mx-auto w-full max-w-[1000px] px-6 md:px-10">
           <nav aria-label="breadcrumb" className="mb-8 flex flex-wrap items-center gap-2 text-[12.5px] tracking-[0.04em] text-[#777]">
             <Link href="/" className="hover:text-brand">ホーム</Link>
             <ChevronRight size={13} strokeWidth={1.5} aria-hidden="true" />
@@ -66,13 +66,17 @@ export default function GuideIndex() {
           </p>
           <h1 className="mt-5 text-[clamp(26px,4.6vw,42px)] font-medium leading-[1.5] tracking-[0.02em]">マーケティングガイド</h1>
           <p className="mt-6 text-[15px] leading-[2.05] tracking-[0.03em] text-[#444]">{description}</p>
-          <ul className="mt-12 divide-y divide-[#ecebe7] border-y border-[#ecebe7]">
+          <ul className="mt-12 grid gap-6 sm:grid-cols-2">
             {guides.map((g) => (
               <li key={g.slug}>
-                <Link href={`${BASE}/${g.slug}`} className="group block py-7">
-                  <h2 className="text-[18px] md:text-[20px] font-medium leading-[1.6] tracking-[0.02em] group-hover:text-brand">{g.h1}</h2>
-                  <p className="mt-2.5 text-[14px] leading-[1.95] text-[#666]">{g.description}</p>
-                  <p className="mt-3 text-[12px] tracking-[0.04em] text-[#999]">{g.updated.replace(/-/g, '.')} 更新</p>
+                <Link href={`${BASE}/${g.slug}`} className="group block h-full overflow-hidden rounded-md border border-[#e6e9f0] transition-shadow hover:shadow-[0_14px_30px_-20px_rgba(20,24,92,0.45)]">
+                  <img src={g.eyecatch} alt="" width={1200} height={630} className="w-full" />
+                  <div className="p-5">
+                    <p className="text-[11.5px] font-medium tracking-[0.04em] text-brand">{g.category}</p>
+                    <h2 className="mt-1.5 text-[16.5px] font-medium leading-[1.65] tracking-[0.02em] group-hover:text-brand">{g.h1}</h2>
+                    <p className="mt-2.5 line-clamp-3 text-[13px] leading-[1.85] text-[#666]">{g.description}</p>
+                    <p className="mt-3 text-[12px] tracking-[0.04em] text-[#999]">{g.updated.replace(/-/g, '.')} 更新</p>
+                  </div>
                 </Link>
               </li>
             ))}
