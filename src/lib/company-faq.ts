@@ -8,8 +8,8 @@ export const companyFaq: { q: L; a: L }[] = [
   {
     q: { ja: '株式会社Faiseはどんな会社ですか？', en: 'What kind of company is Faise?' },
     a: {
-      ja: '「人が集まる理由を、設計する。」を掲げるマーケティング会社です。集客戦略・事業プロデュース、インフルエンサー・コンテンツマーケティング、デジタル集客・広告運用の3つの領域で、戦略から実行まで一貫して支援します。',
-      en: 'A marketing company built around designing the reason people gather. We support strategy through execution across three areas: acquisition strategy and business producing, influencer and content marketing, and digital acquisition and ad operations.',
+      ja: '「人が集まる理由を、設計する。」を掲げるマーケティング会社です。戦略・コンセプト設計、広告制作、インフルエンサーマーケティング、SNS運用、広告運用の5つのサービスで、戦略から実行まで一貫して支援します。',
+      en: 'A marketing company built around designing the reason people gather. We support strategy through execution with five services: strategy and concept design, ad creative production, influencer marketing, social media management and ad operations.',
     },
   },
   {
@@ -34,7 +34,7 @@ export const companyFaq: { q: L; a: L }[] = [
     },
   },
   {
-    q: { ja: '一部の領域だけ依頼することはできますか？', en: 'Can we ask for just one area?' },
+    q: { ja: '一部のサービスだけ依頼することはできますか？', en: 'Can we ask for just one area?' },
     a: {
       ja: 'はい。すべてをまとめてではなく、課題やフェーズに応じて、必要な領域からご相談いただけます。',
       en: 'Yes. You don’t need to take everything at once — start with the area that fits your challenge and stage.',

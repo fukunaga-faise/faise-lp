@@ -432,33 +432,34 @@ function StealthOkNg() {
   )
 }
 
-// 図：Faise の支援範囲
+// 図：Faise の支援範囲（流れの4段階に5つのサービス）
 function FaiseScope() {
-  const areas = [
-    ['集客戦略・事業プロデュース', ['新規事業・施設の集客戦略', 'ターゲット・市場・競合分析', 'プロモーション企画・実行']],
-    ['インフルエンサー・コンテンツ', ['インフルエンサーキャスティング', 'SNSコンテンツ・ショート動画', '投稿の広告活用']],
-    ['デジタル集客・広告運用', ['Google・Meta広告の運用', '広告クリエイティブ制作', 'LP・予約導線の改善']],
+  const cols: [string, [string, string][]][] = [
+    ['考える', [['戦略・コンセプト設計', '分析・コンセプト・集客計画']]],
+    ['つくる', [['広告制作', 'SNS広告の動画・画像、LP']]],
+    ['届ける', [['インフルエンサーマーケティング', '選定・依頼・投稿管理'], ['SNS運用', '投稿の企画・制作・運用']]],
+    ['伸ばす', [['広告運用', 'Google・Meta広告、CPA改善']]],
   ]
   return (
     <Frame>
-      <div className="mb-3 grid grid-cols-4 gap-1.5">
-        {PHASES.map((p) => (
-          <div key={p} className="rounded-full bg-gradient-to-r from-brand-sky to-brand py-1.5 text-center text-[11.5px] md:text-[12.5px] font-medium text-white">{p}</div>
-        ))}
-      </div>
-      <p className="mb-4 text-center text-[12px] text-[#666]">戦略から実行・改善まで一貫して担当（一部の領域だけのご相談も可能）</p>
-      <ul className="grid gap-3 md:grid-cols-3">
-        {areas.map(([t, items]) => (
-          <li key={t as string} className="rounded-md bg-white p-4 ring-1 ring-[#e3e8f2]">
-            <p className="text-[14.5px] font-medium text-brand-navy">{t}</p>
-            <ul className="mt-2 space-y-1">
-              {(items as string[]).map((x) => (
-                <li key={x} className="text-[12.5px] leading-[1.7] text-[#555]">・{x}</li>
+      <ol className="grid grid-cols-2 gap-2.5 md:grid-cols-4">
+        {cols.map(([phase, list], i) => (
+          <li key={phase} className="overflow-hidden rounded-md bg-white ring-1 ring-[#e3e8f2]">
+            <p className="bg-gradient-to-r from-brand-sky to-brand px-3 py-1.5 text-center text-[12.5px] font-medium text-white">
+              <span className="font-inter text-[10px] tracking-[0.15em] opacity-80">STEP {i + 1}</span>　{phase}
+            </p>
+            <ul className="space-y-2 p-3">
+              {list.map(([n, d]) => (
+                <li key={n}>
+                  <p className="text-[13px] font-medium leading-snug text-brand-navy">{n}</p>
+                  <p className="mt-0.5 text-[11.5px] leading-snug text-[#666]">{d}</p>
+                </li>
               ))}
             </ul>
           </li>
         ))}
-      </ul>
+      </ol>
+      <p className="mt-3 text-center text-[12px] text-[#666]">戦略から実行・改善まで一貫して担当（一部のサービスだけのご相談も可能）</p>
     </Frame>
   )
 }

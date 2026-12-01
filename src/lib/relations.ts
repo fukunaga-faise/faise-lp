@@ -3,14 +3,16 @@
 
 export const caseServices: Record<string, string[]> = {
   'beauty-ec': ['strategy', 'digital-ads'],
-  'personal-gym': ['influencer-marketing', 'digital-ads'],
-  'beauty-clinic': ['influencer-marketing', 'digital-ads'],
+  'personal-gym': ['influencer-marketing', 'ad-creative', 'digital-ads'],
+  'beauty-clinic': ['influencer-marketing', 'ad-creative', 'digital-ads'],
 }
 
 export const serviceGuides: Record<string, string[]> = {
   strategy: ['acquisition-methods'],
   'influencer-marketing': ['influencer-marketing', 'medical-ad-guidelines'],
   'digital-ads': ['reduce-cpa', 'acquisition-methods'],
+  'ad-creative': ['reduce-cpa', 'medical-ad-guidelines'],
+  sns: ['acquisition-methods', 'influencer-marketing'],
 }
 
 // 事例ページの URL（美容クリニックは専用ページ /clinic）

@@ -27,7 +27,7 @@ const L = {
   works: { ja: '実績', en: 'Works' },
   overview: { ja: '取り組みの概要', en: 'Overview' },
   actions: { ja: '実施した施策', en: 'What we did' },
-  services: { ja: 'この事例に関わる支援領域', en: 'Services involved' },
+  services: { ja: 'この事例に関わるサービス', en: 'Services involved' },
   others: { ja: 'ほかの実績', en: 'Other work' },
   suffix: { ja: ' | 株式会社Faise', en: ' | Faise Inc.' },
 }

@@ -46,6 +46,14 @@ const EXTRA_FAQ: Record<string, Record<Lang, QA[]>> = {
       },
     ],
   },
+  'ad-creative': {
+    ja: [{ q: 'インフルエンサーの投稿を広告に使うことはできますか？', a: 'はい。インフルエンサー本人の許諾を得たうえで、投稿を広告クリエイティブとして活用できます。反応の良い表現をもとに、広告を作り変えていきます。' }],
+    en: [{ q: 'Can influencer posts be used as ads?', a: 'Yes. With the creator’s permission, posts can be used as ad creatives, and we keep remaking ads based on what performs.' }],
+  },
+  sns: {
+    ja: [{ q: 'インフルエンサー施策や広告と組み合わせられますか？', a: 'はい。SNS運用だけでなく、インフルエンサーマーケティングや広告制作・広告運用と組み合わせて、予約や購入につながる発信を設計できます。' }],
+    en: [{ q: 'Can this be combined with influencer and ad work?', a: 'Yes. Social media management can be combined with influencer marketing, ad creative and ad operations to drive bookings and purchases.' }],
+  },
   'digital-ads': {
     ja: [{ q: '広告運用だけでなく、LPの改善も依頼できますか？', a: 'はい。広告運用に加えて、クリエイティブやLP・予約導線の改善まで対応します。' }],
     en: [{ q: 'Can you improve our landing pages as well as run ads?', a: 'Yes. Beyond ad operations, we also improve creatives, landing pages and booking flows.' }],
@@ -55,12 +63,13 @@ const EXTRA_FAQ: Record<string, Record<Lang, QA[]>> = {
 const L = {
   home: { ja: 'ホーム', en: 'Home' },
   services: { ja: 'サービス', en: 'Services' },
-  items: { ja: '対応内容', en: 'What we cover' },
+  items: { ja: '具体的にやること', en: 'What we do' },
+  when: { ja: 'こんなときに', en: 'When you need it' },
   clients: { ja: '想定クライアント', en: 'Typical clients' },
   cases: { ja: '関連する実績', en: 'Related work' },
   faq: { ja: 'よくあるご質問', en: 'Frequently asked questions' },
   guides: { ja: '関連する記事', en: 'Related articles' },
-  others: { ja: 'ほかの支援領域', en: 'Other services' },
+  others: { ja: 'ほかのサービス', en: 'Other services' },
   titleSuffix: { ja: '｜対応内容と実績 | 株式会社Faise', en: ' | Services | Faise Inc.' },
 }
 
@@ -153,7 +162,8 @@ export default function ServiceView({ slug, lang }: { slug: string; lang: Lang }
             Service {s.num}
           </p>
           <h1 className="mt-5 whitespace-pre-line text-[clamp(26px,4.6vw,42px)] font-medium leading-[1.5] tracking-[0.02em]">{s.title[lang]}</h1>
-          <p className="mt-7 text-[15.5px] leading-[2.05] tracking-[0.03em] text-[#333]">{s.body[lang]}</p>
+          <p className="mt-3 text-[16px] md:text-[17px] font-medium leading-[1.7] tracking-[0.03em] text-brand">{s.catch[lang]}</p>
+          <p className="mt-6 text-[15.5px] leading-[2.05] tracking-[0.03em] text-[#333]">{s.body[lang]}</p>
 
           <div className="mt-10 aspect-[3/2] overflow-hidden bg-[#f1f0ec]">
             <img src={`/images/redesign/${s.img}.jpg`} alt={s.alt[lang]} className="h-full w-full object-cover" />
@@ -167,6 +177,15 @@ export default function ServiceView({ slug, lang }: { slug: string; lang: Lang }
                   <span aria-hidden="true" className="mt-[0.7em] h-[6px] w-[6px] shrink-0 rounded-full bg-gradient-to-br from-brand-sky to-brand" />
                   {it}
                 </li>
+              ))}
+            </ul>
+          </section>
+
+          <section className="mt-12">
+            <h2 className="border-l-[3px] border-brand pl-4 text-[clamp(19px,2.6vw,24px)] font-medium leading-[1.6]">{L.when[lang]}</h2>
+            <ul className="mt-5 flex flex-wrap gap-2">
+              {s.when[lang].map((w) => (
+                <li key={w} className="rounded-full border border-brand/30 px-4 py-2 text-[14.5px] text-[#333]">{w}</li>
               ))}
             </ul>
           </section>

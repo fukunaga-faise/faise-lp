@@ -290,7 +290,7 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
           <div className="mt-14 overflow-hidden rounded-md bg-gradient-to-br from-brand-navy to-brand px-6 py-8 text-white md:px-9">
             <p className="font-inter text-[11px] font-medium tracking-[0.28em] text-white/70">CONTACT</p>
             <p className="mt-2 text-[19px] md:text-[21px] font-medium leading-[1.6]">マーケティングのご相談は、株式会社Faiseへ</p>
-            <p className="mt-3 text-[14px] leading-[1.9] text-white/85">集客戦略・事業プロデュース、インフルエンサー・コンテンツマーケティング、デジタル集客・広告運用を、戦略から実行まで一貫して支援します。一部の領域だけのご相談も可能です。お問い合わせから2営業日以内にご連絡します。</p>
+            <p className="mt-3 text-[14px] leading-[1.9] text-white/85">戦略・コンセプト設計、広告制作、インフルエンサーマーケティング、SNS運用、広告運用を、戦略から実行まで一貫して支援します。一部のサービスだけのご相談も可能です。お問い合わせから2営業日以内にご連絡します。</p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a href="#contact-form" className="rounded-full bg-white px-6 py-3 text-[14px] font-medium text-brand-navy transition-opacity hover:opacity-90">無料で相談する →</a>
               <Link href="/#service" className="rounded-full border border-white/60 px-6 py-3 text-[14px] font-medium text-white hover:bg-white/10">支援内容を見る</Link>
