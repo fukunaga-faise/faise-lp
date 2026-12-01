@@ -15,7 +15,7 @@ export const phases: { id: Phase; label: Record<Lang, string>; desc: Record<Lang
 export type Service = {
   slug: string
   num: string
-  phase: Phase
+  phases: Phase[] // 担当する段階（連続した段階）
   img: string
   alt: Record<Lang, string>
   title: Record<Lang, string>
@@ -31,7 +31,7 @@ export const services: Service[] = [
   {
     slug: 'strategy',
     num: '01',
-    phase: 'think',
+    phases: ['think'],
     img: 'svc4-produce',
     alt: { ja: '大水槽の前に集まり、楽しむ来場者', en: 'Visitors gathering to enjoy a giant aquarium tank' },
     title: { ja: '戦略・コンセプト設計', en: 'Strategy & Concept Design' },
@@ -57,7 +57,7 @@ export const services: Service[] = [
   {
     slug: 'ad-creative',
     num: '02',
-    phase: 'make',
+    phases: ['make'],
     img: 'svc-creative',
     alt: { ja: '撮影スタジオに置かれた三脚とカメラ', en: 'A camera on a tripod in a photo studio' },
     title: { ja: '広告制作', en: 'Ad Creative Production' },
@@ -83,7 +83,7 @@ export const services: Service[] = [
   {
     slug: 'influencer-marketing',
     num: '03',
-    phase: 'deliver',
+    phases: ['deliver'],
     img: 'svc4-content',
     alt: { ja: 'カフェでの縦型動画の撮影風景', en: 'Shooting a vertical video at a cafe' },
     title: { ja: 'インフルエンサーマーケティング', en: 'Influencer Marketing' },
@@ -109,7 +109,7 @@ export const services: Service[] = [
   {
     slug: 'sns',
     num: '04',
-    phase: 'deliver',
+    phases: ['make', 'deliver'],
     img: 'svc-ads',
     alt: { ja: 'スマートフォンでSNSの投稿を見る手元', en: 'A hand holding a smartphone showing a social feed' },
     title: { ja: 'SNS運用', en: 'Social Media Management' },
@@ -135,7 +135,7 @@ export const services: Service[] = [
   {
     slug: 'digital-ads',
     num: '05',
-    phase: 'grow',
+    phases: ['grow'],
     img: 'svc4-ads',
     alt: { ja: '広告クリエイティブと分析資料を見ながら改善を進めるスタッフ', en: 'Staff improving ad creatives while reviewing performance data' },
     title: { ja: '広告運用', en: 'Ad Operations' },
