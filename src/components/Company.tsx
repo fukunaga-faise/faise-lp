@@ -3,21 +3,21 @@
 import { useLanguage, type Lang } from '@/lib/language'
 import { Label, Reveal, container } from './ui'
 
-// 会社概要の内容は現行サイトのまま
+// 会社概要（事業内容は現在のサービス構成に合わせる）
 const rowsByLang: Record<Lang, { label: string; value: string }[]> = {
   ja: [
     { label: '会社名', value: '株式会社Faise' },
     { label: '代表取締役', value: '福永 遥斗' },
     { label: '設立', value: '2025年12月' },
     { label: '所在地', value: '〒140-0014\n東京都品川区大井4-18-25' },
-    { label: '事業内容', value: '集客施設向けマーケティング支援\n（コンセプト設計・体験設計・集客戦略）' },
+    { label: '事業内容', value: 'マーケティング支援\n（戦略・コンセプト設計、広告制作、インフルエンサーマーケティング、SNS運用、広告運用）\n自社サービスの開発・運営\n（バズクル、受付ネコの手、LAUNCH NINJA）' },
   ],
   en: [
     { label: 'Company name', value: 'Faise Inc.' },
     { label: 'CEO', value: 'Haruto Fukunaga' },
     { label: 'Founded', value: 'December 2025' },
     { label: 'Address', value: '4-18-25 Oi, Shinagawa-ku,\nTokyo 140-0014, Japan' },
-    { label: 'Business', value: 'Marketing support for footfall-driven businesses\n(concept design, experience design, growth strategy)' },
+    { label: 'Business', value: 'Marketing services\n(strategy and concept design, ad creative, influencer marketing, social media, ad operations)\nOwn services: Buzzkuru, Uketsuke Neko no Te, LAUNCH NINJA' },
   ],
 }
 

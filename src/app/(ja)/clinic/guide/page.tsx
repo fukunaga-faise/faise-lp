@@ -80,6 +80,9 @@ export default function GuideIndex() {
               </li>
             ))}
           </ul>
+          <p className="mt-10 text-[14px] leading-[1.9] text-[#555]">
+            業種を問わない依頼先の選び方は、<Link href="/guide" className="text-brand underline underline-offset-4">マーケティングガイド</Link>にまとめています。
+          </p>
         </div>
       </section>
       <CTA />

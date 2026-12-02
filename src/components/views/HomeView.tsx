@@ -12,6 +12,7 @@ import News from '@/components/News'
 import Company from '@/components/Company'
 import CTA from '@/components/CTA'
 import CompanyFaq from '@/components/CompanyFaq'
+import GuideTeaser from '@/components/GuideTeaser'
 import { companyFaq } from '@/lib/company-faq'
 import { SITE_URL } from '@/lib/site'
 import type { Lang } from '@/lib/language'
@@ -44,6 +45,7 @@ export default function HomeView({ lang }: { lang: Lang }) {
       <Clients />
       <Founder />
       <News />
+      <GuideTeaser />
       <CompanyFaq />
       <Company />
       <CTA />

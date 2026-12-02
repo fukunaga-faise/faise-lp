@@ -6,6 +6,7 @@ import CTA from '@/components/CTA'
 import { services } from '@/lib/services'
 import { cases } from '@/lib/cases'
 import { guides } from '@/lib/clinic-guides'
+import { MARKETING_GUIDE_BASE, marketingGuides } from '@/lib/marketing-guides'
 import { caseHref, casesForService, serviceGuides } from '@/lib/relations'
 import { localizePath, type Lang } from '@/lib/locale'
 import { SITE_URL, ORG_ID } from '@/lib/site'
@@ -221,10 +222,15 @@ export default function ServiceView({ slug, lang }: { slug: string; lang: Lang }
             <FaqList items={faq} className="mt-6" />
           </section>
 
-          {relatedGuides.length > 0 && (
+          {lang === 'ja' && (
             <aside className="mt-14">
               <p className="text-[13px] font-medium tracking-[0.06em] text-[#777]">{L.guides[lang]}</p>
               <ul className="mt-3 divide-y divide-[#ecebe7] border-y border-[#ecebe7]">
+                {marketingGuides.map((g) => (
+                  <li key={g.slug}>
+                    <Link href={`${MARKETING_GUIDE_BASE}/${g.slug}`} className="block py-4 text-[15px] leading-[1.7] hover:text-brand">{g.h1}</Link>
+                  </li>
+                ))}
                 {relatedGuides.map((g) => (
                   <li key={g.slug}>
                     <Link href={`/clinic/guide/${g.slug}`} className="block py-4 text-[15px] leading-[1.7] hover:text-brand">{g.h1}</Link>

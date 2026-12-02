@@ -207,6 +207,9 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
                 </li>
               ))}
             </ul>
+            <p className="mt-6 text-[14px] leading-[1.9] text-[#555]">
+              業種を問わない依頼先の選び方は、<Link href="/guide/choose-marketing-company" className="text-brand underline underline-offset-4">マーケティングを依頼するならどこ？</Link>と<Link href="/guide/marketing-company-types" className="text-brand underline underline-offset-4">マーケティング会社の種類と違い</Link>で解説しています。
+            </p>
           </aside>
         </div>
       </article>

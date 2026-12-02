@@ -40,8 +40,8 @@ const t = {
     en: ['The reason people gather,', 'we design it.'],
   },
   sub: {
-    ja: ['ブランド、体験、マーケティング。', 'さまざまな事業の集客と成長を支援します。'],
-    en: ['Brand, experience, marketing.', 'Supporting customer acquisition and growth across a wide range of businesses.'],
+    ja: ['東京・品川のマーケティング会社です。', 'ブランド、体験、マーケティングで、事業の集客と成長を支援します。'],
+    en: ['A marketing company in Shinagawa, Tokyo.', 'We grow businesses through brand, experience and marketing.'],
   },
   more: { ja: 'View More', en: 'View More' },
 }

@@ -41,11 +41,13 @@ export default function Nav({
   ctaTone?: 'brand' | 'beni'
   solid?: boolean // 背景が暗いページ用：最初から白い背景のヘッダーにする
 }) {
-  const items = pageLinks ?? links.map((l) => ({ label: l.label, href: `${base}${l.href}` }))
+  const { lang } = useLanguage()
+  // 日本語サイトはマーケティングガイドへのリンクを Company の前に入れる
+  const baseLinks = lang === 'ja' ? [...links.slice(0, -1), { label: 'Guide', href: '/guide' }, links[links.length - 1]] : links
+  const items = pageLinks ?? baseLinks.map((l) => ({ label: l.label, href: l.href.startsWith('/') ? l.href : `${base}${l.href}` }))
   const [scrolled, setScrolled] = useState(false)
   const [open, setOpen] = useState(false)
   const [modalOpen, setModalOpen] = useState(false)
-  const { lang } = useLanguage()
   const pathname = usePathname() || '/'
   const altHref = alternatePath(pathname, lang)
 
