@@ -66,6 +66,7 @@ const jsonLd = {
         { '@type': 'Offer', itemOffered: { '@id': `${SITE_URL}/services/strategy#service` } },
         { '@type': 'Offer', itemOffered: { '@id': `${SITE_URL}/services/ad-creative#service` } },
         { '@type': 'Offer', itemOffered: { '@id': `${SITE_URL}/services/influencer-marketing#service` } },
+        { '@type': 'Offer', itemOffered: { '@id': `${SITE_URL}/group-casting#service` } },
         { '@type': 'Offer', itemOffered: { '@id': `${SITE_URL}/services/sns#service` } },
         { '@type': 'Offer', itemOffered: { '@id': `${SITE_URL}/services/digital-ads#service` } },
         { '@type': 'Offer', itemOffered: { '@id': `${SITE_URL}/en/launch-ninja#service` } },

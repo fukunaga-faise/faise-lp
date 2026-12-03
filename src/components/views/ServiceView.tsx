@@ -182,6 +182,25 @@ export default function ServiceView({ slug, lang }: { slug: string; lang: Lang }
             </ul>
           </section>
 
+          {lang === 'ja' && s.slug === 'influencer-marketing' && (
+            <Link
+              href="/group-casting"
+              className="group mt-12 grid overflow-hidden rounded-xl bg-[#0e3b2e] text-white transition-shadow hover:shadow-[0_20px_40px_-24px_rgba(14,59,46,0.7)] sm:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]"
+            >
+              <img src="/images/group-casting/friends.jpg" alt="" loading="lazy" className="h-full max-h-[220px] w-full object-cover sm:max-h-none" />
+              <span className="block p-6 md:p-7">
+                <span className="text-[12px] font-bold tracking-[0.06em] text-[#ffc53a]">宿泊施設・レジャー施設・自治体向け</span>
+                <span className="mt-2 block text-[19px] font-bold leading-[1.6] md:text-[21px]">グループキャスティング割</span>
+                <span className="mt-2 block text-[14px] leading-[1.85] text-white/85">
+                  仲の良いインフルエンサー複数組を一緒に旅へ招き、それぞれのInstagramで発信。1組ずつ招く場合と比べて費用は1/3以下。
+                </span>
+                <span className="mt-4 inline-flex items-center gap-2 text-[13.5px] font-bold text-[#ffc53a]">
+                  詳しく見る <span className="transition-transform group-hover:translate-x-1">→</span>
+                </span>
+              </span>
+            </Link>
+          )}
+
           <section className="mt-12">
             <h2 className="border-l-[3px] border-brand pl-4 text-[clamp(19px,2.6vw,24px)] font-medium leading-[1.6]">{L.when[lang]}</h2>
             <ul className="mt-5 flex flex-wrap gap-2">

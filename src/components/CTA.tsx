@@ -94,6 +94,11 @@ export function Footer() {
             </Link>
           )}
           {lang === 'ja' && (
+            <Link href="/group-casting" className="text-[12.5px] tracking-[0.04em] text-[#555] transition-colors hover:text-brand">
+              グループキャスティング割（観光・施設PR）
+            </Link>
+          )}
+          {lang === 'ja' && (
             <Link href="/uketsuke-neko" className="text-[12.5px] tracking-[0.04em] text-[#555] transition-colors hover:text-brand">
               受付ネコの手（LINE返信のAI下書き）
             </Link>
