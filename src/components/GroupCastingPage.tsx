@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { ChevronRight, ArrowRight, Users, MapPin } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
 import Nav from './Nav'
 import CTA from './CTA'
 import PageCurtain from './PageCurtain'
@@ -10,32 +10,31 @@ import { Reveal, ScrollProgress, container } from './ui'
 import { groupCasting as g } from '@/lib/group-casting'
 
 // グループキャスティング割の LP。
-// 内容はプレスリリースに書かれている事実だけ。色はリリース画像（深緑 #0e3b2e × 黄色 #ffc53a）に合わせる。
+// 内容はプレスリリースに書かれている事実だけ。
+// 見せ方は旅の雑誌のような編集レイアウト：カードや装飾を減らし、罫線・余白・文字組みで読ませる。
+// 色は深緑 #0e3b2e を文字と罫線に、黄色 #f2b632 はごく一部のアクセントにだけ使う。
 
-function Label({ children, light = false }: { children: React.ReactNode; light?: boolean }) {
+// 章の見出し（左に番号と短い名前、右に大きな見出し）
+function Chapter({ no, name, title, children }: { no: string; name: string; title: React.ReactNode; children?: React.ReactNode }) {
   return (
-    <p className={`flex items-center gap-3 font-inter text-[11px] md:text-[12px] font-semibold uppercase tracking-[0.26em] ${light ? 'text-[#ffc53a]' : 'text-[#0e3b2e]'}`}>
-      <span className="h-[3px] w-6 rounded-full bg-[#ffc53a]" aria-hidden="true" />
-      {children}
-    </p>
+    <div className="grid gap-4 border-t border-[#1b1b1b] pt-6 md:grid-cols-[200px_minmax(0,1fr)] md:gap-10 md:pt-8">
+      <p className="flex items-baseline gap-3 text-[13px] tracking-[0.08em] text-[#555]">
+        <span className="font-inter text-[13px] font-semibold text-[#0e3b2e]">{no}</span>
+        {name}
+      </p>
+      <div>
+        <h2 className="text-[clamp(24px,3.2vw,40px)] font-bold leading-[1.45] tracking-[0.01em] text-[#16201c]">{title}</h2>
+        {children}
+      </div>
+    </div>
   )
 }
 
-function H2({ children, light = false }: { children: React.ReactNode; light?: boolean }) {
-  return (
-    <h2 className={`mt-5 text-[clamp(23px,3.1vw,38px)] font-bold leading-[1.5] tracking-[0.02em] ${light ? 'text-white' : 'text-[#0e3b2e]'}`}>
-      {children}
-    </h2>
-  )
-}
-
-function ConsultButton({ light = false }: { light?: boolean }) {
+function ConsultLink({ className = '' }: { className?: string }) {
   return (
     <a
       href="#contact"
-      className={`group inline-flex items-center gap-3 rounded-full px-8 py-4 text-[14px] font-bold tracking-[0.06em] transition-all duration-300 hover:shadow-[0_14px_30px_-14px_rgba(14,59,46,0.6)] ${
-        light ? 'bg-[#ffc53a] text-[#0e3b2e] hover:bg-white' : 'bg-[#0e3b2e] text-white hover:bg-[#145c47]'
-      }`}
+      className={`group inline-flex items-center gap-3 bg-[#0e3b2e] px-7 py-4 text-[14px] font-bold tracking-[0.06em] text-white transition-colors hover:bg-[#145c47] ${className}`}
     >
       {g.cta}
       <ArrowRight size={16} strokeWidth={2} className="transition-transform duration-300 group-hover:translate-x-1" />
@@ -43,291 +42,268 @@ function ConsultButton({ light = false }: { light?: boolean }) {
   )
 }
 
-// 数字を大きく見せる行
-function Stat({ big, unit, pre, label, sub }: { big: string; unit: string; pre?: string; label: string; sub?: string }) {
-  return (
-    <div className="flex items-end justify-between gap-6 border-t-2 border-[#0e3b2e] py-5">
-      <p className="flex items-baseline gap-1 whitespace-nowrap font-bold text-[#0e3b2e]">
-        {pre && <span className="text-[18px] md:text-[20px]">{pre}</span>}
-        <span className="font-inter text-[44px] leading-none tracking-tight md:text-[56px]">{big}</span>
-        <span className="text-[18px] md:text-[20px]">{unit}</span>
-      </p>
-      <div className="text-right">
-        <p className="text-[14px] font-bold leading-[1.6] md:text-[15px]">{label}</p>
-        {sub && <p className="mt-0.5 text-[12px] text-[#777]">{sub}</p>}
-      </div>
-    </div>
-  )
-}
-
 export default function GroupCastingPage() {
   return (
-    <main className="bg-white text-[#1c2622]">
+    <main className="bg-[#fbfaf6] text-[#1b1b1b]">
       <PageCurtain />
       <ScrollProgress />
       <Nav base="/" />
 
-      {/* Hero */}
-      <section className="relative overflow-hidden bg-[#f7f3ea] pt-24 md:pt-28">
+      {/* Hero：大きな写真と、左下に寄せた見出し */}
+      <section className="pt-24 md:pt-28">
         <div className={container}>
-          <nav aria-label="breadcrumb" className="flex flex-wrap items-center gap-2 pt-4 text-[12.5px] tracking-[0.04em] text-[#777]">
-            <Link href="/" className="transition-colors hover:text-[#0e3b2e]">ホーム</Link>
-            <ChevronRight size={13} strokeWidth={1.5} aria-hidden="true" />
-            <Link href="/services/influencer-marketing" className="transition-colors hover:text-[#0e3b2e]">インフルエンサーマーケティング</Link>
-            <ChevronRight size={13} strokeWidth={1.5} aria-hidden="true" />
-            <span aria-current="page" className="text-[#111]">{g.name}</span>
+          <nav aria-label="breadcrumb" className="flex flex-wrap items-center gap-x-2 pt-4 text-[12px] tracking-[0.04em] text-[#888]">
+            <Link href="/" className="hover:text-[#0e3b2e]">ホーム</Link>
+            <span aria-hidden="true">/</span>
+            <Link href="/services/influencer-marketing" className="hover:text-[#0e3b2e]">インフルエンサーマーケティング</Link>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page" className="text-[#333]">{g.name}</span>
           </nav>
 
-          <div className="grid items-center gap-10 py-10 md:py-16 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-14">
-            <Reveal>
-              <p className="w-fit rounded-full bg-[#0e3b2e] px-4 py-1.5 text-[12.5px] font-bold tracking-[0.06em] text-white">
-                宿泊施設・レジャー施設・自治体向け
-              </p>
-              <h1 className="mt-6 text-[clamp(32px,4.8vw,56px)] font-bold leading-[1.35] tracking-[0.02em] text-[#0e3b2e]">
+          <div className="mt-8 grid gap-8 md:mt-12 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:items-end lg:gap-14">
+            <Reveal className="order-2 lg:order-1 lg:pb-4">
+              <p className="text-[13.5px] tracking-[0.06em] text-[#555]">宿泊施設・レジャー施設・自治体の観光PRに</p>
+              <h1 className="mt-5 text-[clamp(36px,5.4vw,68px)] font-bold leading-[1.28] tracking-[0.01em] text-[#16201c]">
                 友達同士で、
                 <br />
                 旅に招く。
               </h1>
-              <p className="mt-4 inline-block bg-[linear-gradient(transparent_58%,#ffc53a_58%)] text-[clamp(20px,2.4vw,28px)] font-bold tracking-[0.04em] text-[#0e3b2e]">
+              <p className="mt-6 text-[17px] font-bold tracking-[0.06em] text-[#0e3b2e] md:text-[19px]">
                 {g.name}
+                <span className="ml-3 align-middle text-[12px] font-normal tracking-[0.04em] text-[#777]">2026年12月3日 提供開始</span>
               </p>
-              <p className="mt-6 text-[15.5px] font-medium leading-[1.95] text-[#333] md:text-[16.5px]">
-                仲の良いインフルエンサー複数組を一緒に旅へ招き、それぞれのInstagramで発信。仲間同士の自然なやり取りごと、施設や地域の魅力を1回の旅で複数のフォロワー層に届けます。
+              <p className="mt-6 max-w-[34em] text-[15px] leading-[2.05] text-[#333] md:text-[16px]">
+                すでに仲の良いインフルエンサー複数組を、一緒に旅へ招きます。旅の様子はそれぞれのInstagramで発信。仲間同士の自然なやり取りごと、施設や地域の魅力を、1回の旅で複数のフォロワー層に届けます。
               </p>
-              <dl className="mt-7 grid grid-cols-3 gap-2.5 text-center">
-                {[
-                  ['費用', '1/3', '以下'],
-                  ['実施', '10', '件以上'],
-                  ['最大', '9', '組で旅'],
-                ].map(([a, b, c]) => (
-                  <div key={a} className="rounded-xl bg-white px-2 py-3.5 shadow-[0_10px_24px_-18px_rgba(14,59,46,0.5)]">
-                    <dt className="text-[11.5px] font-bold text-[#777]">{a}</dt>
-                    <dd className="mt-0.5 font-bold text-[#0e3b2e]">
-                      <span className="font-inter text-[28px] leading-none md:text-[32px]">{b}</span>
-                      <span className="ml-0.5 text-[12px]">{c}</span>
-                    </dd>
-                  </div>
-                ))}
-              </dl>
-              <p className="mt-2.5 text-[11.5px] text-[#888]">※費用は1組ずつ個別に招く場合との比較です。</p>
-              <div className="mt-8 flex flex-wrap items-center gap-5">
-                <ConsultButton />
-                <a href="#merit" className="text-[13.5px] font-medium text-[#0e3b2e] underline decoration-[#0e3b2e]/40 underline-offset-4">4つのメリットを見る</a>
+              <div className="mt-9 flex flex-wrap items-center gap-6">
+                <ConsultLink />
+                <a href="#why" className="text-[13.5px] text-[#333] underline decoration-[#999] underline-offset-[6px] hover:text-[#0e3b2e]">
+                  サービスについて読む
+                </a>
               </div>
             </Reveal>
-            <Reveal delay={0.1}>
-              <img
-                src="/images/group-casting/hero.jpg"
-                alt="仲の良いインフルエンサーたちが湖畔でパドルを掲げ、BBQやサイクリングを楽しむ旅の様子のイメージ"
-                width={1600}
-                height={900}
-                className="w-full rounded-2xl shadow-[0_30px_60px_-36px_rgba(14,59,46,0.6)]"
-              />
-            </Reveal>
-          </div>
-        </div>
-      </section>
-
-      {/* こんな課題に */}
-      <section className="py-16 md:py-28">
-        <div className={container}>
-          <Reveal className="max-w-3xl">
-            <Label>For you</Label>
-            <H2>こんな課題をお持ちの方に</H2>
-          </Reveal>
-          <ul className="mt-10 grid gap-4 md:grid-cols-2 md:gap-5">
-            {g.problems.map((p, i) => (
-              <Reveal key={p.who} delay={i * 0.05}>
-                <li className="h-full rounded-2xl border border-[#e4dfd2] bg-white p-6 md:p-7">
-                  <p className="text-[13px] font-bold tracking-[0.04em] text-[#0e3b2e]">
-                    <span className="mr-2 inline-block h-2 w-2 rounded-full bg-[#ffc53a] align-middle" aria-hidden="true" />
-                    {p.who}
-                  </p>
-                  <p className="mt-3 text-[15.5px] leading-[1.9]">{p.text}</p>
-                </li>
-              </Reveal>
-            ))}
-          </ul>
-        </div>
-      </section>
-
-      {/* なぜ仲の良いグループで招くのか */}
-      <section id="why" className="scroll-mt-24 bg-[#f7f3ea] py-16 md:py-28">
-        <div className={container}>
-          <div className="grid gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-16">
-            <Reveal>
-              <Label>Why groups</Label>
-              <H2>
-                仕事じゃなく、
-                <br />
-                “友達との旅”だから伸びる。
-              </H2>
-              <div className="mt-6 space-y-5 text-[15px] leading-[2] text-[#444]">
-                <p>
-                  当社の通常のキャスティングでは、フォロワー10万〜100万人規模のインフルエンサーを1組ずつ個別に起用し、組ごとに報酬と旅費がかかります。複数組に来てもらおうとすると、その分だけ費用が積み上がり、依頼も1組ずつ別々になります。
-                </p>
-                <p>
-                  一方、これまでの案件では、もともと仲の良いインフルエンサー同士が一緒に出演したコンテンツほど、本人たちが素で楽しむ様子が伝わり、再生回数が伸びる傾向がありました。
-                </p>
-                <p className="font-bold text-[#0e3b2e]">
-                  そこで、仲の良いグループを最初から旅に招く形にしました。プライベートの旅と仕事の撮影の境目をなくし、仲間同士の交流そのものを発信につなげます。
-                </p>
-              </div>
-            </Reveal>
-            <Reveal delay={0.1} className="self-center">
+            <Reveal delay={0.1} className="order-1 lg:order-2">
               <figure>
                 <img
-                  src="/images/group-casting/compare.jpg"
-                  alt="通常のキャスティング（1組ずつ個別に招き、組数の分だけ報酬と旅費がかかる）と、グループキャスティング割（仲間同士で一緒に招き、費用は1/3以下）の比較図"
-                  width={1200}
-                  height={675}
-                  loading="lazy"
-                  className="w-full rounded-2xl bg-white"
+                  src="/images/group-casting/photo-lake.jpg"
+                  alt="湖畔に並んで座り、色とりどりのパドルを掲げる仲間たちの後ろ姿"
+                  width={1340}
+                  height={684}
+                  className="aspect-[16/10] w-full object-cover"
                 />
-                <figcaption className="mt-3 text-[12px] leading-[1.7] text-[#777]">
-                  ※図はイメージです。費用は1組ずつ個別に招く場合との比較で、参加する組数や内容に応じて異なります。
-                </figcaption>
+                <figcaption className="mt-2.5 text-[11.5px] text-[#888]">写真はイメージです。</figcaption>
               </figure>
             </Reveal>
           </div>
+
+          {/* 数字は装飾せず、1行の事実として並べる */}
+          <dl className="mt-14 grid grid-cols-1 border-y border-[#d8d5cc] sm:grid-cols-3 md:mt-20">
+            {[
+              ['これまでの実施', '10件以上', '宿泊施設・自治体の観光PR'],
+              ['1回の旅に参加', '最大9組', 'これまでの事例'],
+              ['費用', '1/3以下', '1組ずつ個別に招く場合との比較'],
+            ].map(([a, b, c], i) => (
+              <div key={a} className={`py-5 sm:px-6 sm:py-7 ${i > 0 ? 'border-t border-[#d8d5cc] sm:border-l sm:border-t-0' : 'sm:pl-0'}`}>
+                <dt className="text-[12.5px] text-[#666]">{a}</dt>
+                <dd className="mt-1 text-[28px] font-bold tracking-[0.01em] text-[#0e3b2e] md:text-[34px]">{b}</dd>
+                <dd className="mt-0.5 text-[12px] text-[#888]">{c}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
       </section>
 
-      {/* 4つのメリット */}
-      <section id="merit" className="scroll-mt-24 py-16 md:py-28">
+      {/* 01 こんな方に */}
+      <section className="py-20 md:py-32">
         <div className={container}>
-          <Reveal className="max-w-3xl">
-            <Label>Merit</Label>
-            <H2>仲間同士で招く、4つのメリット</H2>
+          <Reveal>
+            <Chapter no="01" name="こんな方に" title="こんな課題をお持ちの方に。" />
           </Reveal>
-          <ol className="mt-10 grid gap-x-12 gap-y-4 md:mt-14 md:grid-cols-2">
-            {g.merits.map((m, i) => (
-              <Reveal key={m.title} delay={(i % 2) * 0.08}>
-                <li className="flex h-full gap-5 border-t-2 border-[#0e3b2e] py-7 md:gap-7">
-                  <div className="shrink-0">
-                    <p className="font-inter text-[44px] font-bold leading-none tracking-tight text-[#0e3b2e] md:text-[56px]">0{i + 1}</p>
-                    <span className="mt-3 block h-[5px] w-10 rounded-full bg-[#ffc53a]" aria-hidden="true" />
-                  </div>
-                  <div>
-                    <h3 className="text-[18px] font-bold leading-[1.6] text-[#0e3b2e] md:text-[20px]">{m.title}</h3>
-                    <p className="mt-3 text-[14.5px] leading-[1.95] text-[#444]">{m.body}</p>
-                    {m.note && <p className="mt-2 text-[12px] leading-[1.7] text-[#888]">※{m.note}</p>}
-                  </div>
-                </li>
+          <div className="mt-8 md:ml-[240px] md:mt-12">
+            {g.problems.map((p) => (
+              <Reveal key={p.who}>
+                <div className="grid gap-1.5 border-b border-[#e3e0d7] py-6 md:grid-cols-[260px_minmax(0,1fr)] md:gap-8">
+                  <p className="text-[14px] font-bold text-[#0e3b2e]">{p.who}</p>
+                  <p className="text-[15.5px] leading-[1.95]">{p.text}</p>
+                </div>
               </Reveal>
             ))}
-          </ol>
+          </div>
         </div>
       </section>
 
-      {/* 実績 */}
-      <section id="results" className="scroll-mt-24 bg-[#f7f3ea] py-16 md:py-28">
+      {/* 02 なぜグループで招くのか */}
+      <section id="why" className="scroll-mt-24 bg-white py-20 md:py-32">
         <div className={container}>
-          <Reveal className="max-w-4xl">
-            <Label>Results</Label>
-            <H2>宿泊施設や自治体の観光PRで、実施してきました。</H2>
+          <Reveal>
+            <Chapter
+              no="02"
+              name="なぜグループなのか"
+              title={
+                <>
+                  仕事じゃなく、
+                  <br className="sm:hidden" />
+                  “友達との旅”だから伸びる。
+                </>
+              }
+            />
           </Reveal>
-          <div className="mt-10 grid gap-8 md:mt-14 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-14">
-            <Reveal className="flex flex-col justify-between rounded-2xl bg-[#0e3b2e] p-8 text-white md:p-10">
-              <p className="text-[15px] font-bold">実施件数</p>
-              <p className="mt-6 flex items-baseline gap-2">
-                <span className="font-inter text-[96px] font-bold leading-none tracking-tight text-[#ffc53a] md:text-[128px]">10</span>
-                <span className="text-[26px] font-bold md:text-[32px]">件以上</span>
+          <div className="mt-10 grid gap-12 md:ml-[240px] md:mt-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-14">
+            <Reveal className="space-y-6 text-[15.5px] leading-[2.1] text-[#333]">
+              <p>
+                当社の通常のキャスティングでは、フォロワー10万〜100万人規模のインフルエンサーを1組ずつ個別に起用し、組ごとに報酬と旅費がかかります。複数組に来てもらおうとすると、その分だけ費用が積み上がり、依頼も1組ずつ別々になります。
               </p>
-              <p className="mt-6 text-[14px] text-white/80">これまでに実施した件数です。</p>
+              <p>
+                一方、これまでの案件では、もともと仲の良いインフルエンサー同士が一緒に出演したコンテンツほど、本人たちが素で楽しむ様子が伝わり、再生回数が伸びる傾向がありました。
+              </p>
+              <p className="border-l-2 border-[#0e3b2e] pl-5 font-bold text-[#16201c]">
+                そこで、仲の良いグループを最初から旅に招く形にしました。プライベートの旅と仕事の撮影の境目をなくし、仲間同士の交流そのものを発信につなげます。
+              </p>
             </Reveal>
             <Reveal delay={0.1}>
-              <Stat pre="最大" big="9" unit="組" label="1回の旅に参加した事例" />
-              <Stat pre="年" big="3" unit="回" label="同じ自治体で継続実施した事例" />
-              <Stat big="1/3" unit="以下" label="費用" sub="1組ずつ個別に招く場合との比較" />
-              <div className="border-t border-[#d9d3c4]" />
+              {/* 比較は表で。図版より読みやすく、検索エンジンにも伝わる */}
+              <table className="w-full border-collapse text-left text-[14.5px] leading-[1.75]">
+                <caption className="sr-only">通常のキャスティングとグループキャスティング割の比較</caption>
+                <thead>
+                  <tr className="border-b border-[#1b1b1b]">
+                    <th className="w-[24%] py-3 pr-3 text-[12px] font-normal text-[#777]" />
+                    <th className="w-[38%] py-3 pr-3 text-[13px] font-bold text-[#777]">1組ずつ個別に招く</th>
+                    <th className="w-[38%] py-3 text-[13px] font-bold text-[#0e3b2e]">仲間同士で一緒に招く</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {[
+                    ['招き方', '組ごとに別々に依頼', '仲の良い複数組が同じ旅程に参加'],
+                    ['発信', '1組ずつの紹介', '仲間同士の自然なやり取りが、そのまま発信に'],
+                    ['届く層', '組ごとのフォロワー層', '1回の旅で複数のフォロワー層に'],
+                    ['費用', '組数の分だけ報酬と旅費がかかる', '1組ずつ招く場合の1/3以下'],
+                  ].map(([k, a, b]) => (
+                    <tr key={k} className="border-b border-[#e3e0d7] align-top">
+                      <th scope="row" className="py-4 pr-3 text-[12.5px] font-normal text-[#777]">{k}</th>
+                      <td className="py-4 pr-3 text-[#666]">{a}</td>
+                      <td className="py-4 font-bold text-[#16201c]">{b}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+              <p className="mt-3 text-[11.5px] leading-[1.7] text-[#888]">費用は参加する組数や内容に応じて異なります。</p>
             </Reveal>
           </div>
+        </div>
+      </section>
 
-          <div className="mt-14 grid gap-6 md:mt-20 lg:grid-cols-2">
+      {/* 03 4つのメリット：写真と交互に */}
+      <section id="merit" className="scroll-mt-24 py-20 md:py-32">
+        <div className={container}>
+          <Reveal>
+            <Chapter no="03" name="メリット" title="仲間同士で招く、4つのメリット。" />
+          </Reveal>
+          <div className="mt-10 md:ml-[240px] md:mt-14">
+            <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-14">
+              {g.merits.map((m, i) => (
+                <Reveal key={m.title} delay={(i % 2) * 0.06}>
+                  <article className="border-t border-[#d8d5cc] pt-5">
+                    <p className="font-inter text-[13px] font-semibold tracking-[0.1em] text-[#0e3b2e]">{String(i + 1).padStart(2, '0')}</p>
+                    <h3 className="mt-2 text-[19px] font-bold leading-[1.6] text-[#16201c] md:text-[21px]">{m.title}</h3>
+                    <p className="mt-3 text-[15px] leading-[2] text-[#444]">{m.body}</p>
+                    {m.note && <p className="mt-2 text-[12px] leading-[1.7] text-[#888]">※{m.note}</p>}
+                  </article>
+                </Reveal>
+              ))}
+            </div>
+            <Reveal className="mt-14 grid max-w-[720px] grid-cols-2 gap-3 md:gap-4">
+              <figure>
+                <img src="/images/group-casting/photo-toast.jpg" alt="テーブルで仲間とトーストを持ち寄る手元" loading="lazy" className="aspect-[3/2] w-full object-cover" />
+              </figure>
+              <figure>
+                <img src="/images/group-casting/photo-cycle.jpg" alt="海沿いの道を仲間とサイクリングする後ろ姿" loading="lazy" className="aspect-[3/2] w-full object-cover" />
+              </figure>
+              <figcaption className="col-span-2 -mt-1 text-[11.5px] text-[#888]">写真はイメージです。</figcaption>
+            </Reveal>
+          </div>
+        </div>
+      </section>
+
+      {/* 04 実績 */}
+      <section id="results" className="scroll-mt-24 bg-[#0e3b2e] py-20 text-white md:py-32">
+        <div className={container}>
+          <Reveal>
+            <div className="grid gap-4 border-t border-white/70 pt-6 md:grid-cols-[200px_minmax(0,1fr)] md:gap-10 md:pt-8">
+              <p className="flex items-baseline gap-3 text-[13px] tracking-[0.08em] text-white/70">
+                <span className="font-inter font-semibold text-[#f2b632]">04</span>
+                これまでの実績
+              </p>
+              <h2 className="text-[clamp(24px,3.2vw,40px)] font-bold leading-[1.45]">宿泊施設や自治体の観光PRで、<br className="md:hidden" />10件以上。</h2>
+            </div>
+          </Reveal>
+
+          <div className="mt-12 grid gap-14 md:ml-[240px] md:mt-16 lg:grid-cols-2 lg:gap-16">
             <Reveal>
-              <article className="h-full rounded-2xl bg-white p-6 md:p-8">
-                <p className="flex items-center gap-2 text-[13px] font-bold text-[#0e3b2e]">
-                  <Users size={16} strokeWidth={2} aria-hidden="true" />
-                  国内の宿泊施設における案件
-                </p>
-                <h3 className="mt-3 text-[19px] font-bold leading-[1.6] md:text-[21px]">9組が参加。投稿の閲覧数は必須46.4万・任意175.6万</h3>
-                <dl className="mt-6 grid grid-cols-3 gap-3 text-center">
+              <article>
+                <p className="text-[12.5px] tracking-[0.06em] text-white/60">CASE 1 ｜ 国内の宿泊施設</p>
+                <h3 className="mt-3 text-[20px] font-bold leading-[1.6] md:text-[22px]">9組が同じ旅に参加。</h3>
+                <dl className="mt-6 divide-y divide-white/20 border-y border-white/20">
                   {[
-                    ['参加グループ', '9', '組', '出演14名・引率1名'],
-                    ['必須投稿の閲覧数', '46.4', '万', '必須の発信分'],
-                    ['任意投稿の閲覧数', '175.6', '万', '必須以外の追加発信'],
-                  ].map(([a, b, c, d]) => (
-                    <div key={a} className="rounded-xl bg-[#f7f3ea] px-2 py-4">
-                      <dt className="text-[11.5px] font-bold leading-[1.5] text-[#666]">{a}</dt>
-                      <dd className="mt-1.5 font-bold text-[#0e3b2e]">
-                        <span className="font-inter text-[26px] leading-none md:text-[32px]">{b}</span>
-                        <span className="ml-0.5 text-[13px]">{c}</span>
-                      </dd>
-                      <dd className="mt-1.5 text-[11px] leading-[1.5] text-[#888]">{d}</dd>
+                    ['参加グループ', '9組', '出演14名・引率1名'],
+                    ['必須投稿の閲覧数', '46.4万', '依頼した発信分'],
+                    ['任意投稿の閲覧数', '175.6万', '必須以外の追加発信'],
+                  ].map(([a, b, c]) => (
+                    <div key={a} className="flex items-baseline justify-between gap-4 py-4">
+                      <dt className="text-[13.5px] text-white/80">
+                        {a}
+                        <span className="mt-0.5 block text-[11.5px] text-white/50">{c}</span>
+                      </dt>
+                      <dd className="text-[30px] font-bold tracking-[0.01em] md:text-[36px]">{b}</dd>
                     </div>
                   ))}
                 </dl>
-                <p className="mt-5 text-[14px] leading-[1.9] text-[#444]">
-                  依頼した必須の投稿に加え、参加者が自主的に発信した任意の投稿にも多くの閲覧がありました。
-                </p>
-                <p className="mt-3 text-[11.5px] leading-[1.7] text-[#888]">
+                <p className="mt-4 text-[11.5px] leading-[1.7] text-white/50">
                   集計時点：2025年末。閲覧数は当該案件の投稿について、集計時点までに確認できた数値です。特定の成果を保証するものではありません。
                 </p>
               </article>
             </Reveal>
             <Reveal delay={0.1}>
-              <article className="h-full rounded-2xl bg-white p-6 md:p-8">
-                <p className="flex items-center gap-2 text-[13px] font-bold text-[#0e3b2e]">
-                  <MapPin size={16} strokeWidth={2} aria-hidden="true" />
-                  自治体の観光PRにおける案件
-                </p>
-                <h3 className="mt-3 text-[19px] font-bold leading-[1.6] md:text-[21px]">年間3回、各回4組が参加。延べ12組</h3>
-                <div className="mt-6 grid grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-x-4 gap-y-2.5">
-                  {[1, 2, 3].map((r) => (
-                    <div key={r} className="contents">
-                      <p className="text-[13px] font-bold">{r}回目</p>
-                      <div className="flex gap-1.5">
-                        {[1, 2, 3, 4].map((c) => (
-                          <span key={c} className="grid h-9 flex-1 place-items-center rounded-md border-2 border-[#0e3b2e]/70 text-[12px] font-bold text-[#0e3b2e] md:h-10">組</span>
-                        ))}
-                      </div>
-                      {r === 2 ? (
-                        <p className="row-span-1 whitespace-nowrap font-bold text-[#0e3b2e]">
-                          = <span className="font-inter text-[34px] leading-none">12</span>組
-                        </p>
-                      ) : (
-                        <span />
-                      )}
+              <article>
+                <p className="text-[12.5px] tracking-[0.06em] text-white/60">CASE 2 ｜ 自治体の観光PR</p>
+                <h3 className="mt-3 text-[20px] font-bold leading-[1.6] md:text-[22px]">年3回、同じ自治体で継続。</h3>
+                <dl className="mt-6 divide-y divide-white/20 border-y border-white/20">
+                  {[
+                    ['実施回数', '年3回', '同じ自治体で継続して実施'],
+                    ['1回あたりの参加', '4組', '各回4組が参加'],
+                    ['参加グループ（延べ）', '12組', '年3回 × 各回4組'],
+                  ].map(([a, b, c]) => (
+                    <div key={a} className="flex items-baseline justify-between gap-4 py-4">
+                      <dt className="text-[13.5px] text-white/80">
+                        {a}
+                        <span className="mt-0.5 block text-[11.5px] text-white/50">{c}</span>
+                      </dt>
+                      <dd className="text-[30px] font-bold tracking-[0.01em] md:text-[36px]">{b}</dd>
                     </div>
                   ))}
-                </div>
-                <p className="mt-6 text-[14px] leading-[1.9] text-[#444]">
-                  同じ自治体で年3回にわたって継続して実施。1回あたり4組が同じ旅程に参加し、1回の旅で複数のフォロワー層に向けた発信を生んでいます。
-                </p>
-                <p className="mt-3 text-[11.5px] leading-[1.7] text-[#888]">特定の成果を保証するものではありません。</p>
+                </dl>
+                <p className="mt-4 text-[11.5px] leading-[1.7] text-white/50">特定の成果を保証するものではありません。</p>
               </article>
             </Reveal>
           </div>
         </div>
       </section>
 
-      {/* ご利用にあたって */}
-      <section id="terms" className="scroll-mt-24 py-16 md:py-28">
-        <div className={`${container} grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] lg:gap-16`}>
+      {/* 05 ご利用にあたって */}
+      <section id="terms" className="scroll-mt-24 py-20 md:py-32">
+        <div className={container}>
           <Reveal>
-            <Label>How it works</Label>
-            <H2>ご利用にあたって</H2>
-            <p className="mt-5 text-[14.5px] leading-[1.95] text-[#444]">
-              投稿内容の細かな指定はせず、仲間同士で旅を楽しむ自然な様子を、そのまま発信してもらいます。
-            </p>
+            <Chapter no="05" name="ご利用にあたって" title="投稿の中身は、細かく決めません。">
+              <p className="mt-5 max-w-[40em] text-[15px] leading-[2] text-[#444]">
+                仲間同士で旅を楽しむ自然な様子を、そのまま発信してもらうためです。撮影NGの箇所やハッシュタグなどは、事前に共有いただきます。
+              </p>
+            </Chapter>
           </Reveal>
-          <Reveal delay={0.1}>
-            <dl className="divide-y divide-[#e4dfd2] border-y border-[#e4dfd2]">
+          <Reveal className="mt-10 md:ml-[240px] md:mt-12">
+            <dl className="border-t border-[#1b1b1b]">
               {g.terms.map((t) => (
-                <div key={t.label} className="grid gap-1.5 py-5 md:grid-cols-[160px_minmax(0,1fr)] md:gap-6">
-                  <dt className="text-[14px] font-bold text-[#0e3b2e]">{t.label}</dt>
-                  <dd className="text-[15px] leading-[1.85]">{t.value}</dd>
+                <div key={t.label} className="grid gap-1.5 border-b border-[#e3e0d7] py-5 md:grid-cols-[180px_minmax(0,1fr)] md:gap-8">
+                  <dt className="text-[13.5px] font-bold text-[#0e3b2e]">{t.label}</dt>
+                  <dd className="text-[15px] leading-[1.9]">{t.value}</dd>
                 </div>
               ))}
             </dl>
@@ -336,62 +312,51 @@ export default function GroupCastingPage() {
       </section>
 
       {/* 代表コメント */}
-      <section className="bg-[#0e3b2e] py-16 text-white md:py-24">
-        <div className={`${container} grid items-center gap-10 md:grid-cols-[220px_minmax(0,1fr)] md:gap-14`}>
-          <Reveal>
-            <img src="/images/founder.jpg" alt="株式会社Faise 代表取締役 福永遥斗" loading="lazy" className="aspect-[4/5] w-[180px] rounded-xl object-cover md:w-full" />
-          </Reveal>
-          <Reveal delay={0.1}>
-            <Label light>Message</Label>
-            <blockquote className="mt-5 text-[15.5px] leading-[2.05] text-white/90 md:text-[17px]">「{g.comment}」</blockquote>
-            <p className="mt-6 text-[13px] text-white/70">
-              株式会社Faise 代表取締役 <span className="ml-2 text-[16px] font-bold text-white">福永 遥斗</span>
-            </p>
+      <section className="bg-white py-20 md:py-28">
+        <div className={container}>
+          <Reveal className="grid gap-8 md:ml-[240px] md:grid-cols-[140px_minmax(0,1fr)] md:gap-10">
+            <img src="/images/founder.jpg" alt="株式会社Faise 代表取締役 福永遥斗" loading="lazy" className="aspect-[4/5] w-[120px] object-cover md:w-full" />
+            <div>
+              <blockquote className="text-[16px] leading-[2.1] text-[#222] md:text-[17.5px]">「{g.comment}」</blockquote>
+              <p className="mt-6 text-[13px] text-[#666]">
+                株式会社Faise 代表取締役<span className="ml-3 text-[15px] font-bold text-[#16201c]">福永 遥斗</span>
+              </p>
+            </div>
           </Reveal>
         </div>
       </section>
 
       {/* FAQ */}
-      <section className="py-16 md:py-28">
-        <div className={`${container} grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] lg:gap-16`}>
+      <section className="py-20 md:py-32">
+        <div className={container}>
           <Reveal>
-            <Label>FAQ</Label>
-            <H2>よくあるご質問</H2>
+            <Chapter no="06" name="よくあるご質問" title="よくあるご質問" />
           </Reveal>
-          <FaqList items={g.faq} />
+          <div className="mt-8 md:ml-[240px] md:mt-10">
+            <FaqList items={g.faq} />
+          </div>
         </div>
       </section>
 
       {/* クロージング */}
-      <section className="relative overflow-hidden bg-[#f7f3ea]">
-        <div className="grid lg:grid-cols-2">
-          <img
-            src="/images/group-casting/friends.jpg"
-            alt="夕日の海辺で、仲の良い仲間たちが笑い合いながらスマートフォンで撮影している旅のイラスト"
-            loading="lazy"
-            className="h-full max-h-[520px] w-full object-cover"
-          />
-          <div className="px-6 py-14 md:px-14 md:py-20">
-            <Reveal>
-              <h2 className="text-[clamp(22px,2.8vw,34px)] font-bold leading-[1.6] tracking-[0.02em] text-[#0e3b2e]">
-                「ここ、みんなで行きたい。」
-                <br />
-                と思ってもらえる発信を。
-              </h2>
-              <p className="mt-6 text-[15px] leading-[2] text-[#444]">
-                施設や地域の魅力、訴求したい層、ご予算とスケジュールをお聞かせください。参加メンバーと旅程をご提案します。
-              </p>
-              <div className="mt-8">
-                <ConsultButton />
-              </div>
-              <p className="mt-6 text-[13px] leading-[1.9] text-[#666]">
-                1組ずつのキャスティングや、投稿の広告活用は
-                <Link href="/services/influencer-marketing" className="mx-1 text-[#0e3b2e] underline underline-offset-4">インフルエンサーマーケティング</Link>
-                もご覧ください。
-              </p>
-              <p className="mt-4 text-[12px] text-[#888]">提供：株式会社Faise</p>
-            </Reveal>
-          </div>
+      <section className="border-t border-[#d8d5cc] py-20 md:py-28">
+        <div className={container}>
+          <Reveal className="md:ml-[240px]">
+            <h2 className="text-[clamp(24px,3.2vw,40px)] font-bold leading-[1.5] text-[#16201c]">
+              「ここ、みんなで行きたい。」
+              <br />
+              と思ってもらえる発信を。
+            </h2>
+            <p className="mt-6 max-w-[40em] text-[15.5px] leading-[2] text-[#444]">
+              施設や地域の魅力、届けたい層、ご予算とスケジュールをお聞かせください。参加メンバーと旅程をご提案します。ご依頼から投稿までは3か月程度が目安で、最短1.5か月での実施もご相談いただけます。
+            </p>
+            <div className="mt-9 flex flex-wrap items-center gap-6">
+              <ConsultLink />
+              <Link href="/services/influencer-marketing" className="text-[13.5px] text-[#333] underline decoration-[#999] underline-offset-[6px] hover:text-[#0e3b2e]">
+                1組ずつのキャスティングはこちら
+              </Link>
+            </div>
+          </Reveal>
         </div>
       </section>
 
@@ -399,4 +364,3 @@ export default function GroupCastingPage() {
     </main>
   )
 }
-
