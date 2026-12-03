@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import GroupCastingPage from '@/components/GroupCastingPage'
 import { GROUP_CASTING_PATH, groupCasting as g } from '@/lib/group-casting'
 import { SITE_URL, ORG_ID } from '@/lib/site'
+import { GROUP_CASTING_RELEASE as R } from '@/lib/press'
 
 const OG = '/images/group-casting/og.jpg'
 
@@ -39,6 +40,13 @@ const jsonLd = {
       areaServed: { '@type': 'Country', name: 'Japan' },
       audience: { '@type': 'BusinessAudience', audienceType: '宿泊施設、レジャー施設・エンターテインメント施設、自治体・観光協会' },
       isRelatedTo: { '@id': `${SITE_URL}/services/influencer-marketing` },
+      subjectOf: {
+        '@type': 'NewsArticle',
+        headline: R.headline,
+        url: R.url,
+        datePublished: R.date,
+        publisher: { '@type': 'Organization', name: R.publisher },
+      },
     },
     {
       '@type': 'FAQPage',

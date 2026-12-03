@@ -2,11 +2,20 @@
 
 import { useLanguage, type Lang } from '@/lib/language'
 import { Label, Reveal, container } from './ui'
-import { BUZZKURU_RELEASE } from '@/lib/press'
+import { BUZZKURU_RELEASE, GROUP_CASTING_RELEASE } from '@/lib/press'
 
 // お知らせ。ここに追記すると一覧に反映されます（新しいものを上に）。
 // ※掲載は事実のみ。
 const news: { date: string; text: Record<Lang, string>; href?: string; label?: Record<Lang, string> }[] = [
+  {
+    date: '2026.12.03',
+    text: {
+      ja: '宿泊施設・自治体向けに、仲の良いインフルエンサー複数組を一緒に旅へ招く「グループキャスティング割」の提供を開始しました',
+      en: 'Launched Group Casting, which invites groups of influencer friends on a trip together, for hotels and local governments',
+    },
+    href: GROUP_CASTING_RELEASE.url,
+    label: { ja: 'PR TIMES', en: 'PR TIMES' },
+  },
   {
     date: '2026.10.27',
     text: { ja: '美容クリニック向け成果報酬型集客サービス「バズクル」の提供を開始しました', en: 'Launched Buzzkuru, a pay-for-performance acquisition service for beauty clinics' },
