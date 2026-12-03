@@ -1,85 +1,43 @@
 'use client'
 
+import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import { useLanguage, type Lang } from '@/lib/language'
+import { phases, services, type Service } from '@/lib/services'
 import { Label, Reveal, container } from './ui'
 
 // トップの「サービス」。
-// 初めて来た発注担当者が「何を頼めるか／どこまで任せられるか／どこで詳しく読めるか」を数秒で判断できる入口。
-// 依頼内容を3つにまとめ、既存の5つのサービス詳細ページ（/services/*）へ通常のリンクで案内する。
-// PC は3列で比較、スマホは同じ HTML を縦に並べる（横スワイプなし）。
-// 画像は使わない：リポジトリ内に実際の制作物・投稿として確認できる素材がないため、文字中心で構成する。
+// PC：サービスの一覧表。各サービスがどの段階（考える・つくる・届ける・伸ばす）を担うかを横棒で見せる。
+// スマホ：横にスワイプするカード（縦に長くしない）。
 
-type Svc = {
-  id: string
-  title: Record<Lang, string[]> // 改行してよい位置で区切る
-  body: Record<Lang, string>
-  links: { href: string; label: Record<Lang, string> }[]
-}
-
-const items: Svc[] = [
-  {
-    id: 'influencer',
-    title: { ja: ['インフルエンサーPR・', 'キャスティング'], en: ['Influencer PR', ' & Casting'] },
-    body: {
-      ja: '届けたい客層に合うインフルエンサーを選び、出演交渉から投稿の企画・進行管理まで担当します。投稿を広告にも使いたい場合は、起用時から二次利用を含めて調整します。',
-      en: 'We choose influencers who fit the customers you want to reach and handle everything from negotiation to post planning and production management. If you also want to use the posts as ads, we arrange secondary-use rights from the start.',
-    },
-    links: [{ href: '/services/influencer-marketing', label: { ja: 'インフルエンサーPRの内容と事例を見る', en: 'Influencer PR: services and cases' } }],
-  },
-  {
-    id: 'sns',
-    title: { ja: ['SNS運用代行'], en: ['Social Media Management'] },
-    body: {
-      ja: '公式Instagramなどで何を発信するかを企画し、撮影・編集・投稿まで担当します。リールの再生数やフォロワーの変化を振り返り、次の投稿テーマや動画の構成に反映します。',
-      en: 'We plan what your official Instagram and other accounts should post, and handle shooting, editing and posting. We review Reel views and follower changes and feed them into the next topics and video structure.',
-    },
-    links: [{ href: '/services/sns', label: { ja: 'SNS運用の支援内容を見る', en: 'Social media management in detail' } }],
-  },
-  {
-    id: 'ads',
-    title: { ja: ['広告制作・運用'], en: ['Ad Creative & Operations'] },
-    body: {
-      ja: 'SNS広告用の動画・画像を制作し、Meta広告やGoogle広告の配信を運用します。予約・購入の獲得単価をもとに、広告素材や配信先、申込ページを改善します。',
-      en: 'We produce video and image ads for social media and run Meta and Google ads. Based on cost per booking or purchase, we improve creatives, targeting and landing pages.',
-    },
-    links: [
-      { href: '/services/ad-creative', label: { ja: '広告制作の内容を見る', en: 'Ad creative in detail' } },
-      { href: '/services/digital-ads', label: { ja: '広告運用の内容を見る', en: 'Ad operations in detail' } },
-    ],
-  },
-]
-
-// 現行の相談例。戦略の案内と重なる「新規事業・新店舗」は外す
-const examples: Record<Lang, string[]> = {
+const faqs: Record<Lang, string[]> = {
   ja: [
     'インフルエンサーを活用したいが、誰を起用すべきか分からない',
-    'SNSや動画は出しているが、予約や購入につながらない',
     '広告のCPAが上がり続けている',
+    'SNSや動画は出しているが、予約や購入につながらない',
+    '新規事業や新店舗の認知を広げたい',
   ],
   en: [
     'I want to use influencers, but I don’t know who to cast.',
-    'We post on social and video, but it doesn’t lead to bookings or purchases.',
     'My ad CPA keeps rising.',
+    'We post on social and video, but it doesn’t lead to bookings or purchases.',
+    'I want to build awareness for a new business or a new store.',
   ],
 }
 
 const t = {
-  h2: { ja: ['インフルエンサーPR・', 'SNS運用・', '広告支援'], en: ['Influencer PR,', ' social media', ' and advertising'] },
+  h2: { ja: ['戦略から実行まで、', '一つのチームで。'], en: ['From strategy to execution,', 'with one team.'] },
   lead: {
-    ja: '商品や施設の魅力を、誰に、どう届けるか。Faiseはインフルエンサーの起用から、公式SNSの運用、広告の制作・配信まで支援します。撮影や広告制作など、必要な業務からご相談いただけます。',
-    en: 'Who should hear about your product or venue, and how? Faise supports you from casting influencers to running your official social accounts and producing and running ads. You can start with just the work you need, such as shooting or ad production.',
+    ja: '考えて、つくって、届けて、数字を見て伸ばす。Faiseは、そのすべてを一つのチームで担当します。必要なサービスだけのご依頼も可能です。',
+    en: 'Plan, create, deliver, then grow with the numbers. Faise handles it all as one team — or just the services you need.',
   },
-  strategy: {
-    title: { ja: ['新店舗・新規事業の集客を、', '戦略から相談したい方へ'], en: ['Launching a new store or business?', ' Start with strategy.'] },
-    body: {
-      ja: 'どんなお客様に来てほしいか、何を魅力として伝えるかを整理し、オープン前後の集客施策と実行計画を設計します。',
-      en: 'We clarify who you want as customers and what to communicate as your appeal, then design the acquisition plan and execution schedule before and after opening.',
-    },
-    link: { ja: '戦略・コンセプト設計の内容を見る', en: 'Strategy & concept design in detail' },
+  more: { ja: '詳しく', en: 'More' },
+  swipe: { ja: '横にスワイプ', en: 'Swipe' },
+  cta: {
+    title: { ja: 'どこから始めるか、一緒に考えます。', en: 'Not sure where to start? Let’s work it out together.' },
+    button: { ja: '相談する', en: 'Talk to us' },
   },
-  examples: { ja: 'このようなご相談をいただいています', en: 'Topics clients bring to us' },
-  cta: { ja: '集客について相談する', en: 'Talk to us about growth' },
+  faq: { ja: 'このようなご相談をいただいています', en: 'Topics clients bring to us' },
   jl: {
     label: { ja: 'New — Japan Launch', en: 'New — Japan Launch' },
     title: { ja: '海外ブランドの日本上陸支援', en: 'Bring your product to Japan' },
@@ -91,30 +49,105 @@ const t = {
   },
 }
 
-// 日本語の見出しを、意味の切れ目でだけ改行させる
-function Phrases({ parts }: { parts: string[] }) {
+const phaseIndex = (s: Service) => s.phases.map((id) => phases.findIndex((p) => p.id === id))
+
+// 4段階のうち担当する範囲を横棒で示す
+function PhaseBar({ s, compact = false }: { s: Service; compact?: boolean }) {
+  const idx = phaseIndex(s)
+  const start = Math.min(...idx)
+  const span = Math.max(...idx) - start + 1
   return (
-    <>
-      {parts.map((p) => (
-        <span key={p} className="inline-block">
-          {p}
-        </span>
+    <div className="relative grid grid-cols-4">
+      {phases.map((p) => (
+        <span key={p.id} aria-hidden="true" className={`border-l border-dashed border-[#dfe2e8] first:border-l-0 ${compact ? 'h-2' : 'h-3'}`} />
       ))}
-    </>
+      <span
+        className={`absolute inset-y-0 rounded-full bg-brand ${compact ? '' : 'shadow-[0_6px_14px_-8px_rgba(37,99,214,0.9)]'}`}
+        style={{ left: `calc(${(start / 4) * 100}% + 4px)`, width: `calc(${(span / 4) * 100}% - 8px)` }}
+      />
+    </div>
   )
 }
 
-function DetailLink({ href, children }: { href: string; children: React.ReactNode }) {
+function MobileCarousel({ lang, localize }: { lang: Lang; localize: (h: string) => string }) {
+  const ref = useRef<HTMLUListElement>(null)
+  const [active, setActive] = useState(0)
+
+  useEffect(() => {
+    const el = ref.current
+    if (!el) return
+    const onScroll = () => {
+      const w = (el.firstElementChild as HTMLElement | null)?.offsetWidth ?? 1
+      setActive(Math.min(services.length - 1, Math.round(el.scrollLeft / (w + 12))))
+    }
+    el.addEventListener('scroll', onScroll, { passive: true })
+    return () => el.removeEventListener('scroll', onScroll)
+  }, [])
+
+  const go = (i: number) => {
+    const el = ref.current
+    const card = el?.children[i] as HTMLElement | undefined
+    if (el && card) el.scrollTo({ left: card.offsetLeft - el.offsetLeft, behavior: 'smooth' })
+  }
+
   return (
-    <Link
-      href={href}
-      className="group flex min-h-[48px] items-center justify-between gap-4 border-t border-[#e6e4de] py-3 text-[14.5px] font-medium leading-[1.6] tracking-[0.03em] text-[#111] transition-colors hover:text-brand"
-    >
-      <span className="underline decoration-[#c9c9c4] underline-offset-[5px] transition-colors group-hover:decoration-brand">{children}</span>
-      <span aria-hidden="true" className="shrink-0 text-brand transition-transform duration-300 group-hover:translate-x-1">
-        →
-      </span>
-    </Link>
+    <div className="lg:hidden">
+      <div className="mb-4 flex items-center justify-between">
+        <p className="font-inter text-[12px] tracking-[0.2em] text-[#999]">
+          <span className="text-[#111]">{String(active + 1).padStart(2, '0')}</span> / {String(services.length).padStart(2, '0')}
+        </p>
+        <div className="flex gap-2">
+          <button type="button" aria-label={lang === 'ja' ? '前へ' : 'Previous'} onClick={() => go(Math.max(0, active - 1))} className="flex h-10 w-10 items-center justify-center rounded-full border border-[#dcdcd8] text-[#333] disabled:opacity-30" disabled={active === 0}>
+            ←
+          </button>
+          <button type="button" aria-label={lang === 'ja' ? '次へ' : 'Next'} onClick={() => go(Math.min(services.length - 1, active + 1))} className="flex h-10 w-10 items-center justify-center rounded-full border border-[#dcdcd8] text-[#333] disabled:opacity-30" disabled={active === services.length - 1}>
+            →
+          </button>
+        </div>
+      </div>
+
+      <ul
+        ref={ref}
+        className="-mx-6 flex snap-x snap-mandatory scroll-px-6 gap-3 overflow-x-auto px-6 pb-2 md:scroll-px-10 [scrollbar-width:none] md:-mx-10 md:px-10 [&::-webkit-scrollbar]:hidden"
+      >
+        {services.map((s) => (
+          <li key={s.slug} className="w-[84%] shrink-0 snap-start sm:w-[60%] md:w-[46%]">
+            <Link href={localize(`/services/${s.slug}`)} className="block h-full overflow-hidden bg-[#f6f5f2]">
+              <div className="relative aspect-[4/3] overflow-hidden">
+                <img src={`/images/redesign/${s.img}.jpg`} alt={s.alt[lang]} loading="lazy" decoding="async" className="h-full w-full object-cover" />
+              </div>
+              <div className="p-5">
+                <p className="font-inter text-[12px] tracking-[0.18em] text-[#999]">{s.num}</p>
+                <h3 className="mt-1 text-[21px] font-medium leading-[1.45] tracking-[0.04em] text-[#111]">{s.title[lang]}</h3>
+                <p className="mt-1.5 text-[13.5px] leading-[1.8] text-[#555]">{s.catch[lang]}</p>
+
+                <div className="mt-4">
+                  <div className="mb-1.5 grid grid-cols-4 text-center text-[10.5px] tracking-[0.04em] text-[#999]">
+                    {phases.map((p) => (
+                      <span key={p.id} className={s.phases.includes(p.id) ? 'font-medium text-brand' : ''}>{p.label[lang]}</span>
+                    ))}
+                  </div>
+                  <PhaseBar s={s} compact />
+                </div>
+
+                <ul className="mt-4 space-y-1 border-t border-[#e6e4de] pt-4">
+                  {s.items[lang].map((it) => (
+                    <li key={it} className="text-[13.5px] leading-[1.75] text-[#333]">— {it}</li>
+                  ))}
+                </ul>
+                <p className="mt-4 text-[13px] font-medium text-brand">{t.more[lang]} →</p>
+              </div>
+            </Link>
+          </li>
+        ))}
+      </ul>
+
+      <div className="mt-4 flex justify-center gap-1.5" aria-hidden="true">
+        {services.map((s, i) => (
+          <span key={s.slug} className={`h-[3px] rounded-full transition-all duration-300 ${i === active ? 'w-6 bg-brand' : 'w-3 bg-[#d9d9d5]'}`} />
+        ))}
+      </div>
+    </div>
   )
 }
 
@@ -128,79 +161,100 @@ export default function Services() {
           <Reveal>
             <Label>Our Services</Label>
             <h2 className="mt-6 text-[clamp(26px,3vw,42px)] font-medium leading-[1.5] tracking-[0.02em] text-[#111]">
-              <Phrases parts={t.h2[lang]} />
+              {t.h2[lang][0]}
+              <br />
+              {t.h2[lang][1]}
             </h2>
           </Reveal>
           <Reveal delay={0.08}>
-            <p className="text-[15px] leading-[2.05] tracking-[0.03em] text-[#444] lg:pb-2">{t.lead[lang]}</p>
+            <p className="text-[15px] leading-[2.05] tracking-[0.03em] text-[#555] lg:pb-2">{t.lead[lang]}</p>
           </Reveal>
         </div>
 
-        {/* 3つのサービス：見出し → 本文 → 詳細リンク の順をそろえる（カード全体はリンクにしない） */}
-        {/* PC は subgrid で、見出し・本文・リンクの行の高さを3列でそろえる */}
-        <Reveal className="mt-12 md:mt-16">
-          <ul className="grid gap-12 lg:grid-cols-3 lg:grid-rows-[auto_auto_auto] lg:gap-x-10 lg:gap-y-0 xl:gap-x-14">
-            {items.map((s) => (
-              <li key={s.id} className="border-t-2 border-[#111] pt-6 md:pt-7 lg:row-span-3 lg:grid lg:grid-rows-subgrid">
-                <h3 className="text-[21px] font-medium leading-[1.5] tracking-[0.03em] text-[#111] md:text-[23px]">
-                  <Phrases parts={s.title[lang]} />
-                </h3>
-                <p className="mt-4 text-[15px] leading-[2] tracking-[0.03em] text-[#444]">{s.body[lang]}</p>
-                <div className="mt-6 self-start lg:mt-8">
-                  {s.links.map((l) => (
-                    <DetailLink key={l.href} href={localize(l.href)}>
-                      {l.label[lang]}
-                    </DetailLink>
-                  ))}
-                </div>
-              </li>
-            ))}
-          </ul>
-        </Reveal>
+        <div className="mt-10 md:mt-16">
+          <MobileCarousel lang={lang} localize={localize} />
 
-        {/* 戦略から相談したい方への案内 */}
-        <Reveal className="mt-14 md:mt-20">
-          <div className="grid gap-6 bg-brand-tint px-6 py-8 md:px-10 md:py-10 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-center lg:gap-14">
-            <div>
-              <h3 className="text-[19px] font-medium leading-[1.6] tracking-[0.03em] text-[#111] md:text-[22px]">
-                <Phrases parts={t.strategy.title[lang]} />
-              </h3>
-              <p className="mt-3 text-[15px] leading-[2] tracking-[0.03em] text-[#444]">{t.strategy.body[lang]}</p>
+          {/* PC：サービス一覧 */}
+          <Reveal className="hidden lg:block">
+            <div className="grid grid-cols-[120px_minmax(0,1fr)_minmax(0,1fr)_44px] xl:grid-cols-[150px_390px_minmax(0,1fr)_44px] items-end gap-x-10 border-b border-[#111] pb-4">
+              <span />
+              <p className="font-inter text-[11px] tracking-[0.24em] text-[#999]">SERVICE</p>
+              <div className="grid grid-cols-4">
+                {phases.map((p) => (
+                  <div key={p.id} className="text-center">
+                    <p className="font-inter text-[10px] tracking-[0.24em] text-[#aaa]">{p.en}</p>
+                    <p className="mt-1 text-[15px] font-medium tracking-[0.08em] text-[#111]">{p.label[lang]}</p>
+                  </div>
+                ))}
+              </div>
+              <span />
             </div>
-            <Link
-              href={localize('/services/strategy')}
-              className="group inline-flex min-h-[48px] items-center gap-3 self-start text-[14.5px] font-medium tracking-[0.03em] text-[#111] transition-colors hover:text-brand lg:self-center"
-            >
-              <span className="underline decoration-[#9fb6dd] underline-offset-[5px] group-hover:decoration-brand">{t.strategy.link[lang]}</span>
-              <span aria-hidden="true" className="text-brand transition-transform duration-300 group-hover:translate-x-1">
-                →
-              </span>
-            </Link>
-          </div>
-        </Reveal>
 
-        {/* 相談例と問い合わせ */}
-        <Reveal className="mt-14 grid gap-8 md:mt-20 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-end lg:gap-16">
-          <div>
-            <p className="text-[13px] font-medium tracking-[0.06em] text-[#888]">{t.examples[lang]}</p>
-            <ul className="mt-4 divide-y divide-[#ecebe7] border-y border-[#ecebe7]">
-              {examples[lang].map((e) => (
-                <li key={e} className="py-3 text-[14.5px] leading-[1.8] tracking-[0.02em] text-[#333]">
-                  「{e}」
+            <ul>
+              {services.map((s) => (
+                <li key={s.slug} className="border-b border-[#e6e4de]">
+                  <Link
+                    href={localize(`/services/${s.slug}`)}
+                    className="group grid grid-cols-[120px_minmax(0,1fr)_minmax(0,1fr)_44px] xl:grid-cols-[150px_390px_minmax(0,1fr)_44px] items-center gap-x-10 py-7 transition-colors duration-300 hover:bg-[#f7f8fb]"
+                  >
+                    <div className="aspect-[3/2] overflow-hidden bg-[#f1f0ec]">
+                      <img
+                        src={`/images/redesign/${s.img}.jpg`}
+                        alt={s.alt[lang]}
+                        loading="lazy"
+                        decoding="async"
+                        className="h-full w-full object-cover grayscale-[35%] transition duration-500 group-hover:scale-[1.05] group-hover:grayscale-0"
+                      />
+                    </div>
+
+                    <div>
+                      <p className="flex items-baseline gap-3">
+                        <span className="font-inter text-[13px] tracking-[0.12em] text-[#aaa]">{s.num}</span>
+                        <span className="whitespace-nowrap text-[22px] xl:text-[24px] font-medium leading-[1.4] tracking-[0.04em] text-[#111] transition-colors group-hover:text-brand">{s.title[lang]}</span>
+                      </p>
+                      <p className="mt-2 pl-[34px] text-[14px] leading-[1.8] tracking-[0.03em] text-[#666]">{s.catch[lang]}</p>
+                    </div>
+
+                    <div>
+                      <PhaseBar s={s} />
+                      <ul className="mt-4 grid gap-x-5 gap-y-1 xl:grid-cols-2">
+                        {s.items[lang].map((it) => (
+                          <li key={it} className="text-[13px] leading-[1.8] tracking-[0.02em] text-[#555]">— {it}</li>
+                        ))}
+                      </ul>
+                    </div>
+
+                    <span aria-hidden="true" className="flex h-11 w-11 items-center justify-center rounded-full border border-[#d6d6d2] text-[#333] transition-all duration-300 group-hover:border-brand group-hover:bg-brand group-hover:text-white">
+                      →
+                    </span>
+                  </Link>
                 </li>
               ))}
             </ul>
-          </div>
+          </Reveal>
+        </div>
+
+        {/* 相談・よくあるご相談 */}
+        <Reveal className="mt-14 grid gap-10 md:mt-20 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-16">
           <div>
+            <p className="text-[20px] md:text-[24px] font-medium leading-[1.6] tracking-[0.04em] text-[#111]">{t.cta.title[lang]}</p>
             <a
               href="#contact-form"
-              className="group inline-flex min-h-[56px] items-center gap-3 bg-[#111] px-8 text-[15px] font-medium tracking-[0.06em] text-white transition-colors hover:bg-brand"
+              className="group mt-6 inline-flex items-center gap-3 border-b border-[#111] pb-1.5 text-[15px] font-medium tracking-[0.06em] text-[#111] transition-colors hover:border-brand hover:text-brand"
             >
-              {t.cta[lang]}
-              <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">
-                →
-              </span>
+              {t.cta.button[lang]}
+              <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">→</span>
             </a>
+          </div>
+          <div>
+            <p className="text-[13px] font-medium tracking-[0.06em] text-[#888]">{t.faq[lang]}</p>
+            <ul className="mt-4 divide-y divide-[#ecebe7] border-y border-[#ecebe7]">
+              {faqs[lang].map((faq) => (
+                <li key={faq} className="py-3 text-[14.5px] md:text-[14px] leading-[1.8] tracking-[0.02em] text-[#333]">
+                  「{faq}」
+                </li>
+              ))}
+            </ul>
           </div>
         </Reveal>
 
