@@ -22,6 +22,8 @@ import {
   cyspera,
   clan,
   clanSection,
+  compare,
+  glance,
   companyFacts,
   finalCta,
   leader,
@@ -101,6 +103,7 @@ const ld = {
       name: ninjaMeta.title,
       description: ninjaMeta.description,
       inLanguage: 'en',
+      dateModified: '2026-12-05',
       isPartOf: { '@id': `${SITE_URL}/#website` },
       about: { '@id': `${url}#service` },
       primaryImageOfPage: { '@type': 'ImageObject', url: `${SITE_URL}${OG}`, width: 1200, height: 630 },
@@ -632,6 +635,72 @@ export default function JapanNinjaView() {
               </li>
             ))}
           </ul>
+        </div>
+      </section>
+
+      {/* 8. At a glance＋比較表（AI 検索・比較検討向けに、事実を表でまとめる） */}
+      <section id="at-a-glance" className="relative scroll-mt-16 overflow-hidden bg-washi bg-seigaiha py-20 md:py-28">
+        <div className={container}>
+          <SectionHead en="Facts" label={glance.label} title={glance.h2} />
+          <div data-fx className="mx-auto mt-12 max-w-[1000px] overflow-hidden rounded-2xl border-2 border-sumi bg-white shadow-[0_10px_24px_rgba(28,25,23,0.12)]">
+            <dl className="divide-y divide-[#e6e1da]">
+              {glance.rows.map((r) => (
+                <div key={r.k} className="grid gap-1 px-5 py-4 sm:grid-cols-[200px_minmax(0,1fr)] sm:gap-6 md:px-8">
+                  <dt className="font-mincho text-[15.5px] font-bold text-beni">{r.k}</dt>
+                  <dd className="text-[15px] leading-[1.7] text-[#333]">{r.v}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+
+          <div className="mt-20">
+            <SectionHead en="Compare" label={compare.label} title={compare.h2} />
+            {/* PC：比較表 */}
+            <div data-fx className="mt-12 hidden overflow-hidden rounded-2xl border-2 border-sumi bg-white shadow-[0_10px_24px_rgba(28,25,23,0.12)] lg:block">
+              <table className="w-full text-left text-[14px] leading-[1.55]">
+                <caption className="sr-only">{compare.h2.join(' ')}</caption>
+                <thead>
+                  <tr className="border-b-2 border-sumi">
+                    <th scope="col" className="p-4" />
+                    {compare.cols.map((col, i) => (
+                      <th key={col} scope="col" className={`p-4 font-mincho text-[15px] font-bold ${i === compare.cols.length - 1 ? 'bg-beni text-white' : ''}`}>
+                        {col}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-[#e6e1da]">
+                  {compare.rows.map((r) => (
+                    <tr key={r.k}>
+                      <th scope="row" className="p-4 font-semibold">{r.k}</th>
+                      {r.v.map((v, i) => (
+                        <td key={i} className={`p-4 ${i === r.v.length - 1 ? 'bg-beni/[0.06] font-semibold text-sumi' : 'text-[#555]'}`}>
+                          {v}
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            {/* スマホ：項目ごとのカード */}
+            <ul className="mt-10 space-y-4 lg:hidden">
+              {compare.rows.map((r) => (
+                <li key={r.k} data-fx className="rounded-2xl border-2 border-sumi bg-white p-5">
+                  <p className="font-mincho text-[16px] font-bold">{r.k}</p>
+                  <dl className="mt-3 space-y-1.5 text-[14px]">
+                    {compare.cols.map((col, i) => (
+                      <div key={col} className={`flex justify-between gap-4 rounded-md px-2 py-1 ${i === compare.cols.length - 1 ? 'bg-beni/[0.08] font-semibold' : ''}`}>
+                        <dt className="text-[#555]">{col}</dt>
+                        <dd className="text-right">{r.v[i]}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-5 text-center text-[13px] text-[#595959]">{compare.note}</p>
+          </div>
         </div>
       </section>
 

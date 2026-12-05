@@ -236,6 +236,40 @@ export const waysToWork = {
   ],
 }
 
+// 「ひと目でわかる LAUNCH NINJA」：AI 検索が抜き出しやすい事実の一覧（ページ内の事実だけ）
+export const glance = {
+  label: 'At a glance',
+  h2: ['LAUNCH NINJA by Faise', 'at a glance.'],
+  rows: [
+    { k: 'What it is', v: 'A Tokyo-based marketing agency for overseas consumer brands that want to market and sell in Japan' },
+    { k: 'Who it’s for', v: 'Gadget, lifestyle and beauty brands — new to Japan or already selling here' },
+    { k: 'Services', v: 'Localization, influencer marketing, ad creatives and paid campaigns, Amazon Japan and Rakuten management, Japanese online stores, retail expansion' },
+    { k: 'Ways to work', v: 'Marketing Only (keep your setup) or Exclusive License (we run the whole Japan launch)' },
+    { k: 'Import & certification', v: 'Handled with partners, including PSE and Giteki; no Japanese entity needed to start' },
+    { k: 'Language', v: 'We work with you in English and run the work in Japanese' },
+    { k: 'Track record', v: 'Cyspera by scientis: 10,000+ units sold in Japan within three months of launch' },
+    { k: 'Company', v: 'Faise Inc., founded December 2025, Shinagawa, Tokyo' },
+    { k: 'First step', v: 'A free one-page Japan Scan within 2 business days' },
+  ],
+}
+
+// 選択肢の比較（他社を名指ししない一般的な比較。断定を避け「Varies」「Often」で書く）
+export const compare = {
+  label: 'Compare your options',
+  h2: ['Ways to market your brand in Japan,', 'compared.'],
+  cols: ['Do it yourself from abroad', 'Global agency without a Japan team', 'Distributor only', 'LAUNCH NINJA by Faise'],
+  rows: [
+    { k: 'Japanese copy and product pages', v: ['Hard without native speakers', 'Often subcontracted', 'Varies', 'Written by our Tokyo team'] },
+    { k: 'Japanese influencer marketing', v: ['Hard to cast from abroad', 'Varies', 'Varies', 'Yes, through our own network'] },
+    { k: 'Amazon Japan and Rakuten', v: ['You manage remotely', 'Varies', 'Often', 'Yes'] },
+    { k: 'Ad creatives and paid campaigns', v: ['You', 'Yes', 'Rarely', 'Yes, made in-house'] },
+    { k: 'Works with you in English', v: ['—', 'Yes', 'Varies', 'Yes'] },
+    { k: 'Import and certification', v: ['You arrange it', 'Usually not included', 'Yes', 'With partners'] },
+    { k: 'Control over your brand and channels', v: ['Full', 'Full', 'Often limited', 'Full (Marketing Only) or shared (Exclusive License)'] },
+  ],
+  note: 'A general comparison of common options, not of specific companies. What each provider offers varies.',
+}
+
 // 会社情報
 export const companyFacts = {
   label: 'Company',

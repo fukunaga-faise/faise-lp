@@ -486,6 +486,213 @@ export const japanGuides: Guide[] = [
       { q: 'How much does a marketing agency in Japan cost?', a: 'It varies widely by agency type, channels and scope. Ask for a written proposal that lists every cost line before you sign.' },
     ],
   },
+  {
+    slug: 'sell-on-amazon-japan',
+    title: 'How to Sell on Amazon Japan as an Overseas Brand',
+    h1: 'How to sell on Amazon Japan as an overseas brand',
+    description:
+      'A practical guide for overseas brands selling on Amazon Japan (Amazon.co.jp): account and importer setup, Japanese product listings, reviews, Amazon ads, fulfillment, compliance such as PSE, and how Amazon fits with Rakuten and your own store.',
+    lead:
+      'Amazon Japan is one of the first places many overseas brands look when they want to sell in Japan. Opening an account is the easy part. What decides whether a product sells is everything around it: who imports the stock, how the Japanese listing reads, how the first reviews arrive and how traffic is driven to the page. This guide covers those points in the order they usually come up.',
+    summary: [
+      'Plan the import side first: stock sent into Japan needs an importer of record, and some products need Japanese certification before they can be sold.',
+      'Write the listing for Japanese buyers — natural Japanese, complete specifications and clear images — rather than translating an English page.',
+      'Early, genuine reviews and Amazon ads usually decide whether a new listing gets traction.',
+      'Amazon works best as part of a mix with Rakuten Ichiba, your own online store and creator content that sends people to the listing.',
+    ],
+    published: '2026-12-05',
+    updated: '2026-12-05',
+    cover: 'tokyo',
+    sections: [
+      {
+        h2: '1. Set up the account and the import side',
+        body: [
+          'Overseas companies can sell on Amazon.co.jp, but the practical questions are about getting products into Japan. If you use Amazon’s fulfillment in Japan, someone has to act as the importer of record and handle customs, duties and consumption tax on import. Many overseas brands work with a Japanese partner for this rather than setting up their own entity.',
+          'Check early whether your product needs Japanese certification. Electrical products may need PSE marking, devices with Bluetooth or Wi-Fi need Giteki certification, and cosmetics have their own rules. Amazon may ask for proof of compliance for some categories.',
+          REG_NOTE,
+        ],
+      },
+      {
+        h2: '2. Build a listing for Japanese buyers',
+        body: ['Japanese shoppers read product pages closely. A strong listing usually includes:'],
+        list: [
+          'A product title and bullet points written in natural Japanese, with the words buyers actually search for.',
+          'Complete specifications: size, weight, materials, compatibility and what is in the box.',
+          'Images that show the product in use and answer common questions, not only studio shots.',
+          'Prices shown including consumption tax, as required for consumer prices in Japan.',
+          'Clear information on warranty and how to get support in Japanese.',
+        ],
+        figure: { img: 'lifestyle', caption: 'Images that show the product in everyday use help Japanese buyers decide.' },
+      },
+      {
+        h2: '3. Earn the first reviews',
+        body: [
+          'New listings without reviews are hard to sell in Japan. The first reviews should come from real buyers: creator content and ads that bring the right people to the page, a product that matches its description, and fast, polite support in Japanese. Never offer rewards in exchange for reviews — it breaks Amazon’s rules and damages trust.',
+        ],
+      },
+      {
+        h2: '4. Drive traffic: Amazon ads and creator content',
+        body: [
+          'Amazon’s sponsored ads help new listings appear for relevant searches. Outside Amazon, content from Japanese creators on Instagram, YouTube, TikTok and X can send interested buyers straight to the listing, and the best posts can be reused as ads. Sponsored creator posts must be clearly disclosed under Japan’s stealth marketing rules.',
+        ],
+      },
+      {
+        h2: '5. Amazon, Rakuten and your own store',
+        body: [
+          'Amazon Japan is rarely the only channel. Rakuten Ichiba is another major marketplace with its own customers and promotions, and your own Japanese online store gives you direct customer relationships and room to tell the brand story. Keep pricing consistent across channels so none of them undercuts the others.',
+        ],
+      },
+      {
+        h2: '6. How LAUNCH NINJA by Faise helps',
+        body: [
+          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas brands. We write Japanese listings, run Amazon and Rakuten, produce ad creatives, run paid campaigns and cast Japanese creators, with import and certification handled together with partners. For Cyspera by scientis, we sold more than 10,000 units within three months of launch.',
+        ],
+        caseStudy: true,
+      },
+    ],
+    faq: [
+      { q: 'Can a foreign company sell on Amazon Japan?', a: 'Yes. Overseas companies can sell on Amazon.co.jp. The main work is arranging import into Japan, any required certification, a Japanese listing and Japanese customer support.' },
+      { q: 'Do we need an importer of record to use Amazon’s fulfillment in Japan?', a: 'Yes. Goods shipped into Japan need an importer of record to clear customs and pay duties and taxes. Many overseas brands use a Japanese partner for this.' },
+      { q: 'Should we sell on Amazon Japan or Rakuten first?', a: 'It depends on the product and the target buyer. Many brands start with one marketplace and their own store, then add the other once listings and reviews are established.' },
+    ],
+  },
+  {
+    slug: 'localize-brand-japan',
+    title: 'How to Localize Your Brand for Japan: A Checklist for Overseas Brands',
+    h1: 'How to localize your brand for Japan: a checklist for overseas brands',
+    description:
+      'A practical localization checklist for overseas brands entering Japan: Japanese copy and tone, product page details, pricing with consumption tax, sizes and units, payment and delivery expectations, customer support and visuals.',
+    lead:
+      'Localization is where many overseas brands lose Japanese buyers without noticing. A page can be correctly translated and still feel foreign, incomplete or slightly off. This checklist covers what to adapt — beyond the words — so your brand feels made for Japan.',
+    summary: [
+      'Rewrite, don’t just translate: Japanese copy needs its own tone, rhythm and order of information.',
+      'Give more detail than you would in English — specifications, usage and what is in the box.',
+      'Show prices including consumption tax, use metric units and Japanese sizes, and offer familiar payment and delivery options.',
+      'Make support easy in Japanese, and check every claim against Japanese advertising rules.',
+    ],
+    published: '2026-12-05',
+    updated: '2026-12-05',
+    cover: 'lifestyle',
+    sections: [
+      {
+        h2: '1. Copy and tone',
+        body: [
+          'Japanese brand copy is usually more polite, more specific and less boastful than English marketing copy. Superlatives and hard-sell phrases can sound untrustworthy. Lead with the problem the product solves and how it fits into daily life, then back it up with details.',
+        ],
+        list: [
+          'Use natural, polite Japanese written by a native speaker, not machine translation.',
+          'Avoid claims you cannot support; Japan regulates misleading representations.',
+          'Keep the brand’s personality, but express it in a way that feels natural in Japanese.',
+        ],
+      },
+      {
+        h2: '2. Product page details',
+        body: ['Japanese buyers often read product pages from top to bottom. Include:'],
+        list: [
+          'Full specifications, materials and dimensions in metric units.',
+          'How to use the product, with images or short videos.',
+          'What is in the box, care instructions and warranty terms.',
+          'An FAQ section that answers the questions Japanese buyers actually ask.',
+        ],
+        figure: { img: 'beauty', caption: 'For beauty products, texture, how to apply and the full ingredient list matter as much as the headline benefit.' },
+      },
+      {
+        h2: '3. Prices, sizes and payment',
+        list: [
+          'Show consumer prices including consumption tax.',
+          'Convert sizes to Japanese standards where they differ, and give measurements.',
+          'Offer payment methods Japanese shoppers expect, such as credit cards and popular local options.',
+          'State delivery times and costs clearly; fast, reliable delivery is the norm in Japan.',
+        ],
+        body: [],
+      },
+      {
+        h2: '4. Customer support and trust',
+        body: [
+          'Make it easy to contact you in Japanese and respond quickly and politely. Show your company information, returns policy and warranty clearly. Packaging and inserts in Japanese also signal that the brand takes Japanese customers seriously.',
+        ],
+      },
+      {
+        h2: '5. Visuals and examples',
+        body: [
+          'Use images and videos that Japanese buyers can relate to — Japanese homes, routines and settings — and content from Japanese creators. Visuals made for another market can make a product feel imported rather than made for Japan.',
+        ],
+      },
+      {
+        h2: '6. How LAUNCH NINJA by Faise localizes brands',
+        body: [
+          'Our Tokyo team rewrites brand stories and product pages for Japanese buyers, produces Japanese ad creatives and works with Japanese creators. For Cyspera by scientis, localization and positioning were the first step in a launch that sold more than 10,000 units within three months.',
+        ],
+        caseStudy: true,
+      },
+    ],
+    faq: [
+      { q: 'Is translation enough to sell in Japan?', a: 'Usually not. Japanese buyers expect natural Japanese, more product detail and a different tone. Copy should be rewritten for Japanese buyers by native speakers.' },
+      { q: 'Do prices in Japan have to include tax?', a: 'Consumer prices in Japan are generally shown including consumption tax.' },
+      { q: 'What should a Japanese product page include?', a: 'Natural Japanese copy, full specifications in metric units, how to use the product, what is in the box, warranty and support information, and an FAQ.' },
+    ],
+  },
+  {
+    slug: 'pse-giteki-japan',
+    title: 'PSE and Giteki: Certification Basics for Gadget Brands Selling in Japan',
+    h1: 'PSE and Giteki: certification basics for gadget brands selling in Japan',
+    description:
+      'An overview of Japan’s PSE mark for electrical products and Giteki certification for radio equipment such as Bluetooth and Wi-Fi devices: what they cover, who is responsible, and how to plan them into a Japan launch.',
+    lead:
+      'For gadget and hardware brands, certification is often the step that decides when a Japan launch can happen. Two schemes come up most often: the PSE mark for electrical products and Giteki certification for devices that use radio. This guide explains the basics so you can plan for them early.',
+    summary: [
+      'PSE applies to many electrical products sold in Japan, under the Electrical Appliances and Materials Safety Act; some products need third-party conformity assessment.',
+      'Giteki certification applies to radio equipment, including Bluetooth and Wi-Fi devices, under Japan’s Radio Act.',
+      'The company that manufactures or imports the product in Japan carries the responsibility, so decide early who that will be.',
+      'Plan certification into the launch timeline, and confirm the exact requirements for your product with a specialist.',
+    ],
+    published: '2026-12-05',
+    updated: '2026-12-05',
+    cover: 'gadgets',
+    sections: [
+      {
+        h2: '1. PSE: electrical products',
+        body: [
+          'Japan’s Electrical Appliances and Materials Safety Act covers a wide range of electrical products. Covered products must meet technical standards and carry the PSE mark before they are sold. The law divides products into two groups: specified electrical appliances, marked with a diamond-shaped PSE mark, which need a conformity assessment by a registered third-party body; and other covered products, marked with a round PSE mark, where the business confirms conformity itself.',
+          'Responsibility sits with the business that manufactures or imports the product in Japan, which must notify the authorities and keep records. Products such as AC adapters and some lithium-ion batteries are commonly affected.',
+        ],
+      },
+      {
+        h2: '2. Giteki: radio equipment',
+        body: [
+          'Devices that send radio signals — including Bluetooth and Wi-Fi products — are regulated under Japan’s Radio Act. They generally need technical conformity certification, often called Giteki, from a registered certification body, and must carry the Giteki mark. Using uncertified radio equipment in Japan can break the law, so retailers and marketplaces often ask for proof of certification.',
+        ],
+        figure: { img: 'gadgets', caption: 'Wireless earbuds, smart home devices and wearables usually need Giteki certification before they can be sold in Japan.' },
+      },
+      {
+        h2: '3. Plan certification into your launch',
+        ordered: true,
+        list: [
+          'List every product and accessory you plan to sell, including chargers and batteries.',
+          'Check which schemes apply to each item, and which test reports you already have from other markets.',
+          'Decide who will act as the importer and the responsible business in Japan.',
+          'Build testing and certification time into the launch plan before booking marketing.',
+          'Prepare Japanese labels and manuals alongside certification.',
+        ],
+        body: ['Existing test reports from other markets can help, but they do not replace Japanese certification on their own.'],
+      },
+      {
+        h2: '4. Important note',
+        body: [REG_NOTE],
+      },
+      {
+        h2: '5. How LAUNCH NINJA by Faise helps gadget brands',
+        body: [
+          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas brands. For gadget and hardware brands, we coordinate PSE, Giteki and import with specialist partners, prepare Japanese labels and manuals, and run the marketing — Japanese product pages, creators, ads, Amazon Japan and Rakuten.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do Bluetooth products need certification in Japan?', a: 'Generally yes. Bluetooth and Wi-Fi devices are radio equipment under Japan’s Radio Act and usually need Giteki certification and the Giteki mark before they can be sold and used in Japan.' },
+      { q: 'What is the difference between the diamond and round PSE marks?', a: 'The diamond mark is for specified electrical appliances, which need third-party conformity assessment. The round mark is for other covered products, where the responsible business confirms conformity itself.' },
+      { q: 'Can we use our FCC or CE test reports in Japan?', a: 'They can help with preparation, but Japanese certification is still required where it applies. Confirm the requirements for your product with a specialist or certification body.' },
+    ],
+  },
 ]
 
 export const japanGuideBySlug = (slug: string) => japanGuides.find((g) => g.slug === slug)

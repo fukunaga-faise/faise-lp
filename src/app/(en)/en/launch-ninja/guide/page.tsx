@@ -9,7 +9,7 @@ import { SITE_URL } from '@/lib/site'
 
 const title = 'Guides to Marketing and Selling in Japan for Overseas Brands | Faise'
 const description =
-  'Practical guides for overseas brands from LAUNCH NINJA by Faise, a Tokyo-based marketing agency: marketing in Japan, choosing a marketing agency in Japan, Japan market entry, influencer marketing in Japan and launching a beauty brand in Japan.'
+  'Practical guides for overseas brands from LAUNCH NINJA by Faise, a Tokyo-based marketing agency: marketing in Japan, choosing a marketing agency, selling on Amazon Japan, localization, PSE and Giteki, Japan market entry, influencer marketing and launching a beauty brand in Japan.'
 const OG = '/og/launch-ninja.jpg'
 
 export const metadata: Metadata = {
