@@ -156,20 +156,21 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'influencer-marketing-japan',
-    title: 'Influencer Marketing in Japan: A Guide for Overseas Brands',
-    h1: 'Influencer marketing in Japan: a guide for overseas brands',
+    title: 'Influencer Marketing in Japan: Platforms, Examples, Costs and How to Start',
+    h1: 'Influencer marketing in Japan: platforms, examples, costs and how to start',
     description:
-      'How influencer marketing works in Japan: which platforms matter, how to choose Japanese creators, ad disclosure rules (stealth marketing regulation), and how to turn creator content into sales on Amazon Japan and other channels.',
+      'A practical guide to influencer marketing in Japan for overseas brands: which platforms matter, campaign types and examples, what drives cost, how to choose Japanese creators and agencies, disclosure rules, and how to turn creator content into sales.',
     lead:
       'For many overseas brands, Japanese creators are the fastest way to be discovered in Japan. But influencer marketing in Japan has its own platforms, tone and rules. This guide covers what to know before you start working with Japanese influencers — and how to make the content keep working after the post goes live.',
     summary: [
       'Japanese consumers often discover products through creators they already trust on Instagram, TikTok and YouTube; X is also widely used in Japan.',
       'Choose creators for fit and trust, not follower count alone — detailed, honest reviews work better than hard selling.',
+      'Costs depend on creator size, platform, content format and usage rights; many launches combine a few larger creators with many smaller ones.',
       'Paid posts must be clearly disclosed as ads: Japan regulates stealth marketing under its misleading-representations law.',
       'Plan for reuse: good creator content can become ads, product page assets and proof for marketplaces and retailers.',
     ],
     published: '2026-11-12',
-    updated: '2026-11-23',
+    updated: '2026-12-05',
     cover: 'shoot',
     sections: [
       {
@@ -202,6 +203,48 @@ export const japanGuides: Guide[] = [
         figure: { img: 'beauty', caption: 'For beauty products, creators who show texture and how they use the product in a daily routine tend to earn more trust.' },
       },
       {
+        h2: 'Types of influencer campaigns in Japan',
+        body: ['Most influencer marketing in Japan falls into a few formats. Many launches combine several of them.'],
+        table: {
+          caption: 'Common influencer campaign types in Japan',
+          head: ['Type', 'How it works', 'Good for'],
+          rows: [
+            ['Gifting and reviews', 'Creators receive the product and post an honest review', 'New products that need genuine early reviews'],
+            ['Paid posts and short videos', 'Creators are paid for a post, Reel or video', 'Reaching a specific audience quickly'],
+            ['Launch campaigns', 'Many creators post around the same date', 'Creating buzz at launch'],
+            ['Ambassadors', 'A long-term relationship with a few creators', 'Building trust over time'],
+            ['Creator content as ads', 'The best posts are run as paid ads with permission', 'Scaling what already works'],
+          ],
+        },
+      },
+      {
+        h2: 'Examples of influencer marketing in Japan',
+        body: [
+          'The influencer posts that work best in Japan usually show the product in daily life and explain it in detail. Typical examples include a beauty creator showing a skincare routine and the texture of a product, a lifestyle creator using a product at home or while travelling, and a tech creator unboxing a gadget and explaining its features on YouTube.',
+          'Below are real creator posts from the Japan launch of Cyspera by scientis, which sold more than 10,000 units within three months.',
+        ],
+        caseStudy: true,
+      },
+      {
+        h2: 'What influencer marketing in Japan costs',
+        body: [
+          'There is no fixed price list. The main factors that drive cost are:',
+        ],
+        list: [
+          'Creator size and engagement: larger and more engaged audiences cost more.',
+          'Platform and format: a YouTube video usually takes more work than an Instagram Story.',
+          'Number of creators and posts in the campaign.',
+          'Usage rights: running creator content as ads or on product pages is usually agreed separately.',
+          'Agency work: casting, Japanese briefing, content checks and reporting.',
+        ],
+      },
+      {
+        h2: 'Working with a Japanese influencer marketing agency',
+        body: [
+          'Without a Japanese team, most overseas brands work with an agency in Japan. A good agency brings its own creator network, briefs creators in Japanese, checks content against Japanese rules and reports results in English. Ask how many creators they work with in your category, how they choose them, and how they measure sales — not just reach.',
+        ],
+      },
+      {
         h2: 'Disclosure rules: avoid stealth marketing',
         body: [
           'Japan regulates stealth marketing. Since October 2023, advertising that hides the fact that it is an ad is treated as a misleading representation under the Act against Unjustifiable Premiums and Misleading Representations. In practice, paid or gifted posts should be clearly labeled as ads or promotions, and the claims in the post must also be accurate.',
@@ -224,17 +267,19 @@ export const japanGuides: Guide[] = [
         figure: { img: 'tokyo', caption: 'Creator content can keep working long after the post: on product pages, marketplaces and in conversations with retailers.' },
       },
       {
-        h2: 'How Faise approaches influencer marketing in Japan',
+        h2: 'How LAUNCH NINJA by Faise runs influencer marketing in Japan',
         body: [
-          'Faise’s Japan team includes marketers who specialize in Japanese consumers and active influencers, and through the team’s own connections we work with many influencers across Japan. For Cyspera, a skincare brand from the Swiss company scientis, we cast Japanese influencers and managed their content alongside the Japanese online store and paid ads — and sold more than 10,000 units within three months of launch.',
+          'LAUNCH NINJA by Faise is a Tokyo-based marketing and influencer agency with a network of more than 1,000 Japanese influencers across Instagram, TikTok, YouTube and X. Our team includes marketers who specialize in Japanese consumers and active influencers. For Cyspera, a skincare brand from the Swiss company scientis, we cast Japanese influencers and managed their content alongside the Japanese online store and paid ads — and sold more than 10,000 units within three months of launch.',
         ],
-        caseStudy: true,
       },
     ],
     faq: [
       { q: 'Do Japanese influencers need to disclose sponsored posts?', a: 'Yes. Japan regulates stealth marketing, so posts that are paid for or otherwise arranged by a brand should be clearly identified as ads or promotions.' },
       { q: 'Should we work with large or small influencers in Japan?', a: 'It depends on the goal. Large creators reach many people quickly, while smaller creators with a close audience can drive trust and detailed reviews. Many launches combine both.' },
       { q: 'Can we run influencer marketing in Japan without a Japanese team?', a: 'Yes, by working with a partner in Japan who handles creator selection, Japanese briefing, content checks and reporting.' },
+      { q: 'How much does influencer marketing in Japan cost?', a: 'It depends on creator size and engagement, platform and format, the number of creators, usage rights for ads and the agency work involved. Ask for a proposal that lists each cost line.' },
+      { q: 'Which platforms are best for influencer marketing in Japan?', a: 'Instagram, TikTok, YouTube and X are the main platforms. Instagram suits beauty and lifestyle, YouTube suits products that need explaining, TikTok suits products with a visible effect, and X is strong for word of mouth.' },
+      { q: 'How many influencers does LAUNCH NINJA work with?', a: 'LAUNCH NINJA by Faise works with a network of more than 1,000 Japanese influencers across Instagram, TikTok, YouTube and X.' },
     ],
   },
   {

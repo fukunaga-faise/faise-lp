@@ -24,6 +24,7 @@ import {
   clanSection,
   compare,
   glance,
+  influencer,
   companyFacts,
   finalCta,
   leader,
@@ -555,6 +556,68 @@ export default function JapanNinjaView() {
                 </li>
               ))}
             </ul>
+          </div>
+        </div>
+      </section>
+
+      {/* 5.5 Influencer marketing：国内1,000人以上のネットワーク（検索で最も多いテーマ） */}
+      <section id="influencer" className="relative scroll-mt-16 overflow-hidden bg-[#9E1F35] py-20 text-white md:py-28">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-seigaiha-light" />
+        <div className={`${container} relative`}>
+          <div className="grid gap-10 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] lg:items-center">
+            <div>
+              <SectionHead en="Creators" label={influencer.label} title={influencer.h2} light />
+              <p data-fx className="mx-auto mt-6 max-w-[40em] text-center text-[16px] leading-[1.85] text-white/90 lg:text-left">
+                {influencer.lead}
+              </p>
+            </div>
+            <div data-fx="pop" className="flex justify-center">
+              <Pose name="chiyome-film" className="ninja-bob h-[300px] w-auto md:h-[380px]" />
+            </div>
+          </div>
+
+          <ul className="mt-12 grid gap-4 sm:grid-cols-3">
+            {influencer.stats.map((s, i) => (
+              <li key={s.label} data-fx="pop" style={delay(i * 100)} className="rounded-2xl border-2 border-white/30 bg-white/10 p-6 text-center backdrop-blur-sm">
+                <p className="font-display text-[clamp(44px,8vw,64px)] leading-none">{s.value}</p>
+                <p className="mt-2 text-[14px] font-semibold leading-[1.4] text-white/90">{s.label}</p>
+              </li>
+            ))}
+          </ul>
+
+          <h3 data-fx className="mt-16 text-center font-mincho text-[clamp(21px,4.6vw,28px)] font-bold">How we run influencer campaigns in Japan</h3>
+          <ol className="mt-8 grid gap-4 md:grid-cols-5">
+            {influencer.steps.map((s, i) => (
+              <li key={s.title} data-fx style={delay(i * 90)} className="rounded-2xl border-2 border-sumi bg-white p-5 text-sumi shadow-[4px_4px_0_#1D1B1A]">
+                <span className="font-display text-[30px] leading-none text-shu">{String(i + 1).padStart(2, '0')}</span>
+                <p className="mt-2 font-mincho text-[17px] font-bold">{s.title}</p>
+                <p className="mt-2 text-[14px] leading-[1.7] text-[#444]">{s.body}</p>
+              </li>
+            ))}
+          </ol>
+
+          <div data-fx className="mt-10 grid gap-4 md:grid-cols-[minmax(0,1.3fr)_minmax(0,0.7fr)]">
+            <div className="rounded-2xl border-2 border-white/30 bg-white/10 p-6">
+              <p className="font-mincho text-[17px] font-bold">Campaign types</p>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {influencer.types.map((t) => (
+                  <span key={t} className="rounded-full border-2 border-white/60 px-3 py-1 text-[13.5px] font-medium">
+                    {t}
+                  </span>
+                ))}
+              </div>
+            </div>
+            <div className="rounded-2xl border-2 border-white/30 bg-white/10 p-6">
+              <p className="font-mincho text-[17px] font-bold">Categories</p>
+              <p className="mt-3 text-[15px] leading-[1.7] text-white/90">{influencer.categories}</p>
+            </div>
+          </div>
+
+          <div data-fx className="mt-12 flex flex-wrap items-center justify-center gap-x-7 gap-y-4">
+            <CtaButton light />
+            <Link href={`${GUIDE_BASE}/influencer-marketing-japan`} className="text-[15px] font-semibold underline decoration-1 underline-offset-[6px] hover:text-[#F2B4A2]">
+              Read our guide to influencer marketing in Japan
+            </Link>
           </div>
         </div>
       </section>
