@@ -5,6 +5,7 @@ import { MARKETING_GUIDE_BASE, marketingGuides } from '@/lib/marketing-guides'
 import { services } from '@/lib/services'
 import { cases } from '@/lib/cases'
 import { GUIDE_BASE, japanGuides } from '@/lib/japan-guides'
+import { ninjaPages } from '@/lib/japan-ninja'
 
 type Entry = MetadataRoute.Sitemap[number]
 
@@ -34,6 +35,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...japanLaunch(now),
     ...services.flatMap((s) => page(`/services/${s.slug}`, 0.7, now)),
     ...cases.filter((c) => c.slug !== 'beauty-clinic').flatMap((c) => page(`/works/${c.slug}`, 0.7, now)),
+    // LAUNCH NINJA の下層ページ（About・インフルエンサー・事例・FAQ）
+    ...ninjaPages.map((p) => ({ url: `${SITE_URL}${p.path}`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.7 })),
     // 英語のガイド記事（Japan Launch LP の配下）
     { url: `${SITE_URL}${GUIDE_BASE}`, lastModified: now, changeFrequency: 'weekly', priority: 0.6 },
     ...japanGuides.map((g) => ({

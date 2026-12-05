@@ -9,7 +9,7 @@ import { GUIDE_AUTHOR, GUIDE_BASE, guideImage, type GuideImageKey } from '@/lib/
 import { FOUNDER_LINKEDIN_URL } from '@/lib/site'
 
 // 英語ガイド記事の共通パーツ（メニュー・パンくず・LP への誘導・フッター）。LAUNCH NINJA の LP と同じヘッダー・問い合わせ導線を使う
-export const lpNavLinks = ninjaNav.map((l) => ({ ...l, href: `${JAPAN_LAUNCH_PATH_EN}${l.href}` }))
+export const lpNavLinks = ninjaNav.map((l) => ({ ...l, href: l.href.startsWith('#') ? `${JAPAN_LAUNCH_PATH_EN}${l.href}` : l.href }))
 export const CONTACT_HREF = `${JAPAN_LAUNCH_PATH_EN}#${SCAN_ANCHOR}`
 
 export function GuideNav() {

@@ -20,15 +20,63 @@ export const ninjaMeta = {
     'LAUNCH NINJA by Faise is a Tokyo-based marketing and influencer marketing agency for overseas consumer brands that want to market and sell in Japan, working with a network of more than 1,000 Japanese influencers. Brands either keep their current setup and have Faise run their marketing in Japan (localization, influencer marketing, ads, Amazon Japan and Rakuten), or grant Faise an exclusive license for Japan and Faise runs the whole launch, from its own online store to retail. Import and certification are handled with partners.',
 }
 
-// 上部メニュー（LP 内のセクションへ）
+// LP と下層ページのパス
+export const LP_PATH = '/en/launch-ninja'
+
+// 下層ページ（LP では要約だけを見せ、詳細はここへ）。タイトル・説明は検索される言葉に合わせる
+export const ninjaPages = [
+  {
+    key: 'influencer',
+    path: '/en/launch-ninja/influencer-marketing',
+    navLabel: 'Influencer marketing',
+    title: 'Influencer Marketing Agency in Japan — 1,000+ Japanese Influencers | LAUNCH NINJA',
+    description: 'Influencer marketing in Japan for overseas brands: a network of 1,000+ Japanese influencers on Instagram, TikTok, YouTube and X, Japanese briefing, content checks, ads and reporting in English.',
+    h1: 'Influencer marketing in Japan, with 1,000+ Japanese creators',
+    crumb: 'Influencer marketing',
+  },
+  {
+    key: 'case',
+    path: '/en/launch-ninja/case-studies/cyspera',
+    navLabel: 'Case study',
+    title: 'Case Study: Cyspera Sold 10,000+ Units in Japan in Three Months | LAUNCH NINJA',
+    description: 'How LAUNCH NINJA by Faise led the Japan launch of Cyspera by scientis: localization, a Japanese online store, in-house ads, Japanese influencers and fulfillment — 10,000+ units in three months.',
+    h1: 'Case study: Cyspera sold 10,000+ units in Japan in three months',
+    crumb: 'Case study: Cyspera',
+  },
+  {
+    key: 'about',
+    path: '/en/launch-ninja/about',
+    navLabel: 'About',
+    title: 'About LAUNCH NINJA by Faise — a Tokyo Marketing Agency for Overseas Brands',
+    description: 'Who we are: the LAUNCH NINJA clan, our five promises, how we compare with other ways to market in Japan, our founder and company facts.',
+    h1: 'About LAUNCH NINJA by Faise',
+    crumb: 'About',
+  },
+  {
+    key: 'faq',
+    path: '/en/launch-ninja/faq',
+    navLabel: 'FAQ',
+    title: 'FAQ: Working with a Marketing Agency in Japan | LAUNCH NINJA by Faise',
+    description: 'Answers to common questions from overseas brands about marketing and selling in Japan: costs, influencer marketing, Amazon and Rakuten, exclusive distribution, PSE and Giteki, and working in English.',
+    h1: 'FAQ: marketing and selling in Japan with LAUNCH NINJA',
+    crumb: 'FAQ',
+  },
+] as const
+export type NinjaPageKey = (typeof ninjaPages)[number]['key']
+export const ninjaPage = (key: NinjaPageKey) => ninjaPages.find((p) => p.key === key)!
+
+// 上部メニュー（LP 内のセクションと下層ページ）。下層ページからも使えるように絶対パスで書く
 export const ninjaNav = [
-  { label: 'About', href: '#about' },
-  { label: 'Promises', href: '#promises' },
-  { label: 'Case', href: '#case' },
-  { label: 'Influencers', href: '#influencer' },
-  { label: 'Service', href: '#service' },
-  { label: 'FAQ', href: '#faq' },
+  { label: 'About', href: '/en/launch-ninja/about' },
+  { label: 'Influencers', href: '/en/launch-ninja/influencer-marketing' },
+  { label: 'Case', href: '/en/launch-ninja/case-studies/cyspera' },
+  { label: 'Service', href: '/en/launch-ninja#service' },
+  { label: 'Guides', href: '/en/launch-ninja/guide' },
+  { label: 'FAQ', href: '/en/launch-ninja/faq' },
 ]
+
+// LP に載せる FAQ の数（残りは FAQ ページ）
+export const LP_FAQ_COUNT = 8
 
 export const ninjaHero = {
   eyebrow: NINJA_NAME,
