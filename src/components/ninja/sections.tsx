@@ -16,7 +16,14 @@ import {
   influencer,
   leader,
   ninjaPage,
+  launchPlan,
+  moreCases,
+  pricing,
   promises,
+  service,
+  trackRecord,
+  type AnonCase,
+  type ServiceArea,
 } from '@/lib/japan-ninja'
 import { CtaButton, Eyebrow, H2, MoreLink, Pose, SectionHead, W, container, delay } from './ui'
 
@@ -205,7 +212,7 @@ export function CreatorReels() {
     </div>
   )
 }
-export function CaseSection({ full }: { full: boolean }) {
+export function CaseSection({ full, list = true }: { full: boolean; list?: boolean }) {
   return (
     <section id="case" className="relative scroll-mt-16 overflow-hidden bg-[#141A2E] py-20 text-white md:py-28">
       <div aria-hidden="true" className="pointer-events-none absolute inset-0">
@@ -217,20 +224,42 @@ export function CaseSection({ full }: { full: boolean }) {
         {full ? (
           <SectionHead en="Voice" label={featured.label.en} title="What we did, step by step" light />
         ) : (
-          <SectionHead en="Voice" label={featured.label.en} title={cyspera.title} light />
+          <>
+            <SectionHead en="Voice" label={trackRecord.label} title={trackRecord.h2} light />
+            <p data-fx className="mx-auto mt-6 max-w-[44em] text-center text-[15px] leading-[1.8] text-white/80">
+              {trackRecord.lead}
+            </p>
+          </>
         )}
         <div className="mt-6 flex justify-center lg:hidden">
           <Pose name="kotaro-box" className="h-[150px] w-auto" />
         </div>
+        {!full && <TrackStats light />}
         <CaseCard detailed={full} />
         {full ? (
           <CreatorReels />
         ) : (
-          <div data-fx className="mt-10 flex justify-center">
-            <MoreLink href={ninjaPage('case').path} light>
-              Read the full case study
-            </MoreLink>
-          </div>
+          <>
+            <div data-fx className="mt-5 flex justify-center">
+              <MoreLink href={ninjaPage('case').path} light>
+                Read the full Cyspera case study
+              </MoreLink>
+            </div>
+            {list && (
+              <>
+                <div className="mt-12 grid gap-5 lg:grid-cols-3">
+                  {moreCases.map((c, i) => (
+                    <AnonCaseCard key={c.key} c={c} n={i + 2} detailed={false} />
+                  ))}
+                </div>
+                <div data-fx className="mt-10 flex justify-center">
+                  <MoreLink href={ninjaPage('cases').path} light>
+                    See all case studies
+                  </MoreLink>
+                </div>
+              </>
+            )}
+          </>
         )}
       </div>
     </section>
@@ -500,5 +529,231 @@ export function CtaBand() {
         <CtaButton light className="shrink-0" />
       </div>
     </section>
+  )
+}
+
+// ---- サービス：4つの柱（インフルエンサー・ローカライズ・PR・パフォーマンス）
+const ninjaByKey = Object.fromEntries(clan.map((c) => [c.key, c]))
+function ServiceAreaCard({ a, i, full }: { a: ServiceArea; i: number; full: boolean }) {
+  const c = ninjaByKey[a.ninja]
+  return (
+    <li id={a.key} data-fx="pop" style={delay(i * 110)} className="group flex scroll-mt-20 flex-col overflow-hidden rounded-2xl border-2 border-sumi bg-white shadow-[0_10px_24px_rgba(28,25,23,0.14)] transition-transform duration-300 hover:-translate-y-1.5">
+      <div className="relative flex h-[220px] items-end justify-center overflow-hidden" style={{ backgroundColor: c.color }}>
+        <div aria-hidden="true" className="absolute inset-0 bg-seigaiha-light" />
+        <span className="absolute left-4 top-4 font-display text-[34px] leading-none text-white/45">{String(i + 1).padStart(2, '0')}</span>
+        <Pose name={a.pose} className="relative h-[205px] w-auto translate-y-4 transition-transform duration-500 group-hover:translate-y-0" />
+      </div>
+      <div className="flex items-baseline justify-between gap-2 border-y-2 border-sumi px-4 py-3">
+        <p className="whitespace-nowrap font-display text-[18px] uppercase leading-none tracking-[0.03em]" style={{ color: c.color }}>
+          #{c.role}
+        </p>
+        <p className="truncate text-[12px] text-[#595959]">{c.name}</p>
+      </div>
+      <div className="flex flex-1 flex-col p-5">
+        <h3 className="font-mincho text-[20px] font-bold leading-[1.3]">{a.title}</h3>
+        <p className="mt-1.5 text-[14.5px] font-bold leading-[1.45]" style={{ color: c.color }}>
+          {a.headline}
+        </p>
+        <p className="mt-3 text-[14.5px] leading-[1.75] text-[#555]">{a.body}</p>
+        {full && (
+          <ol className="mt-4 space-y-2.5 border-t-2 border-dashed border-sumi/15 pt-4">
+            {a.points.map((p) => (
+              <li key={p.title} className="flex gap-2.5 text-[14px] leading-[1.6]">
+                <Check size={17} strokeWidth={2.5} aria-hidden="true" className="mt-[0.2em] shrink-0" style={{ color: c.color }} />
+                <span>
+                  <span className="font-bold">{p.title}: </span>
+                  <span className="text-[#444]">{p.body}</span>
+                </span>
+              </li>
+            ))}
+          </ol>
+        )}
+        <p className="mt-auto pt-4">
+          <span className="inline-block rounded-full border-2 border-sumi bg-washi px-3 py-1 text-[12.5px] font-semibold leading-[1.4]">{a.proof}</span>
+        </p>
+      </div>
+    </li>
+  )
+}
+export function ServiceSection({ full }: { full: boolean }) {
+  return (
+    <section id="service" className="relative scroll-mt-16 overflow-hidden bg-washi bg-seigaiha py-20 md:py-28">
+      <div className={container}>
+        <SectionHead en="Service" label={service.label} title={service.h2} />
+        <p data-fx className="mx-auto mt-6 max-w-[44em] text-center text-[15.5px] leading-[1.85] text-[#555]">
+          {service.lead}
+        </p>
+        <ul className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {service.areas.map((a, i) => (
+            <ServiceAreaCard key={a.key} a={a} i={i} full={full} />
+          ))}
+        </ul>
+        <div className="mt-8 grid gap-4 lg:grid-cols-3">
+          {[
+            { title: service.alsoTitle, items: service.also },
+            { title: service.partnerTitle, items: service.partner },
+            { title: service.channelsTitle, items: service.channels },
+          ].map((g) => (
+            <div key={g.title} data-fx className="rounded-2xl border-2 border-dashed border-sumi/40 bg-white/80 p-5">
+              <p className="font-mincho text-[17px] font-bold">{g.title}</p>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {g.items.map((p) => (
+                  <span key={p} className="rounded-full border-2 border-sumi bg-white px-3 py-1 text-[13px] font-medium">
+                    {p}
+                  </span>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+        {!full && (
+          <div data-fx className="mt-10 flex justify-center">
+            <MoreLink href={ninjaPage('services').path}>See pricing and how a launch runs</MoreLink>
+          </div>
+        )}
+      </div>
+    </section>
+  )
+}
+
+// ---- 進め方（例）
+export function LaunchPlanSection() {
+  const colors = ['bg-sumi', 'bg-beni', 'bg-[#2B3A67]']
+  return (
+    <section id="how-we-work" className="scroll-mt-16 bg-white py-20 md:py-28">
+      <div className={container}>
+        <SectionHead en="Timeline" label={launchPlan.label} title={launchPlan.h2} />
+        <p data-fx className="mx-auto mt-6 max-w-[40em] text-center text-[15px] leading-[1.8] text-[#555]">
+          {launchPlan.lead}
+        </p>
+        <ol className="mt-12 grid gap-5 md:grid-cols-3">
+          {launchPlan.phases.map((p, i) => (
+            <li key={p.name} data-fx style={delay(i * 120)} className="overflow-hidden rounded-2xl border-2 border-sumi bg-white shadow-[4px_4px_0_#1D1B1A]">
+              <div className={`${colors[i]} px-5 py-4 text-white`}>
+                <p className="font-display text-[26px] uppercase leading-none tracking-[0.03em]">{p.name}</p>
+                <p className="mt-1.5 text-[13px] text-white/80">{p.when}</p>
+              </div>
+              <ul className="space-y-2 p-5">
+                {p.items.map((it) => (
+                  <li key={it} className="flex gap-2.5 text-[14.5px] leading-[1.6]">
+                    <Check size={16} strokeWidth={2.5} aria-hidden="true" className="mt-[0.25em] shrink-0 text-beni" />
+                    {it}
+                  </li>
+                ))}
+              </ul>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  )
+}
+
+// ---- 料金
+export function PricingSection() {
+  return (
+    <section id="pricing" className="scroll-mt-16 bg-washi bg-seigaiha py-20 md:py-28">
+      <div className={container}>
+        <SectionHead en="Pricing" label={pricing.label} title={pricing.h2} />
+        <p data-fx className="mx-auto mt-6 max-w-[44em] text-center text-[15.5px] leading-[1.85] text-[#555]">
+          {pricing.lead}
+        </p>
+        <div data-fx className="mx-auto mt-12 max-w-[1000px] overflow-hidden rounded-2xl border-2 border-sumi bg-white shadow-[0_10px_24px_rgba(28,25,23,0.12)]">
+          <table className="w-full text-left">
+            <caption className="sr-only">LAUNCH NINJA by Faise standard pricing in USD</caption>
+            <thead className="hidden border-b-2 border-sumi bg-sumi text-white md:table-header-group">
+              <tr>
+                <th scope="col" className="p-4 font-mincho text-[15px]">Service</th>
+                <th scope="col" className="p-4 font-mincho text-[15px]">How it’s priced</th>
+                <th scope="col" className="p-4 text-right font-mincho text-[15px]">Price (USD)</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-[#e6e1da]">
+              {pricing.rows.map((r) => (
+                <tr key={r.service} className="grid gap-1 px-5 py-4 md:table-row md:p-0">
+                  <th scope="row" className="font-mincho text-[16px] font-bold md:p-4 md:align-top">
+                    {r.service}
+                  </th>
+                  <td className="text-[14px] leading-[1.65] text-[#555] md:p-4">{r.how}</td>
+                  <td className="md:p-4 md:text-right md:align-top">
+                    <span className="block font-display text-[24px] leading-none text-beni">{r.price}</span>
+                    <span className="mt-1 block text-[12.5px] text-[#595959]">{r.unit}</span>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <div className="flex flex-col gap-2 border-t-2 border-sumi bg-[#141A2E] px-5 py-5 text-white md:flex-row md:items-center md:justify-between md:px-6">
+            <div>
+              <p className="font-display text-[20px] uppercase tracking-[0.04em] text-[#F2B4A2]">{pricing.package.title}</p>
+              <p className="mt-1 max-w-[40em] text-[14px] leading-[1.6] text-white/85">{pricing.package.body}</p>
+            </div>
+            <p className="shrink-0 font-display text-[24px]">{pricing.package.price}</p>
+          </div>
+        </div>
+        <p className="mt-5 text-center text-[13px] text-[#595959]">{pricing.note}</p>
+        <div data-fx className="mt-8 flex justify-center">
+          <CtaButton />
+        </div>
+      </div>
+    </section>
+  )
+}
+
+// ---- 実績：数字の帯と匿名の事例
+export function TrackStats({ light = false }: { light?: boolean }) {
+  return (
+    <ul className="mt-12 grid grid-cols-2 gap-4 lg:grid-cols-4">
+      {trackRecord.stats.map((s, i) => (
+        <li key={s.label} data-fx="pop" style={delay(i * 90)} className={`rounded-2xl border-2 p-5 text-center ${light ? 'border-white/30 bg-white/10 backdrop-blur-sm' : 'border-sumi bg-white shadow-[4px_4px_0_#1D1B1A]'}`}>
+          <p className={`font-display text-[clamp(34px,6vw,52px)] leading-none ${light ? 'text-white' : 'text-shu'}`}>{s.value}</p>
+          <p className={`mt-2 text-[13px] font-semibold leading-[1.4] ${light ? 'text-white/90' : 'text-[#444]'}`}>{s.label}</p>
+        </li>
+      ))}
+    </ul>
+  )
+}
+export function AnonCaseCard({ c, n, detailed }: { c: AnonCase; n: number; detailed: boolean }) {
+  return (
+    <article id={c.key} data-fx className="flex scroll-mt-20 flex-col overflow-hidden rounded-2xl border-2 border-sumi bg-white text-sumi shadow-[0_14px_34px_-18px_rgba(0,0,0,0.55)]">
+      <div className="flex items-center justify-between gap-3 border-b-2 border-sumi bg-washi px-5 py-3">
+        <span className="font-inter text-[11px] font-bold uppercase tracking-[0.18em]">Case {String(n).padStart(2, '0')}</span>
+        <span className="text-[12px] font-semibold text-[#595959]">{c.origin}</span>
+      </div>
+      <div className="flex flex-1 flex-col p-5 md:p-6">
+        <p className="font-inter text-[11px] font-bold uppercase tracking-[0.2em] text-beni">{c.product}</p>
+        <h3 className="mt-2 font-mincho text-[19px] font-bold leading-[1.4]">{c.title}</h3>
+        {detailed && <p className="mt-3 text-[15px] leading-[1.75] text-[#444]">{c.summary}</p>}
+        <ul className={`mt-4 grid gap-2 ${c.stats.length > 3 ? 'grid-cols-2' : 'grid-cols-3'}`}>
+          {c.stats.map((s) => (
+            <li key={s.label} className="rounded-lg bg-washi px-2 py-2.5 text-center">
+              <p className="font-display text-[24px] leading-none text-shu">{s.value}</p>
+              <p className="mt-1 text-[11.5px] leading-[1.35] text-[#555]">{s.label}</p>
+            </li>
+          ))}
+        </ul>
+        {detailed ? (
+          <ul className="mt-5 divide-y divide-dashed divide-sumi/15 border-y border-dashed border-sumi/15">
+            {c.work.map((w) => (
+              <li key={w.title} className="flex gap-3 py-2.5">
+                <Check size={17} strokeWidth={2.5} aria-hidden="true" className="mt-[0.2em] shrink-0 text-beni" />
+                <p className="text-[14.5px] leading-[1.6] text-[#444]">
+                  <span className="font-bold text-sumi">{w.title}: </span>
+                  {w.body}
+                </p>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <ul className="mt-auto flex flex-wrap gap-1.5 pt-4">
+            {c.services.map((s) => (
+              <li key={s} className="rounded-full border border-sumi/40 px-2.5 py-0.5 text-[12px] font-medium text-[#444]">
+                {s}
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+    </article>
   )
 }

@@ -49,7 +49,7 @@ export default function SubPage({
         name: p.title,
         description: p.description,
         inLanguage: 'en',
-        dateModified: '2026-12-05',
+        dateModified: '2026-12-06',
         isPartOf: { '@id': `${SITE_URL}/#website` },
         about: { '@id': `${SITE_URL}${LP_PATH}#service` },
         publisher: { '@id': ORG_ID },

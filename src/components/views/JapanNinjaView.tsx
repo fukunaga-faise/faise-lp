@@ -1,11 +1,11 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
-import { ArrowRight, Check, Handshake } from 'lucide-react'
+import { Check } from 'lucide-react'
 import NinjaHeader from '@/components/NinjaHeader'
 import LaunchNinjaLogo, { LaunchNinjaMark } from '@/components/LaunchNinjaLogo'
 import JapanLaunchForm from '@/components/JapanLaunchForm'
 import { ScrollFx, StickyCta } from '@/components/NinjaFx'
-import { CaseSection, ClanCards, FaqSection, FounderSection, GuidesList, InfluencerSection, PromisesCompact } from '@/components/ninja/sections'
+import { CaseSection, ClanCards, FaqSection, FounderSection, GuidesList, InfluencerSection, PromisesCompact, ServiceSection } from '@/components/ninja/sections'
 import { CtaButton, Eyebrow, H2, MoreLink, NinjaFooter, Pose, SectionHead, W, container, delay, edoAlt, print, section } from '@/components/ninja/ui'
 import { display, serif } from '@/lib/jl-fonts-en'
 import { SITE_URL, ORG_ID, FOUNDER_LINKEDIN_URL } from '@/lib/site'
@@ -33,13 +33,11 @@ import {
   trustBar,
   waysToWork,
   whoFor,
-  clan,
-  type NinjaKey,
 } from '@/lib/japan-ninja'
 
 // LAUNCH NINJA by Faise：英語LP（/en/launch-ninja）。日本語版（/japan-launch）は JapanLaunchView のまま。
 // 構成：大事なこと（何者か・対象・サービス・協業の形・ひと目でわかる事実）はここに全文。
-// 約束・実績・インフルエンサー・代表・FAQ は要約だけを載せ、詳細は下層ページ（/about, /case-studies/cyspera, /influencer-marketing, /faq）へ。
+// 約束・実績・インフルエンサー・代表・FAQ は要約だけを載せ、詳細は下層ページ（/services, /case-studies, /about, /influencer-marketing, /faq）へ。
 const lang = 'en' as const
 const url = `${SITE_URL}${JAPAN_LAUNCH_PATH_EN}`
 const OG = '/og/launch-ninja.jpg' // 生成: node scripts/generate-launch-ninja-brand.mjs
@@ -89,6 +87,9 @@ const ld = {
         'Influencer marketing in Japan',
         'Amazon Japan',
         'Rakuten Ichiba',
+        'Press releases and PR in Japan',
+        'Crowdfunding in Japan',
+        'Performance marketing and paid social',
         'Localization for Japanese consumers',
         'Cross-border e-commerce',
         'PSE and Giteki certification (with partners)',
@@ -103,7 +104,7 @@ const ld = {
       name: ninjaMeta.title,
       description: ninjaMeta.description,
       inLanguage: 'en',
-      dateModified: '2026-12-05',
+      dateModified: '2026-12-06',
       isPartOf: { '@id': `${SITE_URL}/#website` },
       about: { '@id': `${url}#service` },
       primaryImageOfPage: { '@type': 'ImageObject', url: `${SITE_URL}${OG}`, width: 1200, height: 630 },
@@ -125,7 +126,7 @@ const ld = {
       '@id': `${url}#service`,
       name: NINJA_NAME,
       alternateName: 'LAUNCH NINJA',
-      serviceType: ['Marketing agency in Japan', 'Influencer marketing in Japan', 'Japan market entry', 'E-commerce and marketplace management in Japan'],
+      serviceType: ['Marketing agency in Japan', 'Influencer marketing in Japan', 'Localization for the Japanese market', 'PR and crowdfunding in Japan', 'Performance marketing in Japan', 'Japan market entry'],
       description: ninjaMeta.definition,
       url,
       inLanguage: 'en',
@@ -136,10 +137,11 @@ const ld = {
       subjectOf: japanGuides.map((g) => ({ '@id': `${SITE_URL}${GUIDE_BASE}/${g.slug}#article` })),
       hasOfferCatalog: {
         '@type': 'OfferCatalog',
-        name: 'Ways to work',
+        name: 'Japan marketing services',
         itemListElement: [
           ...waysToWork.items.map((m) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: m.name, description: m.body } })),
-          ...service.faise.map((s) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: s.name } })),
+          ...service.areas.map((a) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: a.title, description: a.body } })),
+          ...service.also.map((name) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name } })),
         ],
       },
     },
@@ -152,7 +154,6 @@ const ld = {
 }
 
 // セクションごとに登場させるポーズ
-const servicePoses: Record<NinjaKey, string> = { hanzo: 'hanzo-map', basho: 'basho-write', chiyome: 'chiyome-film', kotaro: 'kotaro-leap' }
 const waysPoses = ['hanzo-contract', 'kotaro-megaphone']
 
 export default function JapanNinjaView() {
@@ -293,6 +294,9 @@ export default function JapanNinjaView() {
         </div>
       </section>
 
+      {/* 3.5 Service：4つの柱（各担当の忍者つき）。料金と進め方はサービスページへ */}
+      <ServiceSection full={false} />
+
       {/* 4. 5つの約束（要約。詳細は About ページ） */}
       <PromisesCompact />
 
@@ -317,59 +321,6 @@ export default function JapanNinjaView() {
 
       {/* 5.5 インフルエンサーマーケティング（要約。詳細は専用ページ） */}
       <InfluencerSection full={false} />
-
-      {/* 6. Service：4人それぞれの担当（色つきのカード）＋パートナー・販路 */}
-      <section id="service" className="relative scroll-mt-16 overflow-hidden bg-washi bg-seigaiha py-20 md:py-28">
-        <div className={container}>
-          <SectionHead en="Service" label={service.label} title={service.h2} />
-          <ul className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {clan.map((c, i) => (
-              <li key={c.key} data-fx="pop" style={delay(i * 110)} className="group overflow-hidden rounded-2xl border-2 border-sumi bg-white shadow-[0_10px_24px_rgba(28,25,23,0.14)] transition-transform duration-300 hover:-translate-y-1.5">
-                <div className="relative flex h-[230px] items-end justify-center overflow-hidden" style={{ backgroundColor: c.color }}>
-                  <div aria-hidden="true" className="absolute inset-0 bg-seigaiha-light" />
-                  <Pose name={servicePoses[c.key]} className="relative h-[215px] w-auto translate-y-4 transition-transform duration-500 group-hover:translate-y-0" />
-                </div>
-                <div className="flex items-baseline justify-between gap-2 border-y-2 border-sumi px-4 py-3">
-                  <p className="whitespace-nowrap font-display text-[19px] uppercase leading-none tracking-[0.03em]" style={{ color: c.color }}>
-                    #{c.role}
-                  </p>
-                  <p className="truncate text-[12px] text-[#595959]">{c.name}</p>
-                </div>
-                <ul className="space-y-2.5 p-5">
-                  {service.faise
-                    .filter((s) => s.ninja === c.key)
-                    .map((s) => (
-                      <li key={s.name} className="flex gap-2.5 text-[15px] font-medium leading-[1.5]">
-                        <Check size={17} strokeWidth={2.5} aria-hidden="true" className="mt-[0.2em] shrink-0" style={{ color: c.color }} />
-                        {s.name}
-                      </li>
-                    ))}
-                </ul>
-              </li>
-            ))}
-          </ul>
-          <div className="mt-8 grid gap-4 lg:grid-cols-2">
-            {[
-              { title: service.partnerTitle, items: service.partner, icon: <Handshake size={18} strokeWidth={1.75} aria-hidden="true" className="text-beni" /> },
-              { title: service.channelsTitle, items: service.channels, icon: <ArrowRight size={18} strokeWidth={2} aria-hidden="true" className="text-beni" /> },
-            ].map((g) => (
-              <div key={g.title} data-fx className="rounded-2xl border-2 border-dashed border-sumi/40 bg-white/80 p-5">
-                <p className="flex items-center gap-2 font-mincho text-[17px] font-bold">
-                  {g.icon}
-                  {g.title}
-                </p>
-                <div className="mt-3 flex flex-wrap gap-2">
-                  {g.items.map((p) => (
-                    <span key={p} className="rounded-full border-2 border-sumi bg-white px-3 py-1 text-[13.5px] font-medium">
-                      {p}
-                    </span>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* 7. Ways to work：2つのモデル（独占ライセンス／マーケティングのみ） */}
       <section id="models" className="relative scroll-mt-16 overflow-hidden bg-white py-20 md:py-28">

@@ -14,10 +14,10 @@ export const CTA_NOTE = 'Free · We reply within 2 business days · NDA availabl
 export const ninjaMeta = {
   title: 'Japan Marketing & Influencer Agency for Overseas Brands | LAUNCH NINJA',
   description:
-    'Tokyo-based marketing and influencer agency for overseas brands, with 1,000+ Japanese influencers in our network. Localization, Amazon Japan & Rakuten, ads. Free Japan Scan.',
+    'Tokyo-based marketing and influencer agency for overseas brands: 1,000+ Japanese creators, localization, PR and in-house ads. 40+ product launches in Japan. Free Japan Scan.',
   // AI 検索・要約で引用されやすい定義文（ページ上部にも表示）
   definition:
-    'LAUNCH NINJA by Faise is a Tokyo-based marketing and influencer marketing agency for overseas consumer brands that want to market and sell in Japan, working with a network of more than 1,000 Japanese influencers. Brands either keep their current setup and have Faise run their marketing in Japan (localization, influencer marketing, ads, Amazon Japan and Rakuten), or grant Faise an exclusive license for Japan and Faise runs the whole launch, from its own online store to retail. Import and certification are handled with partners.',
+    'LAUNCH NINJA by Faise is a Tokyo-based marketing and influencer marketing agency for overseas consumer brands that want to market and sell in Japan. One bilingual team covers influencer marketing (a network of more than 1,000 Japanese creators), localization, press and PR, and performance marketing, and has supported more than 40 product launches in Japan. Brands pick only the services they need or bundle everything into one package — or grant Faise an exclusive license for Japan and Faise runs the whole launch. Import and certification are handled with partners.',
 }
 
 // LP と下層ページのパス
@@ -25,6 +25,24 @@ export const LP_PATH = '/en/launch-ninja'
 
 // 下層ページ（LP では要約だけを見せ、詳細はここへ）。タイトル・説明は検索される言葉に合わせる
 export const ninjaPages = [
+  {
+    key: 'services',
+    path: '/en/launch-ninja/services',
+    navLabel: 'Services & pricing',
+    title: 'Japan Marketing Services & Pricing for Overseas Brands | LAUNCH NINJA',
+    description: 'Influencer marketing, localization, press and PR, and performance marketing in Japan — what each costs, how a launch runs month by month, and how to pick only what you need.',
+    h1: 'Japan marketing services and pricing',
+    crumb: 'Services & pricing',
+  },
+  {
+    key: 'cases',
+    path: '/en/launch-ninja/case-studies',
+    navLabel: 'Case studies',
+    title: 'Japan Launch Case Studies: 40+ Product Launches | LAUNCH NINJA by Faise',
+    description: 'How overseas brands launched in Japan with LAUNCH NINJA by Faise: 10,000+ units in three months, ¥32.4M raised in a Japanese crowdfunding pre-sale, 50M+ creator views and lower ad costs.',
+    h1: 'Japan launch case studies',
+    crumb: 'Case studies',
+  },
   {
     key: 'influencer',
     path: '/en/launch-ninja/influencer-marketing',
@@ -68,9 +86,9 @@ export const ninjaPage = (key: NinjaPageKey) => ninjaPages.find((p) => p.key ===
 // 上部メニュー（LP 内のセクションと下層ページ）。下層ページからも使えるように絶対パスで書く
 export const ninjaNav = [
   { label: 'About', href: '/en/launch-ninja/about' },
+  { label: 'Services', href: '/en/launch-ninja/services' },
   { label: 'Influencers', href: '/en/launch-ninja/influencer-marketing' },
-  { label: 'Case', href: '/en/launch-ninja/case-studies/cyspera' },
-  { label: 'Service', href: '/en/launch-ninja#service' },
+  { label: 'Cases', href: '/en/launch-ninja/case-studies' },
   { label: 'Guides', href: '/en/launch-ninja/guide' },
   { label: 'FAQ', href: '/en/launch-ninja/faq' },
 ]
@@ -82,7 +100,7 @@ export const ninjaHero = {
   eyebrow: NINJA_NAME,
   kicker: 'Japan has unwritten rules. Your brand needs a ninja.',
   h1: ['Launch your product in Japan.', 'A Tokyo-based marketing agency for overseas brands — or your exclusive partner in Japan.'],
-  sub: 'We bring overseas consumer products to Japan: localization, e-commerce, Amazon and Rakuten, ads and influencers. Import and certification are handled with trusted partners, so you can stay focused on your product.',
+  sub: 'One bilingual team in Tokyo for creators, localization, PR and ads — with 1,000+ Japanese creators in our network and 40+ product launches behind us. Pick only what you need, or hand us the whole launch.',
   note: 'For makers of gadgets, lifestyle and beauty products. No Japanese entity needed.',
   clanAlt:
     'Illustration of the four Faise ninjas standing together in front of a night Tokyo skyline: Hanzo in indigo at the center, Basho in moss green, Chiyome in crimson and Kotaro in charcoal and orange',
@@ -106,8 +124,8 @@ export const clan: {
   {
     key: 'hanzo',
     name: 'Hattori Hanzo',
-    role: 'Strategist',
-    does: 'Japan strategy · pricing · channels',
+    role: 'PR Strategist',
+    does: 'Japan strategy · press · crowdfunding',
     legend: 'Guided Tokugawa Ieyasu safely through hostile Iga in 1582.',
     catch: 'Guided a shogun through enemy land. Now guides your brand through Japan.',
     color: '#2B3A67',
@@ -119,7 +137,7 @@ export const clan: {
     key: 'basho',
     name: 'Matsuo Basho',
     role: 'Localizer',
-    does: 'Story · product pages · video',
+    does: 'Websites · product pages · social',
     legend: 'Born in Iga; legend says the haiku master was a ninja.',
     catch: 'Said everything in 17 syllables. Now retells your story for Japanese buyers.',
     color: '#4F5D2F',
@@ -143,7 +161,7 @@ export const clan: {
     key: 'kotaro',
     name: 'Fuma Kotaro',
     role: 'Growth Marketer',
-    does: 'Ads · Amazon & Rakuten · retail',
+    does: 'In-house ads · Meta & Google · Amazon',
     legend: 'Leader of the Fuma clan, famed for night raids for the Hojo.',
     catch: 'Raided at night. Now raids Rakuten rankings.',
     color: '#2E2E2E',
@@ -162,23 +180,82 @@ export const about = {
   ribbon: 'Who are we?',
 }
 
-// 業務対応範囲（Faise／パートナー）。Faise の担当には忍者を添える
-// TODO: 要確認 — 自社対応か連携かの最終判断
+// 業務対応範囲：4つの柱（提案資料の構成）。各柱を忍者1人が担当
+export type ServiceArea = {
+  key: string
+  ninja: NinjaKey
+  pose: string
+  title: string
+  headline: string
+  body: string
+  points: { title: string; body: string }[]
+  proof: string
+}
 export const service = {
   label: 'Our Japan marketing services',
-  h2: ['Japan marketing services,', 'from strategy to sales.'],
-  faise: [
-    { name: 'Japan market strategy', ninja: 'hanzo' as NinjaKey },
-    { name: 'Pricing & positioning', ninja: 'hanzo' as NinjaKey },
-    { name: 'Brand story & messaging', ninja: 'basho' as NinjaKey },
-    { name: 'Japanese product pages', ninja: 'basho' as NinjaKey },
-    { name: 'Short-form video & content', ninja: 'basho' as NinjaKey },
-    { name: 'Launch campaigns & PR', ninja: 'chiyome' as NinjaKey },
-    { name: 'Influencer casting', ninja: 'chiyome' as NinjaKey },
-    { name: 'Ads (Meta, Google, Amazon)', ninja: 'kotaro' as NinjaKey },
-    { name: 'Amazon & Rakuten store management', ninja: 'kotaro' as NinjaKey },
-    { name: 'Retail expansion', ninja: 'kotaro' as NinjaKey },
-  ],
+  h2: ['One team for every part', 'of your Japan launch.'],
+  lead: 'Influencer marketing, localization, press and PR, and performance marketing — all in-house, run by one bilingual team in Tokyo. Pick only the services you need, or bundle everything into one package.',
+  areas: [
+    {
+      key: 'influencer',
+      ninja: 'chiyome',
+      pose: 'chiyome-film',
+      title: 'Influencer & creators',
+      headline: '1,000+ creators across every genre and platform',
+      body: 'Japanese creators on Instagram, TikTok, YouTube and X, across every genre. We cast, brief and manage them for you.',
+      points: [
+        { title: 'Select', body: 'We pick creators by audience fit, not follower count alone.' },
+        { title: 'Seed', body: 'We send products with a brief written in Japanese.' },
+        { title: 'Amplify', body: 'We run the best posts as ads.' },
+      ],
+      proof: '100+ creators and 50M+ views in one campaign',
+    },
+    {
+      key: 'localization',
+      ninja: 'basho',
+      pose: 'basho-write',
+      title: 'Localization',
+      headline: 'Not just translated: researched and rebuilt for Japanese buyers',
+      body: 'Japanese websites, product pages and social accounts rebuilt for local buyers, based on competitor analysis and user research.',
+      points: [
+        { title: 'Research', body: 'Competitor analysis and interviews with Japanese users.' },
+        { title: 'Rebuild', body: 'Message, design and copy made for how Japanese buyers decide.' },
+        { title: 'Refine', body: 'We test what converts after launch and keep improving.' },
+      ],
+      proof: 'Japanese online stores and Instagram accounts with 400+ posts',
+    },
+    {
+      key: 'pr',
+      ninja: 'hanzo',
+      pose: 'hanzo-map',
+      title: 'Press & PR',
+      headline: 'We create the story that gets Japan talking',
+      body: 'We don’t just distribute press releases. We find the angle Japanese media and buyers want to talk about, then launch it through press releases and crowdfunding.',
+      points: [
+        { title: 'Angle', body: 'The launch story, written for Japanese media and buyers.' },
+        { title: 'Press releases', body: 'Teaser, launch and milestone releases, distributed in Japan.' },
+        { title: 'Crowdfunding', body: 'An optional pre-sale on a Japanese crowdfunding platform before general launch.' },
+      ],
+      proof: '¥32.4M raised in a Japanese crowdfunding pre-sale',
+    },
+    {
+      key: 'performance',
+      ninja: 'kotaro',
+      pose: 'kotaro-leap',
+      title: 'Performance marketing',
+      headline: 'We shoot the ads and run them, all in one team',
+      body: 'Ads shot by our own crew, led by a former film director, and run by an ex-Meta and ex-Google team — tested and improved every week.',
+      points: [
+        { title: 'In-house shooting crew', body: 'Led by a former film director, so new creatives are ready quickly.' },
+        { title: 'Ex-Meta and ex-Google ad team', body: 'Runs Meta, Google and other paid social, optimized for CPA.' },
+        { title: 'Marketplaces', body: 'Amazon Japan and Rakuten listings, ads and reviews.' },
+      ],
+      proof: 'CPA cut by 28% and 35% for clients',
+    },
+  ] as ServiceArea[],
+  // 4つの柱以外にできること（LD の OfferCatalog にも使う）
+  also: ['Japan market strategy', 'Pricing & positioning', 'Japanese online stores', 'Amazon Japan & Rakuten management', 'Japanese social media accounts (Instagram, X, LINE)', 'Retail expansion'],
+  alsoTitle: 'Also part of the job',
   partnerTitle: 'With our partners',
   partner: ['Import', 'PSE & Giteki', 'Logistics', 'Japanese customer support'],
   channelsTitle: 'Where we sell',
@@ -227,6 +304,134 @@ export const cyspera = {
   ] as { title: string; body: string; link?: { href: string; label: string } }[],
 }
 
+// 実績の数字（提案資料より。クライアント名・ロゴは出さない）
+export const trackRecord = {
+  label: 'Track record',
+  h2: ['40+ product launches', 'supported in Japan.'],
+  lead: 'Brands from Switzerland, mainland China and Hong Kong have launched in Japan with us. Client names are kept confidential, except where the brand has agreed to be named.',
+  stats: [
+    { value: '40+', label: 'product launches supported in Japan' },
+    { value: '10,000+', label: 'units sold in 3 months (skincare)' },
+    { value: '¥32.4M', label: 'raised in a crowdfunding pre-sale' },
+    { value: '50M+', label: 'views from one creator campaign' },
+  ],
+}
+
+// 匿名の事例（企業名・ロゴ・アカウント名は出さない）
+export type AnonCase = {
+  key: string
+  tag: string
+  title: string
+  product: string
+  origin: string
+  summary: string
+  work: { title: string; body: string }[]
+  stats: { value: string; label: string }[]
+  services: string[]
+}
+export const moreCases: AnonCase[] = [
+  {
+    key: 'translation-earbuds',
+    tag: 'Gadget',
+    title: 'AI translation earbuds: ¥32.4M in a Japanese crowdfunding pre-sale, 108× the goal',
+    product: 'AI translation earbuds',
+    origin: 'Brand from mainland China',
+    summary: 'We supported the product’s Japan launch end to end, across three channels: a crowdfunding pre-sale, a Japanese Instagram account and a localized online store.',
+    work: [
+      { title: 'Crowdfunding pre-sale', body: 'Supported the Japan pre-sale campaign, which drew 630 backers.' },
+      { title: 'Instagram', body: 'Ran the brand’s Japanese account, publishing 400+ posts.' },
+      { title: 'Website localization', body: 'Localized the brand’s Japanese online store.' },
+    ],
+    stats: [
+      { value: '¥32.4M', label: 'raised in the pre-sale (≈ $210K)' },
+      { value: '10,800%', label: 'of the funding goal' },
+      { value: '5,100+', label: 'followers on the Japanese Instagram account' },
+    ],
+    services: ['Japan product launch', 'Crowdfunding', 'Instagram', 'Website localization'],
+  },
+  {
+    key: 'power-station',
+    tag: 'Gadget',
+    title: 'Portable power station: 100+ creators, 50M+ views and a 28% lower CPA',
+    product: 'Portable power station',
+    origin: 'Brand from mainland China',
+    summary: 'We cast Japanese creators who showed the power station in everyday life, then turned their best videos into ads.',
+    work: [
+      { title: 'Influencer casting', body: 'Cast 100+ creators who showed the power station in everyday life, from car camping to home backup.' },
+      { title: 'Ad operations', body: 'Ran the best creator videos as paid social ads, cutting CPA by 28% against the brand’s previous ads.' },
+    ],
+    stats: [
+      { value: '100+', label: 'creators cast' },
+      { value: '50M+', label: 'total views' },
+      { value: '38.1M', label: 'views on a single creator Reel' },
+      { value: '−28%', label: 'CPA vs. previous ads' },
+    ],
+    services: ['Influencer casting', 'Ad operations', 'Creator-led ads'],
+  },
+  {
+    key: 'ergonomic-chair',
+    tag: 'Lifestyle',
+    title: 'Ergonomic chair: Japanese website, social media, creators and ads',
+    product: 'Dynamic ergonomic chair',
+    origin: 'Brand from Hong Kong',
+    summary: 'We supported the brand’s Japan launch across five areas, from its Japanese online store to ads.',
+    work: [
+      { title: 'Website', body: 'Launched the brand’s Japanese online store.' },
+      { title: 'Instagram', body: 'Ran the brand’s Japanese account, publishing 400+ posts.' },
+      { title: 'Social media', body: 'Ran the brand’s X and LINE accounts in Japan.' },
+      { title: 'Influencer casting', body: 'Cast 100+ Japanese creators to introduce the chair.' },
+      { title: 'Ad operations', body: 'Planned and ran Meta and Google ads.' },
+    ],
+    stats: [
+      { value: '5', label: 'areas run by one team' },
+      { value: '100+', label: 'Japanese creators cast' },
+      { value: '400+', label: 'Instagram posts' },
+    ],
+    services: ['Japanese website launch', 'Instagram', 'X and LINE', 'Influencer casting', 'Ad operations'],
+  },
+]
+
+// 進め方の例（提案資料の 3か月前〜発売後6か月）。商品ごとに調整する
+export const launchPlan = {
+  label: 'How we work',
+  h2: ['How a Japan launch runs,', 'month by month.'],
+  lead: 'An illustrative timeline. We tailor the timing and the mix of services to your launch date and priorities.',
+  phases: [
+    {
+      name: 'Prepare',
+      when: '3 to 1 months before launch',
+      items: ['Website localization: message, site and product pages', 'Social media: set up and build the Japanese accounts', 'Influencer casting: seeding products ahead of launch', 'Ad creatives: the first batch, shot in-house', 'Press: a teaser release', 'Crowdfunding (optional): a pre-sale before general launch'],
+    },
+    {
+      name: 'Launch',
+      when: 'Launch month',
+      items: ['A launch wave of creator posts', 'Launch press release', 'Ad management: test creatives and audiences'],
+    },
+    {
+      name: 'Grow',
+      when: '1 to 6 months after launch',
+      items: ['Ongoing creator campaigns', 'Monthly posting and community management', 'Monthly creative refresh: in-house shoots and creator content', 'Ads scaled on CPA', 'Milestone press releases', 'Website updates as needed'],
+    },
+  ],
+}
+
+// 料金（USD）。提案資料の標準価格。広告費は別
+export const pricing = {
+  label: 'Engagement and pricing',
+  h2: ['Flexible pricing,', 'built around your launch.'],
+  lead: 'Pick only the services you need, or bundle everything into one monthly package. We tailor the scope, timing and fee model — including performance-based options — to your goals and budget.',
+  rows: [
+    { service: 'Influencer casting', how: 'You set a budget per campaign; we cast and manage the creators. Creator fees are passed through at cost.', price: '+10%', unit: 'of creator fees' },
+    { service: 'Website localization', how: 'Japanese translation and localization of your website and product pages. Updates after launch are quoted as needed.', price: '$3,500', unit: 'one-time' },
+    { service: 'Social media management', how: 'Japanese Instagram and other social accounts. Price varies with the number and type of posts.', price: '$3,000', unit: 'per month, on average' },
+    { service: 'Ad creatives', how: 'Short-form videos and static images for Meta and paid social, shot in-house. Price depends on the format.', price: '$350–$1,000', unit: 'per creative' },
+    { service: 'Ad management', how: 'Meta, Google and paid social campaigns, scaled to your ad budget.', price: 'Performance fee', unit: 'terms agreed together' },
+    { service: 'Press, PR and crowdfunding', how: 'Press release distribution and crowdfunding launches in Japan.', price: 'Ask us', unit: 'quoted separately' },
+  ],
+  package: { title: 'Full package', price: 'Custom quote', body: 'Combine any or all of the above into one monthly package for your Japan launch, with a single team and one report.' },
+  note: 'All prices in USD. Ad spend is billed separately. Standard prices; your proposal lists every cost line before you sign.',
+}
+
 // 創業者（the clan leader）。事実は経歴と「幼少期にアメリカで7年間」のみ
 export const leader = {
   label: 'The clan leader',
@@ -246,7 +451,7 @@ export const finalCta = {
 }
 
 // 信頼バー（ヒーロー直下）。事実のみ
-export const trustBar = ['Faise Inc. — registered in Japan', 'Based in Tokyo', '1,000+ Japanese influencers in our network', 'Founded December 2025', 'CEO: ex-Sony, ex-Katana marketer', 'NDA on request', 'We work in English']
+export const trustBar = ['Faise Inc. — registered in Japan', 'Based in Tokyo', '1,000+ Japanese influencers in our network', '40+ product launches in Japan', 'Founded December 2025', 'CEO: ex-Sony, ex-Katana marketer', 'NDA on request', 'We work in English']
 
 // 対象（海外で売れている商品を持つメーカー）
 export const whoFor = {
@@ -279,7 +484,7 @@ export const waysToWork = {
     {
       name: 'Marketing Only',
       title: 'You keep your setup. We run the marketing.',
-      body: 'Keep your current distributor, Amazon listings or online store. We handle localization, ad creatives and campaigns, and influencer marketing in Japan.',
+      body: 'Keep your current distributor, Amazon listings or online store. Pick any mix of influencer marketing, localization, press and PR, and ads — service by service, or bundled into one monthly package.',
       best: 'Best if you already sell in Japan but sales are flat.',
     },
   ],
@@ -293,17 +498,17 @@ export const influencer = {
   stats: [
     { value: '1,000+', label: 'Japanese influencers in our network' },
     { value: '4', label: 'platforms: Instagram, TikTok, YouTube, X' },
-    { value: '10,000+', label: 'units sold for Cyspera in 3 months' },
+    { value: '50M+', label: 'views from one 100+ creator campaign' },
   ],
   steps: [
-    { title: 'Casting', body: 'We choose creators by audience fit, saves and comments — not follower count alone.' },
-    { title: 'Japanese briefing', body: 'We brief each creator in Japanese on what Japanese buyers need to hear, then let them speak in their own voice.' },
+    { title: 'Select', body: 'We choose creators by audience fit, saves and comments — not follower count alone.' },
+    { title: 'Seed with a Japanese brief', body: 'We send the product with a brief in Japanese on what Japanese buyers need to hear, then let each creator speak in their own voice.' },
     { title: 'Content checks', body: 'We check every post for accuracy, product claim rules and clear ad disclosure under Japan’s stealth marketing rules.' },
-    { title: 'Reuse as ads', body: 'The best posts become paid ads and product-page assets on Amazon Japan, Rakuten and your store.' },
+    { title: 'Amplify as ads', body: 'The best posts run as paid social ads and become product-page assets. In one campaign this cut CPA by 28% against the brand’s previous ads.' },
     { title: 'Reporting', body: 'You get results in English: reach, saves, clicks and sales — so you know which creators actually sell.' },
   ],
   types: ['Gifting and product reviews', 'Paid posts and short videos', 'Launch campaigns with many creators at once', 'Long-term ambassadors', 'Creator content used as ads'],
-  categories: 'Beauty and skincare, lifestyle, gadgets and more',
+  categories: 'AI, gadgets, business, lifestyle, beauty, medical, fitness, travel, parenting, food and more',
 }
 
 // 「ひと目でわかる LAUNCH NINJA」：AI 検索が抜き出しやすい事実の一覧（ページ内の事実だけ）
@@ -314,11 +519,13 @@ export const glance = {
     { k: 'What it is', v: 'A Tokyo-based marketing agency for overseas consumer brands that want to market and sell in Japan' },
     { k: 'Who it’s for', v: 'Gadget, lifestyle and beauty brands — new to Japan or already selling here' },
     { k: 'Influencer network', v: 'More than 1,000 Japanese influencers across Instagram, TikTok, YouTube and X' },
-    { k: 'Services', v: 'Localization, influencer marketing, ad creatives and paid campaigns, Amazon Japan and Rakuten management, Japanese online stores, retail expansion' },
-    { k: 'Ways to work', v: 'Marketing Only (keep your setup) or Exclusive License (we run the whole Japan launch)' },
+    { k: 'Services', v: 'Influencer marketing, localization of websites and social media, press and PR (including crowdfunding), and performance marketing with ads shot in-house; also Amazon Japan, Rakuten and Japanese online stores' },
+    { k: 'Ad team', v: 'In-house shooting crew led by a former film director; ad operations by an ex-Meta and ex-Google team' },
+    { k: 'Ways to work', v: 'Pick individual services, bundle them into one package, or grant an exclusive license and we run the whole Japan launch' },
+    { k: 'Pricing (USD)', v: 'Website localization $3,500 one-time; social media about $3,000 a month; ad creatives $350–$1,000 each; influencer casting +10% of creator fees; ad management on a performance fee' },
     { k: 'Import & certification', v: 'Handled with partners, including PSE and Giteki; no Japanese entity needed to start' },
     { k: 'Language', v: 'We work with you in English and run the work in Japanese' },
-    { k: 'Track record', v: 'Cyspera by scientis: 10,000+ units sold in Japan within three months of launch' },
+    { k: 'Track record', v: '40+ product launches supported in Japan, including Cyspera by scientis (10,000+ units in three months), ¥32.4M raised in a crowdfunding pre-sale for AI translation earbuds, and 50M+ views from a 100+ creator campaign' },
     { k: 'Company', v: 'Faise Inc., founded December 2025, Shinagawa, Tokyo' },
     { k: 'First step', v: 'A free one-page Japan Scan within 2 business days' },
   ],
@@ -333,7 +540,8 @@ export const compare = {
     { k: 'Japanese copy and product pages', v: ['Hard without native speakers', 'Often subcontracted', 'Varies', 'Written by our Tokyo team'] },
     { k: 'Japanese influencer marketing', v: ['Hard to cast from abroad', 'Varies', 'Varies', 'Yes — 1,000+ influencers in our network'] },
     { k: 'Amazon Japan and Rakuten', v: ['You manage remotely', 'Varies', 'Often', 'Yes'] },
-    { k: 'Ad creatives and paid campaigns', v: ['You', 'Yes', 'Rarely', 'Yes, made in-house'] },
+    { k: 'Ad creatives and paid campaigns', v: ['You', 'Yes', 'Rarely', 'Yes — shot in-house, run by ex-Meta and ex-Google staff'] },
+    { k: 'Press, PR and crowdfunding in Japan', v: ['Hard from abroad', 'Varies', 'Rarely', 'Yes'] },
     { k: 'Works with you in English', v: ['—', 'Yes', 'Varies', 'Yes'] },
     { k: 'Import and certification', v: ['You arrange it', 'Usually not included', 'Yes', 'With partners'] },
     { k: 'Control over your brand and channels', v: ['Full', 'Full', 'Often limited', 'Full (Marketing Only) or shared (Exclusive License)'] },
@@ -364,7 +572,7 @@ export const ninjaFaq = {
   items: [
     {
       q: 'What does a marketing agency in Japan do for overseas brands?',
-      a: 'A Japan-based marketing agency adapts your brand for Japanese buyers and runs the marketing that drives sales here. At Faise, that means localizing your brand story and product pages, casting Japanese influencers and managing their content, producing ad creatives and running paid campaigns, and managing Amazon Japan, Rakuten and your Japanese online store.',
+      a: 'A Japan-based marketing agency adapts your brand for Japanese buyers and runs the marketing that drives sales here. At Faise, one bilingual team covers four areas: influencer marketing with 1,000+ Japanese creators, localization of your website and social media, press and PR (including crowdfunding launches), and performance marketing with ads we shoot in-house. We also manage Amazon Japan, Rakuten and Japanese online stores.',
     },
     {
       q: 'Why work with a Japan-based agency instead of a global one?',
@@ -388,7 +596,19 @@ export const ninjaFaq = {
     },
     {
       q: 'How much does it cost to work with a marketing agency in Japan?',
-      a: 'It depends on the model, the channels and the scope. Every cost line is listed in our proposal before you sign, and the first step, the one-page Japan Scan, is free.',
+      a: 'Our standard prices are: website localization $3,500 one-time; Japanese social media management about $3,000 a month; ad creatives $350–$1,000 each; influencer casting at 10% of creator fees, with creator fees passed through at cost; and ad management on a performance fee agreed together. Ad spend is billed separately. You can pick single services or bundle them into one package, and the first step, the one-page Japan Scan, is free.',
+    },
+    {
+      q: 'Can we pick only some of your services?',
+      a: 'Yes. You can start with a single service, such as influencer casting or website localization, or bundle everything into one monthly package with a single team and one report. We tailor the scope, timing and fee model, including performance-based options, to your goals and budget.',
+    },
+    {
+      q: 'Do you handle PR and crowdfunding in Japan?',
+      a: 'Yes. We find the angle Japanese media and buyers want to talk about, then launch it through press releases and, when it fits the product, a crowdfunding pre-sale before general launch. One gadget launch we supported raised ¥32.4M (about $210K) from 630 backers, 108 times its funding goal.',
+    },
+    {
+      q: 'Do you make the ads yourselves?',
+      a: 'Yes. Our in-house shooting crew is led by a former film director, so new creatives are ready quickly, and our ad team includes former Meta and Google staff. We run Meta, Google and other paid social, test creatives every week and optimize for CPA. We have cut CPA by 28% and 35% for clients.',
     },
     {
       q: 'How does exclusive distribution in Japan work with you?',
@@ -412,7 +632,7 @@ export const ninjaFaq = {
     },
     {
       q: 'What have you done before?',
-      a: 'We led the Japan launch of Cyspera, a skincare brand from the Swiss company scientis, and sold more than 10,000 units within three months of launch. We handled localization, the Japanese online store, ad creatives and campaigns, influencer marketing and fulfillment. Our CEO also brings marketing experience from Sony and Katana, a Japanese marketing firm.',
+      a: 'We have supported more than 40 product launches in Japan. We led the Japan launch of Cyspera, a skincare brand from the Swiss company scientis, selling more than 10,000 units within three months. Other launches, for brands we keep confidential, include AI translation earbuds that raised ¥32.4M in a Japanese crowdfunding pre-sale, a portable power station campaign with 100+ creators and 50M+ views, and an ergonomic chair whose Japanese website, social media, creators and ads we ran.',
     },
     {
       q: 'Where will our product be sold in Japan?',
@@ -432,7 +652,7 @@ export const ninjaFaq = {
     },
     {
       q: 'How long does it take to launch?',
-      a: 'It depends mostly on certification. Products that already meet Japanese requirements can launch much sooner than those that still need Giteki or PSE certification. You get a week-by-week timeline in the proposal.',
+      a: 'We usually start about three months before launch: localizing the website, building the Japanese social accounts, seeding creators and shooting the first ads. After launch we keep growing for up to six months with creator campaigns, ads scaled on CPA and press. Products that still need Giteki or PSE certification take longer. You get a timeline tailored to your launch date in the proposal.',
     },
     {
       q: 'Who will we work with, and in what language?',
