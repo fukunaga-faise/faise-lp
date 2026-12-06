@@ -519,6 +519,9 @@ export const form = {
   send: { en: 'Send message', ja: '申し込む' } as L,
   sending: { en: 'Sending...', ja: '送信中...' } as L,
   error: { en: 'Something went wrong. Please try again in a moment.', ja: '送信に失敗しました。時間をおいて再度お試しください。' } as L,
+  privacyBefore: { en: 'By sending, you agree to our ', ja: '送信をもって、' } as L,
+  privacyLink: { en: 'Privacy policy', ja: '個人情報保護方針' } as L,
+  privacyAfter: { en: '.', ja: 'に同意したものとします。' } as L,
   successTitle: { en: 'Thank you — we’ll be in touch', ja: '送信が完了しました' } as L,
   successBody: { en: 'We’ll reply within 2 business days with your free Japan Scan.', ja: '2営業日以内にご連絡いたします。' } as L,
 }

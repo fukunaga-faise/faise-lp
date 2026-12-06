@@ -4,6 +4,7 @@ import LaunchNinjaLogo from '@/components/LaunchNinjaLogo'
 import { GUIDE_BASE } from '@/lib/japan-guides'
 import { JAPAN_LAUNCH_PATH_EN } from '@/lib/japan-launch'
 import { CTA_LABEL, NINJA_NAME, SCAN_ANCHOR, ninjaPages } from '@/lib/japan-ninja'
+import { copyrightYear } from '@/lib/site'
 
 // LAUNCH NINJA（英語LP と下層ページ）で共通の小さな部品。サーバーコンポーネント。
 
@@ -147,7 +148,12 @@ export function NinjaFooter() {
         </div>
         <nav aria-label="LAUNCH NINJA pages" className="flex flex-col gap-3 md:items-end">
           <ul className="flex flex-wrap gap-x-5 gap-y-2 text-[12.5px] tracking-[0.04em] text-[#555]">
-            {[...ninjaPages.map((p) => ({ href: p.path, label: p.navLabel })), { href: GUIDE_BASE, label: 'Guides' }].map((l) => (
+            {[
+              ...ninjaPages.map((p) => ({ href: p.path, label: p.navLabel })),
+              { href: GUIDE_BASE, label: 'Guides' },
+              { href: '/company', label: 'Company' },
+              { href: '/en/launch-ninja/privacy', label: 'Privacy' },
+            ].map((l) => (
               <li key={l.href}>
                 <Link href={l.href} className="transition-colors hover:text-beni">
                   {l.label}
@@ -155,7 +161,7 @@ export function NinjaFooter() {
               </li>
             ))}
           </ul>
-          <p className="text-[10.5px] tracking-[0.04em] text-[#666]">© 2025 Faise Inc. All rights reserved.</p>
+          <p className="text-[10.5px] tracking-[0.04em] text-[#666]">© {copyrightYear()} Faise Inc. All rights reserved.</p>
         </nav>
       </div>
     </footer>

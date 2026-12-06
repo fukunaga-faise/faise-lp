@@ -8,6 +8,7 @@ import { services } from '@/lib/services'
 import { caseHref, servicesForCase } from '@/lib/relations'
 import { localizePath, type Lang } from '@/lib/locale'
 import { SITE_URL, ORG_ID } from '@/lib/site'
+import ContentInquiry from '@/components/ContentInquiry'
 
 const container = 'mx-auto w-full max-w-[860px] px-6 md:px-10'
 
@@ -139,6 +140,8 @@ export default function WorkView({ slug, lang }: { slug: string; lang: Lang }) {
               </ul>
             </section>
           )}
+
+          <ContentInquiry lang={lang} />
 
           <aside className="mt-14">
             <p className="text-[13px] font-medium tracking-[0.06em] text-[#777]">{L.others[lang]}</p>

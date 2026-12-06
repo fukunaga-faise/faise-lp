@@ -1,15 +1,11 @@
 'use client'
 
 import { useState } from 'react'
+import Link from 'next/link'
 import { motion, AnimatePresence } from 'framer-motion'
 import { X, ArrowRight, Loader2, CheckCircle } from 'lucide-react'
+import { trackGenerateLead } from '@/lib/analytics'
 import { useLanguage } from '@/lib/language'
-
-declare global {
-  interface Window {
-    gtag?: (...args: unknown[]) => void
-  }
-}
 
 interface Props {
   isOpen: boolean
@@ -37,6 +33,9 @@ const t = {
   error: { ja: '送信に失敗しました。時間をおいて再度お試しください。', en: 'Something went wrong. Please try again in a moment.' },
   sending: { ja: '送信中...', en: 'Sending...' },
   send: { ja: '送信する', en: 'Send' },
+  privacyBefore: { ja: '送信をもって、', en: 'By sending, you agree to our ' },
+  privacyLink: { ja: '個人情報保護方針', en: 'Privacy policy' },
+  privacyAfter: { ja: 'に同意したものとします。', en: '.' },
 }
 
 export default function ContactModal({ isOpen, onClose }: Props) {
@@ -58,7 +57,7 @@ export default function ContactModal({ isOpen, onClose }: Props) {
       if (res.ok) {
         setStatus('success')
         // GA4 推奨イベント。管理画面で「キーイベント」に設定するとコンバージョンとして計測できる
-        window.gtag?.('event', 'generate_lead', {
+        trackGenerateLead({
           form_name: 'contact',
           lead_source_page: page,
           lead_category: /^(\/en)?\/clinic/.test(page) ? 'beauty_clinic' : 'general',
@@ -188,6 +187,14 @@ export default function ContactModal({ isOpen, onClose }: Props) {
                   {status === 'error' && (
                     <p className="text-xs text-red-500">{t.error[lang]}</p>
                   )}
+
+                  <p className="text-[12px] leading-relaxed text-[#888]">
+                    {t.privacyBefore[lang]}
+                    <Link href={lang === 'ja' ? '/privacy' : '/en/launch-ninja/privacy'} className="underline underline-offset-2 hover:text-brand">
+                      {t.privacyLink[lang]}
+                    </Link>
+                    {t.privacyAfter[lang]}
+                  </p>
 
                   <button
                     type="submit"

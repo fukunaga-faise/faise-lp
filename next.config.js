@@ -35,12 +35,14 @@ const nextConfig = {
       { source: '/en/japan-launch', destination: '/en/launch-ninja', permanent: true },
       { source: '/en/japan-launch/:path*', destination: '/en/launch-ninja/:path*', permanent: true },
     ]
+    // 受付ネコの手は終了。旧URLはトップへ恒久転送（308）。
+    const retired = [{ source: '/uketsuke-neko', destination: '/', permanent: true }]
     // 問い合わせ URL の推測アクセス：日本語はトップのフォーム、英語は LP の問い合わせフォームへ
     const contact = contactPaths.flatMap((source) => [
       { source, destination: '/#contact-form', permanent: true },
       { source: `/en${source}`, destination: '/en/launch-ninja#scan', permanent: true },
     ])
-    return [...renamed, ...englishRetired, ...contact]
+    return [...retired, ...renamed, ...englishRetired, ...contact]
   },
 }
 

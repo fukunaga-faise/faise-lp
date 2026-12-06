@@ -1,71 +1,229 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { Resend } from 'resend'
+import { CONTACT_EMAIL, SITE_URL } from '@/lib/site'
+
+// ドメイン認証前のフォールバック。Resend のテスト送信元はアカウント所有者にしか届かない。
+const TEST_SENDER = 'onboarding@resend.dev'
+const FALLBACK_FROM = `Faise LP <${TEST_SENDER}>`
+
+const CATEGORY_LABEL: Record<string, string> = {
+  beauty: '美容・スキンケア',
+  lifestyle: 'ライフスタイル',
+  gadgets: 'ガジェット・ハードウェア',
+  other: 'その他',
+}
+
+const TIMING_LABEL: Record<string, string> = {
+  asap: 'できるだけ早く',
+  '3-6m': '3〜6か月以内',
+  '6-12m': '6〜12か月以内',
+  exploring: '情報収集中',
+}
+
+function text(v: unknown, max = 2000) {
+  if (typeof v !== 'string') return ''
+  return v.replace(/\r\n/g, '\n').trim().slice(0, max)
+}
+
+function oneLine(v: unknown, max = 200) {
+  return text(v, max).replace(/[\r\n]+/g, ' ')
+}
+
+function orBlank(v: unknown, max = 2000) {
+  const t = text(v, max).replace(/[\r\n]+/g, ' ')
+  return t || '未記入'
+}
+
+function block(v: unknown) {
+  const t = text(v, 4000)
+  return t || '未記入'
+}
+
+function labeled(v: unknown, map: Record<string, string>) {
+  const t = oneLine(v, 80)
+  if (!t) return '未記入'
+  return map[t] ?? t
+}
+
+function isEmail(v: string) {
+  return v.length <= 200 && !/[\r\n]/.test(v) && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)
+}
+
+// RESEND_FROM が未設定ならテスト送信元。自動返信は認証済みの送信元が設定されているときだけ。
+function resolveFrom() {
+  const configured = process.env.RESEND_FROM?.replace(/[\r\n]/g, '').trim()
+  if (!configured) return { from: FALLBACK_FROM, autoReply: false }
+  const autoReply = !configured.toLowerCase().includes(TEST_SENDER)
+  return { from: configured, autoReply }
+}
+
+function autoReply(opts: { name: string; isEnglish: boolean; isJapanLaunch: boolean }) {
+  const { name, isEnglish, isJapanLaunch } = opts
+  if (isEnglish && isJapanLaunch) {
+    return {
+      subject: 'We received your message — LAUNCH NINJA by Faise',
+      text: `Hello ${name},
+
+Thank you for contacting LAUNCH NINJA by Faise.
+We will review what you sent and reply within 2 business days with a free one-page Japan Scan.
+
+You can reply to this email if you would like to add anything.
+Privacy policy: ${SITE_URL}/en/launch-ninja/privacy
+
+LAUNCH NINJA by Faise
+Faise Inc.
+4-18-25 Oi, Shinagawa-ku, Tokyo
+${SITE_URL}/en/launch-ninja`,
+    }
+  }
+  if (isEnglish) {
+    return {
+      subject: 'We received your message — Faise Inc.',
+      text: `Hello ${name},
+
+Thank you for contacting Faise Inc.
+We will review your message and reply within 2 business days.
+
+You can reply to this email if you would like to add anything.
+Privacy policy: ${SITE_URL}/en/launch-ninja/privacy
+
+Faise Inc.
+4-18-25 Oi, Shinagawa-ku, Tokyo
+${SITE_URL}`,
+    }
+  }
+  if (isJapanLaunch) {
+    return {
+      subject: '【株式会社Faise】Japan Fit Check のお申し込みを受け付けました',
+      text: `${name} 様
+
+Japan Fit Check にお申し込みいただきありがとうございます。
+内容を確認のうえ、2営業日以内にご連絡いたします。
+
+このメールへご返信いただくか、${CONTACT_EMAIL} までご連絡ください。
+個人情報保護方針: ${SITE_URL}/privacy
+
+株式会社Faise
+東京都品川区大井4-18-25
+${SITE_URL}/japan-launch`,
+    }
+  }
+  return {
+    subject: '【株式会社Faise】お問い合わせを受け付けました',
+    text: `${name} 様
+
+お問い合わせいただきありがとうございます。
+内容を確認のうえ、2営業日以内にご連絡いたします。
+
+このメールへご返信いただくか、${CONTACT_EMAIL} までご連絡ください。
+個人情報保護方針: ${SITE_URL}/privacy
+
+株式会社Faise
+東京都品川区大井4-18-25
+${SITE_URL}`,
+  }
+}
 
 export async function POST(req: NextRequest) {
-  const resend = new Resend(process.env.RESEND_API_KEY)
-  const body = await req.json()
-  const { name, company, email, phone, message, page, referrer } = body
-  const fromPage = typeof page === 'string' && page.startsWith('/') ? page.slice(0, 200) : '不明'
-  const ref = typeof referrer === 'string' && referrer ? referrer.slice(0, 300) : 'なし（直接・不明）'
-  const isClinic = /^(\/en)?\/clinic/.test(fromPage)
-  const isEnglish = fromPage.startsWith('/en')
-  // 海外ブランド向け「Japan Launch」LP のフォーム（項目が多く、ご相談内容は任意）
-  const isJapanLaunch = body.inquiryType === 'japan-launch'
-  const s = (v: unknown) => (typeof v === 'string' && v.trim() ? v.trim().slice(0, 2000) : '未記入')
-
-  if (!name || !email || (!message && !isJapanLaunch)) {
+  let body: Record<string, unknown>
+  try {
+    body = await req.json()
+  } catch {
     return NextResponse.json({ error: '必須項目を入力してください' }, { status: 400 })
   }
 
+  const name = oneLine(body.name, 200)
+  const email = text(body.email, 200)
+  const message = text(body.message, 4000)
+  const fromPage = typeof body.page === 'string' && body.page.startsWith('/') ? body.page.slice(0, 200) : '不明'
+  const ref = text(body.referrer, 300) || 'なし（直接・不明）'
+  const isClinic = /^(\/en)?\/clinic/.test(fromPage)
+  const isEnglish = fromPage.startsWith('/en')
+  const isJapanLaunch = body.inquiryType === 'japan-launch'
+  const company = oneLine(body.company, 200)
+
+  if (!name || !isEmail(email) || (!message && !isJapanLaunch)) {
+    return NextResponse.json({ error: '必須項目を入力してください' }, { status: 400 })
+  }
+
+  const { from, autoReply: sendAutoReply } = resolveFrom()
+  const pageUrl = fromPage.startsWith('/') ? `${SITE_URL}${fromPage}` : fromPage
+  const subject = (
+    isJapanLaunch
+      ? `【Japan Launch${isEnglish ? '・英語' : ''}】${company || name} 様より Japan Fit Check のお申し込み`
+      : `【無料相談${isClinic ? '・美容クリニック' : ''}${isEnglish ? '・英語' : ''}】${company || name} 様よりお問い合わせ`
+  )
+    .replace(/[\r\n]+/g, ' ')
+    .slice(0, 180)
+
+  const adminText = isJapanLaunch
+    ? [
+        '問い合わせ種別: Japan Launch（海外ブランドの日本上陸支援）',
+        `問い合わせページ: ${fromPage}`,
+        `ページURL: ${pageUrl}`,
+        `参照元: ${ref}`,
+        '',
+        `お名前: ${name}`,
+        `会社名・ブランド名: ${orBlank(company)}`,
+        `メールアドレス: ${email}`,
+        `Webサイト: ${orBlank(body.website)}`,
+        `商品カテゴリ: ${labeled(body.category, CATEGORY_LABEL)}`,
+        `クラウドファンディング・ストアURL: ${orBlank(body.storeUrl)}`,
+        `現在の販売国・地域: ${orBlank(body.markets)}`,
+        `ローンチ希望時期: ${labeled(body.timing, TIMING_LABEL)}`,
+        '',
+        'ご相談内容:',
+        block(message),
+      ].join('\n')
+    : [
+        '問い合わせ種別: 無料相談',
+        `問い合わせページ: ${fromPage}`,
+        `ページURL: ${pageUrl}`,
+        `参照元: ${ref}`,
+        '',
+        `お名前: ${name}`,
+        `会社名・店舗名: ${orBlank(company)}`,
+        `メールアドレス: ${email}`,
+        `電話番号: ${orBlank(body.phone, 80)}`,
+        '',
+        'お問い合わせ内容:',
+        message,
+      ].join('\n')
+
+  let resend: Resend
   try {
-    if (isJapanLaunch) {
-      await resend.emails.send({
-        from: 'Faise LP <onboarding@resend.dev>',
-        to: 'fukunaga@faise-inc.com',
-        replyTo: email,
-        subject: `【Japan Launch${isEnglish ? '・英語' : ''}】${company || name} 様より Japan Fit Check のお申し込み`,
-        text: `
-問い合わせ種別: Japan Launch（海外ブランドの日本上陸支援）
-問い合わせページ: ${fromPage}
-参照元: ${ref}
-
-お名前: ${name}
-会社名・ブランド名: ${s(company)}
-メールアドレス: ${email}
-Webサイト: ${s(body.website)}
-商品カテゴリ: ${s(body.category)}
-クラウドファンディング・ストアURL: ${s(body.storeUrl)}
-現在の販売国・地域: ${s(body.markets)}
-ローンチ希望時期: ${s(body.timing)}
-
-ご相談内容:
-${s(message)}
-        `.trim(),
-      })
-      return NextResponse.json({ success: true })
-    }
-
-    await resend.emails.send({
-      from: 'Faise LP <onboarding@resend.dev>',
-      to: 'fukunaga@faise-inc.com',
+    resend = new Resend(process.env.RESEND_API_KEY)
+    const sent = await resend.emails.send({
+      from,
+      to: CONTACT_EMAIL,
       replyTo: email,
-      subject: `【無料相談${isClinic ? '・美容クリニック' : ''}${isEnglish ? '・英語' : ''}】${company || name} 様よりお問い合わせ`,
-      text: `
-問い合わせページ: ${fromPage}
-参照元: ${ref}
-
-お名前: ${name}
-会社名・店舗名: ${company || '未記入'}
-メールアドレス: ${email}
-電話番号: ${phone || '未記入'}
-
-お問い合わせ内容:
-${message}
-      `.trim(),
+      subject,
+      text: adminText,
     })
-
-    return NextResponse.json({ success: true })
+    if (sent.error) {
+      console.error('[contact] notification failed:', sent.error.name)
+      return NextResponse.json({ error: '送信に失敗しました' }, { status: 500 })
+    }
   } catch {
     return NextResponse.json({ error: '送信に失敗しました' }, { status: 500 })
   }
+
+  // 自動返信の失敗は、オーナーへの通知も画面上の成功も壊さない。
+  if (sendAutoReply) {
+    const reply = autoReply({ name, isEnglish, isJapanLaunch })
+    try {
+      const result = await resend.emails.send({
+        from,
+        to: email,
+        replyTo: CONTACT_EMAIL,
+        subject: reply.subject,
+        text: reply.text,
+      })
+      if (result.error) console.error('[contact] auto-reply failed:', result.error.name)
+    } catch {
+      console.error('[contact] auto-reply failed')
+    }
+  }
+
+  return NextResponse.json({ success: true })
 }
