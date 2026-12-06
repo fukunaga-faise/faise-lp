@@ -583,7 +583,7 @@ export function ServiceSection({ full }: { full: boolean }) {
         </div>
         {!full && (
           <div data-fx className="mt-10 flex justify-center">
-            <MoreLink href={ninjaPage('services').path}>See pricing and how a launch runs</MoreLink>
+            <MoreLink href={ninjaPage('services').path}>How we price and run a launch</MoreLink>
           </div>
         )}
       </div>

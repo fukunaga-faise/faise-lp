@@ -369,7 +369,7 @@ export default function JapanNinjaView() {
             ))}
           </div>
           <div data-fx className="mt-10 flex justify-center">
-            <MoreLink href={ninjaPage('services').path}>See each service in detail and how a launch runs</MoreLink>
+            <MoreLink href={ninjaPage('services').path}>Our services in detail, and how a launch runs</MoreLink>
           </div>
         </div>
       </section>
