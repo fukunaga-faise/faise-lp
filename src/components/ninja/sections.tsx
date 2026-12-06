@@ -660,12 +660,12 @@ export function PricingSection() {
         </p>
         <div data-fx className="mx-auto mt-12 max-w-[1000px] overflow-hidden rounded-2xl border-2 border-sumi bg-white shadow-[0_10px_24px_rgba(28,25,23,0.12)]">
           <table className="w-full text-left">
-            <caption className="sr-only">LAUNCH NINJA by Faise standard pricing in USD</caption>
+            <caption className="sr-only">How LAUNCH NINJA by Faise prices each service</caption>
             <thead className="hidden border-b-2 border-sumi bg-sumi text-white md:table-header-group">
               <tr>
                 <th scope="col" className="p-4 font-mincho text-[15px]">Service</th>
                 <th scope="col" className="p-4 font-mincho text-[15px]">How it’s priced</th>
-                <th scope="col" className="p-4 text-right font-mincho text-[15px]">Price (USD)</th>
+                <th scope="col" className="p-4 text-right font-mincho text-[15px]">Fee model</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-[#e6e1da]">
@@ -676,7 +676,7 @@ export function PricingSection() {
                   </th>
                   <td className="text-[14px] leading-[1.65] text-[#555] md:p-4">{r.how}</td>
                   <td className="md:p-4 md:text-right md:align-top">
-                    <span className="block font-display text-[24px] leading-none text-beni">{r.price}</span>
+                    <span className="block font-display text-[20px] leading-none text-beni">{r.price}</span>
                     <span className="mt-1 block text-[12.5px] text-[#595959]">{r.unit}</span>
                   </td>
                 </tr>

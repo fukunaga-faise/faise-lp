@@ -23,10 +23,10 @@ export default function Page() {
       availableLanguage: ['English', 'Japanese'],
       hasOfferCatalog: {
         '@type': 'OfferCatalog',
-        name: 'Japan marketing services and standard pricing',
+        name: 'Japan marketing services',
         itemListElement: [
           ...service.areas.map((a) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: a.title, description: a.body } })),
-          ...pricing.rows.map((r) => ({ '@type': 'Offer', name: r.service, description: `${r.how} Price: ${r.price} ${r.unit}.`, priceCurrency: 'USD' })),
+          ...pricing.rows.map((r) => ({ '@type': 'Offer', name: r.service, description: `${r.how} ${r.price}, ${r.unit}.` })),
         ],
       },
     },

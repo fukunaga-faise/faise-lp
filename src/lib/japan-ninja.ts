@@ -29,8 +29,8 @@ export const ninjaPages = [
     key: 'services',
     path: '/en/launch-ninja/services',
     navLabel: 'Services & pricing',
-    title: 'Japan Marketing Services & Pricing for Overseas Brands | LAUNCH NINJA',
-    description: 'Influencer marketing, localization, press and PR, and performance marketing in Japan — what each costs, how a launch runs month by month, and how to pick only what you need.',
+    title: 'Japan Marketing Services & How Pricing Works | LAUNCH NINJA',
+    description: 'Influencer marketing, localization, press and PR, and performance marketing in Japan — how each is priced, how a launch runs month by month, and how to pick only what you need.',
     h1: 'Japan marketing services and pricing',
     crumb: 'Services & pricing',
   },
@@ -421,15 +421,15 @@ export const pricing = {
   h2: ['Flexible pricing,', 'built around your launch.'],
   lead: 'Pick only the services you need, or bundle everything into one monthly package. We tailor the scope, timing and fee model — including performance-based options — to your goals and budget.',
   rows: [
-    { service: 'Influencer casting', how: 'You set a budget per campaign; we cast and manage the creators. Creator fees are passed through at cost.', price: '+10%', unit: 'of creator fees' },
-    { service: 'Website localization', how: 'Japanese translation and localization of your website and product pages. Updates after launch are quoted as needed.', price: '$3,500', unit: 'one-time' },
-    { service: 'Social media management', how: 'Japanese Instagram and other social accounts. Price varies with the number and type of posts.', price: '$3,000', unit: 'per month, on average' },
-    { service: 'Ad creatives', how: 'Short-form videos and static images for Meta and paid social, shot in-house. Price depends on the format.', price: '$350–$1,000', unit: 'per creative' },
+    { service: 'Influencer casting', how: 'You set a budget per campaign; we cast and manage the creators. Creator fees are passed through at cost.', price: 'Management fee', unit: 'on top of creator fees' },
+    { service: 'Website localization', how: 'Japanese translation and localization of your website and product pages. Updates after launch are quoted as needed.', price: 'One-time fee', unit: 'quoted per site' },
+    { service: 'Social media management', how: 'Japanese Instagram and other social accounts. Price varies with the number and type of posts.', price: 'Monthly fee', unit: 'based on posting volume' },
+    { service: 'Ad creatives', how: 'Short-form videos and static images for Meta and paid social, shot in-house. Price depends on the format.', price: 'Per creative', unit: 'based on the format' },
     { service: 'Ad management', how: 'Meta, Google and paid social campaigns, scaled to your ad budget.', price: 'Performance fee', unit: 'terms agreed together' },
     { service: 'Press, PR and crowdfunding', how: 'Press release distribution and crowdfunding launches in Japan.', price: 'Ask us', unit: 'quoted separately' },
   ],
   package: { title: 'Full package', price: 'Custom quote', body: 'Combine any or all of the above into one monthly package for your Japan launch, with a single team and one report.' },
-  note: 'All prices in USD. Ad spend is billed separately. Standard prices; your proposal lists every cost line before you sign.',
+  note: 'We quote each project after the free Japan Scan, and your proposal lists every cost line before you sign. Ad spend is billed separately.',
 }
 
 // 創業者（the clan leader）。事実は経歴と「幼少期にアメリカで7年間」のみ
@@ -522,7 +522,7 @@ export const glance = {
     { k: 'Services', v: 'Influencer marketing, localization of websites and social media, press and PR (including crowdfunding), and performance marketing with ads shot in-house; also Amazon Japan, Rakuten and Japanese online stores' },
     { k: 'Ad team', v: 'In-house shooting crew led by a former film director; ad operations by an ex-Meta and ex-Google team' },
     { k: 'Ways to work', v: 'Pick individual services, bundle them into one package, or grant an exclusive license and we run the whole Japan launch' },
-    { k: 'Pricing (USD)', v: 'Website localization $3,500 one-time; social media about $3,000 a month; ad creatives $350–$1,000 each; influencer casting +10% of creator fees; ad management on a performance fee' },
+    { k: 'Pricing', v: 'Pick single services or one monthly package; one-time, monthly, per-creative and performance-based fees, quoted per project. Ad spend is billed separately' },
     { k: 'Import & certification', v: 'Handled with partners, including PSE and Giteki; no Japanese entity needed to start' },
     { k: 'Language', v: 'We work with you in English and run the work in Japanese' },
     { k: 'Track record', v: '40+ product launches supported in Japan, including Cyspera by scientis (10,000+ units in three months), ¥32.4M raised in a crowdfunding pre-sale for AI translation earbuds, and 50M+ views from a 100+ creator campaign' },
@@ -596,7 +596,7 @@ export const ninjaFaq = {
     },
     {
       q: 'How much does it cost to work with a marketing agency in Japan?',
-      a: 'Our standard prices are: website localization $3,500 one-time; Japanese social media management about $3,000 a month; ad creatives $350–$1,000 each; influencer casting at 10% of creator fees, with creator fees passed through at cost; and ad management on a performance fee agreed together. Ad spend is billed separately. You can pick single services or bundle them into one package, and the first step, the one-page Japan Scan, is free.',
+      a: 'It depends on the services and the scope. Influencer casting is a management fee on top of creator fees, which are passed through at cost; website localization is a one-time fee; social media management is a monthly fee; ad creatives are priced per creative; and ad management can be performance-based. Ad spend is billed separately. You can pick single services or bundle them into one package, every cost line is in the proposal before you sign, and the first step, the one-page Japan Scan, is free.',
     },
     {
       q: 'Can we pick only some of your services?',
