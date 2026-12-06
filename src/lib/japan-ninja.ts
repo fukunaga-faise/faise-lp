@@ -35,15 +35,6 @@ export const ninjaPages = [
     crumb: 'Services & pricing',
   },
   {
-    key: 'cases',
-    path: '/en/launch-ninja/case-studies',
-    navLabel: 'Case studies',
-    title: 'Japan Launch Case Studies: 40+ Product Launches | LAUNCH NINJA by Faise',
-    description: 'How overseas brands launched in Japan with LAUNCH NINJA by Faise: 10,000+ units in three months, ¥32.4M raised in a Japanese crowdfunding pre-sale, 50M+ creator views and lower ad costs.',
-    h1: 'Japan launch case studies',
-    crumb: 'Case studies',
-  },
-  {
     key: 'influencer',
     path: '/en/launch-ninja/influencer-marketing',
     navLabel: 'Influencer marketing',
@@ -87,7 +78,7 @@ export const ninjaPage = (key: NinjaPageKey) => ninjaPages.find((p) => p.key ===
 export const ninjaNav = [
   { label: 'About', href: '/en/launch-ninja/about' },
   { label: 'Influencers', href: '/en/launch-ninja/influencer-marketing' },
-  { label: 'Case', href: '/en/launch-ninja/case-studies' },
+  { label: 'Case', href: '/en/launch-ninja/case-studies/cyspera' },
   { label: 'Service', href: '/en/launch-ninja#service' },
   { label: 'Guides', href: '/en/launch-ninja/guide' },
   { label: 'FAQ', href: '/en/launch-ninja/faq' },
@@ -208,7 +199,7 @@ export const service = {
         { title: 'Seed', body: 'We send products with a brief written in Japanese.' },
         { title: 'Amplify', body: 'We run the best posts as ads.' },
       ],
-      proof: '100+ creators and 50M+ views in one campaign',
+      proof: '1,000+ Japanese creators in our network',
     },
     {
       key: 'localization',
@@ -222,7 +213,7 @@ export const service = {
         { title: 'Rebuild', body: 'Message, design and copy made for how Japanese buyers decide.' },
         { title: 'Refine', body: 'We test what converts after launch and keep improving.' },
       ],
-      proof: 'Japanese online stores and Instagram accounts with 400+ posts',
+      proof: 'Japanese online stores and social accounts, run in-house',
     },
     {
       key: 'pr',
@@ -236,7 +227,7 @@ export const service = {
         { title: 'Press releases', body: 'Teaser, launch and milestone releases, distributed in Japan.' },
         { title: 'Crowdfunding', body: 'An optional pre-sale on a Japanese crowdfunding platform before general launch.' },
       ],
-      proof: '¥32.4M raised in a Japanese crowdfunding pre-sale',
+      proof: 'Press releases and crowdfunding launches in Japan',
     },
     {
       key: 'performance',
@@ -250,7 +241,7 @@ export const service = {
         { title: 'Ex-Meta and ex-Google ad team', body: 'Runs Meta, Google and other paid social, optimized for CPA.' },
         { title: 'Marketplaces', body: 'Amazon Japan and Rakuten listings, ads and reviews.' },
       ],
-      proof: 'CPA cut by 28% and 35% for clients',
+      proof: 'Ads shot and run by one in-house team',
     },
   ] as ServiceArea[],
   // 4つの柱以外にできること（LD の OfferCatalog にも使う）
@@ -315,93 +306,6 @@ export const cyspera = {
     { title: 'Fulfillment', body: 'We managed shipping to customers in Japan.' },
   ] as { title: string; body: string; link?: { href: string; label: string } }[],
 }
-
-// 実績の数字（提案資料より。クライアント名・ロゴは出さない）
-export const trackRecord = {
-  label: 'Track record',
-  h2: ['40+ product launches', 'supported in Japan.'],
-  lead: 'Brands from Switzerland, mainland China and Hong Kong have launched in Japan with us. Client names are kept confidential, except where the brand has agreed to be named.',
-  stats: [
-    { value: '40+', label: 'product launches supported in Japan' },
-    { value: '10,000+', label: 'units sold in 3 months (skincare)' },
-    { value: '¥32.4M', label: 'raised in a crowdfunding pre-sale' },
-    { value: '50M+', label: 'views from one creator campaign' },
-  ],
-}
-
-// 匿名の事例（企業名・ロゴ・アカウント名は出さない）
-export type AnonCase = {
-  key: string
-  tag: string
-  title: string
-  product: string
-  origin: string
-  summary: string
-  work: { title: string; body: string }[]
-  stats: { value: string; label: string }[]
-  services: string[]
-}
-export const moreCases: AnonCase[] = [
-  {
-    key: 'translation-earbuds',
-    tag: 'Gadget',
-    title: 'AI translation earbuds: ¥32.4M in a Japanese crowdfunding pre-sale, 108× the goal',
-    product: 'AI translation earbuds',
-    origin: 'Brand from mainland China',
-    summary: 'We supported the product’s Japan launch end to end, across three channels: a crowdfunding pre-sale, a Japanese Instagram account and a localized online store.',
-    work: [
-      { title: 'Crowdfunding pre-sale', body: 'Supported the Japan pre-sale campaign, which drew 630 backers.' },
-      { title: 'Instagram', body: 'Ran the brand’s Japanese account, publishing 400+ posts.' },
-      { title: 'Website localization', body: 'Localized the brand’s Japanese online store.' },
-    ],
-    stats: [
-      { value: '¥32.4M', label: 'raised in the pre-sale (≈ $210K)' },
-      { value: '10,800%', label: 'of the funding goal' },
-      { value: '5,100+', label: 'followers on the Japanese Instagram account' },
-    ],
-    services: ['Japan product launch', 'Crowdfunding', 'Instagram', 'Website localization'],
-  },
-  {
-    key: 'power-station',
-    tag: 'Gadget',
-    title: 'Portable power station: 100+ creators, 50M+ views and a 28% lower CPA',
-    product: 'Portable power station',
-    origin: 'Brand from mainland China',
-    summary: 'We cast Japanese creators who showed the power station in everyday life, then turned their best videos into ads.',
-    work: [
-      { title: 'Influencer casting', body: 'Cast 100+ creators who showed the power station in everyday life, from car camping to home backup.' },
-      { title: 'Ad operations', body: 'Ran the best creator videos as paid social ads, cutting CPA by 28% against the brand’s previous ads.' },
-    ],
-    stats: [
-      { value: '100+', label: 'creators cast' },
-      { value: '50M+', label: 'total views' },
-      { value: '38.1M', label: 'views on a single creator Reel' },
-      { value: '−28%', label: 'CPA vs. previous ads' },
-    ],
-    services: ['Influencer casting', 'Ad operations', 'Creator-led ads'],
-  },
-  {
-    key: 'ergonomic-chair',
-    tag: 'Lifestyle',
-    title: 'Ergonomic chair: Japanese website, social media, creators and ads',
-    product: 'Dynamic ergonomic chair',
-    origin: 'Brand from Hong Kong',
-    summary: 'We supported the brand’s Japan launch across five areas, from its Japanese online store to ads.',
-    work: [
-      { title: 'Website', body: 'Launched the brand’s Japanese online store.' },
-      { title: 'Instagram', body: 'Ran the brand’s Japanese account, publishing 400+ posts.' },
-      { title: 'Social media', body: 'Ran the brand’s X and LINE accounts in Japan.' },
-      { title: 'Influencer casting', body: 'Cast 100+ Japanese creators to introduce the chair.' },
-      { title: 'Ad operations', body: 'Planned and ran Meta and Google ads.' },
-    ],
-    stats: [
-      { value: '5', label: 'areas run by one team' },
-      { value: '100+', label: 'Japanese creators cast' },
-      { value: '400+', label: 'Instagram posts' },
-    ],
-    services: ['Japanese website launch', 'Instagram', 'X and LINE', 'Influencer casting', 'Ad operations'],
-  },
-]
 
 // 進め方の例（提案資料の 3か月前〜発売後6か月）。商品ごとに調整する
 export const launchPlan = {
@@ -616,11 +520,11 @@ export const ninjaFaq = {
     },
     {
       q: 'Do you handle PR and crowdfunding in Japan?',
-      a: 'Yes. We find the angle Japanese media and buyers want to talk about, then launch it through press releases and, when it fits the product, a crowdfunding pre-sale before general launch. One gadget launch we supported raised ¥32.4M (about $210K) from 630 backers, 108 times its funding goal.',
+      a: 'Yes. We find the angle Japanese media and buyers want to talk about, then launch it through press releases and, when it fits the product, a crowdfunding pre-sale before general launch.',
     },
     {
       q: 'Do you make the ads yourselves?',
-      a: 'Yes. Our in-house shooting crew is led by a former film director, so new creatives are ready quickly, and our ad team includes former Meta and Google staff. We run Meta, Google and other paid social, test creatives every week and optimize for CPA. We have cut CPA by 28% and 35% for clients.',
+      a: 'Yes. Our in-house shooting crew is led by a former film director, so new creatives are ready quickly, and our ad team includes former Meta and Google staff. We run Meta, Google and other paid social, test creatives every week and optimize for CPA.',
     },
     {
       q: 'How does exclusive distribution in Japan work with you?',
@@ -644,7 +548,7 @@ export const ninjaFaq = {
     },
     {
       q: 'What have you done before?',
-      a: 'We led the Japan launch of Cyspera, a skincare brand from the Swiss company scientis, and sold more than 10,000 units within three months of launch. We handled localization, the Japanese online store, ad creatives and campaigns, influencer marketing and fulfillment. Our CEO also brings marketing experience from Sony and Katana, a Japanese marketing firm. In total we have supported more than 40 product launches in Japan, including confidential launches of AI translation earbuds that raised ¥32.4M in a Japanese crowdfunding pre-sale and a portable power station campaign with 100+ creators and 50M+ views.',
+      a: 'We led the Japan launch of Cyspera, a skincare brand from the Swiss company scientis, and sold more than 10,000 units within three months of launch. We handled localization, the Japanese online store, ad creatives and campaigns, influencer marketing and fulfillment. Our CEO also brings marketing experience from Sony and Katana, a Japanese marketing firm. In total we have supported more than 40 product launches in Japan.',
     },
     {
       q: 'Where will our product be sold in Japan?',
