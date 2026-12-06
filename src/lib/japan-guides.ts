@@ -48,6 +48,119 @@ const REG_NOTE =
 
 export const japanGuides: Guide[] = [
   {
+    slug: 'makuake-japan-launch',
+    title: 'Launching on Makuake as an Overseas Brand: Using Japanese Crowdfunding to Test the Market',
+    h1: 'Launching on Makuake as an overseas brand: using Japanese crowdfunding to test the market',
+    description:
+      'How overseas brands can launch on Makuake, a Japanese purchase-style crowdfunding platform: who can apply, what Makuake requires (Japanese page, Japanese support, delivery inside Japan, certification), the exclusive-agreement rule for imported products, the review steps, and how to decide between Makuake, Amazon Japan and Rakuten.',
+    lead:
+      'Many overseas brands ask the same question before they ship a single box to Japan: “Is there a way to test demand first?” Makuake, a Japanese crowdfunding platform, is one answer. In Japan, crowdfunding on Makuake works like a pre-launch store: shoppers pay in advance to be among the first to get a new product. This guide explains what Makuake itself says overseas companies must meet, where the real work hides, and how to decide whether Makuake, Amazon Japan or Rakuten Ichiba should come first. The Makuake conditions here follow its help center page 「海外在住の実行者でもプロジェクト掲載できますか？」 and its article 「Makuakeで海外商品を販売する方法」.',
+    summary: [
+      'Makuake is built for new products and is aimed at buyers in Japan. According to Makuake’s help center, overseas project owners can be listed after screening, and supporters are in Japan with delivery inside Japan.',
+      'Makuake’s published conditions for overseas owners: the project page can be edited and managed in Japanese, users can be supported in Japanese, rewards ship only within Japan, and for products, the Japanese certifications needed to sell are held or planned.',
+      'If you are listing another maker’s product as an importer, Makuake asks for an exclusive agreement for the Japanese market and does not allow the same product to be sold elsewhere during the project.',
+      'A campaign is not only a page. The work that decides results is localization, creator content and advertising that bring the right Japanese buyers to the page.',
+    ],
+    published: '2026-12-07',
+    updated: '2026-12-07',
+    cover: 'tokyo',
+    sections: [
+      {
+        h2: '1. What Makuake is — and what it is not',
+        body: [
+          'Makuake is a Japanese platform where project owners present new products or experiences and buyers support them by purchasing in advance. It is closer to a pre-order store than to fundraising: the people who join are shoppers in Japan who want to be early. For an overseas brand, that makes it a way to put a product in front of Japanese buyers and see their reaction before committing to stock, a store and a full marketplace setup.',
+          'Makuake describes its projects as being, in principle, for Japan: supporters live in Japan and rewards are delivered inside Japan. Everything — page, questions, shipping — runs in Japanese.',
+          'Information is based on Makuake’s published help pages as of December 2026 and may change.',
+          REG_NOTE,
+        ],
+      },
+      {
+        h2: '2. Can an overseas company list on Makuake?',
+        body: [
+          'Yes, in some cases and after screening. Makuake’s help center states that overseas project owners may be able to list depending on the application conditions, and that a prior review takes place. Makuake also notes that, in principle, only corporations can list from overseas, and that documents such as a company registry copy and an overseas-project review sheet are requested. Makuake also says an English version of the project page can be created alongside the Japanese page if you ask your curator before review.',
+          'Makuake’s rules can change, so check its current help pages and talk to its team before you plan around them. The published conditions are:',
+        ],
+        list: [
+          'The project page can be edited and managed in Japanese.',
+          'Users and supporters can be handled in Japanese.',
+          'Reward delivery is only within Japan.',
+          'For products, the certifications required in Japan are obtained (or planned) so the product can legally be sold there.',
+        ],
+      },
+      {
+        h2: '3. Importing another maker’s product: the exclusive-agreement rule',
+        body: [
+          'If your Japanese partner is listing a product made by an overseas manufacturer, Makuake’s published guidance for imported products matters. Makuake says it prohibits “inappropriate distribution of products made by other companies”, which includes distributing an overseas product in Japan without an exclusive agreement for the Japanese market. For imported-agent projects it asks for:',
+        ],
+        list: [
+          'An exclusive agreement with the overseas maker for the Japanese market (a copy is submitted to the curator).',
+          'A clear statement on the project page that the product is imported.',
+          'No sales of the same product through other channels — other stores, marketplaces or crowdfunding sites — from the project start until reward delivery is complete. The third point is the one brands miss. If your product is already on Amazon Japan, or you plan to open Rakuten at the same time, Makuake may not be the right first step, or the timing needs planning. Discuss this with Makuake before building a launch calendar around it.',
+        ],
+      },
+      {
+        h2: '4. The review: three steps, several weeks',
+        body: [
+          'Makuake says projects pass a three-stage review before going live, including a check of the business and trading relationships and a check that the product or service can actually be delivered. Product categories can require extra evidence: for example electrical products may need documents related to the Electrical Appliance and Material Safety Act (PSE) and radio law (Giteki). Plan certification before you plan a go-live date. See our guide on PSE and Giteki basics.',
+        ],
+      },
+      {
+        h2: '5. A campaign page is not a campaign',
+        body: ['A listing on a platform does not bring buyers by itself. A project usually needs:'],
+        list: [
+          'A Japanese page written for Japanese buyers — story, specifications, use scenes — not a translation of an English page. See How to localize your brand for Japan.',
+          'Content from Japanese creators so that people outside the platform’s own audience see the product. See Influencer marketing in Japan. Paid creator posts must be clearly disclosed under Japan’s stealth-marketing rules.',
+          'Paid advertising that points to the page, using the best creator posts as ads.',
+          'Fast, polite Japanese support for questions during the project.',
+          'A plan for delivery and after-sales inside Japan once the project ends.',
+        ],
+      },
+      {
+        h2: '6. Makuake, Amazon Japan or Rakuten: how to choose',
+        body: [
+          'Our guide How to sell on Amazon Japan covers the marketplace side. A common order for a new product is a crowdfunding launch to gather first buyers and feedback, then Amazon, Rakuten and your own store once the project is delivered. The right order depends on your product, your certification status and your team.',
+        ],
+        table: {
+          caption: 'A rough way to compare the three starting points',
+          head: ['Question', 'Makuake', 'Amazon Japan', 'Rakuten Ichiba'],
+          rows: [
+            ['Best for', 'A new product with a story, tested before full launch', 'Products bought by search, with clear specs', 'Brands that want their own shop and promotions'],
+            ['Product status', 'In principle new, not already on general sale in Japan; imported-agent products need an exclusive agreement', 'Can be listed as soon as import and compliance are in place', 'Same'],
+            ['Who must be in Japan', 'Japanese page, support and delivery inside Japan', 'Importer of record if you use Japanese fulfillment', 'Japanese shop pages and support'],
+            ['Parallel channels', 'Same product should not be sold elsewhere during the project', 'Compatible with other channels', 'Compatible with other channels'],
+          ],
+        },
+      },
+      {
+        h2: '7. A simple 6-step checklist',
+        body: [],
+        ordered: true,
+        list: [
+          'Confirm the product can legally be sold in Japan (PSE, Giteki, cosmetics rules, food rules as relevant).',
+          'Decide who will be the owner of the project in Japan and who handles import, delivery and customer support.',
+          'If the product is made by another company, secure the exclusive agreement for the Japanese market.',
+          'Contact Makuake early and ask about screening and whether your product fits.',
+          'Prepare a Japanese page, creator content and ads before the page goes live.',
+          'Plan what happens after: stock, marketplaces, your own store and support.',
+        ],
+      },
+      {
+        h2: '8. How LAUNCH NINJA by Faise can help',
+        body: [
+          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas brands. We offer two models: with an Exclusive License, you license your brand to us for Japan and we run the whole launch; with Marketing Only, you keep your current sales setup and we run your marketing in Japan — localization, creators, content and ads. Import, certification, logistics and Japanese customer support are handled with specialist partners. If you are weighing a crowdfunding launch against Amazon or Rakuten, we can help you think through the order and the Japanese marketing around it. For Cyspera by scientis, we sold more than 10,000 units within three months of launch. Contact us for a free Japan Scan.',
+        ],
+        caseStudy: true,
+      },
+    ],
+    faq: [
+      { q: 'Can an overseas company list a project on Makuake?', a: 'Possibly, after screening. Makuake’s help center says overseas owners can list depending on conditions: Japanese page management, Japanese user support, delivery only within Japan, and the certifications needed to sell the product in Japan. In principle only corporations can list from overseas.' },
+      { q: 'Is Makuake a donation platform?', a: 'No. In Japan it works like pre-ordering a new product. Buyers receive a reward, usually the product, and supporters are in Japan.' },
+      { q: 'Can we sell on Amazon Japan at the same time as a Makuake project?', a: 'Makuake asks owners not to sell the same product through other channels, including other crowdfunding sites, from project start until delivery of rewards is complete, and generally treats products as new. Check with Makuake before planning.' },
+      { q: 'Do we need a Japanese partner?', a: 'In practice, most overseas brands work with someone in Japan, because the page, support and delivery must run in Japanese and inside Japan, and import and certification have to be handled.' },
+      { q: 'Does Makuake accept English pages?', a: 'Makuake says an English page can be created alongside the Japanese page if agreed with the curator before review, but the Japanese page is required.' },
+    ],
+  },
+  {
     slug: 'japan-market-entry',
     title: 'How to Enter the Japanese Market: A Step-by-Step Guide for Consumer Brands',
     h1: 'How to enter the Japanese market: a step-by-step guide for consumer brands',
