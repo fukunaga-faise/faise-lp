@@ -11,6 +11,7 @@ import { caseHref, casesForService, serviceGuides } from '@/lib/relations'
 import { localizePath, type Lang } from '@/lib/locale'
 import { SITE_URL, ORG_ID } from '@/lib/site'
 import FaqList from '@/components/FaqList'
+import ContentInquiry from '@/components/ContentInquiry'
 
 const container = 'mx-auto w-full max-w-[860px] px-6 md:px-10'
 export const findService = (slug: string) => services.find((s) => s.slug === slug)
@@ -240,6 +241,8 @@ export default function ServiceView({ slug, lang }: { slug: string; lang: Lang }
             <h2 className="border-l-[3px] border-brand pl-4 text-[clamp(19px,2.6vw,24px)] font-medium leading-[1.6]">{L.faq[lang]}</h2>
             <FaqList items={faq} className="mt-6" />
           </section>
+
+          <ContentInquiry lang={lang} />
 
           {lang === 'ja' && (
             <aside className="mt-14">

@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
 import ContactModal from './ContactModal'
 import { useLanguage } from '@/lib/language'
+import { copyrightYear } from '@/lib/site'
 import { Label, Reveal, container } from './ui'
 
 const t = {
@@ -98,12 +99,13 @@ export function Footer() {
               グループキャスティング割（観光・施設PR）
             </Link>
           )}
-          {lang === 'ja' && (
-            <Link href="/uketsuke-neko" className="text-[12.5px] tracking-[0.04em] text-[#555] transition-colors hover:text-brand">
-              受付ネコの手（LINE返信のAI下書き）
-            </Link>
-          )}
-          <p className="text-[10.5px] tracking-[0.04em] text-[#666]">© 2025 Faise Inc. All rights reserved.</p>
+          <Link href="/company" className="text-[12.5px] tracking-[0.04em] text-[#555] transition-colors hover:text-brand">
+            {lang === 'ja' ? '会社概要' : 'Company'}
+          </Link>
+          <Link href={lang === 'ja' ? '/privacy' : '/en/launch-ninja/privacy'} className="text-[12.5px] tracking-[0.04em] text-[#555] transition-colors hover:text-brand">
+            {lang === 'ja' ? '個人情報保護方針' : 'Privacy policy'}
+          </Link>
+          <p className="text-[10.5px] tracking-[0.04em] text-[#666]">© {copyrightYear()} Faise Inc. All rights reserved.</p>
         </div>
       </div>
     </footer>

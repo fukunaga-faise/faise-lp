@@ -1,7 +1,9 @@
 'use client'
 
 import { useState } from 'react'
+import Link from 'next/link'
 import { ArrowRight, CheckCircle, Loader2 } from 'lucide-react'
+import { trackGenerateLead } from '@/lib/analytics'
 import { form as f } from '@/lib/japan-launch'
 import type { Lang } from '@/lib/locale'
 
@@ -31,7 +33,7 @@ export default function JapanLaunchForm({ lang }: { lang: Lang }) {
       })
       if (!res.ok) return setStatus('error')
       setStatus('success')
-      window.gtag?.('event', 'generate_lead', {
+      trackGenerateLead({
         form_name: 'japan_launch',
         lead_source_page: page,
         lead_category: 'japan_launch',
@@ -89,6 +91,13 @@ export default function JapanLaunchForm({ lang }: { lang: Lang }) {
         <textarea id="jl-message" name="message" rows={4} placeholder={f.placeholders.message[lang]} value={form.message} onChange={set('message')} className={`${inputClass} resize-none`} />
       </div>
       {status === 'error' && <p role="alert" className="text-sm text-red-600 sm:col-span-2">{f.error[lang]}</p>}
+      <p className="text-[12.5px] leading-relaxed text-[#777] sm:col-span-2">
+        {f.privacyBefore[lang]}
+        <Link href={lang === 'ja' ? '/privacy' : '/en/launch-ninja/privacy'} className="underline underline-offset-2 hover:text-beni">
+          {f.privacyLink[lang]}
+        </Link>
+        {f.privacyAfter[lang]}
+      </p>
       <button
         type="submit"
         disabled={status === 'loading'}

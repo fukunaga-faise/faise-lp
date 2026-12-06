@@ -1,7 +1,7 @@
 import { Inter } from 'next/font/google'
 import type { ReactNode } from 'react'
 import { LanguageProvider, type Lang } from '@/lib/language'
-import { SITE_URL, ORG_ID, FOUNDER_ID, PRTIMES_COMPANY_URL, FOUNDER_LINKEDIN_URL } from '@/lib/site'
+import { SITE_URL, ORG_ID, FOUNDER_ID, PRTIMES_COMPANY_URL, FOUNDER_LINKEDIN_URL, CONTACT_EMAIL } from '@/lib/site'
 import '@/app/globals.css'
 
 // 日本語（/）と英語（/en）の2つのルートレイアウトで共通の <html> 骨組み。
@@ -26,7 +26,7 @@ const jsonLd = {
       alternateName: 'Faise Inc.',
       url: SITE_URL,
       logo: `${SITE_URL}/logo-mark.png`,
-      email: 'fukunaga@faise-inc.com',
+      email: CONTACT_EMAIL,
       foundingDate: '2025-12',
       founder: { '@id': FOUNDER_ID },
       sameAs: [PRTIMES_COMPANY_URL],
