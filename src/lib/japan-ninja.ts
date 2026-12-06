@@ -14,10 +14,10 @@ export const CTA_NOTE = 'Free · We reply within 2 business days · NDA availabl
 export const ninjaMeta = {
   title: 'Japan Marketing & Influencer Agency for Overseas Brands | LAUNCH NINJA',
   description:
-    'Tokyo-based marketing and influencer agency for overseas brands: 1,000+ Japanese creators, localization, PR and in-house ads. 40+ product launches in Japan. Free Japan Scan.',
+    'Tokyo-based marketing and influencer agency for overseas brands, with 1,000+ Japanese influencers in our network. Localization, Amazon Japan & Rakuten, ads. Free Japan Scan.',
   // AI 検索・要約で引用されやすい定義文（ページ上部にも表示）
   definition:
-    'LAUNCH NINJA by Faise is a Tokyo-based marketing and influencer marketing agency for overseas consumer brands that want to market and sell in Japan. One bilingual team covers influencer marketing (a network of more than 1,000 Japanese creators), localization, press and PR, and performance marketing, and has supported more than 40 product launches in Japan. Brands pick only the services they need or bundle everything into one package — or grant Faise an exclusive license for Japan and Faise runs the whole launch. Import and certification are handled with partners.',
+    'LAUNCH NINJA by Faise is a Tokyo-based marketing and influencer marketing agency for overseas consumer brands that want to market and sell in Japan, working with a network of more than 1,000 Japanese influencers. Brands either keep their current setup and have Faise run their marketing in Japan (localization, influencer marketing, ads, Amazon Japan and Rakuten), or grant Faise an exclusive license for Japan and Faise runs the whole launch, from its own online store to retail. Import and certification are handled with partners.',
 }
 
 // LP と下層ページのパス
@@ -86,9 +86,9 @@ export const ninjaPage = (key: NinjaPageKey) => ninjaPages.find((p) => p.key ===
 // 上部メニュー（LP 内のセクションと下層ページ）。下層ページからも使えるように絶対パスで書く
 export const ninjaNav = [
   { label: 'About', href: '/en/launch-ninja/about' },
-  { label: 'Services', href: '/en/launch-ninja/services' },
   { label: 'Influencers', href: '/en/launch-ninja/influencer-marketing' },
-  { label: 'Cases', href: '/en/launch-ninja/case-studies' },
+  { label: 'Case', href: '/en/launch-ninja/case-studies' },
+  { label: 'Service', href: '/en/launch-ninja#service' },
   { label: 'Guides', href: '/en/launch-ninja/guide' },
   { label: 'FAQ', href: '/en/launch-ninja/faq' },
 ]
@@ -100,7 +100,7 @@ export const ninjaHero = {
   eyebrow: NINJA_NAME,
   kicker: 'Japan has unwritten rules. Your brand needs a ninja.',
   h1: ['Launch your product in Japan.', 'A Tokyo-based marketing agency for overseas brands — or your exclusive partner in Japan.'],
-  sub: 'One bilingual team in Tokyo for creators, localization, PR and ads — with 1,000+ Japanese creators in our network and 40+ product launches behind us. Pick only what you need, or hand us the whole launch.',
+  sub: 'We bring overseas consumer products to Japan: localization, e-commerce, Amazon and Rakuten, ads and influencers. Import and certification are handled with trusted partners, so you can stay focused on your product.',
   note: 'For makers of gadgets, lifestyle and beauty products. No Japanese entity needed.',
   clanAlt:
     'Illustration of the four Faise ninjas standing together in front of a night Tokyo skyline: Hanzo in indigo at the center, Basho in moss green, Chiyome in crimson and Kotaro in charcoal and orange',
@@ -124,8 +124,8 @@ export const clan: {
   {
     key: 'hanzo',
     name: 'Hattori Hanzo',
-    role: 'PR Strategist',
-    does: 'Japan strategy · press · crowdfunding',
+    role: 'Strategist',
+    does: 'Japan strategy · pricing · channels',
     legend: 'Guided Tokugawa Ieyasu safely through hostile Iga in 1582.',
     catch: 'Guided a shogun through enemy land. Now guides your brand through Japan.',
     color: '#2B3A67',
@@ -137,7 +137,7 @@ export const clan: {
     key: 'basho',
     name: 'Matsuo Basho',
     role: 'Localizer',
-    does: 'Websites · product pages · social',
+    does: 'Story · product pages · video',
     legend: 'Born in Iga; legend says the haiku master was a ninja.',
     catch: 'Said everything in 17 syllables. Now retells your story for Japanese buyers.',
     color: '#4F5D2F',
@@ -161,7 +161,7 @@ export const clan: {
     key: 'kotaro',
     name: 'Fuma Kotaro',
     role: 'Growth Marketer',
-    does: 'In-house ads · Meta & Google · Amazon',
+    does: 'Ads · Amazon & Rakuten · retail',
     legend: 'Leader of the Fuma clan, famed for night raids for the Hojo.',
     catch: 'Raided at night. Now raids Rakuten rankings.',
     color: '#2E2E2E',
@@ -193,7 +193,7 @@ export type ServiceArea = {
 }
 export const service = {
   label: 'Our Japan marketing services',
-  h2: ['One team for every part', 'of your Japan launch.'],
+  h2: ['Japan marketing services,', 'from strategy to sales.'],
   lead: 'Influencer marketing, localization, press and PR, and performance marketing — all in-house, run by one bilingual team in Tokyo. Pick only the services you need, or bundle everything into one package.',
   areas: [
     {
@@ -256,6 +256,18 @@ export const service = {
   // 4つの柱以外にできること（LD の OfferCatalog にも使う）
   also: ['Japan market strategy', 'Pricing & positioning', 'Japanese online stores', 'Amazon Japan & Rakuten management', 'Japanese social media accounts (Instagram, X, LINE)', 'Retail expansion'],
   alsoTitle: 'Also part of the job',
+  faise: [
+    { name: 'Japan market strategy', ninja: 'hanzo' as NinjaKey },
+    { name: 'Pricing & positioning', ninja: 'hanzo' as NinjaKey },
+    { name: 'Brand story & messaging', ninja: 'basho' as NinjaKey },
+    { name: 'Japanese product pages', ninja: 'basho' as NinjaKey },
+    { name: 'Short-form video & content', ninja: 'basho' as NinjaKey },
+    { name: 'Launch campaigns & PR', ninja: 'chiyome' as NinjaKey },
+    { name: 'Influencer casting', ninja: 'chiyome' as NinjaKey },
+    { name: 'Ads (Meta, Google, Amazon)', ninja: 'kotaro' as NinjaKey },
+    { name: 'Amazon & Rakuten store management', ninja: 'kotaro' as NinjaKey },
+    { name: 'Retail expansion', ninja: 'kotaro' as NinjaKey },
+  ],
   partnerTitle: 'With our partners',
   partner: ['Import', 'PSE & Giteki', 'Logistics', 'Japanese customer support'],
   channelsTitle: 'Where we sell',
@@ -484,7 +496,7 @@ export const waysToWork = {
     {
       name: 'Marketing Only',
       title: 'You keep your setup. We run the marketing.',
-      body: 'Keep your current distributor, Amazon listings or online store. Pick any mix of influencer marketing, localization, press and PR, and ads — service by service, or bundled into one monthly package.',
+      body: 'Keep your current distributor, Amazon listings or online store. We handle localization, ad creatives and campaigns, and influencer marketing in Japan.',
       best: 'Best if you already sell in Japan but sales are flat.',
     },
   ],
@@ -498,13 +510,13 @@ export const influencer = {
   stats: [
     { value: '1,000+', label: 'Japanese influencers in our network' },
     { value: '4', label: 'platforms: Instagram, TikTok, YouTube, X' },
-    { value: '50M+', label: 'views from one 100+ creator campaign' },
+    { value: '10,000+', label: 'units sold for Cyspera in 3 months' },
   ],
   steps: [
-    { title: 'Select', body: 'We choose creators by audience fit, saves and comments — not follower count alone.' },
-    { title: 'Seed with a Japanese brief', body: 'We send the product with a brief in Japanese on what Japanese buyers need to hear, then let each creator speak in their own voice.' },
+    { title: 'Casting', body: 'We choose creators by audience fit, saves and comments — not follower count alone.' },
+    { title: 'Japanese briefing', body: 'We brief each creator in Japanese on what Japanese buyers need to hear, then let them speak in their own voice.' },
     { title: 'Content checks', body: 'We check every post for accuracy, product claim rules and clear ad disclosure under Japan’s stealth marketing rules.' },
-    { title: 'Amplify as ads', body: 'The best posts run as paid social ads and become product-page assets. In one campaign this cut CPA by 28% against the brand’s previous ads.' },
+    { title: 'Reuse as ads', body: 'The best posts become paid ads and product-page assets on Amazon Japan, Rakuten and your store.' },
     { title: 'Reporting', body: 'You get results in English: reach, saves, clicks and sales — so you know which creators actually sell.' },
   ],
   types: ['Gifting and product reviews', 'Paid posts and short videos', 'Launch campaigns with many creators at once', 'Long-term ambassadors', 'Creator content used as ads'],
@@ -519,13 +531,13 @@ export const glance = {
     { k: 'What it is', v: 'A Tokyo-based marketing agency for overseas consumer brands that want to market and sell in Japan' },
     { k: 'Who it’s for', v: 'Gadget, lifestyle and beauty brands — new to Japan or already selling here' },
     { k: 'Influencer network', v: 'More than 1,000 Japanese influencers across Instagram, TikTok, YouTube and X' },
-    { k: 'Services', v: 'Influencer marketing, localization of websites and social media, press and PR (including crowdfunding), and performance marketing with ads shot in-house; also Amazon Japan, Rakuten and Japanese online stores' },
+    { k: 'Services', v: 'Localization, influencer marketing, ad creatives and paid campaigns, Amazon Japan and Rakuten management, Japanese online stores, retail expansion, press releases and crowdfunding' },
     { k: 'Ad team', v: 'In-house shooting crew led by a former film director; ad operations by an ex-Meta and ex-Google team' },
-    { k: 'Ways to work', v: 'Pick individual services, bundle them into one package, or grant an exclusive license and we run the whole Japan launch' },
+    { k: 'Ways to work', v: 'Marketing Only (keep your setup) or Exclusive License (we run the whole Japan launch); single services can also be booked on their own' },
     { k: 'Pricing', v: 'Pick single services or one monthly package; one-time, monthly, per-creative and performance-based fees, quoted per project. Ad spend is billed separately' },
     { k: 'Import & certification', v: 'Handled with partners, including PSE and Giteki; no Japanese entity needed to start' },
     { k: 'Language', v: 'We work with you in English and run the work in Japanese' },
-    { k: 'Track record', v: '40+ product launches supported in Japan, including Cyspera by scientis (10,000+ units in three months), ¥32.4M raised in a crowdfunding pre-sale for AI translation earbuds, and 50M+ views from a 100+ creator campaign' },
+    { k: 'Track record', v: 'Cyspera by scientis: 10,000+ units sold in Japan within three months of launch; 40+ product launches supported in Japan in total' },
     { k: 'Company', v: 'Faise Inc., founded December 2025, Shinagawa, Tokyo' },
     { k: 'First step', v: 'A free one-page Japan Scan within 2 business days' },
   ],
@@ -540,7 +552,7 @@ export const compare = {
     { k: 'Japanese copy and product pages', v: ['Hard without native speakers', 'Often subcontracted', 'Varies', 'Written by our Tokyo team'] },
     { k: 'Japanese influencer marketing', v: ['Hard to cast from abroad', 'Varies', 'Varies', 'Yes — 1,000+ influencers in our network'] },
     { k: 'Amazon Japan and Rakuten', v: ['You manage remotely', 'Varies', 'Often', 'Yes'] },
-    { k: 'Ad creatives and paid campaigns', v: ['You', 'Yes', 'Rarely', 'Yes — shot in-house, run by ex-Meta and ex-Google staff'] },
+    { k: 'Ad creatives and paid campaigns', v: ['You', 'Yes', 'Rarely', 'Yes, made in-house'] },
     { k: 'Press, PR and crowdfunding in Japan', v: ['Hard from abroad', 'Varies', 'Rarely', 'Yes'] },
     { k: 'Works with you in English', v: ['—', 'Yes', 'Varies', 'Yes'] },
     { k: 'Import and certification', v: ['You arrange it', 'Usually not included', 'Yes', 'With partners'] },
@@ -572,7 +584,7 @@ export const ninjaFaq = {
   items: [
     {
       q: 'What does a marketing agency in Japan do for overseas brands?',
-      a: 'A Japan-based marketing agency adapts your brand for Japanese buyers and runs the marketing that drives sales here. At Faise, one bilingual team covers four areas: influencer marketing with 1,000+ Japanese creators, localization of your website and social media, press and PR (including crowdfunding launches), and performance marketing with ads we shoot in-house. We also manage Amazon Japan, Rakuten and Japanese online stores.',
+      a: 'A Japan-based marketing agency adapts your brand for Japanese buyers and runs the marketing that drives sales here. At Faise, that means localizing your brand story and product pages, casting Japanese influencers and managing their content, producing ad creatives and running paid campaigns, and managing Amazon Japan, Rakuten and your Japanese online store.',
     },
     {
       q: 'Why work with a Japan-based agency instead of a global one?',
@@ -596,7 +608,7 @@ export const ninjaFaq = {
     },
     {
       q: 'How much does it cost to work with a marketing agency in Japan?',
-      a: 'It depends on the services and the scope. Influencer casting is a management fee on top of creator fees, which are passed through at cost; website localization is a one-time fee; social media management is a monthly fee; ad creatives are priced per creative; and ad management can be performance-based. Ad spend is billed separately. You can pick single services or bundle them into one package, every cost line is in the proposal before you sign, and the first step, the one-page Japan Scan, is free.',
+      a: 'It depends on the model, the channels and the scope. Every cost line is listed in our proposal before you sign, and the first step, the one-page Japan Scan, is free.',
     },
     {
       q: 'Can we pick only some of your services?',
@@ -632,7 +644,7 @@ export const ninjaFaq = {
     },
     {
       q: 'What have you done before?',
-      a: 'We have supported more than 40 product launches in Japan. We led the Japan launch of Cyspera, a skincare brand from the Swiss company scientis, selling more than 10,000 units within three months. Other launches, for brands we keep confidential, include AI translation earbuds that raised ¥32.4M in a Japanese crowdfunding pre-sale, a portable power station campaign with 100+ creators and 50M+ views, and an ergonomic chair whose Japanese website, social media, creators and ads we ran.',
+      a: 'We led the Japan launch of Cyspera, a skincare brand from the Swiss company scientis, and sold more than 10,000 units within three months of launch. We handled localization, the Japanese online store, ad creatives and campaigns, influencer marketing and fulfillment. Our CEO also brings marketing experience from Sony and Katana, a Japanese marketing firm. In total we have supported more than 40 product launches in Japan, including confidential launches of AI translation earbuds that raised ¥32.4M in a Japanese crowdfunding pre-sale and a portable power station campaign with 100+ creators and 50M+ views.',
     },
     {
       q: 'Where will our product be sold in Japan?',
@@ -652,7 +664,7 @@ export const ninjaFaq = {
     },
     {
       q: 'How long does it take to launch?',
-      a: 'We usually start about three months before launch: localizing the website, building the Japanese social accounts, seeding creators and shooting the first ads. After launch we keep growing for up to six months with creator campaigns, ads scaled on CPA and press. Products that still need Giteki or PSE certification take longer. You get a timeline tailored to your launch date in the proposal.',
+      a: 'It depends mostly on certification. Products that already meet Japanese requirements can launch much sooner than those that still need Giteki or PSE certification. You get a week-by-week timeline in the proposal.',
     },
     {
       q: 'Who will we work with, and in what language?',

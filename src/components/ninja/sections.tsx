@@ -224,17 +224,12 @@ export function CaseSection({ full, list = true }: { full: boolean; list?: boole
         {full ? (
           <SectionHead en="Voice" label={featured.label.en} title="What we did, step by step" light />
         ) : (
-          <>
-            <SectionHead en="Voice" label={trackRecord.label} title={trackRecord.h2} light />
-            <p data-fx className="mx-auto mt-6 max-w-[44em] text-center text-[15px] leading-[1.8] text-white/80">
-              {trackRecord.lead}
-            </p>
-          </>
+          <SectionHead en="Voice" label={featured.label.en} title={cyspera.title} light />
         )}
         <div className="mt-6 flex justify-center lg:hidden">
           <Pose name="kotaro-box" className="h-[150px] w-auto" />
         </div>
-        {!full && <TrackStats light />}
+        {!full && !list && <TrackStats light />}
         <CaseCard detailed={full} />
         {full ? (
           <CreatorReels />
@@ -242,7 +237,7 @@ export function CaseSection({ full, list = true }: { full: boolean; list?: boole
           <>
             <div data-fx className="mt-5 flex justify-center">
               <MoreLink href={ninjaPage('case').path} light>
-                Read the full Cyspera case study
+                Read the full case study
               </MoreLink>
             </div>
             {list && (
