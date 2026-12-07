@@ -48,6 +48,140 @@ const REG_NOTE =
 
 export const japanGuides: Guide[] = [
   {
+    slug: 'sell-on-rakuten-japan',
+    title: 'How to Sell on Rakuten Ichiba as an Overseas Brand: A Guide by LAUNCH NINJA by Faise',
+    h1: 'How to sell on Rakuten Ichiba as an overseas brand',
+    description:
+      'Can a foreign company sell on Rakuten Ichiba? What Rakuten officially requires of overseas merchants (direct contract or service partner, Japanese-language operations, logistics, compliance), how fees and onboarding work, how to bring buyers to your shop, and how Rakuten fits with Amazon Japan and Makuake.',
+    lead:
+      'Rakuten Ichiba is one of the main places Japanese consumers shop online, and many overseas brands ask whether they can open a store there without a Japanese company. The short answer, according to Rakuten itself, is yes: there is a direct route for companies in eligible countries and a route through a Rakuten service partner for everyone else. What decides whether a shop actually sells is the work around it — Japanese-language operations, logistics, compliance and the traffic you bring in. This guide from LAUNCH NINJA by Faise walks through those points. Rakuten’s conditions here follow its official pages for overseas merchants, "How to open a shop on Rakuten" and "Frequently Asked Questions" on marketplace.rakuten.net, as of December 2026. Rakuten’s rules and fees can change, so always check its current pages.',
+    summary: [
+      'Overseas companies can open a Rakuten Ichiba shop. Rakuten describes two routes: a direct contract (the Basic Shop Open Plan) for companies in a list of eligible countries and regions, or an outsourcing contract with a Rakuten service partner who contracts with Rakuten on your behalf.',
+      'Rakuten says a Japanese entity is not required for the direct route, but highly proficient Japanese is required for store setup, customer support, page maintenance, order and return management and marketing campaigns. Its merchant system, RMS, is provided only in Japanese.',
+      'Rakuten also lists logistics to Japanese customers, compliance with Japanese law, foreign-exchange risk and a qualified credit report as requirements, and states that onboarding takes about one and a half months from application to shop opening.',
+      'A shop does not bring buyers by itself. Japanese product pages, reviews, Rakuten ads and events, and creator content that sends people to the shop decide results.',
+    ],
+    published: '2026-12-07',
+    updated: '2026-12-07',
+    cover: 'tokyo',
+    sections: [
+      {
+        h2: '1. What Rakuten Ichiba is, and how it differs from Amazon Japan',
+        body: [
+          'Rakuten Ichiba is a Japanese online shopping mall. Each merchant runs its own shop inside the mall, with its own storefront, product pages, shop policies and promotions, and Rakuten points are part of how customers shop. Rakuten’s overseas-merchant FAQ describes its approach as brand-focused: a brand can build a customized official shop that serves both for sales and for brand awareness.',
+          'That is the main practical difference from Amazon Japan. On Amazon, the product listing is the center and many sellers can share one product page. On Rakuten, the shop is the center: you design the pages, plan campaigns and talk to your customers as a store. That gives a brand more room to tell its story, and it also means more operating work, all in Japanese. If you are also considering Amazon, see How to sell on Amazon Japan.',
+        ],
+      },
+      {
+        h2: '2. Can a foreign company open a Rakuten store? The two official routes',
+        body: [
+          'Yes. Rakuten’s page "How to open a shop on Rakuten" describes two basic ways for businesses outside Japan to open a store:',
+          'Rakuten’s FAQ adds that with the direct route you do not need a Japanese entity and can receive payouts in your local currency to a local bank account (via wire transfer in eligible countries or the payment provider PingPong). If your country is not on the list, Rakuten says its onboarding consultants can recommend service partners.',
+          'In practice the choice is less about the contract and more about who will run the shop day to day in Japanese. Note that on both routes, Rakuten lists shipping as the overseas business’s responsibility.',
+        ],
+        table: {
+          caption: 'The two routes Rakuten describes for overseas businesses',
+          head: ['Question', 'Direct contract (Basic Shop Open Plan)', 'Outsource to a service partner'],
+          rows: [
+            ['Who signs with Rakuten', 'The overseas business itself', 'The service partner, on your behalf, after you sign an outsourcing contract with it'],
+            ['Who can use it', 'Companies in the eligible countries and regions Rakuten lists (including the USA, Canada, the UK, several European countries including Switzerland, Australia, New Zealand, South Korea, Taiwan, Hong Kong, China and Singapore); additional conditions may apply', 'Companies from other countries, or any company that prefers to outsource'],
+            ['Customer service and store operations', 'The overseas business', 'The service partner'],
+            ['Product shipping', 'The overseas business', 'The overseas business'],
+            ['Japanese-speaking staff', 'Required (service partners available)', 'Not needed in-house; the service partner handles it'],
+          ],
+        },
+      },
+      {
+        h2: '3. What Rakuten requires of overseas merchants',
+        body: [
+          'Rakuten’s official page lists these requirements:',
+          'Rakuten’s FAQ also lists product types that overseas merchants cannot sell on Rakuten Ichiba, including raw foods, fresh produce, seeds for farming, pet foods, liquid chemicals or cleaning products, weapons, CBD and used products. Check the current list with Rakuten before you plan your range.',
+          'Rakuten Ichiba’s Japanese-language merchant guidance also states that every applicant goes through screening, and that Rakuten does not publish the reasons or criteria behind screening results.',
+        ],
+        list: [
+          'Japanese capabilities: highly proficient Japanese for store setup, customer support, page maintenance, order and return management, and marketing campaigns. The merchant system, RMS (Rakuten Merchant Server), is only provided in Japanese.',
+          'Established logistics: a reliable way to ship products to end users in Japan.',
+          'Applicable products: all items must comply with Japanese law, and Rakuten may ask for supplemental documents about certain products during screening.',
+          'Foreign-exchange risk: products are sold in Japanese yen.',
+          'A qualified credit report: the business must be incorporated, and Rakuten may ask for a Creditsafe report score or a Dun & Bradstreet D-U-N-S number.',
+        ],
+      },
+      {
+        h2: '4. Shipping and product compliance',
+        body: [
+          'Rakuten’s FAQ describes two ways to deliver orders: international shipment from your existing warehouses, using your own courier or Rakuten’s partners, or Japan domestic fulfillment, where you import stock into Japan and can use Rakuten’s own fulfillment service, Rakuten Super Logistics (requirements apply). Japanese shoppers are used to fast, careful delivery, so think about delivery times, packaging and returns before you choose.',
+          'Compliance comes before marketing. Electrical products may need PSE marking, devices with Bluetooth or Wi-Fi need Giteki certification, and cosmetics and food have their own rules. Japan’s Ministry of Economy, Trade and Industry (METI) also explains that since December 25, 2025, overseas businesses that sell products covered by the PS-mark product safety laws directly to Japanese consumers — for example through online malls — must file a notification, meet the technical standards and appoint a domestic administrator in Japan. See our guide PSE and Giteki basics.',
+          REG_NOTE,
+        ],
+      },
+      {
+        h2: '5. Fees and onboarding time',
+        body: [
+          'Rakuten publishes its fees for overseas merchants on its "How to open a shop on Rakuten" page. For the direct contract they include a registration fee, a monthly fixed fee on an annual contract, sales-based system fees, a Rakuten Super Points fee, a system enhancement fee and, if you use it, Rakuten Super Affiliate fees. Service-partner costs vary by partner. Fees differ by contract and plan and can change, so use Rakuten’s current page and quote — not a number from a blog — when you build your budget. Also budget for advertising, content, Japanese operations and logistics, which are usually where most of the effort goes.',
+          'On timing, Rakuten says it takes about one and a half months from submitting an application to opening a shop: about two to four weeks of screening, then about three to four weeks of store setup in RMS — registering items in Japanese, uploading company information, setting return and shipping policies and building the storefront. Product certification and Japanese content take longer than that if they are not ready, so start them first.',
+        ],
+      },
+      {
+        h2: '6. A shop is not a sales plan: bringing buyers to your store',
+        body: [
+          'Opening a shop is the start. A new Rakuten shop usually needs:',
+        ],
+        list: [
+          'Japanese product pages written for Japanese buyers — use scenes, full specifications, sizes, what is in the box and clear policies — rather than a translated English page. See How to localize your brand for Japan.',
+          'Early, genuine reviews from real buyers, supported by a product that matches its description and fast, polite Japanese support. Never offer rewards in exchange for reviews.',
+          'Rakuten advertising and campaigns. Rakuten’s FAQ says its e-commerce consultants advise on SEO, marketing and ads, page and banner design and email campaigns, and help with ad budgets and participation in events and campaigns. As a general guideline, Rakuten’s FAQ suggests allocating around 10% of sales to ads, while noting that it varies by merchant.',
+          'Marketplace events such as Rakuten Super SALE. Plan stock, pricing and pages ahead of events, following the schedule and rules Rakuten announces to merchants each time.',
+          'Traffic from outside Rakuten. Content from Japanese creators on Instagram, TikTok, YouTube and X can send interested buyers to the shop, and the best posts can be reused as ads and on product pages. Sponsored creator posts must be clearly disclosed under Japan’s stealth marketing rules. See Influencer marketing in Japan.',
+        ],
+      },
+      {
+        h2: '7. Rakuten, Amazon Japan or Makuake: which first?',
+        body: [
+          'There is no single right order. It depends on the product, how ready your certification and Japanese content are, and who will operate each channel. A rough comparison:',
+          'A common pattern for a new product is to test demand with a crowdfunding launch (see Launching on Makuake as an overseas brand), then open Amazon Japan and Rakuten once the project has delivered. Brands with an established product often start with one marketplace plus their own Japanese online store, then add the other marketplace once pages and reviews are in place. Keep pricing consistent across channels so none of them undercuts the others. For the bigger picture, see How to enter the Japanese market.',
+        ],
+        table: {
+          caption: 'A rough way to compare three starting points',
+          head: ['Question', 'Rakuten Ichiba', 'Amazon Japan', 'Makuake'],
+          rows: [
+            ['Best for', 'Brands that want their own shop, brand pages and campaigns', 'Products bought by search, with clear specs', 'A new product with a story, tested before full launch'],
+            ['Operating effort', 'High: your own shop, pages and campaigns, all in Japanese', 'Medium: listing, reviews, ads and fulfillment', 'High during the project: Japanese page, support and delivery in Japan'],
+            ['Route for overseas companies', 'Direct contract (eligible countries) or a Rakuten service partner', 'Seller account, with import handled if you use Japanese fulfillment', 'Screening; Makuake lists conditions for overseas owners'],
+            ['Running alongside other channels', 'Compatible with other channels', 'Compatible with other channels', 'Makuake asks owners of imported products not to sell the same product elsewhere during the project'],
+          ],
+        },
+      },
+      {
+        h2: '8. A simple checklist before you apply',
+        body: [],
+        ordered: true,
+        list: [
+          'Confirm your product can legally be sold in Japan and is not on Rakuten’s list of products overseas merchants cannot sell.',
+          'Check whether your country is eligible for the direct contract, or plan to work with a service partner.',
+          'Decide who will run the shop every day in Japanese: setup, pages, customer support, orders, returns and campaigns.',
+          'Choose your logistics: cross-border shipping or stock in Japan.',
+          'Prepare company documents and a credit report (Creditsafe or D-U-N-S) for screening.',
+          'Build Japanese pages, creator content and an ad plan before the shop opens, not after.',
+        ],
+      },
+      {
+        h2: '9. How LAUNCH NINJA by Faise can help',
+        body: [
+          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas brands. We offer two models: with an Exclusive License, you license your brand to us for Japan and we run the whole launch — our own online store, Amazon and Rakuten, ads, influencers and retail; with Marketing Only, you keep your current sales setup and we run your marketing in Japan — localization, influencers, content and ads. Import, certification, logistics and Japanese customer support are handled with specialist partners.',
+          'For a Rakuten shop, that means Japanese product pages, Amazon and Rakuten management, ad creatives and paid campaigns, and Japanese creators from our network of more than 1,000 influencers who bring buyers to the shop. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and Katana, a Japanese marketing firm. For Cyspera by scientis, we sold more than 10,000 units within three months of launch. Get a free Japan Scan and we will look at how Rakuten could fit your launch.',
+        ],
+        caseStudy: true,
+      },
+    ],
+    faq: [
+      { q: 'Can a foreign company sell on Rakuten Ichiba without a Japanese entity?', a: 'Yes, according to Rakuten. Companies in the eligible countries and regions Rakuten lists can sign a direct contract (the Basic Shop Open Plan) with a non-Japanese entity. Companies elsewhere can open a shop through a Rakuten service partner who contracts with Rakuten on their behalf.' },
+      { q: 'Do we need Japanese-speaking staff to run a Rakuten shop?', a: 'Rakuten says yes: Japanese operation capacity is a must, and its merchant system RMS is only in Japanese. You can hire bilingual staff or outsource store operations to a bilingual agency or service partner.' },
+      { q: 'How long does it take to open a Rakuten shop?', a: 'Rakuten says about one and a half months from application to opening: roughly two to four weeks of screening and three to four weeks of store setup. Certification and Japanese content can add time if they are not ready.' },
+      { q: 'How much does it cost to sell on Rakuten?', a: 'Fees depend on the contract and plan and include a registration fee, a monthly fee and sales-based fees. Rakuten publishes current fees for overseas merchants on its official "How to open a shop on Rakuten" page; service-partner costs vary. Budget separately for ads, content, operations and logistics.' },
+      { q: 'Should we start with Rakuten, Amazon Japan or Makuake?', a: 'It depends on the product and your team. Makuake suits testing a new product, Amazon suits search-driven products with clear specs, and Rakuten suits brands that want their own shop and campaigns. Many brands start with one channel and add others once pages and reviews are established.' },
+    ],
+  },
+  {
     slug: 'makuake-japan-launch',
     title: 'Launching on Makuake as an Overseas Brand: Using Japanese Crowdfunding to Test the Market',
     h1: 'Launching on Makuake as an overseas brand: using Japanese crowdfunding to test the market',
