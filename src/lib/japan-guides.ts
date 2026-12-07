@@ -48,6 +48,156 @@ const REG_NOTE =
 
 export const japanGuides: Guide[] = [
   {
+    slug: 'japan-market-entry-cost',
+    title: 'How Much Does It Cost to Enter the Japanese Market? A Budget Guide for Overseas Brands by LAUNCH NINJA by Faise',
+    h1: 'How much does it cost to enter the Japanese market?',
+    description:
+      'What it really costs an overseas brand to enter Japan: the cost lines in a market entry budget, which fees and taxes are published (Amazon Japan, Rakuten, import consumption tax, incorporation), what a Japanese subsidiary adds according to JETRO, and how the partnership model you choose changes who pays for what.',
+    lead:
+      'Before anything else, overseas founders and managers usually ask us one question: how much does it cost to enter the Japanese market? There is no single number, because entering Japan can mean anything from listing on Amazon Japan from abroad to opening a Tokyo subsidiary with staff. This guide from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas brands, breaks the budget into the cost lines that actually decide it, shows which ones are published and easy to check and which ones scale with your ambition, and explains how the partnership model you choose changes who pays for what. Figures quoted here come from the official sources named in each section, as of December 2026. Fees, taxes and exchange rates change, so check the current pages before you build your budget.',
+    summary: [
+      'There is no standard price for entering Japan. The budget depends mostly on three choices: whether you set up a Japanese company, which sales channels you use, and how much you invest in demand generation — Japanese content, creators and ads.',
+      'Some costs are published and easy to check. Amazon Japan’s Professional selling plan is ¥4,900 a month excluding tax plus referral fees, which Amazon says are mostly between 5% and 15.4% depending on the category. Imports into Japan pay consumption tax (10%, or 8% for food) plus any customs duty for the product.',
+      'A Japanese entity is not required to start selling. JETRO’s cost model for a two-person subsidiary puts company establishment and related filings at about US$6,200 alone, before paid-in capital, office, hiring, visas and housing.',
+      'The variable lines — localization, certification, logistics, influencer marketing and ads — usually decide whether a launch works. Budget them first, prove demand, and add fixed infrastructure later.',
+    ],
+    published: '2026-12-08',
+    updated: '2026-12-08',
+    cover: 'lifestyle',
+    sections: [
+      {
+        h2: '1. Why there is no single price for entering Japan',
+        body: [
+          'Search for the cost of Japan market entry and you will find budget tiers that range from a few thousand dollars to millions. Both ends can be true, because they describe different projects. A brand that lists an existing product on a Japanese marketplace and ships from abroad has a very different budget from a brand that incorporates in Tokyo, rents an office and hires a team.',
+          'A more useful way to start is to decide which functions will actually sit in Japan — selling, stock, customer support, marketing, people — and who will run each one. Most overseas consumer brands enter in one of three broad ways:',
+          'None of these is right for every brand. What matters for the budget is that each one moves cost and risk to a different place. For the full sequence of steps, see How to enter the Japanese market.',
+        ],
+        table: {
+          caption: 'Three common ways to enter Japan, and where the cost sits',
+          head: ['Question', 'Sell from abroad', 'Work through a Japanese partner', 'Set up your own Japanese company'],
+          rows: [
+            ['What you set up', 'Marketplace accounts or a Japanese online store, cross-border shipping or stock in Japan', 'A contract with a distributor, licensee or marketing agency', 'A subsidiary or branch, office, bank account, staff'],
+            ['Main fixed costs', 'Platform fees, Japanese pages, compliance', 'Depends on the partner model (fees, wholesale terms or both)', 'Incorporation, capital, office, salaries, visas'],
+            ['Main variable costs', 'Ads, creators, logistics, support', 'Marketing budget, stock, partner margin', 'All of the above, run by your own team'],
+            ['Who runs it day to day', 'You, or agencies you hire', 'The partner, within the agreement', 'Your Japanese team'],
+          ],
+        },
+      },
+      {
+        h2: '2. The cost lines in a Japan market entry budget',
+        body: [
+          'Whatever route you choose, the same cost lines come up. Listing them early avoids the most common surprise: a budget that covers the store but not the work needed to bring buyers to it.',
+        ],
+        list: [
+          'Market validation: checking whether Japanese buyers want the product at a price that works, against the local competitors they already know.',
+          'Product compliance: PSE for many electrical products, Giteki for devices with Bluetooth or Wi-Fi, and separate rules for cosmetics, food and other categories, plus Japanese labeling. This can mean testing, documents and specialist fees. See PSE and Giteki basics.',
+          'Trademark protection in Japan: the Japan Patent Office publishes its official application and registration fees; attorney fees come on top.',
+          'Import costs: customs duty for your product’s tariff classification, import consumption tax, broker fees and freight.',
+          'Logistics and fulfillment: cross-border shipping, or stock in a Japanese warehouse or marketplace fulfillment service, plus returns.',
+          'Sales channels: marketplace plans and sales fees, or the cost of building and running a Japanese online store.',
+          'Localization: Japanese product pages, packaging copy, manuals and brand messaging written for Japanese buyers rather than translated. See How to localize your brand for Japan.',
+          'Demand generation: influencer marketing, content, paid ads and marketplace promotions.',
+          'Japanese customer support: answering questions, handling orders and returns, and reviews.',
+          'Entity, office and people: only if you decide to set up your own company in Japan.',
+        ],
+      },
+      {
+        h2: '3. Costs you can look up: published fees and taxes',
+        body: [
+          'Some lines are fixed by a platform or by law, so you can check them yourself instead of relying on an estimate.',
+          'Amazon Japan. Amazon’s official pricing page for sellers (sell.amazon.co.jp) lists two plans: the Individual plan at ¥100 per unit sold and the Professional plan at ¥4,900 a month excluding tax, regardless of how many units you sell. On top of that, Amazon charges a referral fee on each sale that depends on the category; Amazon says most referral fees are between 5% and 15.4%. Fulfillment by Amazon and advertising are separate. See How to sell on Amazon Japan.',
+          'Rakuten Ichiba. Rakuten publishes its fees for overseas merchants on its "How to open a shop on Rakuten" page. For the direct contract they include a registration fee, a monthly fixed fee, sales-based system fees and points-related fees; service-partner costs vary by partner. Rakuten’s overseas-merchant FAQ also suggests allocating around 10% of sales to ads as a general guideline, noting that it varies by merchant. See How to sell on Rakuten Ichiba as an overseas brand.',
+          'Import consumption tax and customs duty. Japan charges consumption tax on imported goods — 10% at the standard rate and 8% for food at the reduced rate, according to the National Tax Agency — on top of any customs duty, which depends on the product’s tariff classification. Japan Customs states that goods with a total customs value of ¥10,000 or less are exempt from customs duty and consumption tax, although other domestic taxes such as liquor tax still apply. Japan has announced changes to how low-value cross-border imports are taxed, so confirm the current rule with Japan Customs or a licensed customs broker before you set prices.',
+          'Incorporation taxes. If you incorporate, Japan’s registration and license tax is 0.7% of paid-in capital, with a minimum of ¥150,000 for a kabushiki kaisha (KK) and ¥60,000 for a godo kaisha (GK). A KK also needs its articles of incorporation notarized.',
+          'Crowdfunding. If you plan to test a new product on Makuake, read its current terms for fees and for overseas project owners; see Launching on Makuake as an overseas brand.',
+          'These published numbers are the easy part. In most launches, the larger and less predictable spend is in the work around them: Japanese content, creators, ads and operations.',
+        ],
+      },
+      {
+        h2: '4. Do you need a Japanese company? What a full setup involves',
+        body: [
+          'Many brands assume that entering Japan starts with incorporating there. It does not have to. Overseas companies can sell on Japanese marketplaces from abroad — Rakuten, for example, describes a direct route without a Japanese entity for companies in eligible countries — and a Japanese partner can handle import, certification and sales on your behalf.',
+          'A full setup is a different scale of investment. JETRO, Japan’s external trade organization, publishes a cost model for a typical new base set up by a foreign company with two people: one person from the foreign company and one Japanese manager, starting in a temporary office. In that model (converted at ¥159.19 to the US dollar), company establishment and related filings come to about US$6,200 for a subsidiary and about US$4,500 for a branch, and setting up an office about US$33,300 to US$58,500, before hiring local staff and housing. JETRO also notes that a company can be registered with capital of ¥1 under the Companies Act, but that capital of ¥30 million or more is one of the requirements for the Business Manager status of residence.',
+          'That is why many brands test demand first and decide on an entity once sales justify fixed costs. If you already know you will need local staff, stock and retail relationships from day one, JETRO’s Invest Japan Business Support Center and a Japanese accountant or judicial scrivener are the right starting points for the setup itself.',
+        ],
+      },
+      {
+        h2: '5. The variable costs that decide results',
+        body: [
+          'A Japanese storefront does not create demand by itself. The costs that most often decide whether a launch works are variable, and they scale with how fast you want to grow:',
+          'Because these lines are flexible, they are also where a budget can be tested in small steps: a first set of creators, a first ad budget, a first marketplace event — then more of what works.',
+        ],
+        list: [
+          'Japanese localization. Japanese buyers read details: full specifications, sizes, what is in the box, ingredients, use scenes and clear policies. Pages written for Japan usually perform better than translated ones, and the same copy feeds marketplaces, ads and packaging.',
+          'Influencer marketing. Cost depends on creator size and engagement, platform and format, the number of creators, usage rights for reusing posts as ads, and the agency work involved, such as casting, Japanese briefing and content checks. Sponsored posts must be clearly disclosed under Japan’s stealth marketing rules, in force since October 2023. See Influencer marketing in Japan.',
+          'Paid advertising. Marketplace ads on Amazon Japan and Rakuten, plus social and search ads, with creatives made for Japanese audiences. Strong creator posts can be reused as ad creatives, which spreads the cost of content across channels.',
+          'Reviews and customer experience. Early genuine reviews, fast and polite Japanese support, and careful packaging and delivery. Never offer rewards in exchange for reviews.',
+          'Certification and compliance work. If your product needs PSE, Giteki or cosmetics approvals, testing and paperwork can take time as well as money, so start early.',
+        ],
+      },
+      {
+        h2: '6. How the partnership model changes who pays',
+        body: [
+          'The same launch can be financed in very different ways depending on who you work with. A general comparison:',
+          'Whatever the model, ask for a written proposal that lists every cost line, the term, the channels covered and how either side can review or end the agreement. For how to compare partners, see How to choose a marketing agency in Japan.',
+          'At LAUNCH NINJA by Faise we offer two models. With Marketing Only, you keep your current setup — your distributor, Amazon listings or online store — and we run localization, ad creatives and campaigns and influencer marketing in Japan. With an Exclusive License, you license your brand to us for Japan for an agreed, renewable term and we run the whole launch, from import (with our partners) to our own online store, Amazon and Rakuten, ads, influencers and retail. Under an Exclusive License we agree a wholesale price for each SKU, based on the Japanese retail price range we set together, and if a first order is needed, its quantity is based on the Japan Scan and the launch plan, not a fixed number. In both models, every cost line — what you pay, what Faise pays and what goes to partners — is listed in the proposal before you sign.',
+        ],
+        table: {
+          caption: 'Common partner models and how costs are usually split',
+          head: ['Model', 'How the partner is usually paid', 'What you usually fund', 'Control over brand and channels'],
+          rows: [
+            ['Do it yourself from abroad', '—', 'Everything: channels, content, ads, logistics, support', 'Full'],
+            ['Marketing agency', 'Monthly retainer, project fees, a share of ad spend, performance fees or a mix', 'Agency fees plus media and creator budgets; you keep your sales setup', 'Full'],
+            ['Distributor', 'Buys stock and earns a margin on resale', 'Often less marketing spend, but a lower wholesale price', 'Often limited'],
+            ['Exclusive license partner', 'Earns from product sales in Japan under an agreed term', 'Product at the agreed wholesale price; other costs as set in the agreement', 'Shared, within the agreement'],
+          ],
+        },
+      },
+      {
+        h2: '7. A phased budget: spend in the order that reduces risk',
+        body: [
+          'A practical way to keep a Japan budget under control is to release it in stages, each one answering a question before the next spend:',
+        ],
+        ordered: true,
+        list: [
+          'Validate. Check fit, price range and competitors before committing. Our free one-page Japan Scan covers your target buyer, price range, key selling points and best channels, with an honest view on whether Japan is right for you.',
+          'Clear the blockers. Confirm certification, labeling and trademark needs, and how stock will reach Japanese customers.',
+          'Open one channel well. Start with one marketplace or a Japanese online store, with pages written for Japanese buyers, rather than several channels done halfway.',
+          'Run a demand pilot. A first group of Japanese creators and a measured ad budget, tracked to clicks and sales, shows what Japanese buyers respond to.',
+          'Scale what works. Add channels such as Rakuten, Amazon, Makuake or retail, and increase creator and ad budgets where the numbers support it.',
+          'Add fixed infrastructure last. Consider a Japanese entity, office or local hires once volume justifies them.',
+        ],
+      },
+      {
+        h2: '8. Questions to ask before you approve a Japan budget',
+        body: [],
+        list: [
+          'Which functions must sit in Japan now, and which can a partner handle?',
+          'Has the product cleared Japanese certification and labeling, and who pays for testing?',
+          'Which costs are fixed by platforms or law, and have we checked them on the official pages?',
+          'What share of the budget goes to bringing buyers in — content, creators and ads — rather than infrastructure?',
+          'What will we measure after the first one to three months, and what result releases the next stage of spend?',
+          'In any partner proposal, is every cost line, the term and the exit written down?',
+        ],
+      },
+      {
+        h2: '9. How LAUNCH NINJA by Faise can help',
+        body: [
+          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas consumer brands. We work with you in English and run the work in Japanese: localization, influencer marketing with a network of more than 1,000 Japanese creators across Instagram, TikTok, YouTube and X, ad creatives and paid campaigns, Amazon Japan and Rakuten management, Japanese online stores and retail expansion. Import and certification, including PSE and Giteki, are handled with partners, and no Japanese entity is needed to start.',
+          'Our CEO, Haruto Fukunaga, brings marketing experience from Sony and Katana, a Japanese marketing firm. For Cyspera by scientis, we sold more than 10,000 units within three months of launch, handling localization, the Japanese online store, ad creatives and campaigns, influencer marketing and fulfillment. If you are building a Japan budget, start with a free Japan Scan: tell us about your product and we will reply within 2 business days.',
+        ],
+        caseStudy: true,
+      },
+    ],
+    faq: [
+      { q: 'How much does it cost to enter the Japanese market?', a: 'There is no standard figure. It depends on whether you set up a Japanese company, which channels you sell through and how much you invest in Japanese content, creators and ads. Published costs such as marketplace fees and import taxes can be checked on official pages; the larger, variable part is demand generation and operations.' },
+      { q: 'Do we need a Japanese company to sell in Japan?', a: 'Not to start. Overseas companies can sell on Japanese marketplaces from abroad — Rakuten describes a direct route without a Japanese entity for eligible countries — and a Japanese partner can handle import, certification and sales. A subsidiary makes sense once volume justifies fixed costs.' },
+      { q: 'What does it cost to set up a company in Japan?', a: 'JETRO’s model for a two-person base puts company establishment and related filings at about US$6,200 for a subsidiary and about US$4,500 for a branch, before capital, office, hiring, visas and housing. The registration and license tax alone has a minimum of ¥150,000 for a kabushiki kaisha and ¥60,000 for a godo kaisha.' },
+      { q: 'How much does a marketing agency in Japan cost?', a: 'It depends on the agency type, the channels and the scope. Agencies charge retainers, project fees, a share of ad spend, performance fees or a mix, and some partners take an exclusive license and earn from product sales instead. Ask for a proposal that lists every cost line before you sign.' },
+      { q: 'How much does LAUNCH NINJA by Faise charge?', a: 'It depends on the model — Marketing Only or Exclusive License — and the channels and scope. Every cost line is listed in our proposal before you sign, and the first step, a one-page Japan Scan, is free.' },
+    ],
+  },
+  {
     slug: 'sell-on-rakuten-japan',
     title: 'How to Sell on Rakuten Ichiba as an Overseas Brand: A Guide by LAUNCH NINJA by Faise',
     h1: 'How to sell on Rakuten Ichiba as an overseas brand',
