@@ -48,6 +48,141 @@ const REG_NOTE =
 
 export const japanGuides: Guide[] = [
   {
+    slug: 'exclusive-license-vs-marketing-only-japan',
+    title: 'Exclusive License vs Marketing Only vs Distributor: Choosing a Japan Partner Model, by LAUNCH NINJA by Faise',
+    h1: 'Exclusive license vs marketing only vs distributor: choosing a Japan partner model',
+    description:
+      'How overseas consumer brands can compare three common Japan partner models — a wholesale-purchase distributor, an exclusive license partner that also runs marketing, and a marketing-only agency — by who sells, who creates demand, how the partner is paid, and what to put in the agreement.',
+    lead:
+      'Most overseas brands do not enter Japan alone. Sooner or later, a Japanese distributor asks for exclusive rights, or an agency offers to run your marketing. The hard part is that these offers are not the same kind of deal. This guide from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas brands, compares three common partner models — a wholesale-purchase distributor, an exclusive license partner that also runs marketing, and a marketing-only agency — and sets out the questions to settle before you sign. It is a general comparison of models, not of specific companies, and every agreement is different, so review the final terms with a qualified adviser.',
+    summary: [
+      'The partner model decides two things: who sells your product in Japan, and who is responsible for creating demand among Japanese consumers. Compare offers on those two questions before comparing fees.',
+      'A wholesale-purchase distributor buys your product and resells it through its own channels. That can bring reach with little operational work on your side, but distribution partners are often focused on trade and logistics rather than consumer-facing marketing.',
+      'An exclusive license partner takes on the Japan launch for an agreed term, including sales channels and marketing. A marketing-only agency leaves your sales setup — your distributor, marketplace listings or online store — as it is and runs marketing alongside it.',
+      'Exclusivity can secure commitment, but scope it carefully: products, channels, territory, term and renewal, what happens if agreed targets are missed, and what happens to accounts, content and reviews when the agreement ends.',
+    ],
+    published: '2026-12-09',
+    updated: '2026-12-09',
+    cover: 'hero',
+    sections: [
+      {
+        h2: '1. Start with two questions: who sells, and who creates demand?',
+        body: [
+          'When overseas brands compare Japan partners, the conversation often starts with money. Price matters, but it is easier to judge once you know what the partner will actually do. Two questions make the difference clear. Who sells: who holds the stock, owns the storefronts and marketplace accounts, and handles orders and customer support in Japan? And who creates demand: who rewrites your message for Japanese buyers, works with Japanese creators, and runs the campaigns that bring shoppers to the product?',
+          'A partner can be strong at one and weak at the other. A distributor with long-standing retail relationships may get your product onto shelves, yet expect you to create the consumer demand that pulls it off them. A marketing agency may produce strong content and campaigns, yet have no role in import or distribution. Neither is a problem if you know it in advance and fill the gap yourself or with another partner. For the broader sequence of entering Japan, see How to enter the Japanese market.',
+        ],
+      },
+      {
+        h2: '2. Three common partner models for Japan',
+        body: [
+          'Most offers an overseas consumer brand receives fall into one of three models, or a mix of them. Here is how they usually differ.',
+        ],
+        table: {
+          caption: 'Three common Japan partner models compared (general tendencies; terms vary by agreement)',
+          head: ['Question', 'Wholesale-purchase distributor', 'Exclusive license partner (sales and marketing)', 'Marketing-only agency'],
+          rows: [
+            ['Who sells in Japan', 'The distributor, usually through its own channels and accounts', 'The partner, as your single partner in Japan for the agreed term', 'You, or your existing distributor'],
+            ['Who creates consumer demand', 'Varies; often focused on trade and channel relationships', 'The partner, as part of the launch', 'The agency'],
+            ['How the partner earns', 'Margin between the wholesale price it pays and its selling price', 'Set in the agreement, often linked to product sales in Japan, for example through an agreed wholesale price', 'Fees: one-time, monthly, per creative or performance-based; ad spend usually separate'],
+            ['Control over brand and channels', 'Often limited', 'Shared, within the agreement', 'Full'],
+            ['Often suits', 'Brands that want distribution reach and have little appetite for local operations', 'Brands with no Japan setup that want the whole launch handled by one team', 'Brands that already sell in Japan, or have a distributor, but want stronger marketing'],
+            ['Main point to check', 'Whether consumer marketing is included, and how much visibility you get of end customers', 'Scope of exclusivity, term, renewal and exit', 'How the agency works with your sales side, and how results are measured'],
+          ],
+        },
+      },
+      {
+        h2: '3. The wholesale-purchase distributor',
+        body: [
+          'In this model, a Japanese company buys your product at a wholesale price and resells it in Japan for its own account. For an overseas brand, the appeal is simplicity: the distributor takes on local sales, and often import and logistics, and you do not need your own Japanese company to sell to it.',
+          'The trade-off is usually control and visibility. Because the distributor sells through its own channels, you may see less of who buys your product, how it is presented and which messages are used.',
+          'The main point to clarify is marketing. Distribution partners are often strong at trade marketing — retailer relationships, shelf placement, in-store promotions — and less focused on consumer-facing marketing such as Japanese creator content, social media and paid ads aimed at shoppers. If that is the case, many brands pair a distributor with a separate marketing partner. Ask directly what marketing the distributor will do and how it will report results.',
+        ],
+      },
+      {
+        h2: '4. The exclusive license partner that also runs marketing',
+        body: [
+          'In this model, you grant a partner an exclusive license for Japan for an agreed term, and the partner runs the launch as one team: sales channels and marketing together. The difference from a pure distribution arrangement is that consumer-facing marketing is part of the partner’s job, not an optional extra.',
+          'This model often suits brands that have no presence in Japan yet and want a single point of contact for the market, without setting up a Japanese entity.',
+          'Because the rights are exclusive, the agreement deserves close attention. The term, territory, products and channels covered, how the partner is paid, minimum orders or commitments, and how the agreement can be reviewed or ended should all be written down before anything ships. If you already sell in Japan through some channels, exclusivity can often be limited to specific channels rather than the whole market.',
+          'For how licensing and distribution fit into a Japan budget, see How much does it cost to enter the Japanese market?',
+        ],
+      },
+      {
+        h2: '5. The marketing-only agency',
+        body: [
+          'In this model, your sales setup stays as it is. You, or your existing Japanese distributor, continue to sell through your Amazon Japan listings, Rakuten shop, online store or retail partners. The agency runs marketing in Japan: localization of your message and product pages, influencer marketing, ad creatives and paid campaigns.',
+          'This model often suits brands that already sell in Japan but whose sales are flat, or that work with a distributor strong on distribution but not on consumer marketing. There is no change of sales partner, and you keep full control over your brand and channels.',
+          'The point to plan is coordination. If a distributor runs your storefronts, agree early who updates product pages, who answers customer questions that come from campaigns, and how the results of marketing are shared between you. For how agencies price their work and how to compare them, see How to choose a marketing agency in Japan.',
+        ],
+      },
+      {
+        h2: '6. Exclusivity: useful, but scope it',
+        body: [
+          'Exclusivity is common in Japan. A partner that invests in building awareness for a new brand often wants protection from competitors who would benefit from that work, and for a first entry an exclusive arrangement can help secure that commitment. The risk is granting broad, unconditional exclusivity to a partner whose ability or willingness to build the market is not yet clear.',
+          'A practical approach is to scope exclusivity rather than treat it as all or nothing:',
+        ],
+        list: [
+          'By channel: exclusive for certain channels, such as your own online store and marketplaces, while others stay open.',
+          'By product: exclusive for specific SKUs or product lines rather than your whole range.',
+          'By period: an initial term with renewal linked to agreed activity or sales measures.',
+          'By performance: a clear process for review, and what happens if agreed targets are not met.',
+          'Legal review: competition law can apply to exclusive arrangements, so have the draft reviewed by a qualified legal adviser in Japan before signing.',
+        ],
+      },
+      {
+        h2: '7. How the partner model affects cost and risk',
+        body: [
+          'Each model moves cost and risk to a different place. A wholesale-purchase distributor may require little direct spend from you, but the wholesale price you receive is lower than the consumer price. A marketing-only agency charges fees for its work, and you fund the media and creator budgets, while you keep your margin on sales. An exclusive license partner’s compensation is set in the agreement and is often linked to product sales in Japan.',
+          'Whatever the model, ask for a written proposal that lists every cost line — what you pay, what the partner pays and what goes to third parties such as import or certification partners — together with the term, the channels covered and how either side can review or end the agreement.',
+        ],
+      },
+      {
+        h2: '8. A simple way to choose',
+        body: ['These questions usually narrow the choice quickly:'],
+        ordered: true,
+        list: [
+          'Do you already sell in Japan, through your own accounts or a distributor? If yes, a marketing-only arrangement may be enough to strengthen demand without changing your sales setup.',
+          'If not, do you want one partner to handle both sales channels and marketing in Japan? If yes, an exclusive license partner is worth comparing.',
+          'Do you mainly need distribution reach, for example into retail, and can you create consumer demand yourself or with a marketing partner? If yes, a wholesale-purchase distributor may fit, with marketing planned separately.',
+          'What would a good exit look like? Decide this before signing, not when a partnership is ending.',
+        ],
+      },
+      {
+        h2: '9. Questions to ask any Japan partner before you sign',
+        body: [],
+        list: [
+          'Who will sell the product in Japan, and in whose name are the storefronts and marketplace accounts?',
+          'What consumer-facing marketing is included — Japanese localization, creator content, ads — and who pays for media and creator fees?',
+          'Is exclusivity requested? For which products, channels, territory and period, and is renewal linked to agreed measures?',
+          'How is the wholesale price set, and how are payment timing and method written into the contract?',
+          'Is there a minimum order or sales commitment, and how is it decided?',
+          'How will results be reported, how often, and in which language?',
+          'Who handles import, certification such as PSE or Giteki, logistics and Japanese customer support?',
+          'When the agreement ends, what happens to accounts, Japanese content, reviews and customer relationships?',
+        ],
+      },
+      {
+        h2: '10. How LAUNCH NINJA by Faise offers these models',
+        body: [
+          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas consumer brands in gadgets, lifestyle and beauty. We offer two of the models above.',
+          'With an Exclusive License, you license your brand to us for Japan for an agreed, renewable term, and we become your single partner there. We take on the entire Japan launch as one team: import (with our partners), e-commerce, Amazon and Rakuten, ads, influencers and retail. The term, territory and channels are set out in a distribution agreement before anything ships, and if you already sell in Japan, exclusivity can be limited to specific channels. We agree on a wholesale price for each SKU, based on the Japanese retail price range we set together, and payment timing and method are written into the contract. If a first order is needed, the quantity is based on the Japan Scan and the launch plan, not a fixed number.',
+          'With Marketing Only, you keep your current distributor, Amazon listings or online store, and we handle localization, ad creatives and campaigns, and influencer marketing in Japan. Existing sellers often choose this model. If you already sell on Amazon Japan or have a distributor, we review your current channels first and agree on pricing rules in writing to protect your existing partners. You can also book individual services, such as influencer casting or website localization.',
+          'In both models, every cost line — what you pay, what Faise pays and what goes to partners — is listed in the proposal before you sign. We work with you in English and do the work in Japanese, with a network of more than 1,000 Japanese influencers across Instagram, TikTok, YouTube and X. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and Katana, a Japanese marketing firm. For Cyspera by scientis, we sold more than 10,000 units within three months of launch, handling localization, the Japanese online store, ad creatives and campaigns, influencer marketing and fulfillment.',
+          'If you are weighing partner models, start with a free one-page Japan Scan: tell us about your product and we will reply within 2 business days with your likely buyers, price range, key selling points and best channels, and an honest view on whether Japan is right for you.',
+        ],
+        caseStudy: true,
+      },
+    ],
+    faq: [
+      { q: 'What is the difference between an exclusive license partner and a distributor in Japan?', a: 'A wholesale-purchase distributor buys your product and resells it through its own channels, and is often focused on trade and logistics. An exclusive license partner that also runs marketing takes on both sales channels and consumer-facing marketing for Japan for an agreed term. What each partner covers depends on the agreement, so confirm the scope in writing.' },
+      { q: 'What does Marketing Only mean?', a: 'Marketing Only means you keep your current sales setup — your distributor, Amazon Japan listings or online store — and the agency runs marketing in Japan: localization, ad creatives and campaigns, and influencer marketing. It often suits brands that already sell in Japan but want stronger demand.' },
+      { q: 'Should we give a Japanese partner exclusive rights?', a: 'Exclusivity can help secure a committed partner for a new entry, but it concentrates your Japan business in one company. Consider limiting it by channel, product or period, linking renewal to agreed measures, and having the agreement reviewed by a qualified legal adviser.' },
+      { q: 'Can we keep our distributor and still use a marketing agency in Japan?', a: 'Yes. In a marketing-only arrangement, your distributor continues to sell and the agency runs marketing alongside it. Agree early who updates product pages, who handles customer questions from campaigns and how results are shared.' },
+      { q: 'Do we need a Japanese company to work with a Japan partner?', a: 'Not to start. A partner in Japan can act as the importer, and overseas companies can work with distributors or agencies from abroad. Whether an entity makes sense later depends on your volume and plans.' },
+      { q: 'How do we start with LAUNCH NINJA by Faise?', a: 'Send a message through the contact form on the LAUNCH NINJA page. We reply within 2 business days with a free one-page Japan Scan, and then propose either an Exclusive License or Marketing Only, with every cost line listed before you sign.' },
+    ],
+  },
+  {
     slug: 'japan-market-entry-cost',
     title: 'How Much Does It Cost to Enter the Japanese Market? A Budget Guide for Overseas Brands by LAUNCH NINJA by Faise',
     h1: 'How much does it cost to enter the Japanese market?',
