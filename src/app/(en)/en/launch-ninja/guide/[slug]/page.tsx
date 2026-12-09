@@ -1,15 +1,43 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import Image from 'next/image'
 import { display, serif } from '@/lib/jl-fonts-en'
 import { notFound } from 'next/navigation'
 import FaqList from '@/components/FaqList'
-import Image from 'next/image'
-import { GuideNav, GuideBreadcrumb, FitCheckBox, GuideFigure, CaseStudyBlock, AuthorBox, Footer } from '@/components/views/JapanGuideParts'
-import { GUIDE_AUTHOR, GUIDE_BASE, guideImage, japanGuideBySlug, japanGuides } from '@/lib/japan-guides'
+import TypographicCover, { coverVariant } from '@/components/guide/TypographicCover'
+import {
+  ArticleCta,
+  ArticleImage,
+  BackToTop,
+  BulletList,
+  Callout,
+  Checklist,
+  DataTable,
+  PullQuote,
+  RelatedCards,
+  SectionHeading,
+  StepFlow,
+  TableOfContents,
+  Takeaways,
+  proseClass,
+} from '@/components/guide/visuals'
+import { GuideNav, GuideBreadcrumb, AuthorBox, CaseStudyBlock, GuideFigure, Footer, CONTACT_HREF } from '@/components/views/JapanGuideParts'
+import { GUIDE_AUTHOR, GUIDE_BASE, guideCoverAsset, isTypographicCover, japanGuideBySlug, japanGuidePlain, japanGuides, type Guide } from '@/lib/japan-guides'
 import { JAPAN_LAUNCH_PATH_EN } from '@/lib/japan-launch'
+import { readingMinutes } from '@/lib/reading-time'
 import { SITE_URL, ORG_ID, FOUNDER_ID, FOUNDER_LINKEDIN_URL } from '@/lib/site'
 
-const container = 'mx-auto w-full max-w-[760px] px-6 md:px-10'
+const prose = proseClass('ninja')
+const LEGAL_NOTE = 'This guide is general information, not legal advice.'
+const headingText = (h2: string) => h2.replace(/^\d+\.\s*/, '')
+
+const CTA_COPY = {
+  kicker: 'LAUNCH NINJA',
+  title: 'Looking for a marketing agency in Japan?',
+  body: 'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas brands. Tell us about your product, and within 2 business days we’ll send you a free one-page Japan Scan with our honest view on whether Japan is right for you.',
+  primary: { href: CONTACT_HREF, label: 'Contact us →' },
+  secondary: { href: JAPAN_LAUNCH_PATH_EN, label: 'See how LAUNCH NINJA works' },
+}
 
 export function generateStaticParams() {
   return japanGuides.map((g) => ({ slug: g.slug }))
@@ -19,7 +47,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   const g = japanGuideBySlug(params.slug)
   if (!g) return {}
   const path = `${GUIDE_BASE}/${g.slug}`
-  const cover = guideImage(g.cover)
+  const cover = guideCoverAsset(g)
   return {
     title: `${g.title} | Faise`,
     description: g.description,
@@ -41,14 +69,45 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
 
 const fmtDate = (d: string) => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })
 
+function CoverThumb({ g }: { g: Guide }) {
+  if (isTypographicCover(g.cover)) {
+    return (
+      <TypographicCover variant={coverVariant(g.slug)}>
+        <p className="font-inter text-[10px] font-semibold uppercase tracking-[0.22em] text-beni">Launch Ninja</p>
+        <p className="font-mincho text-[15px] font-bold leading-[1.35] text-sumi sm:text-[17px]">{g.h1}</p>
+      </TypographicCover>
+    )
+  }
+  const t = guideCoverAsset(g)
+  return (
+    <span className="relative block aspect-[3/2] bg-[#f3f1ec]">
+      <Image src={t.src} alt="" fill sizes="(min-width: 640px) 480px, 100vw" className="object-cover" />
+    </span>
+  )
+}
+
+function Body({ text }: { text: string }) {
+  if (text.startsWith(LEGAL_NOTE)) {
+    return <Callout tone="ninja" kind="caution" title="Note" text={text} />
+  }
+  return <p className={`mt-5 ${prose}`}>{text}</p>
+}
+
 export default function JapanGuidePage({ params }: { params: { slug: string } }) {
   const g = japanGuideBySlug(params.slug)
   if (!g) notFound()
   const url = `${SITE_URL}${GUIDE_BASE}/${g.slug}`
-  const others = japanGuides.filter((o) => o.slug !== g.slug)
-  const cover = guideImage(g.cover)
+  const others = japanGuides.filter((o) => o.slug !== g.slug).slice(0, 4)
+  const cover = guideCoverAsset(g)
+  const minutes = readingMinutes(japanGuidePlain(g), 'en')
+  const mid = Math.floor(g.sections.length / 2)
+  const typed = isTypographicCover(g.cover)
 
-  // 構造化データ（ページに表示している本文・FAQと同じテキストのみ）
+  const toc = [
+    ...g.sections.map((s, i) => ({ id: `s${i + 1}`, text: headingText(s.h2) })),
+    { id: 'faq', text: 'FAQ' },
+  ]
+
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -89,132 +148,92 @@ export default function JapanGuidePage({ params }: { params: { slug: string } })
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <GuideNav />
 
-      <article className="pt-28 pb-16 md:pt-40 md:pb-24">
-        <div className={container}>
-          <GuideBreadcrumb current={g.h1} />
+      <article id="guide-top" className="pt-28 pb-8 md:pt-36">
+        <div className="mx-auto grid w-full max-w-[1100px] gap-x-12 px-5 md:px-8 lg:grid-cols-[minmax(0,720px)_232px] lg:justify-center">
+          <div className="min-w-0">
+            <GuideBreadcrumb current={g.h1} />
 
-          <p className="flex items-center gap-3 font-inter text-[11px] md:text-[12px] font-medium tracking-[0.28em] uppercase text-brand">
-            <span className="block h-px w-7 bg-gradient-to-r from-brand-sky to-brand" />
-            Japan Guide
-          </p>
-          <h1 className="mt-5 text-[clamp(24px,4.4vw,38px)] font-medium leading-[1.4] tracking-[0.01em]">{g.h1}</h1>
-          <p className="mt-5 text-[12.5px] tracking-[0.02em] text-[#777]">
-            Updated <time dateTime={g.updated}>{fmtDate(g.updated)}</time> · By{' '}
-            <a href={FOUNDER_LINKEDIN_URL} target="_blank" rel="noopener" className="underline decoration-[#ccc] underline-offset-4 hover:text-brand">{GUIDE_AUTHOR.name}</a>, {GUIDE_AUTHOR.jobTitle}
-          </p>
-          <GuideFigure img={g.cover} priority />
-          <p className="mt-8 text-[16px] leading-[1.9] text-[#444]">{g.lead}</p>
+            <p className="flex items-center gap-3 font-inter text-[11px] font-semibold uppercase tracking-[0.28em] text-beni md:text-[12px]">
+              <span className="block h-px w-7 bg-beni/50" />
+              Japan Guide
+            </p>
 
-          {/* 結論を先に（AIの引用はページ上部に集中するため） */}
-          <section aria-labelledby="summary" className="mt-8 rounded-sm border border-brand/25 bg-white px-6 py-6 shadow-[0_14px_32px_-26px_rgba(20,24,92,0.5)]">
-            <h2 id="summary" className="text-[14px] font-medium tracking-[0.04em] text-brand">Key takeaways</h2>
-            <ul className="mt-3 space-y-2.5">
-              {g.summary.map((t) => (
-                <li key={t} className="flex gap-3 text-[15.5px] font-medium leading-[1.8] text-[#222]">
-                  <span aria-hidden="true" className="mt-[0.7em] h-[6px] w-[6px] shrink-0 rounded-full bg-gradient-to-br from-brand-sky to-brand" />
-                  {t}
-                </li>
-              ))}
-            </ul>
-          </section>
+            {typed ? (
+              <TypographicCover variant={coverVariant(g.slug)} className="mt-6">
+                <p className="font-inter text-[11px] font-semibold uppercase tracking-[0.28em] text-beni">Launch Ninja</p>
+                <h1 className="max-w-[18em] font-mincho text-[clamp(26px,4vw,40px)] font-bold leading-[1.25] text-sumi">{g.h1}</h1>
+                <p className="font-inter text-[11px] font-medium uppercase tracking-[0.2em] text-sumi/60">Japan Guide · Faise</p>
+              </TypographicCover>
+            ) : (
+              <>
+                <h1 className="mt-5 font-mincho text-[clamp(26px,4.2vw,40px)] font-bold leading-[1.3]">{g.h1}</h1>
+                {typeof g.cover === 'string' && <GuideFigure img={g.cover} priority />}
+              </>
+            )}
 
-          <nav aria-label="Contents" className="mt-10 rounded-sm bg-brand-tint px-6 py-6">
-            <p className="text-[13px] font-medium tracking-[0.04em] text-brand-navy">Contents</p>
-            <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-[14.5px] leading-[1.7] text-[#333] marker:text-brand">
-              {g.sections.map((s, i) => (
-                <li key={i}>
-                  <a href={`#s${i + 1}`} className="hover:text-brand">{s.h2.replace(/^\d+\.\s*/, '')}</a>
-                </li>
-              ))}
-              <li>
-                <a href="#faq" className="hover:text-brand">FAQ</a>
-              </li>
-            </ol>
-          </nav>
+            <p className="mt-5 text-[13px] leading-[1.7] text-[#666]">
+              Published <time dateTime={g.published}>{fmtDate(g.published)}</time>
+              <span aria-hidden="true"> · </span>
+              Updated <time dateTime={g.updated}>{fmtDate(g.updated)}</time>
+              <span aria-hidden="true"> · </span>
+              {minutes} min read
+              <span aria-hidden="true"> · </span>
+              By <a href={FOUNDER_LINKEDIN_URL} target="_blank" rel="noopener" className="underline decoration-[#ccc] underline-offset-4 hover:text-beni">{GUIDE_AUTHOR.name}</a>, {GUIDE_AUTHOR.jobTitle}
+            </p>
 
-          {g.sections.map((s, i) => (
-            <section key={i} id={`s${i + 1}`} className="mt-14 scroll-mt-28">
-              <h2 className="border-l-[3px] border-brand pl-4 text-[clamp(19px,2.6vw,24px)] font-medium leading-[1.5]">{s.h2}</h2>
-              {s.body.map((p, j) => (
-                <p key={j} className="mt-5 text-[16px] leading-[1.9] text-[#444]">{p}</p>
-              ))}
-              {s.list &&
-                (s.ordered ? (
-                  <ol className="mt-5 list-decimal space-y-2.5 pl-6 text-[16px] leading-[1.85] text-[#333] marker:font-medium marker:text-brand">
-                    {s.list.map((li) => <li key={li}>{li}</li>)}
-                  </ol>
-                ) : (
-                  <ul className="mt-5 space-y-2.5">
-                    {s.list.map((li) => (
-                      <li key={li} className="flex gap-3 text-[16px] leading-[1.85] text-[#333]">
-                        <span aria-hidden="true" className="mt-[0.75em] h-[5px] w-[5px] shrink-0 rounded-full bg-gradient-to-br from-brand-sky to-brand" />
-                        {li}
-                      </li>
-                    ))}
-                  </ul>
-                ))}
-              {s.table && (
-                <div className="mt-6 overflow-x-auto">
-                  <table className="w-full min-w-[560px] border-collapse text-left text-[14.5px] leading-[1.7]">
-                    <caption className="mb-2 text-left text-[13px] font-medium text-[#555]">{s.table.caption}</caption>
-                    <thead>
-                      <tr className="bg-brand-tint">
-                        {s.table.head.map((h, k) => (
-                          <th key={k} scope="col" className="border border-[#e3e2dd] px-4 py-3 font-medium text-brand-navy">{h}</th>
-                        ))}
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {s.table.rows.map((row) => (
-                        <tr key={row[0]}>
-                          {row.map((cell, k) =>
-                            k === 0 ? (
-                              <th key={k} scope="row" className="border border-[#e3e2dd] px-4 py-3 font-medium text-[#222]">{cell}</th>
-                            ) : (
-                              <td key={k} className="border border-[#e3e2dd] px-4 py-3 text-[#444]">{cell}</td>
-                            ),
-                          )}
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-              )}
-              {s.caseStudy && <CaseStudyBlock />}
-              {s.figure && <GuideFigure img={s.figure.img} caption={s.figure.caption} />}
+            <p className={`mt-8 ${prose}`}>{g.lead}</p>
+            <Takeaways tone="ninja" title="Key takeaways" items={g.summary} />
+            <TableOfContents label="Contents" items={toc} tone="ninja" className="mt-10 lg:hidden" />
+
+            {g.sections.map((s, i) => (
+              <section key={s.h2} className="mt-14">
+                <SectionHeading tone="ninja" n={i + 1} id={`s${i + 1}`}>{headingText(s.h2)}</SectionHeading>
+                {s.body.map((p, j) => <Body key={j} text={p} />)}
+                {s.quote && <PullQuote tone="ninja">{s.quote}</PullQuote>}
+                {s.callout && (
+                  <Callout tone="ninja" kind={s.callout.kind} title={s.callout.title} text={s.callout.text} items={s.callout.items} />
+                )}
+                {s.steps && <StepFlow tone="ninja" items={s.steps} />}
+                {!s.steps && s.list && s.ordered && <StepFlow tone="ninja" items={s.list.map((li) => ({ title: li }))} />}
+                {s.checklist && <Checklist tone="ninja" title={s.checklist.title} items={s.checklist.items} />}
+                {s.list && !s.ordered && !s.checklist && <BulletList tone="ninja" items={s.list} />}
+                {s.table && <DataTable tone="ninja" caption={s.table.caption} head={s.table.head} rows={s.table.rows} />}
+                {s.caseStudy && <CaseStudyBlock />}
+                {s.figure && <GuideFigure img={s.figure.img} caption={s.figure.caption} />}
+                {s.image && <ArticleImage src={s.image.src} alt={s.image.alt} caption={s.image.caption} />}
+                {i === mid && <ArticleCta tone="ninja" {...CTA_COPY} />}
+              </section>
+            ))}
+
+            <section id="faq" className="mt-16 scroll-mt-28">
+              <SectionHeading tone="ninja" n={g.sections.length + 1} id="faq-heading">Frequently asked questions</SectionHeading>
+              <FaqList items={g.faq} className="mt-4" qClass="text-beni" />
             </section>
-          ))}
 
-          <section id="faq" className="mt-16 scroll-mt-28">
-            <h2 className="border-l-[3px] border-brand pl-4 text-[clamp(19px,2.6vw,24px)] font-medium leading-[1.5]">Frequently asked questions</h2>
-            <FaqList items={g.faq} className="mt-6" />
-          </section>
+            <ArticleCta tone="ninja" {...CTA_COPY} />
+            <AuthorBox />
+          </div>
 
-          <AuthorBox />
-
-          <FitCheckBox />
-
-          <aside className="mt-14">
-            <p className="text-[13px] font-medium tracking-[0.04em] text-[#777]">More guides</p>
-            <ul className="mt-3 divide-y divide-[#ecebe7] border-y border-[#ecebe7]">
-              {others.map((o) => {
-                const t = guideImage(o.cover)
-                return (
-                  <li key={o.slug}>
-                    <Link href={`${GUIDE_BASE}/${o.slug}`} className="group flex items-center gap-4 py-4 text-[15.5px] leading-[1.6] hover:text-brand">
-                      <span className="relative block aspect-[3/2] w-[96px] shrink-0 overflow-hidden rounded-sm bg-[#f3f1ec]">
-                        <Image src={t.src} alt="" fill sizes="96px" className="object-cover" />
-                      </span>
-                      {o.h1}
-                    </Link>
-                  </li>
-                )
-              })}
-            </ul>
+          <aside className="hidden lg:block">
+            <div className="sticky top-24">
+              <TableOfContents label="Contents" items={toc} tone="ninja" />
+            </div>
           </aside>
         </div>
+
+        <RelatedCards
+          tone="ninja"
+          title="More guides"
+          items={others.map((o) => ({
+            href: `${GUIDE_BASE}/${o.slug}`,
+            heading: o.h1,
+            cover: <CoverThumb g={o} />,
+          }))}
+          footer={<Link href={GUIDE_BASE} className="font-medium text-beni underline underline-offset-4">All guides</Link>}
+        />
       </article>
 
+      <BackToTop href="#guide-top" label="Back to top" />
       <Footer />
     </main>
   )

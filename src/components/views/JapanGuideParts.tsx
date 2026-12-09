@@ -124,6 +124,9 @@ export function AuthorBox() {
         <p className="mt-2 text-[14px] leading-[1.8] text-[#555]">
           Grew up partly in the United States (seven years of childhood). Worked at Sony in marketing and business development (2021–2023) and at Katana Inc. (2023–2025), then founded Faise in 2025 to bring great products from abroad to Japanese consumers.
         </p>
+        <p className="mt-3 text-[13px] leading-[1.75] text-[#666]">
+          LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas brands. Faise Inc., 4-18-25 Oi, Shinagawa-ku, Tokyo. Founded December 2025.
+        </p>
         <a href={FOUNDER_LINKEDIN_URL} target="_blank" rel="noopener" className="mt-2 inline-block text-[13px] font-medium text-brand hover:text-brand-navy">LinkedIn ↗</a>
       </div>
     </aside>
