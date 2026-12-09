@@ -5,6 +5,7 @@
 // ※市場規模などの数字は出典なしでは書かない。法規制は一般的な解説にとどめ、最終確認は専門家・公式資料を促す。
 
 import { hero, images } from './japan-launch'
+import type { GuideCallout, GuideChecklist, GuideImageBlock, GuideStep, GuideTable } from './guide-blocks'
 
 // 記事で使う写真（Japan Launch LP と同じイメージ素材。public/images/japan-launch）
 export type GuideImageKey = 'hero' | 'gadgets' | 'lifestyle' | 'beauty' | 'tokyo' | 'shoot'
@@ -13,16 +14,37 @@ export function guideImage(key: GuideImageKey) {
   return { src: img.src, w: img.w, h: img.h, alt: img.alt.en }
 }
 
+// 写真の使い回しを避ける記事は、タイトルを載せたタイポグラフィ表紙にする（public/images/guide/en/<slug>.png が OGP）
+export type GuideCover = GuideImageKey | { type: 'typographic' }
+
+export function isTypographicCover(cover: GuideCover): cover is { type: 'typographic' } {
+  return typeof cover !== 'string'
+}
+
+export function guideCoverAsset(g: { cover: GuideCover; h1: string; slug: string }) {
+  if (typeof g.cover === 'string') {
+    const img = guideImage(g.cover)
+    return { src: img.src, w: img.w, h: img.h, alt: img.alt }
+  }
+  return { src: `/images/guide/en/${g.slug}.png`, w: 1200, h: 630, alt: g.h1 }
+}
+
 export type GuideSection = {
   h2: string
   body: string[]
   list?: string[]
   ordered?: boolean
-  table?: { caption: string; head: string[]; rows: string[][] }
+  table?: GuideTable
   // セクション末尾の写真（キャプション付き）
   figure?: { img: GuideImageKey; caption: string }
   // Cyspera の事例ブロック（商品写真・実施内容・実際のインフルエンサー投稿）を表示する
   caseStudy?: boolean
+  // 以下は任意。既存記事は未指定のままでよい。
+  callout?: GuideCallout
+  steps?: GuideStep[]
+  checklist?: GuideChecklist
+  quote?: string
+  image?: GuideImageBlock
 }
 
 export type Guide = {
@@ -34,8 +56,8 @@ export type Guide = {
   summary: string[]
   published: string
   updated: string
-  // 記事冒頭のメイン写真（OG 画像・構造化データの image にも使う）
-  cover: GuideImageKey
+  // 記事冒頭のメイン写真、またはタイポグラフィ表紙（OG 画像・構造化データの image にも使う）
+  cover: GuideCover
   sections: GuideSection[]
   faq: { q: string; a: string }[]
 }
@@ -63,14 +85,15 @@ export const japanGuides: Guide[] = [
     ],
     published: '2026-12-09',
     updated: '2026-12-09',
-    cover: 'hero',
+    cover: { type: 'typographic' },
     sections: [
       {
         h2: '1. Start with two questions: who sells, and who creates demand?',
         body: [
-          'When overseas brands compare Japan partners, the conversation often starts with money. Price matters, but it is easier to judge once you know what the partner will actually do. Two questions make the difference clear. Who sells: who holds the stock, owns the storefronts and marketplace accounts, and handles orders and customer support in Japan? And who creates demand: who rewrites your message for Japanese buyers, works with Japanese creators, and runs the campaigns that bring shoppers to the product?',
+          'When overseas brands compare Japan partners, the conversation often starts with money. Two questions make the difference clear. Who sells: who holds the stock, owns the storefronts and marketplace accounts, and handles orders and customer support in Japan? And who creates demand: who rewrites your message for Japanese buyers, works with Japanese creators, and runs the campaigns that bring shoppers to the product?',
           'A partner can be strong at one and weak at the other. A distributor with long-standing retail relationships may get your product onto shelves, yet expect you to create the consumer demand that pulls it off them. A marketing agency may produce strong content and campaigns, yet have no role in import or distribution. Neither is a problem if you know it in advance and fill the gap yourself or with another partner. For the broader sequence of entering Japan, see How to enter the Japanese market.',
         ],
+        quote: 'Price matters, but it is easier to judge once you know what the partner will actually do.',
       },
       {
         h2: '2. Three common partner models for Japan',
@@ -118,15 +141,20 @@ export const japanGuides: Guide[] = [
       {
         h2: '6. Exclusivity: useful, but scope it',
         body: [
-          'Exclusivity is common in Japan. A partner that invests in building awareness for a new brand often wants protection from competitors who would benefit from that work, and for a first entry an exclusive arrangement can help secure that commitment. The risk is granting broad, unconditional exclusivity to a partner whose ability or willingness to build the market is not yet clear.',
+          'Exclusivity is common in Japan. A partner that invests in building awareness for a new brand often wants protection from competitors who would benefit from that work, and for a first entry an exclusive arrangement can help secure that commitment.',
           'A practical approach is to scope exclusivity rather than treat it as all or nothing:',
         ],
-        list: [
-          'By channel: exclusive for certain channels, such as your own online store and marketplaces, while others stay open.',
-          'By product: exclusive for specific SKUs or product lines rather than your whole range.',
-          'By period: an initial term with renewal linked to agreed activity or sales measures.',
-          'By performance: a clear process for review, and what happens if agreed targets are not met.',
-          'Legal review: competition law can apply to exclusive arrangements, so have the draft reviewed by a qualified legal adviser in Japan before signing.',
+        callout: {
+          kind: 'caution',
+          title: 'Caution',
+          text: 'The risk is granting broad, unconditional exclusivity to a partner whose ability or willingness to build the market is not yet clear.',
+        },
+        steps: [
+          { title: 'By channel', text: 'Exclusive for certain channels, such as your own online store and marketplaces, while others stay open.' },
+          { title: 'By product', text: 'Exclusive for specific SKUs or product lines rather than your whole range.' },
+          { title: 'By period', text: 'An initial term with renewal linked to agreed activity or sales measures.' },
+          { title: 'By performance', text: 'A clear process for review, and what happens if agreed targets are not met.' },
+          { title: 'Legal review', text: 'Competition law can apply to exclusive arrangements, so have the draft reviewed by a qualified legal adviser in Japan before signing.' },
         ],
       },
       {
@@ -150,16 +178,18 @@ export const japanGuides: Guide[] = [
       {
         h2: '9. Questions to ask any Japan partner before you sign',
         body: [],
-        list: [
-          'Who will sell the product in Japan, and in whose name are the storefronts and marketplace accounts?',
-          'What consumer-facing marketing is included — Japanese localization, creator content, ads — and who pays for media and creator fees?',
-          'Is exclusivity requested? For which products, channels, territory and period, and is renewal linked to agreed measures?',
-          'How is the wholesale price set, and how are payment timing and method written into the contract?',
-          'Is there a minimum order or sales commitment, and how is it decided?',
-          'How will results be reported, how often, and in which language?',
-          'Who handles import, certification such as PSE or Giteki, logistics and Japanese customer support?',
-          'When the agreement ends, what happens to accounts, Japanese content, reviews and customer relationships?',
-        ],
+        checklist: {
+          items: [
+            'Who will sell the product in Japan, and in whose name are the storefronts and marketplace accounts?',
+            'What consumer-facing marketing is included — Japanese localization, creator content, ads — and who pays for media and creator fees?',
+            'Is exclusivity requested? For which products, channels, territory and period, and is renewal linked to agreed measures?',
+            'How is the wholesale price set, and how are payment timing and method written into the contract?',
+            'Is there a minimum order or sales commitment, and how is it decided?',
+            'How will results be reported, how often, and in which language?',
+            'Who handles import, certification such as PSE or Giteki, logistics and Japanese customer support?',
+            'When the agreement ends, what happens to accounts, Japanese content, reviews and customer relationships?',
+          ],
+        },
       },
       {
         h2: '10. How LAUNCH NINJA by Faise offers these models',
@@ -198,15 +228,16 @@ export const japanGuides: Guide[] = [
     ],
     published: '2026-12-08',
     updated: '2026-12-08',
-    cover: 'lifestyle',
+    cover: { type: 'typographic' },
     sections: [
       {
         h2: '1. Why there is no single price for entering Japan',
         body: [
-          'Search for the cost of Japan market entry and you will find budget tiers that range from a few thousand dollars to millions. Both ends can be true, because they describe different projects. A brand that lists an existing product on a Japanese marketplace and ships from abroad has a very different budget from a brand that incorporates in Tokyo, rents an office and hires a team.',
+          'Search for the cost of Japan market entry and you will find budget tiers that range from a few thousand dollars to millions. Both ends can be true, because they describe different projects.',
           'A more useful way to start is to decide which functions will actually sit in Japan — selling, stock, customer support, marketing, people — and who will run each one. Most overseas consumer brands enter in one of three broad ways:',
           'None of these is right for every brand. What matters for the budget is that each one moves cost and risk to a different place. For the full sequence of steps, see How to enter the Japanese market.',
         ],
+        quote: 'A brand that lists an existing product on a Japanese marketplace and ships from abroad has a very different budget from a brand that incorporates in Tokyo, rents an office and hires a team.',
         table: {
           caption: 'Three common ways to enter Japan, and where the cost sits',
           head: ['Question', 'Sell from abroad', 'Work through a Japanese partner', 'Set up your own Japanese company'],
@@ -223,18 +254,21 @@ export const japanGuides: Guide[] = [
         body: [
           'Whatever route you choose, the same cost lines come up. Listing them early avoids the most common surprise: a budget that covers the store but not the work needed to bring buyers to it.',
         ],
-        list: [
-          'Market validation: checking whether Japanese buyers want the product at a price that works, against the local competitors they already know.',
-          'Product compliance: PSE for many electrical products, Giteki for devices with Bluetooth or Wi-Fi, and separate rules for cosmetics, food and other categories, plus Japanese labeling. This can mean testing, documents and specialist fees. See PSE and Giteki basics.',
-          'Trademark protection in Japan: the Japan Patent Office publishes its official application and registration fees; attorney fees come on top.',
-          'Import costs: customs duty for your product’s tariff classification, import consumption tax, broker fees and freight.',
-          'Logistics and fulfillment: cross-border shipping, or stock in a Japanese warehouse or marketplace fulfillment service, plus returns.',
-          'Sales channels: marketplace plans and sales fees, or the cost of building and running a Japanese online store.',
-          'Localization: Japanese product pages, packaging copy, manuals and brand messaging written for Japanese buyers rather than translated. See How to localize your brand for Japan.',
-          'Demand generation: influencer marketing, content, paid ads and marketplace promotions.',
-          'Japanese customer support: answering questions, handling orders and returns, and reviews.',
-          'Entity, office and people: only if you decide to set up your own company in Japan.',
-        ],
+        checklist: {
+          title: 'Cost lines in a Japan market entry budget',
+          items: [
+            'Market validation: checking whether Japanese buyers want the product at a price that works, against the local competitors they already know.',
+            'Product compliance: PSE for many electrical products, Giteki for devices with Bluetooth or Wi-Fi, and separate rules for cosmetics, food and other categories, plus Japanese labeling. This can mean testing, documents and specialist fees. See PSE and Giteki basics.',
+            'Trademark protection in Japan: the Japan Patent Office publishes its official application and registration fees; attorney fees come on top.',
+            'Import costs: customs duty for your product’s tariff classification, import consumption tax, broker fees and freight.',
+            'Logistics and fulfillment: cross-border shipping, or stock in a Japanese warehouse or marketplace fulfillment service, plus returns.',
+            'Sales channels: marketplace plans and sales fees, or the cost of building and running a Japanese online store.',
+            'Localization: Japanese product pages, packaging copy, manuals and brand messaging written for Japanese buyers rather than translated. See How to localize your brand for Japan.',
+            'Demand generation: influencer marketing, content, paid ads and marketplace promotions.',
+            'Japanese customer support: answering questions, handling orders and returns, and reviews.',
+            'Entity, office and people: only if you decide to set up your own company in Japan.',
+          ],
+        },
       },
       {
         h2: '3. Costs you can look up: published fees and taxes',
@@ -260,14 +294,18 @@ export const japanGuides: Guide[] = [
         h2: '5. The variable costs that decide results',
         body: [
           'A Japanese storefront does not create demand by itself. The costs that most often decide whether a launch works are variable, and they scale with how fast you want to grow:',
-          'Because these lines are flexible, they are also where a budget can be tested in small steps: a first set of creators, a first ad budget, a first marketplace event — then more of what works.',
         ],
-        list: [
-          'Japanese localization. Japanese buyers read details: full specifications, sizes, what is in the box, ingredients, use scenes and clear policies. Pages written for Japan usually perform better than translated ones, and the same copy feeds marketplaces, ads and packaging.',
-          'Influencer marketing. Cost depends on creator size and engagement, platform and format, the number of creators, usage rights for reusing posts as ads, and the agency work involved, such as casting, Japanese briefing and content checks. Sponsored posts must be clearly disclosed under Japan’s stealth marketing rules, in force since October 2023. See Influencer marketing in Japan.',
-          'Paid advertising. Marketplace ads on Amazon Japan and Rakuten, plus social and search ads, with creatives made for Japanese audiences. Strong creator posts can be reused as ad creatives, which spreads the cost of content across channels.',
-          'Reviews and customer experience. Early genuine reviews, fast and polite Japanese support, and careful packaging and delivery. Never offer rewards in exchange for reviews.',
-          'Certification and compliance work. If your product needs PSE, Giteki or cosmetics approvals, testing and paperwork can take time as well as money, so start early.',
+        callout: {
+          kind: 'tip',
+          title: 'Tip',
+          text: 'Because these lines are flexible, they are also where a budget can be tested in small steps: a first set of creators, a first ad budget, a first marketplace event — then more of what works.',
+        },
+        steps: [
+          { title: 'Japanese localization', text: 'Japanese buyers read details: full specifications, sizes, what is in the box, ingredients, use scenes and clear policies. Pages written for Japan usually perform better than translated ones, and the same copy feeds marketplaces, ads and packaging.' },
+          { title: 'Influencer marketing', text: 'Cost depends on creator size and engagement, platform and format, the number of creators, usage rights for reusing posts as ads, and the agency work involved, such as casting, Japanese briefing and content checks. Sponsored posts must be clearly disclosed under Japan’s stealth marketing rules, in force since October 2023. See Influencer marketing in Japan.' },
+          { title: 'Paid advertising', text: 'Marketplace ads on Amazon Japan and Rakuten, plus social and search ads, with creatives made for Japanese audiences. Strong creator posts can be reused as ad creatives, which spreads the cost of content across channels.' },
+          { title: 'Reviews and customer experience', text: 'Early genuine reviews, fast and polite Japanese support, and careful packaging and delivery. Never offer rewards in exchange for reviews.' },
+          { title: 'Certification and compliance work', text: 'If your product needs PSE, Giteki or cosmetics approvals, testing and paperwork can take time as well as money, so start early.' },
         ],
       },
       {
@@ -306,14 +344,16 @@ export const japanGuides: Guide[] = [
       {
         h2: '8. Questions to ask before you approve a Japan budget',
         body: [],
-        list: [
-          'Which functions must sit in Japan now, and which can a partner handle?',
-          'Has the product cleared Japanese certification and labeling, and who pays for testing?',
-          'Which costs are fixed by platforms or law, and have we checked them on the official pages?',
-          'What share of the budget goes to bringing buyers in — content, creators and ads — rather than infrastructure?',
-          'What will we measure after the first one to three months, and what result releases the next stage of spend?',
-          'In any partner proposal, is every cost line, the term and the exit written down?',
-        ],
+        checklist: {
+          items: [
+            'Which functions must sit in Japan now, and which can a partner handle?',
+            'Has the product cleared Japanese certification and labeling, and who pays for testing?',
+            'Which costs are fixed by platforms or law, and have we checked them on the official pages?',
+            'What share of the budget goes to bringing buyers in — content, creators and ads — rather than infrastructure?',
+            'What will we measure after the first one to three months, and what result releases the next stage of spend?',
+            'In any partner proposal, is every cost line, the term and the exit written down?',
+          ],
+        },
       },
       {
         h2: '9. How LAUNCH NINJA by Faise can help',
@@ -348,7 +388,7 @@ export const japanGuides: Guide[] = [
     ],
     published: '2026-12-07',
     updated: '2026-12-07',
-    cover: 'tokyo',
+    cover: { type: 'typographic' },
     sections: [
       {
         h2: '1. What Rakuten Ichiba is, and how it differs from Amazon Japan',
@@ -383,13 +423,16 @@ export const japanGuides: Guide[] = [
           'Rakuten’s FAQ also lists product types that overseas merchants cannot sell on Rakuten Ichiba, including raw foods, fresh produce, seeds for farming, pet foods, liquid chemicals or cleaning products, weapons, CBD and used products. Check the current list with Rakuten before you plan your range.',
           'Rakuten Ichiba’s Japanese-language merchant guidance also states that every applicant goes through screening, and that Rakuten does not publish the reasons or criteria behind screening results.',
         ],
-        list: [
-          'Japanese capabilities: highly proficient Japanese for store setup, customer support, page maintenance, order and return management, and marketing campaigns. The merchant system, RMS (Rakuten Merchant Server), is only provided in Japanese.',
-          'Established logistics: a reliable way to ship products to end users in Japan.',
-          'Applicable products: all items must comply with Japanese law, and Rakuten may ask for supplemental documents about certain products during screening.',
-          'Foreign-exchange risk: products are sold in Japanese yen.',
-          'A qualified credit report: the business must be incorporated, and Rakuten may ask for a Creditsafe report score or a Dun & Bradstreet D-U-N-S number.',
-        ],
+        checklist: {
+          title: 'What Rakuten lists as requirements',
+          items: [
+            'Japanese capabilities: highly proficient Japanese for store setup, customer support, page maintenance, order and return management, and marketing campaigns. The merchant system, RMS (Rakuten Merchant Server), is only provided in Japanese.',
+            'Established logistics: a reliable way to ship products to end users in Japan.',
+            'Applicable products: all items must comply with Japanese law, and Rakuten may ask for supplemental documents about certain products during screening.',
+            'Foreign-exchange risk: products are sold in Japanese yen.',
+            'A qualified credit report: the business must be incorporated, and Rakuten may ask for a Creditsafe report score or a Dun & Bradstreet D-U-N-S number.',
+          ],
+        },
       },
       {
         h2: '4. Shipping and product compliance',
@@ -408,15 +451,14 @@ export const japanGuides: Guide[] = [
       },
       {
         h2: '6. A shop is not a sales plan: bringing buyers to your store',
-        body: [
-          'Opening a shop is the start. A new Rakuten shop usually needs:',
-        ],
-        list: [
-          'Japanese product pages written for Japanese buyers — use scenes, full specifications, sizes, what is in the box and clear policies — rather than a translated English page. See How to localize your brand for Japan.',
-          'Early, genuine reviews from real buyers, supported by a product that matches its description and fast, polite Japanese support. Never offer rewards in exchange for reviews.',
-          'Rakuten advertising and campaigns. Rakuten’s FAQ says its e-commerce consultants advise on SEO, marketing and ads, page and banner design and email campaigns, and help with ad budgets and participation in events and campaigns. As a general guideline, Rakuten’s FAQ suggests allocating around 10% of sales to ads, while noting that it varies by merchant.',
-          'Marketplace events such as Rakuten Super SALE. Plan stock, pricing and pages ahead of events, following the schedule and rules Rakuten announces to merchants each time.',
-          'Traffic from outside Rakuten. Content from Japanese creators on Instagram, TikTok, YouTube and X can send interested buyers to the shop, and the best posts can be reused as ads and on product pages. Sponsored creator posts must be clearly disclosed under Japan’s stealth marketing rules. See Influencer marketing in Japan.',
+        body: ['A new Rakuten shop usually needs:'],
+        quote: 'Opening a shop is the start.',
+        steps: [
+          { title: 'Japanese product pages', text: 'Written for Japanese buyers — use scenes, full specifications, sizes, what is in the box and clear policies — rather than a translated English page. See How to localize your brand for Japan.' },
+          { title: 'Early, genuine reviews', text: 'From real buyers, supported by a product that matches its description and fast, polite Japanese support. Never offer rewards in exchange for reviews.' },
+          { title: 'Rakuten advertising and campaigns', text: 'Rakuten’s FAQ says its e-commerce consultants advise on SEO, marketing and ads, page and banner design and email campaigns, and help with ad budgets and participation in events and campaigns. As a general guideline, Rakuten’s FAQ suggests allocating around 10% of sales to ads, while noting that it varies by merchant.' },
+          { title: 'Marketplace events', text: 'Such as Rakuten Super SALE. Plan stock, pricing and pages ahead of events, following the schedule and rules Rakuten announces to merchants each time.' },
+          { title: 'Traffic from outside Rakuten', text: 'Content from Japanese creators on Instagram, TikTok, YouTube and X can send interested buyers to the shop, and the best posts can be reused as ads and on product pages. Sponsored creator posts must be clearly disclosed under Japan’s stealth marketing rules. See Influencer marketing in Japan.' },
         ],
       },
       {
@@ -482,7 +524,7 @@ export const japanGuides: Guide[] = [
     ],
     published: '2026-12-07',
     updated: '2026-12-07',
-    cover: 'tokyo',
+    cover: { type: 'typographic' },
     sections: [
       {
         h2: '1. What Makuake is — and what it is not',
@@ -499,23 +541,33 @@ export const japanGuides: Guide[] = [
           'Yes, in some cases and after screening. Makuake’s help center states that overseas project owners may be able to list depending on the application conditions, and that a prior review takes place. Makuake also notes that, in principle, only corporations can list from overseas, and that documents such as a company registry copy and an overseas-project review sheet are requested. Makuake also says an English version of the project page can be created alongside the Japanese page if you ask your curator before review.',
           'Makuake’s rules can change, so check its current help pages and talk to its team before you plan around them. The published conditions are:',
         ],
-        list: [
-          'The project page can be edited and managed in Japanese.',
-          'Users and supporters can be handled in Japanese.',
-          'Reward delivery is only within Japan.',
-          'For products, the certifications required in Japan are obtained (or planned) so the product can legally be sold there.',
-        ],
+        checklist: {
+          title: 'Published conditions for overseas owners',
+          items: [
+            'The project page can be edited and managed in Japanese.',
+            'Users and supporters can be handled in Japanese.',
+            'Reward delivery is only within Japan.',
+            'For products, the certifications required in Japan are obtained (or planned) so the product can legally be sold there.',
+          ],
+        },
       },
       {
         h2: '3. Importing another maker’s product: the exclusive-agreement rule',
         body: [
           'If your Japanese partner is listing a product made by an overseas manufacturer, Makuake’s published guidance for imported products matters. Makuake says it prohibits “inappropriate distribution of products made by other companies”, which includes distributing an overseas product in Japan without an exclusive agreement for the Japanese market. For imported-agent projects it asks for:',
         ],
-        list: [
-          'An exclusive agreement with the overseas maker for the Japanese market (a copy is submitted to the curator).',
-          'A clear statement on the project page that the product is imported.',
-          'No sales of the same product through other channels — other stores, marketplaces or crowdfunding sites — from the project start until reward delivery is complete. The third point is the one brands miss. If your product is already on Amazon Japan, or you plan to open Rakuten at the same time, Makuake may not be the right first step, or the timing needs planning. Discuss this with Makuake before building a launch calendar around it.',
-        ],
+        callout: {
+          kind: 'caution',
+          title: 'Caution',
+          text: 'The third point is the one brands miss. If your product is already on Amazon Japan, or you plan to open Rakuten at the same time, Makuake may not be the right first step, or the timing needs planning. Discuss this with Makuake before building a launch calendar around it.',
+        },
+        checklist: {
+          items: [
+            'An exclusive agreement with the overseas maker for the Japanese market (a copy is submitted to the curator).',
+            'A clear statement on the project page that the product is imported.',
+            'No sales of the same product through other channels — other stores, marketplaces or crowdfunding sites — from the project start until reward delivery is complete.',
+          ],
+        },
       },
       {
         h2: '4. The review: three steps, several weeks',
@@ -525,13 +577,14 @@ export const japanGuides: Guide[] = [
       },
       {
         h2: '5. A campaign page is not a campaign',
-        body: ['A listing on a platform does not bring buyers by itself. A project usually needs:'],
-        list: [
-          'A Japanese page written for Japanese buyers — story, specifications, use scenes — not a translation of an English page. See How to localize your brand for Japan.',
-          'Content from Japanese creators so that people outside the platform’s own audience see the product. See Influencer marketing in Japan. Paid creator posts must be clearly disclosed under Japan’s stealth-marketing rules.',
-          'Paid advertising that points to the page, using the best creator posts as ads.',
-          'Fast, polite Japanese support for questions during the project.',
-          'A plan for delivery and after-sales inside Japan once the project ends.',
+        body: ['A project usually needs:'],
+        quote: 'A listing on a platform does not bring buyers by itself.',
+        steps: [
+          { title: 'A Japanese page', text: 'Written for Japanese buyers — story, specifications, use scenes — not a translation of an English page. See How to localize your brand for Japan.' },
+          { title: 'Content from Japanese creators', text: 'So that people outside the platform’s own audience see the product. See Influencer marketing in Japan. Paid creator posts must be clearly disclosed under Japan’s stealth-marketing rules.' },
+          { title: 'Paid advertising', text: 'That points to the page, using the best creator posts as ads.' },
+          { title: 'Japanese support', text: 'Fast, polite Japanese support for questions during the project.' },
+          { title: 'Delivery and after-sales', text: 'A plan for delivery and after-sales inside Japan once the project ends.' },
         ],
       },
       {
@@ -1079,7 +1132,7 @@ export const japanGuides: Guide[] = [
     ],
     published: '2026-12-05',
     updated: '2026-12-05',
-    cover: 'tokyo',
+    cover: { type: 'typographic' },
     sections: [
       {
         h2: '1. Set up the account and the import side',
@@ -1149,7 +1202,7 @@ export const japanGuides: Guide[] = [
     ],
     published: '2026-12-05',
     updated: '2026-12-05',
-    cover: 'lifestyle',
+    cover: { type: 'typographic' },
     sections: [
       {
         h2: '1. Copy and tone',
@@ -1225,7 +1278,7 @@ export const japanGuides: Guide[] = [
     ],
     published: '2026-12-05',
     updated: '2026-12-05',
-    cover: 'gadgets',
+    cover: { type: 'typographic' },
     sections: [
       {
         h2: '1. PSE: electrical products',
@@ -1273,3 +1326,26 @@ export const japanGuides: Guide[] = [
 ]
 
 export const japanGuideBySlug = (slug: string) => japanGuides.find((g) => g.slug === slug)
+
+function sectionPlain(s: GuideSection): string[] {
+  return [
+    s.h2,
+    ...s.body,
+    ...(s.list ?? []),
+    s.table ? [s.table.caption, ...s.table.head, ...s.table.rows.flat()].join('\n') : '',
+    s.figure?.caption ?? '',
+    s.quote ?? '',
+    s.callout?.title ?? '',
+    s.callout?.text ?? '',
+    ...(s.callout?.items ?? []),
+    ...(s.steps ?? []).flatMap((st) => [st.title, st.text ?? '']),
+    s.checklist?.title ?? '',
+    ...(s.checklist?.items ?? []),
+    s.image?.alt ?? '',
+    s.image?.caption ?? '',
+  ]
+}
+
+export function japanGuidePlain(g: Guide): string {
+  return [g.title, g.h1, g.description, g.lead, ...g.summary, ...g.sections.flatMap(sectionPlain), ...g.faq.flatMap((f) => [f.q, f.a])].join('\n')
+}

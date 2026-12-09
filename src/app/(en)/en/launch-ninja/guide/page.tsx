@@ -3,7 +3,8 @@ import Link from 'next/link'
 import { display, serif } from '@/lib/jl-fonts-en'
 import { GuideNav, GuideBreadcrumb, FitCheckBox, Footer } from '@/components/views/JapanGuideParts'
 import Image from 'next/image'
-import { GUIDE_BASE, guideImage, japanGuides } from '@/lib/japan-guides'
+import TypographicCover, { coverVariant } from '@/components/guide/TypographicCover'
+import { GUIDE_BASE, guideCoverAsset, isTypographicCover, japanGuides } from '@/lib/japan-guides'
 import { JAPAN_LAUNCH_PATH_EN } from '@/lib/japan-launch'
 import { SITE_URL } from '@/lib/site'
 
@@ -58,14 +59,21 @@ export default function JapanGuideIndex() {
           <p className="mt-6 text-[16px] leading-[1.9] text-[#444]">{description}</p>
           <ul className="mt-12 grid gap-10 md:grid-cols-3 md:gap-7">
             {japanGuides.map((g) => {
-              const c = guideImage(g.cover)
+              const c = guideCoverAsset(g)
               return (
                 <li key={g.slug}>
                   <Link href={`${GUIDE_BASE}/${g.slug}`} className="group block">
-                    <div className="relative aspect-[3/2] overflow-hidden rounded-sm bg-[#f3f1ec]">
-                      <Image src={c.src} alt={c.alt} fill sizes="(min-width: 768px) 270px, 100vw" className="object-cover transition-transform duration-700 group-hover:scale-[1.04]" />
-                    </div>
-                    <h2 className="mt-4 text-[17px] md:text-[18px] font-medium leading-[1.5] group-hover:text-brand">{g.h1}</h2>
+                    {isTypographicCover(g.cover) ? (
+                      <TypographicCover variant={coverVariant(g.slug)} className="rounded-sm ring-1 ring-sumi/10">
+                        <p className="font-inter text-[10px] font-semibold uppercase tracking-[0.2em] text-beni">Launch Ninja</p>
+                        <p className="font-mincho text-[15px] font-bold leading-[1.35] text-sumi">{g.h1}</p>
+                      </TypographicCover>
+                    ) : (
+                      <div className="relative aspect-[3/2] overflow-hidden rounded-sm bg-[#f3f1ec]">
+                        <Image src={c.src} alt={c.alt} fill sizes="(min-width: 768px) 270px, 100vw" className="object-cover transition-transform duration-700 group-hover:scale-[1.04]" />
+                      </div>
+                    )}
+                    <h2 className="mt-4 text-[17px] font-medium leading-[1.5] group-hover:text-beni md:text-[18px]">{g.h1}</h2>
                     <p className="mt-2 text-[14px] leading-[1.8] text-[#666]">{g.description}</p>
                   </Link>
                 </li>
