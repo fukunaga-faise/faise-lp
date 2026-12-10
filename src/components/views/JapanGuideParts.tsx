@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { ChevronRight } from 'lucide-react'
 import NinjaHeader from '@/components/NinjaHeader'
 import { Footer } from '@/components/CTA'
-import { JAPAN_LAUNCH_PATH_EN, images, track } from '@/lib/japan-launch'
+import { JAPAN_LAUNCH_PATH_EN, SHOW_CREATOR_CONTENT, images, track } from '@/lib/japan-launch'
 import { CTA_LABEL, CTA_SHORT, NINJA_NAME, SCAN_ANCHOR, cyspera, ninjaNav } from '@/lib/japan-ninja'
 import { GUIDE_AUTHOR, GUIDE_BASE, guideImage, type GuideImageKey } from '@/lib/japan-guides'
 import { FOUNDER_LINKEDIN_URL } from '@/lib/site'
@@ -84,6 +84,8 @@ export function CaseStudyBlock() {
           </ul>
         </div>
       </div>
+      {SHOW_CREATOR_CONTENT && (
+        <>
       <p className="mt-6 text-[13px] font-medium text-[#555]">{f.videosLabel.en} · Instagram Reels</p>
       <ul className="mt-3 grid grid-cols-3 gap-3">
         {f.videos.map((v) => {
@@ -106,6 +108,8 @@ export function CaseStudyBlock() {
           )
         })}
       </ul>
+        </>
+      )}
     </div>
   )
 }

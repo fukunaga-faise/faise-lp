@@ -23,6 +23,13 @@ const nextConfig = {
       beforeFiles: [{ source: '/kirei-casting', destination: '/kirei-casting/index.html' }],
     }
   },
+  // インフルエンサー投稿のサムネイル（一時非表示中）を検索結果に出さない
+  async headers() {
+    return [
+      { source: '/images/japan-launch/cyspera-reel-:n.jpg', headers: [{ key: 'X-Robots-Tag', value: 'noindex' }] },
+      { source: '/images/japan-ninja/web/reel-:n.webp', headers: [{ key: 'X-Robots-Tag', value: 'noindex' }] },
+    ]
+  },
   async redirects() {
     // 英語サイトは LAUNCH NINJA の LP（/en/launch-ninja）だけ。旧 URL（/en/japan-launch 以下）は新しい URL へ転送する。
     // 以前の英訳ページ（/en、/en/clinic、/en/services/…、/en/works/…）は LP へ転送する。

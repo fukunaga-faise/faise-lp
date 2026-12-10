@@ -5,7 +5,7 @@ import FaqList from '@/components/FaqList'
 import { CardRail } from '@/components/NinjaFx'
 import { FOUNDER_LINKEDIN_URL } from '@/lib/site'
 import { GUIDE_BASE, japanGuides } from '@/lib/japan-guides'
-import { images, track } from '@/lib/japan-launch'
+import { SHOW_CREATOR_CONTENT, images, track } from '@/lib/japan-launch'
 import {
   CORPORATE_NUMBER,
   clan,
@@ -182,6 +182,7 @@ function CaseCard({ detailed }: { detailed: boolean }) {
   )
 }
 export function CreatorReels() {
+  if (!SHOW_CREATOR_CONTENT) return null
   return (
     <div className="mt-14 md:mx-auto md:max-w-[900px]">
       <p data-fx className="text-center font-mincho text-[20px] font-bold md:text-[22px]">

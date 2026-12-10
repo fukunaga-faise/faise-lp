@@ -525,3 +525,6 @@ export const form = {
   successTitle: { en: 'Thank you — we’ll be in touch', ja: '送信が完了しました' } as L,
   successBody: { en: 'We’ll reply within 2 business days with your free Japan Scan.', ja: '2営業日以内にご連絡いたします。' } as L,
 }
+
+// インフルエンサー（クリエイター）の投稿の表示スイッチ。2026-12-10 代表の指示で一時非表示。戻すときは true にする
+export const SHOW_CREATOR_CONTENT = false

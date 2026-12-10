@@ -33,6 +33,7 @@ import {
   scope,
   track,
   whyJapan,
+  SHOW_CREATOR_CONTENT,
 } from '@/lib/japan-launch'
 
 const pathFor = (lang: Lang) => (lang === 'ja' ? JAPAN_LAUNCH_PATH : JAPAN_LAUNCH_PATH_EN)
@@ -462,7 +463,8 @@ export default function JapanLaunchView({ lang }: { lang: Lang }) {
             </div>
           </Reveal>
 
-          {/* インフルエンサー投稿：PCは3列、スマホは横スワイプのカルーセル */}
+          {/* インフルエンサー投稿：PCは3列、スマホは横スワイプのカルーセル（SHOW_CREATOR_CONTENT で一時非表示） */}
+          {SHOW_CREATOR_CONTENT && (
           <div className="mt-10 md:mx-auto md:max-w-[880px]">
             <p className="font-mincho text-[18px] font-bold text-sumi md:text-[20px]">{track.featured.videosLabel[lang]}</p>
             <ul className="no-scrollbar -mx-6 mt-5 flex snap-x snap-mandatory scroll-pl-6 gap-4 overflow-x-auto px-6 pb-2 md:mx-0 md:grid md:grid-cols-3 md:gap-6 md:overflow-visible md:px-0">
@@ -497,6 +499,7 @@ export default function JapanLaunchView({ lang }: { lang: Lang }) {
               })}
             </ul>
           </div>
+          )}
         </div>
       </section>
 
