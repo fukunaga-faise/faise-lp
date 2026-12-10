@@ -13,6 +13,7 @@ const TITLES = [
   ['japan-market-entry-cost', 'How much does it cost to enter the Japanese market?'],
   ['sell-on-rakuten-japan', 'How to sell on Rakuten Ichiba as an overseas brand'],
   ['makuake-japan-launch', 'Launching on Makuake as an overseas brand: using Japanese crowdfunding to test the market'],
+  ['japan-market-entry', 'How to enter the Japanese market: a step-by-step guide for overseas consumer brands'],
   ['sell-on-amazon-japan', 'How to sell on Amazon Japan as an overseas brand'],
   ['localize-brand-japan', 'How to localize your brand for Japan: a checklist for overseas brands'],
   ['pse-giteki-japan', 'PSE and Giteki: certification basics for gadget brands selling in Japan'],

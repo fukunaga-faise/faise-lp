@@ -634,40 +634,63 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'japan-market-entry',
-    title: 'How to Enter the Japanese Market: A Step-by-Step Guide for Consumer Brands',
-    h1: 'How to enter the Japanese market: a step-by-step guide for consumer brands',
+    title: 'How to Enter the Japanese Market: A Step-by-Step Guide for Overseas Consumer Brands, by LAUNCH NINJA by Faise',
+    h1: 'How to enter the Japanese market: a step-by-step guide for overseas consumer brands',
     description:
-      'A practical guide to Japan market entry for overseas consumer brands: checking product fit, regulations and certification, choosing a local partner model, localization, influencer marketing, and sales channels such as Amazon Japan and Rakuten.',
+      'A step-by-step guide to Japan market entry for overseas consumer brands from LAUNCH NINJA by Faise: checking product fit, regulations and certification, how to be present in Japan without your own entity, choosing a partner model, localization, the first sales channel, building trust with Japanese creators, budgeting and choosing who helps you.',
     lead:
-      'Many overseas brands never planned to sell in Japan — and then find Japanese customers ordering from abroad, or a distributor asking about rights. Entering the Japanese market does not require opening an office on day one, but it does require getting a few things right in the right order. This guide walks through the steps we see matter most for consumer brands in beauty, lifestyle and gadgets.',
+      'Many overseas brands never planned to sell in Japan — and then find Japanese customers ordering from abroad, or a distributor asking about rights. Entering the Japanese market does not require opening an office on day one, but it does require getting a few decisions right, in the right order. This hub guide from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas consumer brands, walks through the eight steps we see matter most for brands in beauty, lifestyle and gadgets, and links to our detailed guides for each step.',
     summary: [
-      'Start with fit, not paperwork: check whether your product, price and story make sense for Japanese consumers before investing in a full launch.',
-      'Find out early which rules apply — cosmetics, electrical products and radio devices each have their own requirements in Japan.',
-      'Decide who acts for you locally: an exclusive partner who drives sales and marketing, or a marketing team that works alongside your existing sales setup.',
-      'Localize the story, not just the words, and build trust through Japanese creators and reviews before scaling to marketplaces and retail.',
+      'Enter Japan in this order: check product fit, confirm the rules for your category, decide how you will be present in Japan, choose a partner model, localize, pick a first sales channel, build trust with Japanese creators and reviews, then scale with a budget you can measure.',
+      'You do not need your own Japanese company to start. Many brands begin with a partner in Japan that acts as importer and seller; an own branch or subsidiary can come later, once volume justifies it.',
+      'Check regulations before you produce or ship anything for Japan. Cosmetics, electrical products and wireless devices each have their own requirements, and certification is the step most likely to delay a launch.',
+      'Localize the story, not just the words, and build awareness and reviews with Japanese creators before scaling on Amazon Japan, Rakuten, your own online store and, later, retail.',
+      'When choosing help, compare partners on who sells and who creates demand in Japan, then on cost. LAUNCH NINJA by Faise offers a free one-page Japan Scan to check fit before you commit budget.',
     ],
     published: '2026-11-12',
-    updated: '2026-11-23',
-    cover: 'hero',
+    updated: '2026-12-10',
+    cover: { type: 'typographic' },
     sections: [
       {
-        h2: '1. Check whether your product fits Japan',
+        h2: '1. The short answer: eight steps, in this order',
         body: [
-          'Japanese consumers tend to research carefully before buying. They read ingredient lists, specifications and reviews, and they notice details such as packaging, instructions and after-sales support. A product that does well elsewhere is not automatically a fit, and a product that seems niche can find a loyal audience.',
-          'Before committing budget, check a few things: whether similar products already sell in Japan and at what price, whether your product needs changes (labels, sizes, instructions), and whether your brand story will make sense to Japanese buyers.',
+          'Most Japan launches that stall do so because a step was done out of order: a product was manufactured before certification was checked, a distributor was given exclusive rights before anyone tested demand, or a marketplace listing went live with a translated page and no reviews.',
+          'The sequence below is the one we follow with overseas consumer brands. Each step links to a detailed guide later in this article.',
         ],
-        list: [
-          'Category demand: are Japanese consumers already buying products like yours online or in stores?',
-          'Price position: after shipping, import costs and margins, where will your price sit against local alternatives?',
-          'Product changes: Japanese labeling, manuals and support, plus any certification the product needs.',
-          'Story: what is the one reason a Japanese customer should choose you?',
+        steps: [
+          { title: 'Check product fit', text: 'Demand, price position, product changes and the one reason a Japanese customer should choose you.' },
+          { title: 'Confirm the rules for your category', text: 'Cosmetics, electrical products and wireless devices each have their own requirements.' },
+          { title: 'Decide how you will be present in Japan', text: 'A partner that imports and sells, or your own entity later.' },
+          { title: 'Choose a partner model', text: 'Distributor, exclusive license partner or marketing-only agency.' },
+          { title: 'Localize the story', text: 'Rewrite the message, product pages and content for Japanese buyers.' },
+          { title: 'Pick a first sales channel', text: 'Your own online store, Amazon Japan, Rakuten or a Makuake crowdfunding launch.' },
+          { title: 'Build trust, then scale', text: 'Japanese creators and reviews first, then marketplaces and retail.' },
+          { title: 'Budget and measure', text: 'List every cost line and track what each channel returns.' },
         ],
+        quote: 'Entering Japan is less about speed than about doing the steps in the right order.',
+      },
+      {
+        h2: '2. Step 1: check whether your product fits Japan',
+        body: [
+          'Japanese consumers tend to research carefully before buying. They read ingredient lists, specifications and reviews, and they notice details such as packaging, instructions and after-sales support.',
+          'A product that does well elsewhere is not automatically a fit, and a product that seems niche can find a loyal audience. Before committing budget, check whether similar products already sell in Japan and at what price, whether your product needs changes, and whether your brand story will make sense to Japanese buyers.',
+        ],
+        checklist: {
+          title: 'Product-fit check',
+          items: [
+            'Category demand: are Japanese consumers already buying products like yours online or in stores?',
+            'Price position: after shipping, import costs and margins, where will your price sit against local alternatives?',
+            'Product changes: Japanese labeling, manuals and support, plus any certification the product needs.',
+            'Story: what is the one reason a Japanese customer should choose you?',
+          ],
+        },
         figure: { img: 'tokyo', caption: 'Japanese shoppers compare products carefully, in stores and online.' },
       },
       {
-        h2: '2. Understand the rules that apply to your product',
+        h2: '3. Step 2: understand the rules that apply to your product',
         body: [
           'Requirements in Japan depend on the product category. Checking them early avoids the most expensive surprise: products held up after they have already been made or shipped.',
+          'For gadgets, our guide PSE and Giteki: certification basics for gadget brands explains the two marks most electronics brands meet. For skincare and cosmetics, see How to launch a beauty or skincare brand in Japan.',
           REG_NOTE,
         ],
         table: {
@@ -680,63 +703,171 @@ export const japanGuides: Guide[] = [
             ['All products', 'Labeling and advertising rules', 'Product pages, ads and influencer posts must not mislead, and paid promotions must be disclosed as ads.'],
           ],
         },
+        callout: {
+          kind: 'caution',
+          title: 'Check before you produce',
+          text: 'Confirm certification and labeling requirements before you manufacture or ship stock for Japan. It is the step most likely to delay a launch if it is left until the end.',
+        },
         figure: { img: 'gadgets', caption: 'Gadgets with Bluetooth or Wi-Fi usually need Japanese radio certification (Giteki) before sale.' },
       },
       {
-        h2: '3. Decide who acts for you in Japan',
+        h2: '4. Step 3: decide how you will be present in Japan',
         body: [
-          'Most brands entering Japan do not start with their own entity. Instead, a local party handles the parts that need a presence in Japan, such as import, sales and customer support. What matters is being clear about who does what.',
-          'At Faise we offer two models. With an Exclusive License, you license your brand to us for Japan and we run the whole launch — our own online store, Amazon and Rakuten, ads, influencers and retail. With Marketing Only, you keep your current sales setup and we run your marketing in Japan: localization, influencers, content and ads. Import, certification, logistics and Japanese customer support are handled with specialist partners.',
+          'Most consumer brands entering Japan do not start with their own entity. Someone in Japan still has to handle the parts that need a local presence: importing, selling, Japanese customer support and, for some categories, holding a license.',
+          'JETRO, Japan’s government trade and investment agency, describes three common forms for a foreign company’s own presence: a representative office, a branch office and a subsidiary. A representative office is meant for preparatory and supporting activities such as market research, not for selling. A branch or subsidiary can trade, but takes more time and cost to set up and run.',
+          'For a first launch, many brands work through a partner instead and keep an own entity as a later option. Japan’s customs rules also have a system for non-resident importers who appoint a representative for customs procedures in Japan; a customs broker can explain whether it fits your case.',
         ],
         table: {
-          caption: 'Two common ways to work with a Japan partner',
-          head: ['', 'Exclusive license', 'Marketing only'],
+          caption: 'Ways to be present in Japan (general overview; confirm details with JETRO or a specialist)',
+          head: ['Option', 'What it means', 'Often suits'],
           rows: [
-            ['Who sells', 'The partner, as your representative in Japan', 'You or your existing distributor'],
-            ['Who markets', 'The partner', 'The partner'],
-            ['Best for', 'Brands with no Japan setup yet', 'Brands that already sell in Japan or have a distributor'],
-            ['Your role', 'Product supply, information and key approvals', 'Sales operations, plus approvals on marketing'],
+            ['A partner in Japan imports and sells', 'A distributor or exclusive partner acts as the local party for import and sales', 'First launches, and brands that want to test demand before investing in an entity'],
+            ['You import as a non-resident', 'You remain the importer, with a representative for customs procedures in Japan', 'Brands that want to keep stock and sales in their own name, with partners handling logistics'],
+            ['Representative office', 'A base for research and preparation; not for sales activities', 'Brands that want people on the ground before selling'],
+            ['Branch office or subsidiary', 'Your own business presence in Japan that can trade', 'Brands with proven Japanese sales that want full control'],
           ],
         },
       },
       {
-        h2: '4. Localize the story, not just the words',
+        h2: '5. Step 4: choose a partner model',
         body: [
-          'A translated product page is rarely enough. Japanese buyers respond to clear explanations, careful details and a story told in a way that feels natural in Japanese. That usually means rewriting the concept and key messages for Japan, re-shooting or re-editing content, and preparing answers to the questions Japanese customers actually ask.',
+          'If you work through a partner, be clear about what kind of partner it is. Compare offers on two questions first: who sells your product in Japan, and who creates demand among Japanese consumers. Fees are easier to judge once those two answers are clear.',
+          'The three common models are a wholesale-purchase distributor, an exclusive license partner that also runs marketing, and a marketing-only agency that works alongside your existing sales setup. Our guide Exclusive license vs marketing only vs distributor: choosing a Japan partner model compares them in detail.',
         ],
-        list: [
-          'Rewrite the main message for Japanese consumers instead of translating your global tagline.',
-          'Prepare detailed product pages: specifications, how to use, ingredients or materials, and support information.',
-          'Create content that shows the product in a Japanese setting and lifestyle.',
+        table: {
+          caption: 'Three common Japan partner models (general tendencies; terms vary by agreement)',
+          head: ['', 'Distributor', 'Exclusive license partner', 'Marketing-only agency'],
+          rows: [
+            ['Who sells', 'The distributor, through its own channels', 'The partner, as your single partner in Japan', 'You or your existing distributor'],
+            ['Who creates demand', 'Varies; often focused on trade', 'The partner, as part of the launch', 'The agency'],
+            ['Often suits', 'Brands that want distribution reach', 'Brands with no Japan setup yet', 'Brands that already sell in Japan'],
+          ],
+        },
+        callout: {
+          kind: 'tip',
+          title: 'Tip',
+          text: 'If a partner asks for exclusivity, consider limiting it by channel, product or period, and have the agreement reviewed by a qualified legal adviser in Japan.',
+        },
+      },
+      {
+        h2: '6. Step 5: localize the story, not just the words',
+        body: [
+          'A translated product page is rarely enough. Japanese buyers respond to clear explanations, careful details and a story told in a way that feels natural in Japanese.',
+          'That usually means rewriting the concept and key messages for Japan, re-shooting or re-editing content, and preparing answers to the questions Japanese customers actually ask. Our guide How to localize your brand for Japan: a checklist goes through each element.',
         ],
+        checklist: {
+          title: 'Localization essentials',
+          items: [
+            'Rewrite the main message for Japanese consumers instead of translating your global tagline.',
+            'Prepare detailed product pages: specifications, how to use, ingredients or materials, and support information.',
+            'Create content that shows the product in a Japanese setting and lifestyle.',
+            'Have Japanese labels, manuals and customer support ready before the first order ships.',
+          ],
+        },
         figure: { img: 'lifestyle', caption: 'Show the product in a Japanese setting, not just a translated catalog photo.' },
       },
       {
-        h2: '5. Build trust first, then scale sales',
+        h2: '7. Step 6: pick your first sales channel',
         body: [
-          'Japanese consumers often discover new products through Instagram, TikTok and YouTube creators they trust, and reviews keep working long after launch. A practical order is to build awareness and early reviews with creators, then use that proof to grow on marketplaces and, later, in retail.',
+          'You do not need every channel on day one. Pick one or two where your buyers already shop, learn from them, and add channels once you have reviews and a sales record.',
+          'Each channel has its own rules and fees, so check the official seller pages before you commit. Our detailed guides cover each one.',
         ],
-        ordered: true,
-        list: [
-          'Launch with Japanese creators who genuinely fit the product, with ads disclosed properly.',
-          'Turn the best-performing creator content into ads and product page assets.',
-          'Grow on e-commerce marketplaces such as Amazon Japan and Rakuten, plus your own online store.',
-          'Use your Japanese sales record to approach specialty stores, retailers and wholesalers.',
+        table: {
+          caption: 'Common first channels for overseas consumer brands',
+          head: ['Channel', 'What it is good for', 'Detailed guide'],
+          rows: [
+            ['Own Japanese online store', 'Full control over brand, pricing and customer data', 'How to localize your brand for Japan'],
+            ['Amazon Japan', 'Reaching shoppers who search for a product type', 'How to sell on Amazon Japan as an overseas brand'],
+            ['Rakuten Ichiba', 'A large marketplace with its own shop pages and promotions', 'How to sell on Rakuten Ichiba as an overseas brand'],
+            ['Makuake crowdfunding', 'Testing demand and story with Japanese backers before a wider launch', 'Launching on Makuake as an overseas brand'],
+            ['Specialty stores and retail', 'Physical presence, usually after an online sales record', 'Exclusive license vs marketing only vs distributor'],
+          ],
+        },
+      },
+      {
+        h2: '8. Step 7: build trust first, then scale sales',
+        body: [
+          'Japanese consumers often discover new products through Instagram, TikTok and YouTube creators they trust, and reviews keep working long after launch.',
+          'A practical order is to build awareness and early reviews with creators, then use that proof to grow on marketplaces and, later, in retail. Our guide Influencer marketing in Japan: platforms, examples, costs and how to start covers platforms, disclosure rules and how campaigns are run.',
+        ],
+        steps: [
+          { title: 'Launch with fitting Japanese creators', text: 'Choose creators who genuinely fit the product, with ads disclosed properly.' },
+          { title: 'Reuse the best creator content', text: 'Turn the best-performing posts into ads and product page assets.' },
+          { title: 'Grow on e-commerce', text: 'Amazon Japan, Rakuten and your own online store.' },
+          { title: 'Approach retail', text: 'Use your Japanese sales record to approach specialty stores, retailers and wholesalers.' },
         ],
         figure: { img: 'shoot', caption: 'Short videos from trusted Japanese creators are often where discovery starts.' },
       },
       {
-        h2: 'Example: 10,000+ units of Cyspera sold in Japan in three months',
+        h2: '9. Step 8: budget, measure and adjust',
         body: [
-          'We led the Japan launch of Cyspera, a skincare brand from the Swiss company scientis, and sold more than 10,000 units within three months of launch. Faise handled localization and positioning, the Japanese online store, ad creatives and paid campaigns, influencer marketing and fulfillment.',
+          'A Japan budget has more lines than most brands expect: certification and labeling, import and logistics, localization and content, creator fees, ad spend, marketplace fees and partner fees. Some are one-time, others recur every month.',
+          'Agree in advance which numbers you will watch for each channel, and review them on a fixed schedule. Our guide How much does it cost to enter the Japanese market? A budget guide for overseas brands breaks down each cost line with links to official sources.',
+        ],
+        callout: {
+          kind: 'point',
+          title: 'Point',
+          items: [
+            'Ask any partner for a written proposal that lists every cost line: what you pay, what the partner pays and what goes to third parties.',
+            'Separate one-time launch costs from monthly running costs.',
+            'Keep media and creator budgets visible, not bundled into a single fee.',
+          ],
+        },
+      },
+      {
+        h2: '10. Common mistakes to avoid',
+        body: [
+          'The same few mistakes come up again and again when overseas brands enter Japan. Most of them come from doing a step too early or skipping one.',
+        ],
+        callout: {
+          kind: 'caution',
+          title: 'Watch out for',
+          items: [
+            'Producing or shipping stock before certification and labeling are confirmed.',
+            'Granting broad, unconditional exclusivity before a partner’s ability to build the market is clear.',
+            'Translating the global tagline instead of rewriting the message for Japanese buyers.',
+            'Listing on marketplaces with no Japanese reviews or creator content to build trust.',
+            'Running paid promotions with creators without disclosing them as ads.',
+          ],
+        },
+      },
+      {
+        h2: '11. How to choose who helps you enter Japan',
+        body: [
+          'Brands usually meet several kinds of helpers: trading companies and distributors, import and certification specialists, and marketing agencies. Some cover one step, others combine sales and marketing. Our guide How to choose a marketing agency in Japan explains how agencies price their work and how to compare them.',
+          'Whoever you talk to, ask the same questions so the answers are comparable.',
+        ],
+        checklist: {
+          title: 'Questions to ask any Japan partner',
+          items: [
+            'Which of the eight steps above will you handle, and which stay with us or other partners?',
+            'Who sells the product in Japan, and in whose name are the storefronts and accounts?',
+            'Who handles import, certification, logistics and Japanese customer support?',
+            'What consumer marketing is included, and who pays for media and creator fees?',
+            'How will results be reported, how often, and in which language?',
+            'What happens to accounts, content and reviews if the agreement ends?',
+          ],
+        },
+      },
+      {
+        h2: '12. How LAUNCH NINJA by Faise helps brands enter Japan',
+        body: [
+          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas consumer brands in gadgets, lifestyle and beauty. We work with you in English and do the work in Japanese.',
+          'We offer two models. With an Exclusive License, you license your brand to us for Japan and we run the whole launch as one team: import (with our partners), e-commerce, Amazon and Rakuten, ads, influencers and retail. With Marketing Only, you keep your current sales setup and we handle localization, ad creatives and campaigns, and influencer marketing in Japan, with a network of more than 1,000 Japanese influencers across Instagram, TikTok, YouTube and X. Import, certification, logistics and Japanese customer support are handled with specialist partners.',
+          'Our CEO, Haruto Fukunaga, brings marketing experience from Sony and from Katana, a Japanese marketing firm, where he led marketing for the Immersive Fort Tokyo theme park.',
+          'For Cyspera, a skincare brand from the Swiss company scientis, we sold more than 10,000 units within three months of launch, handling localization and positioning, the Japanese online store, ad creatives and paid campaigns, influencer marketing and fulfillment.',
+          'If you are considering Japan, start with a free one-page Japan Scan: tell us about your product and we will reply within 2 business days with your likely buyers, price range, key selling points and best channels, and an honest view on whether Japan is right for you.',
         ],
         caseStudy: true,
       },
     ],
     faq: [
-      { q: 'Do we need a Japanese company to sell in Japan?', a: 'Not necessarily. Depending on the setup, a partner in Japan can act as the local party for import and sales. The right structure depends on your product and how you want to work.' },
+      { q: 'Do we need a Japanese company to sell in Japan?', a: 'Not necessarily. Many brands start with a partner in Japan that acts as the local party for import and sales. An own branch or subsidiary can come later. The right structure depends on your product, your category’s rules and how you want to work.' },
+      { q: 'What is the first step to enter the Japanese market?', a: 'Check product fit: whether Japanese consumers already buy products like yours, where your price would sit after import costs and margins, what product changes are needed, and the one reason a Japanese customer should choose you. Then confirm the regulations for your category before producing anything for Japan.' },
       { q: 'How long does it take to enter the Japanese market?', a: 'It depends on the product, whether certification is needed and which sales channel you start with. Products that need certification or regulatory steps take longer than those that can be sold as they are.' },
+      { q: 'Which sales channel should we start with in Japan?', a: 'Start where your buyers already shop. Amazon Japan suits products people search for by type, Rakuten Ichiba offers its own shop pages and promotions, your own online store gives the most control, and Makuake crowdfunding can test demand before a wider launch.' },
       { q: 'Which products do well in Japan?', a: 'There is no single answer, but products with clear quality, careful design and a story that makes sense to Japanese consumers tend to do well. Beauty and skincare, lifestyle goods and gadgets are common categories for overseas brands.' },
+      { q: 'How do we start with LAUNCH NINJA by Faise?', a: 'Send a message through the Japan Scan form on the LAUNCH NINJA page. We reply within 2 business days with a free one-page Japan Scan, and then propose either an Exclusive License or Marketing Only, with every cost line listed before you sign.' },
     ],
   },
   {
