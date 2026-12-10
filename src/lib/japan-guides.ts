@@ -1082,169 +1082,435 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'marketing-in-japan',
-    title: 'Marketing in Japan: A Practical Guide for Overseas Brands',
-    h1: 'Marketing in Japan: a practical guide for overseas brands',
+    title: 'Marketing in Japan for Overseas Brands: Channels, Localization and a 90-Day Plan, by LAUNCH NINJA by Faise',
+    h1: 'Marketing in Japan for overseas brands',
     description:
-      'How marketing in Japan works for overseas consumer brands: what Japanese buyers expect, which channels matter (Instagram, X, YouTube, TikTok, LINE, Amazon Japan, Rakuten), localization, influencer marketing, advertising rules and how to measure results.',
+      'A practical hub on marketing in Japan for foreign brands, from LAUNCH NINJA by Faise: what Japanese buyers expect, which channels to use, how to localize, how to budget and measure, the advertising rules that apply, and a 90-day plan.',
     lead:
-      'Japan rewards brands that do their homework. Japanese buyers read product details closely, trust reviews and recommendations from people they follow, and notice when a brand has simply translated its English page. This guide covers how marketing in Japan differs from other markets, and what overseas brands should get right first.',
+      'Marketing in Japan for foreign brands is rarely a translation project. Buyers read specifications, ingredients and reviews, and they notice a page carried over from English. Channels look familiar — Instagram, X, YouTube, TikTok, Amazon, Rakuten — but the order is not: make the product legible in Japanese, earn some proof, then spend. This hub from LAUNCH NINJA by Faise is a Japan marketing strategy you can run, including how to market a product in Japan over 90 days. Where a step has its own page, we name that guide.',
     summary: [
-      'Japanese buyers research carefully: detailed Japanese product pages, clear specifications and genuine reviews often matter as much as the ad that brought them there.',
-      'Discovery is creator-led: Instagram, X, YouTube and TikTok are central to how people find new products, and LINE is part of everyday communication.',
-      'Marketplaces are where many purchases happen: Amazon Japan and Rakuten Ichiba sit alongside brands’ own online stores.',
-      'Localize the message, not just the language — and follow Japan’s rules on ad disclosure and product claims.',
+      'A Japan marketing strategy starts with the buyer, not the channel. Detailed Japanese product information, genuine reviews and careful presentation usually decide whether a foreign brand gets a second look.',
+      'Use social platforms for discovery and a store for the sale. Instagram, X, YouTube and TikTok are where many people first see a product. Amazon Japan, Rakuten Ichiba, your own store, and sometimes Makuake or retail, are where they buy.',
+      'Localize the story, not just the words. Rebuild the message, the product page and the content around the questions Japanese buyers actually ask.',
+      'Budget by cost line — localization, creators, ad creatives, media, PR, marketplace fees — and measure the path from discovery to purchase, not likes alone.',
+      'Since October 2023, stealth marketing must be identifiable as advertising. The Premiums and Representations Act also limits misleading claims and premiums, and cosmetics claims are limited under the Pharmaceutical and Medical Device Act.',
     ],
     published: '2026-11-23',
-    updated: '2026-11-23',
-    cover: 'tokyo',
+    updated: '2026-12-10',
+    cover: { type: 'typographic' },
     sections: [
       {
-        h2: '1. What makes marketing in Japan different',
+        h2: '1. How to market a product in Japan: start with the buyer',
         body: [
-          'Many of the tools are familiar — social media, search, marketplaces, influencers — but the way Japanese consumers use them is different. Three patterns come up again and again for consumer brands.',
+          'Founders often ask how to market a product in Japan as if the answer were a channel list. Buyers research first, so a home-market campaign can look thin beside a page that explains the product in full. Detail, early reviews and reliable Japanese support decide whether a new brand gets a chance.',
+          'If you have not decided to enter at all, start with How to enter the Japanese market: a step-by-step guide for overseas consumer brands. This page covers the marketing.',
         ],
-        list: [
-          'Detail builds trust: buyers expect complete information in natural Japanese, including specifications, how to use the product and what is in the box.',
-          'Reviews and word of mouth carry weight: early reviews on marketplaces and honest creator content often decide whether a new brand gets a chance.',
-          'Quality signals matter: packaging, customer support in Japanese and reliable delivery are part of the brand, not afterthoughts.',
-        ],
-      },
-      {
-        h2: '2. The channels that matter',
-        body: [
-          'Most consumer brands in Japan combine discovery channels, where people first see the product, with sales channels, where they buy it. The mix depends on the category and the price point.',
-        ],
-        table: {
-          caption: 'Common marketing and sales channels for consumer brands in Japan',
-          head: ['Channel', 'Typical role', 'Notes'],
-          rows: [
-            ['Instagram', 'Visual discovery and saved posts', 'Strong for beauty, skincare and lifestyle goods'],
-            ['X', 'Real-time conversation and word of mouth', 'Widely used in Japan; good for launches and fan communities'],
-            ['YouTube', 'Longer reviews and how-to videos', 'Useful for gadgets and products that need explaining'],
-            ['TikTok', 'Short videos that spread quickly', 'Works well when the product has a visible effect'],
-            ['LINE', 'Messaging and brand accounts', 'Part of everyday communication; used for customer relationships'],
-            ['Amazon Japan, Rakuten Ichiba', 'Marketplaces where many purchases happen', 'Product pages, reviews and marketplace ads drive sales'],
-            ['Your own online store', 'Brand experience and direct customer data', 'Often launched alongside marketplaces'],
+        quote: 'LAUNCH NINJA by Faise works from a simple principle: choose the channel after the Japanese story is clear, not before.',
+        callout: {
+          kind: 'point',
+          title: 'Point',
+          items: [
+            'Name the one reason a Japanese customer should choose you before you brief anyone.',
+            'Publish the detailed product page before you send traffic to it.',
+            'Plan reviews and ad labels together. Hiding that a post is an ad is not a shortcut.',
           ],
         },
       },
       {
-        h2: '3. Localize the story, not just the words',
+        h2: '2. What Japanese consumers expect',
         body: [
-          'A direct translation of an English product page rarely works. Japanese copy needs a different rhythm, a different level of detail and claims that fit local expectations and rules. The most effective approach is to decide what Japanese buyers need to hear first — the problem the product solves, how it fits into daily life, why it can be trusted — and rebuild the page around that.',
+          'Buyers compare ingredients or materials, sizes, what is in the box and what other people said. Beauty shoppers read closely, and platforms such as @cosme sit next to creator posts. A gadget with Bluetooth, Wi-Fi or a plug may need certification before sale — see PSE and Giteki: certification basics for gadget brands selling in Japan.',
+          'Overseas origin can stay in the story. What fails is a page that assumes the reader already knows your category the way home-market customers do.',
         ],
-        figure: { img: 'lifestyle', caption: 'Showing how a product fits into everyday life in Japan often works better than listing features.' },
+        checklist: {
+          title: 'Have this ready before you promote',
+          items: [
+            'A main message rewritten for Japanese buyers, not a translated tagline.',
+            'Product pages with specifications, how to use, ingredients or materials, and what is in the box.',
+            'Japanese labeling and instructions where the product rules require them.',
+            'A way for customers to get support in Japanese.',
+            'A plan for the first genuine reviews, and a rule that paid or gifted posts are labeled as ads.',
+          ],
+        },
+        image: {
+          src: '/images/japan-launch/lifestyle.jpg',
+          alt: 'Lifestyle goods on the veranda of a Japanese house',
+          caption: 'Show the product in a Japanese setting, not only in a translated catalog photo.',
+        },
       },
       {
-        h2: '4. Influencer marketing and advertising',
+        h2: '3. Where discovery happens: Instagram, X, YouTube, TikTok and LINE',
         body: [
-          'Creator content is one of the fastest ways for a new brand to be discovered in Japan, and the best-performing posts can be reused as ads and on product pages. Paid or gifted posts must be clearly disclosed: since October 2023, stealth marketing has been regulated under Japan’s Act against Unjustifiable Premiums and Misleading Representations.',
-          'Some categories also have strict limits on claims. Cosmetics, for example, are regulated under the Pharmaceutical and Medical Device Act, and the same limits apply to ads, product pages and influencer posts.',
+          'Separate where people first see the product from where they buy it. For discovery we use Instagram, X, YouTube and TikTok most. LINE is part of everyday communication in Japan, and it is better at keeping a relationship than at introducing a stranger. Learn on one platform before you open four. Influencer marketing in Japan: platforms, examples, costs and how to start covers formats and disclosure.',
+        ],
+        table: {
+          caption: 'How major platforms are typically used for product discovery in Japan',
+          head: ['Platform', 'Typical role', 'Often suits'],
+          rows: [
+            ['Instagram', 'Visual discovery, saved posts, short videos', 'Beauty, skincare and lifestyle goods'],
+            ['X', 'Real-time conversation and word of mouth', 'Launches, gadgets and products with a fan community'],
+            ['YouTube', 'Longer reviews and how-to explanations', 'Gadgets and products that need detail'],
+            ['TikTok', 'Short videos that can spread quickly', 'Products with a visible use or a clear moment'],
+            ['LINE', 'Messaging and a brand account after someone already cares', 'Customer relationships, not first discovery'],
+          ],
+        },
+        callout: {
+          kind: 'tip',
+          title: 'Tip',
+          text: 'Learn one platform properly before you add a second. Move on when you can see which message people save, comment on or click.',
+        },
+      },
+      {
+        h2: '4. Influencers and PR',
+        body: [
+          'Choose creators by audience fit, not follower count. Honest reviews beat hard selling. LAUNCH NINJA by Faise works with more than 1,000 Japanese influencers on Instagram, TikTok, YouTube and X: brief in Japanese, check the ad label and the claim, and reuse the best posts with permission. See Influencer marketing in Japan: platforms, examples, costs and how to start.',
+          'PR finds an angle Japanese media might cover, then a teaser, a launch note and later milestones. It is not a pile of translated releases. Use it with creator proof, not instead of a product page.',
+        ],
+      },
+      {
+        h2: '5. Where the sale happens: Amazon, Rakuten, your store, Makuake, retail',
+        body: [
+          'Pick one or two places your buyers already shop. Add another only after reviews and questions have taught you something. The table is the short version; these guides go further.',
+          'Amazon Japan is where people search by product type: How to sell on Amazon Japan as an overseas brand. Rakuten Ichiba is the shop-page marketplace: How to sell on Rakuten Ichiba as an overseas brand. Your own store keeps the customer relationship. Beauty shoppers also use Qoo10 — How to launch a beauty or skincare brand in Japan. Makuake tests a story before a wider launch, only if you can deliver: Launching on Makuake as an overseas brand: using Japanese crowdfunding to test the market. Retail usually waits for an online record.',
+        ],
+        table: {
+          caption: 'Sales channels and the job each one does in a Japan launch',
+          head: ['Channel', 'What it is good for', 'What to have first'],
+          rows: [
+            ['Own Japanese online store', 'Control of the story, the price and customer data', 'Localized pages, and a way to fulfill and support in Japan'],
+            ['Amazon Japan', 'Shoppers searching for a product type', 'A Japanese listing, a plan for genuine reviews, and import sorted'],
+            ['Rakuten Ichiba', 'A marketplace audience and shop-page promotions', 'A Japanese shop, the fee structure understood, and content that can support campaigns'],
+            ['Makuake', 'A pre-sale that tests story and demand', 'A product you can deliver, and any certification evidence the category needs'],
+            ['Specialty and lifestyle retail', 'Physical presence, once demand is visible', 'An online record, and a partner who can talk to buyers'],
+          ],
+        },
+        figure: { img: 'tokyo', caption: 'Retail conversations usually start after Japanese shoppers have already met the product online.' },
+      },
+      {
+        h2: '6. Localization: rebuild the story, not the dictionary',
+        body: [
+          'A translated English page rarely works. Rebuild around what buyers need first: the problem, how the product fits daily life, and why it can be trusted. For us that means research, a rewrite, then changes after launch. How to localize your brand for Japan: a checklist for overseas brands goes item by item. Keep claims inside what you can support and what the category allows.',
+        ],
+        checklist: {
+          title: 'Localization work for the first month',
+          items: [
+            'Rewrite the main message. Do not ship the global tagline as the Japanese headline.',
+            'Rebuild the priority product pages, not every URL on the site.',
+            'Prepare images or a short video that show the product in a Japanese setting.',
+            'List the questions Japanese customers will ask, and answer them on the page.',
+            'Have someone who works in Japanese read the page as a shopper, not as a translator checking fidelity.',
+          ],
+        },
+      },
+      {
+        h2: '7. How to budget without inventing a number',
+        body: [
+          'There is no single price, and this guide will not invent one. List the lines: localization, social posting, creator fees and casting, ad creatives, media on Meta, Google or the marketplaces, PR, and the import and marketplace costs under the campaign. If media or creator fees disappear into one number, you cannot see what you are buying.',
+          'Who pays depends on the model. Marketing-only means you fund media and creators and keep the sales setup. An exclusive partner may earn from product sales instead of, or as well as, a fee. See How much does it cost to enter the Japanese market? and Exclusive license vs marketing only vs distributor: choosing a Japan partner model.',
+        ],
+        callout: {
+          kind: 'point',
+          title: 'Point',
+          items: [
+            'Get every cost line in writing: your fee, the partner’s costs, and what goes to creators and media.',
+            'Separate one-time launch work from monthly work.',
+            'Keep media spend and creator fees visible.',
+          ],
+        },
+      },
+      {
+        h2: '8. What to measure',
+        body: [
+          'Agree the numbers before the first post. Saves and comments say more than views. Then read clicks, conversion where you can see it, what reviews actually say, and repeat purchase — together. A modest creator with real clicks can beat a large post that never reaches the page.',
+          'Ask for the report in a language your team will read, on a fixed schedule. We do not publish a target cost per order. It depends on your price and margin, and a borrowed benchmark would be a fiction.',
+        ],
+        checklist: {
+          title: 'Measures worth agreeing before launch',
+          items: [
+            'Saves and comments on creator posts, read next to reach.',
+            'Clicks from content and ads to the Japanese product page.',
+            'Orders and conversion on the store or marketplace you are using.',
+            'How many reviews arrive, and what they actually say.',
+            'Repeat purchases, once enough time has passed to see them.',
+            'Which cost line each result sits against, so the next budget move has evidence.',
+          ],
+        },
+      },
+      {
+        h2: '9. Rules that apply to marketing in Japan',
+        body: [
+          'Three rule sets come up for almost every consumer brand. This is general information. The reading depends on your product and your exact claims.',
+          'Since October 2023, an ad that hides the fact it is an ad is treated as misleading under the Act against Unjustifiable Premiums and Misleading Representations, often called the Premiums and Representations Act. Label paid and gifted posts. The same Act limits misleading claims about quality or price, and it regulates gifts and prize draws — check a giveaway before you announce it.',
+          'Cosmetics fall under the Pharmaceutical and Medical Device Act. A licensed company in Japan is responsible, labeling must meet the standards, and claims are limited — including on ads and influencer posts. Stronger effect claims can mean a quasi-drug, which needs approval. Do not use before-and-after stories. See How to launch a beauty or skincare brand in Japan. For gadgets, PSE and Giteki decide whether you may sell.',
           REG_NOTE,
         ],
+        table: {
+          caption: 'Marketing rules overseas brands meet most often (overview, not legal advice)',
+          head: ['Rule', 'What it touches', 'What it means in practice'],
+          rows: [
+            ['Stealth marketing, from October 2023', 'Posts and other content arranged by the brand', 'Label paid and gifted posts clearly as ads or promotions'],
+            ['Premiums and Representations Act', 'Quality claims, price claims, gifts and prizes', 'Do not mislead, and check a premium before you announce it'],
+            ['PMD Act, for cosmetics and related products', 'What you may say about the product', 'Keep pages, ads and creator posts inside permitted claims'],
+            ['Labeling and product rules', 'Packs, manuals and listings', 'Match the Japanese label and the page, and do not advertise a version you cannot sell'],
+          ],
+        },
+        callout: {
+          kind: 'caution',
+          title: 'Caution',
+          items: [
+            'Do not ask a creator to hide a paid or gifted relationship.',
+            'Do not translate a home-market effect claim and assume cosmetics rules are looser. They apply to influencers too.',
+            'Do not promise a purchaser a result. Reviews should come from real use, and ads should not invent one.',
+          ],
+        },
       },
       {
-        h2: '5. Measure what matters',
+        h2: '10. A 90-day plan',
         body: [
-          'Track the whole path from discovery to purchase rather than likes alone. Useful measures include saves and comments on creator posts, click-through to product pages, marketplace conversion, review volume and rating, and repeat purchases. Reviewing these together shows which creators, messages and channels actually sell.',
+          'The sequence below is a way to spend ninety days, not a promise of sales. We tailor the dates. If a product still needs PSE or Giteki, do not publish an on-sale date. You can still use the time on the message, the page, the creators and the rules. Use one product, one discovery platform and one place to buy.',
+        ],
+        steps: [
+          {
+            title: 'Days 1–30: make the offer legible',
+            text: 'Confirm the buyer, the price position and one reason to choose you. Check claims and certification. Rewrite the priority page, seed a few fitting creators, and prepare the first creatives. Do not announce a date you cannot meet.',
+          },
+          {
+            title: 'Days 31–60: publish, with the labels on',
+            text: 'Post with every paid or gifted relationship labeled. Send a release only if the story is real. Run a small paid test weekly. Open a listing only when import, labels and fulfillment are ready. Use Makuake only if you can deliver.',
+          },
+          {
+            title: 'Days 61–90: keep what earned a response',
+            text: 'Read saves, comments, clicks, orders and reviews together. Reuse the strongest posts as ads, with permission. Stop what is not earning a response, then choose the next channel.',
+          },
         ],
       },
       {
-        h2: '6. How LAUNCH NINJA by Faise runs marketing in Japan',
+        h2: '11. How LAUNCH NINJA by Faise runs marketing in Japan',
         body: [
-          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas brands. We localize your brand story and product pages, cast and manage Japanese influencers, produce ad creatives and run paid campaigns, and manage Amazon Japan, Rakuten and Japanese online stores. For Cyspera, a skincare brand from the Swiss company scientis, we sold more than 10,000 units within three months of launch.',
+          'LAUNCH NINJA by Faise is a Tokyo agency for overseas brands in gadgets, lifestyle and beauty. We work in English and do the work in Japanese. Book one service, bundle the work, or pick a model. Marketing Only keeps your current seller. We run localization, creatives, campaigns and influencers. An Exclusive License means we run the launch with partners — import, our store, Amazon, Rakuten, ads, influencers and retail — without you opening an entity. PSE, Giteki, logistics and Japanese support stay with those partners.',
+          'One team covers more than 1,000 creators, localization from research rather than a translation file, press and a crowdfunding pre-sale when it fits, and ads shot by an in-house crew led by a former film director, and run by people who previously worked at Meta and Google. We have supported more than 40 launches in Japan.',
+          'For Cyspera, from scientis in Switzerland, we sold more than 10,000 units within three months: localization, the Japanese store, ads, influencers and fulfillment. That is one record, not a template. If Japan is a poor fit, we say so before you spend. Start with the free Japan Scan on the LAUNCH NINJA page. We reply within 2 business days, and every cost line is listed before you sign. How to choose a marketing agency in Japan is the companion page.',
         ],
         caseStudy: true,
       },
     ],
     faq: [
-      { q: 'What is the best way to market a foreign product in Japan?', a: 'Start by localizing the story and product pages for Japanese buyers, then combine creator content on platforms such as Instagram, X, YouTube and TikTok with paid ads, and sell through Amazon Japan, Rakuten Ichiba or your own store. Early reviews matter a lot.' },
-      { q: 'Which social media platforms are most important in Japan?', a: 'Instagram, X, YouTube and TikTok are central to product discovery, and LINE is part of everyday communication. The right mix depends on the product category and the audience.' },
-      { q: 'Do we need a Japanese team to market in Japan?', a: 'Not necessarily. Many overseas brands work with a marketing agency based in Japan that handles Japanese copy, creators, ads and marketplaces while the brand works with the agency in English.' },
+      { q: 'How do you market a product in Japan as a foreign brand?', a: 'Rewrite the page for Japanese buyers, use creators on Instagram, X, YouTube or TikTok with ads disclosed, and sell through one place first — your store, Amazon Japan or Rakuten. Add retail or Makuake only when it fits.' },
+      { q: 'What should a Japan marketing strategy include?', a: 'One reason to choose you, localized pages, one discovery channel, one place to buy, a plan for real reviews, a budget in separate cost lines, and a check of ad rules before you publish. The 90-day sequence is an order of work, not a sales forecast.' },
+      { q: 'Which social platforms matter for marketing in Japan?', a: 'Instagram, X, YouTube and TikTok are the main discovery platforms. Instagram suits beauty and lifestyle, YouTube suits products that need explaining, TikTok suits a visible moment, and X suits launches. LINE is more useful once people already want to hear from you.' },
+      { q: 'What is Japan’s stealth-marketing rule for influencers?', a: 'Since October 2023, advertising that hides the fact it is an ad is treated as misleading under the Act against Unjustifiable Premiums and Misleading Representations. Label paid or gifted posts as ads, and keep the claims accurate.' },
+      { q: 'What can we say about a cosmetic in Japanese marketing?', a: 'Claims are limited under the Pharmaceutical and Medical Device Act, including on influencer posts. Stronger effect claims may require quasi-drug approval. Confirm wording with a specialist. This is general information, not legal advice.' },
+      { q: 'How should we budget marketing in Japan?', a: 'There is no single figure here. Separate localization, creator fees, creatives, media, PR and marketplace costs, and get every line in writing before you sign. See How much does it cost to enter the Japanese market?' },
+      { q: 'How do we start with LAUNCH NINJA by Faise?', a: 'Use the Japan Scan form on the LAUNCH NINJA page. We reply within 2 business days with a free one-page scan, then propose a service, Marketing Only or an Exclusive License, with every cost line listed before you sign.' },
     ],
   },
   {
     slug: 'choose-marketing-agency-japan',
-    title: 'How to Choose a Marketing Agency in Japan: A Guide for Overseas Brands',
-    h1: 'How to choose a marketing agency in Japan: a guide for overseas brands',
+    title: 'How to Choose a Marketing Agency in Japan for Foreign Brands, by LAUNCH NINJA by Faise',
+    h1: 'How to choose a marketing agency in Japan',
     description:
-      'What to look for when choosing a marketing agency in Japan as an overseas brand: types of agencies, the services you need, questions to ask, warning signs, and how pricing and contracts usually work.',
+      'How to choose a marketing agency in Japan for foreign brands: large ad agencies, digital and influencer agencies, PR firms, market-entry consultancies and specialist boutiques, plus pricing, a checklist, red flags, first-call questions and a small pilot.',
     lead:
-      'Choosing a marketing agency in Japan is one of the most important decisions an overseas brand makes when entering the market. The right partner knows Japanese buyers, creators and marketplaces and can work with you in English; the wrong one can burn budget on tactics that do not fit Japan. This guide explains the options and the questions to ask.',
+      'Choosing a marketing agency in Japan decides the Japanese you publish, the creators you are tied to, and who is responsible for demand. A firm that knows buyers and marketplaces, and can work in English, shortens the learning. The wrong type of firm spends the budget on tactics that do not fit. This guide from LAUNCH NINJA by Faise sorts the partners you will meet, how they charge, and how to run a small pilot. It compares types, not named companies.',
     summary: [
-      'Decide what you need first: full market entry, or marketing for a product that already sells in Japan.',
-      'Agencies in Japan range from large advertising groups to digital, influencer and market entry specialists — each fits a different stage.',
-      'Ask for real case studies, who will actually work on your account, and how results will be measured.',
-      'Make sure the agency can communicate in English and that every cost line is written into the proposal before you sign.',
+      'Decide the job first. A brand with no Japan sales needs a different partner from a brand that already sells here and needs stronger demand.',
+      'Large ad agencies, digital agencies, influencer agencies, PR firms, market-entry consultancies and specialist boutiques are good at different slices of the work. Hire for the slice you actually need.',
+      'Compare fees only after you know who sells and who creates demand. Retainer, project and performance-based fees are different from an exclusive distribution deal.',
+      'Ask every firm the same questions, in the first call, and treat a guarantee of sales made before anyone has reviewed the product as a reason to stop.',
+      'A short pilot with one product, a written scope and a date to decide is a better test than a long contract signed from a credentials deck.',
     ],
     published: '2026-11-23',
-    updated: '2026-11-23',
-    cover: 'shoot',
+    updated: '2026-12-10',
+    cover: { type: 'typographic' },
     sections: [
       {
-        h2: '1. Start with what you need',
+        h2: '1. Decide the job before you compare agencies',
         body: [
-          'Before comparing agencies, be clear about the job. A brand that has never sold in Japan needs help with positioning, localization, sales channels and often import and certification. A brand that already sells in Japan usually needs better marketing: stronger Japanese content, influencer campaigns, ads and marketplace optimization.',
+          'A Japan marketing agency is not one product. Write the job in a paragraph a stranger could follow: the product, the buyer, whether you already sell in Japan, and the decision this work must inform.',
+          'If you have never sold here, you need positioning, localization, a first channel and, often, partners for import and certification. If you already sell — your store, Amazon Japan, Rakuten or a distributor — you usually need stronger demand. Mixing the two briefs produces a proposal that fits neither.',
+          'A Japan market entry agency is a third brief: fit, rules, presence and the partner model. That is not the same as running creators and pages every week. How to enter the Japanese market: a step-by-step guide for overseas consumer brands is the entry map. This page is about who does the marketing.',
         ],
+        quote: 'LAUNCH NINJA by Faise uses one test, including ourselves: can they describe the Japanese work for this product before they talk about a fee?',
       },
       {
-        h2: '2. Types of marketing agencies in Japan',
-        body: ['Different types of agencies fit different stages and budgets.'],
+        h2: '2. Six types of partner, and what each is good for',
+        body: [
+          'Labels overlap, and many firms sell more than one service. Use the table for the center of gravity, then ask what is actually staffed. These are general tendencies, not a comment on any named company.',
+          'Paid ads only amplify a page and a store that already exist. The order of that work is in Marketing in Japan for overseas brands. A boutique such as LAUNCH NINJA by Faise is one English-speaking team for localization, creators, ads, marketplaces and PR, and the wrong shape for national media or import-only distribution. Import and certification sit with our partners. See Influencer marketing in Japan: platforms, examples, costs and how to start, and Launching on Makuake as an overseas brand: using Japanese crowdfunding to test the market.',
+        ],
         table: {
-          caption: 'Common types of marketing partners in Japan',
-          head: ['Type', 'Strengths', 'Best for'],
+          caption: 'Agency types in Japan: what they are often good for, and where they are often thin (general tendencies)',
+          head: ['Type', 'Often good for', 'Often less suited to'],
           rows: [
-            ['Large advertising agencies', 'Mass media, large campaigns, broad networks', 'Big brands with large budgets'],
-            ['Digital and performance agencies', 'Paid search and social ads, analytics', 'Brands that already have product pages and distribution'],
-            ['Influencer marketing agencies', 'Creator casting and campaign management', 'Brands that need awareness and content'],
-            ['Market entry agencies', 'Localization, channels and marketing combined', 'Overseas brands launching or relaunching in Japan'],
-            ['Distributors', 'Import, wholesale and retail relationships', 'Products ready for retail distribution'],
+            ['Large advertising agency', 'Mass media and large campaigns for brands that already have scale', 'A first test of a consumer product that still needs pages, creators and a listing'],
+            ['Digital or performance agency', 'Paid search and paid social once a Japanese page and a store exist', 'Being the only partner while the story, reviews and listing are still missing'],
+            ['Influencer agency', 'Casting, briefs and creator campaigns that build awareness and content', 'Owning the product page, the store and the rest of the launch, unless the contract says so'],
+            ['PR firm', 'A launch story, press releases and media conversations', 'Ongoing sales after the announcement week'],
+            ['Market-entry consultancy', 'Sequencing rules, presence and partner models for a first entry', 'Week-to-week consumer marketing, unless that work is explicitly included'],
+            ['Specialist boutique (such as LAUNCH NINJA)', 'One team for localization, creators, ads, marketplaces and PR, in English', 'A mass-media campaign, or import-only distribution with no consumer marketing'],
+          ],
+        },
+        image: {
+          src: '/images/japan-launch/shoot.jpg',
+          alt: 'A creator filming a product on a smartphone in a Japanese room',
+          caption: 'Ask who will brief Japanese creators, and who will check that a paid post is labeled as an ad.',
+        },
+      },
+      {
+        h2: '3. Pricing models, without a rate card',
+        body: [
+          'This guide does not publish rates, including ours. Compare the shape: what repeats, what is a one-time project, what moves with a result, and whether the firm is also asking to sell your product in Japan.',
+          'A retainer continues, and fails when the scope is vague. A project fee finishes a defined start, such as a site localization. A performance-based fee — a result you define, or sometimes a share of ad spend — must say what you pay in a quiet month. It is not evidence that sales will arrive. Exclusive distribution means the partner sells in Japan. Marketing-only leaves your seller in place. Do not compare those quotes as the same product. See Exclusive license vs marketing only vs distributor: choosing a Japan partner model.',
+        ],
+        table: {
+          caption: 'How Japan marketing partners are commonly paid (qualitative; terms vary by agreement)',
+          head: ['Model', 'What you are buying', 'What to make explicit'],
+          rows: [
+            ['Retainer', 'A monthly scope that continues', 'Which tasks are inside the month, and which are quoted separately'],
+            ['Project', 'A finished piece of work, once', 'What “done” means, and who maintains it afterward'],
+            ['Performance-based', 'A fee tied to an agreed result, or sometimes to ad spend', 'The definition of the result, the data source, and what you still pay for media and creators'],
+            ['Exclusive distribution', 'A partner that sells in Japan, often with marketing included', 'Term, channels, wholesale terms, and what happens to accounts and reviews if it ends'],
+            ['Marketing only', 'Demand creation beside a sales setup you already have', 'Who updates pages, who answers customers, and how results are shared with your seller'],
+          ],
+        },
+        callout: {
+          kind: 'tip',
+          title: 'Tip',
+          text: 'Split every proposal into three piles: the fee, the media and the creator costs. A mixed number cannot be compared.',
+        },
+      },
+      {
+        h2: '4. An evaluation checklist',
+        body: [
+          'Use the same checklist on every firm, including a boutique like ours. A credentials deck is not a substitute for answers about this product. How to localize your brand for Japan: a checklist for overseas brands is a useful attachment to the brief: it shows a firm whether you care about a rewrite or a translation.',
+        ],
+        checklist: {
+          title: 'Before you shortlist',
+          items: [
+            'They can name overseas consumer brands they have worked with in Japan, and describe the work, not only the logo.',
+            'They can name the people who would do the day-to-day work, and those people can work in English if your team needs English.',
+            'Their localization answer is a rewrite for Japanese buyers, not a quote for translation.',
+            'They can explain how they choose creators, and how paid or gifted posts are labeled under the stealth-marketing rule in force since October 2023.',
+            'They can say which channel they would start with for this product, and why, including what they would not start.',
+            'They state what they do not do — import, PSE, Giteki, retail, customer support — so the gaps are visible.',
+            'Reporting has a schedule, a language and definitions that include more than reach.',
+            'The proposal says who owns Japanese accounts, content and reviews if you stop.',
+            'Every cost line is written down before you sign, with the term and how either side can review or end the agreement.',
           ],
         },
       },
       {
-        h2: '3. Questions to ask an agency',
-        ordered: true,
-        list: [
-          'Which overseas brands have you launched or grown in Japan, and what were the results?',
-          'Who will work on our account day to day, and will they communicate with us in English?',
-          'How will you localize our brand story — not just translate it?',
-          'How do you choose influencers, and how do you handle ad disclosure rules?',
-          'Which channels would you start with for our product, and why?',
-          'How will results be reported, and how often?',
-          'What exactly is included in the fee, and what costs extra?',
-        ],
-        body: ['A good agency will answer these clearly and specifically for your product.'],
-      },
-      {
-        h2: '4. Warning signs',
-        body: ['Be careful if an agency:'],
-        list: [
-          'Proposes only translation of your existing materials.',
-          'Chooses influencers by follower count alone.',
-          'Cannot explain how it handles stealth marketing rules or product claim limits.',
-          'Guarantees sales results before reviewing your product.',
-          'Leaves key costs vague until after you sign.',
-        ],
-      },
-      {
-        h2: '5. Pricing and contracts',
+        h2: '5. Red flags',
         body: [
-          'Agencies in Japan charge in different ways: monthly retainers, project fees, a share of ad spend, performance-based fees, or a mix. For market entry, some partners also take an exclusive license or distribution rights and earn from product sales. Whatever the model, ask for a written proposal that lists every cost line, the term, and how either side can review or end the agreement.',
+          'Most weak proposals fail in familiar ways. Listen for the work, not the enthusiasm.',
         ],
+        callout: {
+          kind: 'caution',
+          title: 'Walk away, or at least pause, if a firm:',
+          items: [
+            'Offers only to translate the materials you already have.',
+            'Chooses influencers by follower count alone.',
+            'Cannot explain stealth-marketing disclosure, or cosmetics claim limits under the Pharmaceutical and Medical Device Act.',
+            'Guarantees sales results before it has reviewed the product.',
+            'Leaves creator fees, media spend or other major costs vague until after you sign.',
+            'Asks for broad, unconditional exclusivity before anyone has said who sells and who creates demand.',
+            'Will not introduce the people who would actually work on the account.',
+            'Sends a plan that would fit any product in any category.',
+          ],
+        },
+        figure: { img: 'tokyo', caption: 'A useful proposal names where Japanese shoppers will meet the product, not only which logo sits on the cover.' },
       },
       {
-        h2: '6. Where LAUNCH NINJA by Faise fits',
+        h2: '6. Questions to ask in the first call',
         body: [
-          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas consumer brands. You can keep your current setup and have us run your marketing in Japan, or license your brand to us for Japan and let us run the whole launch. We work in English, and the first step — a one-page Japan Scan — is free. For Cyspera by scientis, we sold more than 10,000 units within three months of launch.',
+          'Send the same questions in advance. A useful firm answers for this product. A vague firm answers with a capability list.',
+        ],
+        checklist: {
+          title: 'First-call questions',
+          items: [
+            'Which overseas brands have you launched or grown in Japan, and what did you actually do on them?',
+            'Who will work on our account day to day, and will they speak with us in English?',
+            'How will you localize the story — what will you research, and what will you refuse to translate as-is?',
+            'How do you choose creators, and how do you check disclosure and product claims before a post goes live?',
+            'Which channel would you start with for this product, and which channel would you delay?',
+            'What will you report, how often, and in which language?',
+            'What is inside the fee, what is passed through at cost, and what is media spend?',
+            'If the agreement ends, what happens to accounts, Japanese content, reviews and customer relationships?',
+            'Are you proposing marketing only, or are you also asking to sell the product? If you want exclusivity, for which products, channels and period?',
+          ],
+        },
+      },
+      {
+        h2: '7. A comparison you can take into the calls',
+        body: [
+          'Once two or three firms have answered, put the answers in one grid. You are not scoring charisma. You are checking whether the firm covers the job you wrote in section 1, and whether the commercial model matches it. A market-entry consultancy that scores well on regulations and poorly on creators may still be the right hire — if a marketing firm is covering the other column. The mistake is assuming one logo covers both.',
+        ],
+        table: {
+          caption: 'What to compare across finalists (fill this from their answers, not from their website)',
+          head: ['Question', 'What a useful answer includes', 'What a weak answer sounds like'],
+          rows: [
+            ['The job', 'Restates your product, your buyer and whether you already sell in Japan', 'A generic “full-service Japan launch”'],
+            ['Japanese work', 'Who writes, who briefs creators, who checks claims', '“We have native translators”'],
+            ['First channel', 'One place to discover and one place to buy, with a reason', 'Every platform at once'],
+            ['Disclosure and claims', 'How a paid post is labeled, and how cosmetics or other limits are checked', '“Our creators know what to do”'],
+            ['Commercial model', 'Fee, media and creator costs split; exclusivity scoped if it is asked for', 'One number, or exclusivity with no term'],
+            ['Exit', 'What you keep if the agreement ends', 'Silence, or “we can discuss later”'],
+          ],
+        },
+      },
+      {
+        h2: '8. How to run a small pilot',
+        body: [
+          'A pilot is a small piece of the real work, with a date to continue, narrow or stop. It is not a discount on a long contract, and not a forecast of the full launch.',
+          'Keep it to one product and one question. A page rewrite answers whether they can retell you. A short creator test answers whether the message earns a save, a comment or a click. If the product is not on sale, do not pretend the pilot can prove orders.',
+        ],
+        steps: [
+          {
+            title: 'Write the question',
+            text: 'One product, one buyer, and the decision the pilot must inform. If you cannot say what you will do differently after it, the pilot is not ready.',
+          },
+          {
+            title: 'Send the same brief to each firm',
+            text: 'The same page, the same constraints, the same questions from the first-call list. Different briefs produce proposals you cannot compare.',
+          },
+          {
+            title: 'Shrink the scope until the cost lines are obvious',
+            text: 'For example, a rewrite of one priority page, plus a small creator or creative test. Fee, media and creator costs in separate lines. No exclusivity inside a pilot.',
+          },
+          {
+            title: 'Agree the read, and the stop',
+            text: 'Before anything is published, name what you will look at — saves, comments, clicks, and orders only if the product is actually on sale — and the day you will decide. A pilot you cannot end is a retainer with extra steps.',
+          },
+          {
+            title: 'Decide in writing',
+            text: 'Continue, narrow, or stop. A continuation needs every cost line, the term, and how either side can end it. Exclusivity is a new deal: see Exclusive license vs marketing only vs distributor: choosing a Japan partner model.',
+          },
+        ],
+        callout: {
+          kind: 'point',
+          title: 'Point',
+          text: 'A pilot should be small enough that stopping is a normal outcome. You are buying a look at the work, not a long contract in miniature.',
+        },
+      },
+      {
+        h2: '9. Where LAUNCH NINJA by Faise fits — and where it does not',
+        body: [
+          'LAUNCH NINJA by Faise is the boutique row, not all six. We are a Tokyo agency for overseas brands in gadgets, lifestyle and beauty. We work in English and do the work in Japanese. We are not a large advertising group, and not a wholesaler who leaves consumer marketing to you.',
+          'With Marketing Only you keep your seller, and we run localization, creatives, campaigns and influencers — more than 1,000 Japanese creators on Instagram, TikTok, YouTube and X. With an Exclusive License you license the brand for an agreed term and we run the launch with partners: import, our store, Amazon, Rakuten, ads, influencers and retail. A single service is often the right pilot. If you already sell in Japan, we agree pricing rules in writing first.',
+          'Outside an exclusive license, creator fees pass through at cost plus a management fee. Localization is one-time. Social is monthly. Creatives are per piece. Ad management is a performance fee, and ad spend is separate. Press, PR and crowdfunding are quoted alone or in one monthly package. We quote after the free Japan Scan, with every line listed before you sign. Import, PSE, Giteki, logistics and Japanese support stay with partners.',
+          'For Cyspera, from the Swiss company scientis, we sold more than 10,000 units within three months: localization, the Japanese store, ads, influencers and fulfillment. That is one launch, not a result we guarantee. We have supported more than 40 product launches in Japan. Faise Inc. was founded in December 2025 in Tokyo. CEO Haruto Fukunaga previously worked in marketing at Sony and at Katana. Use the Japan Scan form on the LAUNCH NINJA page. We reply within 2 business days.',
         ],
         caseStudy: true,
       },
     ],
     faq: [
-      { q: 'How do I find a good marketing agency in Japan?', a: 'Start by defining whether you need full market entry or marketing for an existing setup, then ask agencies for relevant case studies, who will work on your account, how they localize content and how they report results.' },
-      { q: 'Do marketing agencies in Japan work in English?', a: 'Some do. If your team does not speak Japanese, choose an agency that can communicate in English while running the work in Japanese.' },
-      { q: 'How much does a marketing agency in Japan cost?', a: 'It varies widely by agency type, channels and scope. Ask for a written proposal that lists every cost line before you sign.' },
+      { q: 'How do I find a marketing agency in Japan for a foreign brand?', a: 'Write the job first — new to Japan, or already selling — then talk to firms whose work matches it, and ask each the same questions about people, localization, creators, channels, reporting and cost lines.' },
+      { q: 'What is the difference between a Japan market entry agency and a marketing agency?', a: 'A market-entry consultancy sequences fit, rules, presence and partner models. A marketing agency creates demand: pages, creators, ads, PR, marketplaces. Some firms do both. Read the tasks in the proposal, not the label.' },
+      { q: 'Should a foreign brand hire a large Japanese ad agency or a specialist boutique?', a: 'Hire the large agency when you already have scale and need mass media. Hire a boutique when you need one English-speaking team for localization, creators, ads and marketplaces. They are different jobs.' },
+      { q: 'How do marketing agencies in Japan charge?', a: 'Common shapes are a monthly retainer, a one-time project fee and a performance-based fee. Media and creator costs are often separate. Exclusive distribution is not a fee: the partner sells in Japan. This guide does not publish rates.' },
+      { q: 'What is the difference between exclusive distribution and marketing-only?', a: 'Exclusive distribution means a partner sells in Japan for an agreed term, often with marketing included. Marketing-only leaves your current seller in place and invoices for demand. Compare who sells before you compare numbers.' },
+      { q: 'Can we pilot a Japan marketing agency before a long contract?', a: 'Yes. One product, one question, fee and media and creator costs on separate lines, a date to decide, and no exclusivity inside the pilot. Stopping should be a normal outcome.' },
+      { q: 'How do we start a conversation with LAUNCH NINJA by Faise?', a: 'Use the Japan Scan form on the LAUNCH NINJA page. We reply within 2 business days. If there is a fit, we propose a pilot, Marketing Only or an Exclusive License, with every cost line listed before you sign.' },
     ],
   },
   {
