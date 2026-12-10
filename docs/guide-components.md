@@ -85,7 +85,7 @@
 
 ## 英語ガイドの表紙
 
-直近7本（独占契約、費用、楽天、Makuake、Amazon、ローカライズ、PSE・技適）の `cover` は `{ type: 'typographic' }` です。ページ上はタイトルと LAUNCH NINJA の配色で描き、OGP は `public/images/guide/en/<slug>.png` です。文言を変えたら `scripts/render-guide-covers.mjs` のタイトルを揃えて再生成します。それ以外の英語記事は、これまでどおり Japan Launch の写真を使います。
+直近8本（独占契約、費用、楽天、Makuake、日本進出、Amazon、ローカライズ、PSE・技適）の `cover` は `{ type: 'typographic' }` です。ページ上はタイトルと LAUNCH NINJA の配色で描き、OGP は `public/images/guide/en/<slug>.png` です。文言を変えたら `scripts/render-guide-covers.mjs` のタイトルを揃えて再生成します。それ以外の英語記事は、これまでどおり Japan Launch の写真を使います。
 
 ## 相談カード
 
