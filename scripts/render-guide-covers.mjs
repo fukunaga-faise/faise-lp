@@ -9,6 +9,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const outDir = join(root, 'public/images/guide/en')
 
 const TITLES = [
+  ['kleiner-feigling-japan-success-case', 'How Kleiner Feigling won in Japan: lessons for overseas brands'],
   ['exclusive-license-vs-marketing-only-japan', 'Exclusive license vs marketing only vs distributor: choosing a Japan partner model'],
   ['japan-market-entry-cost', 'How much does it cost to enter the Japanese market?'],
   ['sell-on-rakuten-japan', 'How to sell on Rakuten Ichiba as an overseas brand'],

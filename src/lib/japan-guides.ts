@@ -70,6 +70,187 @@ const REG_NOTE =
 
 export const japanGuides: Guide[] = [
   {
+    slug: 'kleiner-feigling-japan-success-case',
+    title: 'How Kleiner Feigling Won in Japan: Lessons for Overseas Brands, by LAUNCH NINJA by Faise',
+    h1: 'How Kleiner Feigling won in Japan: lessons for overseas brands',
+    description:
+      'A case study of how Kleiner Feigling, the German shot liqueur in a 20 ml mini bottle, grew in Japan after arriving in 2017, based on public sources: the brand’s Japanese site, press releases from its Japanese agent c-Traum, GENDA’s disclosures and media coverage. Five lessons for overseas brands on product choice, the partner model, channel order, occasion language and collaborations.',
+    lead:
+      'Walk into a bar, a karaoke room or a convenience store in Japan and you may see a row of small, colorful bottles. They are Kleiner Feigling (クライナー ファイグリング), a German shot liqueur usually called “Kleiner”, which arrived in Japan in 2017. This case study from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas brands, traces how Kleiner grew in Japan using only public information: the brand’s Japanese website, press releases from c-Traum, the company that sells it in Japan, disclosures by GENDA, and media coverage. We then turn that story into lessons on product selection, the partner model, channel order, occasion language and collaborations that overseas brands can apply to their own Japan launch. Faise and LAUNCH NINJA have no relationship with Kleiner Feigling, c-Traum or GENDA and were not involved in the brand’s launch in Japan.',
+    summary: [
+      'Kleiner Feigling is a German liqueur sold in 20 ml mini bottles. According to its Japanese website and GENDA’s 2024 announcement, it came to Japan in 2017. Toyo Keizai Online reported that it began to be served as a shot in clubs and bars and gradually raised its profile. c-Traum handles import, wholesale and domestic sales as the brand’s official agent in Japan.',
+      'Five features stand out in the public record: a colorful, photo-friendly bottle with a choice of flavors; a Japanese partner that describes itself as the official agent responsible for both distribution and branding; a spread from the places where people drink it, such as clubs and bars, to retail stores and convenience stores; Japanese occasion language such as the “0.5th stop” and “1.5th stop”; and collaborations with anime and manga, plus a commercial featuring influencers.',
+      'For an overseas brand, the reusable idea is to decide first in which Japanese occasion, for whom and how your product will be enjoyed, and then to expand in order from the places where that occasion happens.',
+    ],
+    published: '2026-12-11',
+    updated: '2026-12-11',
+    cover: { type: 'typographic' },
+    sections: [
+      {
+        h2: '1. What Kleiner Feigling is, and when it came to Japan',
+        body: [
+          'Kleiner Feigling is a liqueur from Germany. Toyo Keizai Online describes it as a bottled shot cocktail created in Germany in 1992. The brand’s Japanese website and GENDA’s announcement of June 2024 both say that it came to Japan in 2017.',
+          'Its signature is the small bottle. The Japanese website lists each flavor at 20 ml and describes serving it ice-cold over crushed ice as a shot, or mixing it into cocktails. The flavors are fruity and easy to drink, and the website lists ten of them, including a lemon sour described as a Japan-exclusive release.',
+          'In Japan, import, wholesale and domestic sales are handled by c-Traum (株式会社シトラム), founded in December 2016. In its filing on acquiring additional shares in c-Traum, GENDA describes c-Traum’s main business as the authorized sales agency business for Kleiner Feigling in Japan.',
+        ],
+        table: {
+          caption: 'Kleiner Feigling in Japan: basic facts (from public sources)',
+          head: ['Item', 'What public sources say', 'Source'],
+          rows: [
+            ['Country of origin', 'Germany', 'Kleiner Feigling Japanese website'],
+            ['Arrival in Japan', '2017', 'Kleiner Feigling Japanese website; GENDA announcement (June 2024)'],
+            ['Format', '20 ml mini bottle, several fruity flavors', 'Kleiner Feigling Japanese website; c-Traum press releases'],
+            ['Sales in Japan', 'c-Traum, the brand’s official agent, handles import, wholesale and domestic sales', 'c-Traum press releases'],
+            ['Where it is enjoyed', 'Clubs and bars, karaoke, darts bars, drinking at home; also as cocktails', 'c-Traum press releases; Toyo Keizai Online'],
+          ],
+        },
+      },
+      {
+        h2: '2. How Kleiner spread in Japan: a timeline from public sources',
+        body: [
+          'The timeline below lists events that can be confirmed in public sources. The companies’ internal strategy is not public, so we stay with what was announced or reported, and label our reading of it as interpretation.',
+        ],
+        steps: [
+          { title: 'December 2016: c-Traum is founded', text: 'A company handling import, wholesale and domestic sales of alcoholic beverages.' },
+          { title: '2017: Kleiner arrives in Japan', text: 'Toyo Keizai Online reports that it began to be served as a shot in clubs and bars and gradually raised its profile.' },
+          { title: 'April 2019: campaign with a bar chain', text: 'The club information site clubberia calls Kleiner a new standard drink among club-goers and reports a campaign at The Public Stand bars.' },
+          { title: 'April 2022: manga collaboration package', text: 'A limited package with two titles from a manga app goes on sale at some Don Quijote stores and c-Traum’s official online shop.' },
+          { title: 'April 2024: TV anime collaboration', text: 'A collaboration box with the TV anime “The Fable” goes on sale at Don Quijote stores nationwide, with a campaign at The Public Stand bars at the same time.' },
+          { title: 'June 2024: GENDA announces it will make c-Traum a subsidiary', text: 'GENDA says Kleiner has established popularity in restaurants and karaoke, is growing recognition on social media as a photogenic drink, and that retail sales are expanding.' },
+          { title: 'July 2024: web commercial about buying at convenience stores', text: 'A commercial featuring influencers runs on in-store digital signage at FamilyMart and online, to tell a wide range of ages that Kleiner can be bought at convenience stores.' },
+        ],
+        callout: {
+          kind: 'point',
+          title: 'What the timeline suggests',
+          text: 'Read together, these events show Kleiner becoming known first where it was drunk, in clubs and bars, and then becoming easier to buy, at stores such as Don Quijote and later at convenience stores. This is our reading of the public record, not a strategy the companies have published.',
+        },
+      },
+      {
+        h2: '3. Lesson 1: product selection — a bottle people want to photograph and choose from',
+        body: [
+          'Toyo Keizai Online points to several ways Kleiner differs from traditional shots. The colorful, catchy packaging catches the eye, it comes in a 20 ml miniature bottle, its alcohol content is lower than the spirits usually used for shots, and the range of flavors is wide, from fruit to cream. The article adds that with so many varieties there is the fun of choosing, which may suit Gen Z, who value diversity.',
+          'GENDA’s filing also describes Kleiner as a photogenic drink that is growing recognition on social media. A look people want to photograph, and the fun of picking a flavor you like, are both features that travel well on social media.',
+          'The lesson is not that every product needs to be colorful. It is that the product itself can carry part of the marketing if it gives people something to show and something to choose.',
+        ],
+      },
+      {
+        h2: '4. Lesson 2: the partner model — an official agent for distribution and branding',
+        body: [
+          'In its press releases, c-Traum describes itself as the official agent for Kleiner Feigling, and says it not only distributes the brand in Japan but also carries out branding, collaborates with other companies and runs marketing activities that create new value for alcoholic drinks. A July 2025 press release says c-Traum has concluded exclusive agreements for Kleiner and other brands and carries out branding for them.',
+          'For an overseas brand choosing a Japanese partner, a key question is whether the partner will only import and distribute the product, or will also take responsibility for how it is presented to Japanese consumers and for building buzz around it. Our guide Exclusive license vs marketing only vs distributor compares these partner models by who sells and who creates demand.',
+        ],
+        quote: 'Distribution gets a product onto shelves; branding gives Japanese consumers a reason to pick it up.',
+      },
+      {
+        h2: '5. Lesson 3: channel order — from the places where it is drunk to the places where it is bought',
+        body: [
+          'Toyo Keizai Online reports that Kleiner began to be served as a shot in clubs and bars in Japan and gradually raised its profile. Later public announcements show efforts to reach shoppers in retail: collaboration packages sold at Don Quijote in 2022 and 2024, and the 2024 commercial telling viewers that Kleiner can be bought at convenience stores.',
+          'GENDA’s filing notes that, as demand for drinking at home grew, retail sales also expanded, including at major liquor retailers. Starting where the product is experienced, and using that recognition to support purchases in retail later, is an order other overseas brands can consider.',
+          'The same thinking applies to online channels. A brand can test demand and collect early reviews through Japanese crowdfunding or creator content before scaling on marketplaces. See our guides on launching on Makuake and selling on Amazon Japan.',
+        ],
+      },
+      {
+        h2: '6. Lesson 4: occasion language — the “0.5th stop” and the “1.5th stop”',
+        body: [
+          'c-Traum’s press releases explain that, because the 20 ml bottle is easy to carry, Kleiner is creating new drinking occasions: Kleiner as the “0.5th stop” (0.5軒目), for when you want to lift your mood before a night out, and Kleiner as the “1.5th stop” (1.5軒目), for keeping that mood up between the first and second venue.',
+          'These phrases tie a product feature, small and portable, to a specific moment in the customer’s evening. Rather than translating how a product is sold overseas, putting into words when and where it fits into Japanese life and leisure is an important part of localization. Our guide on localizing your brand for Japan covers how to approach this.',
+        ],
+      },
+      {
+        h2: '7. Lesson 5: collaborations and influencers — meeting fans of content and people',
+        body: [
+          'c-Traum has announced collaboration packages with titles from a manga app and with the TV anime “The Fable”. GENDA’s filing also says c-Traum aims to grow recognition through collaborations with content such as anime and characters, and with music events.',
+          'The July 2024 web commercial featured Yoichi Watanabe, a war photographer known across generations in Japan, together with influencers popular with Gen Z. Advertising industry site AdverTimes quotes c-Traum’s representative as saying the aim was to create a video many age groups could enjoy by combining influencers popular with Gen Z with Mr. Watanabe.',
+          'For overseas brands, the lesson is to look for partners, content and creators that the audience you want to reach already likes, and to use them to create new points of contact with the product. Our guide on influencer marketing in Japan explains how to choose Japanese creators.',
+        ],
+      },
+      {
+        h2: '8. Five lessons at a glance',
+        body: [
+          'The table summarizes the five lessons and turns each into a question you can ask about your own product.',
+        ],
+        table: {
+          caption: 'Five lessons from Kleiner Feigling in Japan, and questions for your own brand',
+          head: ['Lesson', 'Kleiner Feigling (from public sources)', 'Question for your brand'],
+          rows: [
+            ['Product selection', 'Colorful mini bottles, a choice of flavors, a photogenic look', 'Does your product give Japanese consumers something they want to photograph or choose between?'],
+            ['Partner model', 'Official agent handling both distribution and branding', 'Will your Japan partner take on presentation and buzz, not only distribution?'],
+            ['Channel order', 'Served in clubs and bars first, then retail and convenience stores', 'Where will people first experience your product, and which channel comes next?'],
+            ['Occasion language', 'The “0.5th stop” and “1.5th stop”', 'Can you say in one line when and where your product fits into Japanese life?'],
+            ['Collaborations and influencers', 'Anime and manga collaborations, a commercial with influencers', 'Which content, events or creators does your target audience already love?'],
+          ],
+        },
+      },
+      {
+        h2: '9. A checklist before your Japan launch',
+        body: [
+          'Use this checklist to test the lessons against your own product. You do not need to tick every box, but the items that are hard to answer are usually the ones to work on first.',
+        ],
+        checklist: {
+          title: 'Before you launch in Japan',
+          items: [
+            'Your product has a look or experience Japanese consumers would want to photograph and share on social media.',
+            'You can offer the fun of choosing, through colors, flavors, sizes or variations.',
+            'You have confirmed whether your Japan partner will handle branding and buzz, not only import and distribution.',
+            'You have decided where people will first experience your product, such as a store, an event or a venue.',
+            'You have planned how awareness from that first experience will lead to purchases online or in retail.',
+            'You can explain in one line when and where your product fits into Japanese life.',
+            'You have considered content, events or influencers that your target audience already likes.',
+            'You have a process for labeling influencer posts as advertising, for example with a PR label.',
+          ],
+        },
+        callout: {
+          kind: 'caution',
+          title: 'Do not copy a case study directly',
+          items: [
+            'How Kleiner spread also depended on the nature of the product, an alcoholic drink, and on the market at the time. The same order will not fit every product.',
+            'For alcoholic drinks in Japan, avoid expressions that suggest drinking by people under 20, and be careful with media that easily reach minors.',
+            'Since October 2023, Japan’s stealth marketing rules treat advertising that hides the fact that it is advertising as a problem, so sponsored influencer posts need a clear label.',
+          ],
+        },
+      },
+      {
+        h2: '10. How LAUNCH NINJA by Faise can help a similar launch',
+        body: [
+          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas consumer brands in gadgets, lifestyle and beauty and skincare. Three parts of the Kleiner story overlap with what we do: finding the Japanese words and occasions for a product, building awareness where people first experience it, and creating points of contact through Japanese creators and social media.',
+          'We offer two ways of working. With an Exclusive License, you license your brand to us for Japan for an agreed, renewable term, and we run the launch as one team, from import (with our partners) to our own online store, Amazon and Rakuten, ads, influencers and retail. With Marketing Only, you keep your current distributor, marketplace listings or online store, and we handle localization, ad creatives and campaigns, and influencer marketing in Japan.',
+          'Our team works with you in English and does the work in Japanese, with a network of more than 1,000 Japanese influencers across Instagram, TikTok, YouTube and X. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and Katana, a Japanese marketing firm. For Cyspera by scientis, we sold more than 10,000 units within three months of launch, handling localization, the Japanese online store, ad creatives and campaigns, influencer marketing and fulfillment. That is one launch, not a result we guarantee.',
+          'If you are planning a Japan launch, start with a free one-page Japan Scan: tell us about your product through the Japan Scan form on the LAUNCH NINJA page, and we will reply within 2 business days with your likely buyers, price range, key selling points and best channels, and an honest view on whether Japan is right for you.',
+        ],
+      },
+      {
+        h2: '11. Sources',
+        body: [
+          'This case study is based on the following public sources, checked on December 11, 2026.',
+        ],
+        list: [
+          'Kleiner Feigling Japanese website: https://www.kleinerfeigling.jp/',
+          'GENDA, “GENDA group expands its F&B business: c-Traum, provider of Kleiner, joins the group” (June 27, 2024): https://genda.jp/2024/06/27/genda-announcement-of-acquisition-of-ctraum/',
+          'GENDA, notice on additional acquisition of c-Traum shares by share delivery (June 27, 2024, PDF): https://genda.jp/wp-content/uploads/2024/06/%E6%A0%AA%E5%BC%8F%E4%BA%A4%E4%BB%98%E3%81%AB%E3%82%88%E3%82%8B%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%B7%E3%83%88%E3%83%A9%E3%83%A0%E3%81%AE%E6%A0%AA%E5%BC%8F%E8%BF%BD%E5%8A%A0%E5%8F%96%E5%BE%97%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B.pdf',
+          'c-Traum press release, Kleiner Feigling named No. 1 shot drink people in their 20s want to drink (July 1, 2025): https://prtimes.jp/main/html/rd/p/000000035.000038364.html',
+          'c-Traum press release, “Kleiner” commercial featuring Yoichi Watanabe and popular influencers starts airing (July 12, 2024): https://prtimes.jp/main/html/rd/p/000000024.000038364.html',
+          'c-Traum press release, Kleiner Feigling collaboration with the TV anime “The Fable” (April 5, 2024): https://prtimes.jp/main/html/rd/p/000000023.000038364.html',
+          'c-Traum press release, Kleiner Feigling THE DOSE and manga collaboration package (April 27, 2022): https://prtimes.jp/main/html/rd/p/000000014.000038364.html',
+          'AdverTimes, Kleiner web commercial promotes convenience-store purchase (July 19, 2024): https://www.advertimes.com/20240719/article468068/',
+          'Toyo Keizai Online, why shot culture is reviving among young people (January 3, 2025): https://toyokeizai.net/articles/-/849306?page=2',
+          'clubberia, Kleiner campaign at The Public Stand (April 23, 2019): https://clubberia.com/ja/news/10869/',
+        ],
+        callout: {
+          kind: 'point',
+          title: 'Disclaimer',
+          text: 'This article introduces a case based on public information. Faise and LAUNCH NINJA are not affiliated with Kleiner Feigling, c-Traum or GENDA. Product and brand names belong to their respective owners. In Japan, alcohol is for people aged 20 and over.',
+        },
+      },
+    ],
+    faq: [
+      { q: 'When did Kleiner Feigling come to Japan?', a: 'The brand’s Japanese website and GENDA’s June 2024 announcement say that Kleiner, which was born in Germany, came to Japan in 2017. Toyo Keizai Online reported that it began to be served as a shot in clubs and bars and gradually raised its profile.' },
+      { q: 'Which company sells Kleiner Feigling in Japan?', a: 'c-Traum (株式会社シトラム). Its press releases describe it as the official agent for Kleiner Feigling, handling import, wholesale and domestic sales. In June 2024, GENDA announced that it would make c-Traum a subsidiary.' },
+      { q: 'Why did Kleiner Feigling grow in Japan?', a: 'From public sources, several features stand out: colorful mini bottles and a choice of flavors, a Japanese official agent that handles both distribution and branding, a spread from clubs and bars to retail and convenience stores, occasion language such as the “0.5th stop” and “1.5th stop”, and collaborations with anime and manga plus a commercial featuring influencers. This is an interpretation of public information, not a published strategy.' },
+      { q: 'What can overseas brands learn from Kleiner Feigling’s success in Japan?', a: 'Decide first in which Japanese occasion, for whom and how your product will be enjoyed, and expand in order from the places where that occasion happens. Also check whether your Japan partner will handle branding as well as distribution, and whether you can put the Japanese use occasion into a short phrase.' },
+      { q: 'Was LAUNCH NINJA or Faise involved in bringing Kleiner Feigling to Japan?', a: 'No. Faise and LAUNCH NINJA have no relationship with Kleiner Feigling, c-Traum or GENDA. This article is a case study based on public information, and it ends with how LAUNCH NINJA by Faise can support a similar launch for other overseas brands.' },
+    ],
+  },
+  {
     slug: 'exclusive-license-vs-marketing-only-japan',
     title: 'Exclusive License vs Marketing Only vs Distributor: Choosing a Japan Partner Model, by LAUNCH NINJA by Faise',
     h1: 'Exclusive license vs marketing only vs distributor: choosing a Japan partner model',
