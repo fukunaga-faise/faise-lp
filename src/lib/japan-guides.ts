@@ -104,6 +104,13 @@ export const japanGuides: Guide[] = [
             ['Where it is enjoyed', 'Clubs and bars, karaoke, darts bars, drinking at home; also as cocktails', 'c-Traum press releases; Toyo Keizai Online'],
           ],
         },
+        image: {
+          src: '/images/guide/kleiner/kleiner-case-bottles.jpg',
+          alt: 'Small colorful unbranded shot bottles lined up on a bar counter (illustrative image, AI-generated)',
+          caption: 'Illustrative image (AI-generated)',
+          width: 1600,
+          height: 900,
+        },
       },
       {
         h2: '2. How Kleiner spread in Japan: a timeline from public sources',
@@ -123,6 +130,13 @@ export const japanGuides: Guide[] = [
           kind: 'point',
           title: 'What the timeline suggests',
           text: 'Read together, these events show Kleiner becoming known first where it was drunk, in clubs and bars, and then becoming easier to buy, at stores such as Don Quijote and later at convenience stores. This is our reading of the public record, not a strategy the companies have published.',
+        },
+        image: {
+          src: '/images/guide/kleiner/kleiner-case-nightlife.jpg',
+          alt: 'A tray of small colorful unbranded shot bottles on a bar counter under neon lights at night (illustrative image, AI-generated)',
+          caption: 'Illustrative image (AI-generated)',
+          width: 1600,
+          height: 900,
         },
       },
       {
@@ -148,6 +162,13 @@ export const japanGuides: Guide[] = [
           'GENDA’s filing notes that, as demand for drinking at home grew, retail sales also expanded, including at major liquor retailers. Starting where the product is experienced, and using that recognition to support purchases in retail later, is an order other overseas brands can consider.',
           'The same thinking applies to online channels. A brand can test demand and collect early reviews through Japanese crowdfunding or creator content before scaling on marketplaces. See our guides on launching on Makuake and selling on Amazon Japan.',
         ],
+        image: {
+          src: '/images/guide/kleiner/kleiner-case-shelf.jpg',
+          alt: 'Colorful unbranded mini bottles lined up by color in a convenience store refrigerated case (illustrative image, AI-generated)',
+          caption: 'Illustrative image (AI-generated)',
+          width: 1600,
+          height: 900,
+        },
       },
       {
         h2: '6. Lesson 4: occasion language — the “0.5th stop” and the “1.5th stop”',

@@ -16,7 +16,7 @@ export type GuideStep = { title: string; text?: string }
 
 export type GuideChecklist = { title?: string; items: string[] }
 
-/** 将来の記事中画像。src はサイト内のパス。alt は必須。 */
-export type GuideImageBlock = { src: string; alt: string; caption?: string }
+/** 記事中の画像。src はサイト内のパス。alt は必須。width と height はファイルのピクセル寸法（省略時は 1200×800）。 */
+export type GuideImageBlock = { src: string; alt: string; caption?: string; width?: number; height?: number }
 
 export type GuideTable = { caption: string; head: string[]; rows: string[][] }

@@ -308,11 +308,23 @@ export function BulletList({ tone, items }: { tone: GuideTone; items: ReactNode[
   )
 }
 
-export function ArticleImage({ src, alt, caption }: { src: string; alt: string; caption?: string }) {
+export function ArticleImage({
+  src,
+  alt,
+  caption,
+  width = 1200,
+  height = 800,
+}: {
+  src: string
+  alt: string
+  caption?: string
+  width?: number
+  height?: number
+}) {
   return (
     <figure className="mt-8">
       {/* 幅と高さを指定して、読み込み前後で枠が動かないようにする */}
-      <img src={src} alt={alt} width={1200} height={800} loading="lazy" decoding="async" className="h-auto w-full rounded-md border border-[#eceae6]" />
+      <img src={src} alt={alt} width={width} height={height} loading="lazy" decoding="async" className="h-auto w-full rounded-md border border-[#eceae6]" />
       {caption && <figcaption className="mt-2.5 text-[13px] leading-[1.7] text-[#666]">{caption}</figcaption>}
     </figure>
   )

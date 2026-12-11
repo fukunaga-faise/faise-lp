@@ -200,7 +200,7 @@ export default function JapanGuidePage({ params }: { params: { slug: string } })
                 {s.table && <DataTable tone="ninja" caption={s.table.caption} head={s.table.head} rows={s.table.rows} />}
                 {s.caseStudy && <CaseStudyBlock />}
                 {s.figure && <GuideFigure img={s.figure.img} caption={s.figure.caption} />}
-                {s.image && <ArticleImage src={s.image.src} alt={s.image.alt} caption={s.image.caption} />}
+                {s.image && <ArticleImage src={s.image.src} alt={s.image.alt} caption={s.image.caption} width={s.image.width} height={s.image.height} />}
                 {i === mid && <ArticleCta tone="ninja" {...CTA_COPY} />}
               </section>
             ))}

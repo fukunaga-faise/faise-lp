@@ -101,7 +101,7 @@ function BlockView({ b, id }: { b: Block; id?: string }) {
     case 'fig':
       return <GuideFigure id={b.id} caption={b.caption} />
     case 'image':
-      return <ArticleImage src={b.src} alt={b.alt} caption={b.caption} />
+      return <ArticleImage src={b.src} alt={b.alt} caption={b.caption} width={b.width} height={b.height} />
     case 'point':
       return <Callout tone="faise" kind="point" title={b.title} items={b.items.map((li) => rich(li))} />
     case 'note':

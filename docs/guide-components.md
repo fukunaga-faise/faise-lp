@@ -14,7 +14,7 @@
 | `caution` | 注意。`note` と違い、箇条書きも置ける |
 | `steps` | 番号と線でつなぐ流れ。`items` は `{ title, text? }` |
 | `quote` | 本文中の一文を引き出す |
-| `image` | 記事中の図。`src` `alt` 必須、`caption` 任意 |
+| `image` | 記事中の図。`src` `alt` 必須、`caption` 任意。`width` と `height` は任意（画像ファイルのピクセル寸法。省略すると 1200×800） |
 
 ```ts
 {
@@ -56,7 +56,7 @@
 | `steps` | `{ title, text? }[]`。指定すると、同じ節の `ordered` リストは出さない |
 | `checklist` | `{ title?, items }`。指定すると、同じ節の通常リストは出さない |
 | `quote` | 本文中の一文 |
-| `image` | `{ src, alt, caption? }`。英語ガイドのみ |
+| `image` | `{ src, alt, caption?, width?, height? }`。英語ガイドのみ。`width` と `height` は画像ファイルのピクセル寸法（省略すると 1200×800） |
 
 `ordered: true` の `list` は、`steps` が無いときに番号つきの流れとして描画します。
 
