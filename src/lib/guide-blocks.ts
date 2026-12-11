@@ -16,7 +16,17 @@ export type GuideStep = { title: string; text?: string }
 
 export type GuideChecklist = { title?: string; items: string[] }
 
-/** 記事中の画像。src はサイト内のパス。alt は必須。width と height はファイルのピクセル寸法（省略時は 1200×800）。 */
-export type GuideImageBlock = { src: string; alt: string; caption?: string; width?: number; height?: number }
+/** 記事中の画像。src はサイト内のパス。alt は必須。width と height はファイルのピクセル寸法（省略時は 1200×800）。
+ * creditText はキャプションの下の小さなクレジット行。creditUrl は文中の "Wikimedia Commons"、licenseUrl は "CC BY-SA 3.0 de" のリンク。 */
+export type GuideImageBlock = {
+  src: string
+  alt: string
+  caption?: string
+  width?: number
+  height?: number
+  creditText?: string
+  creditUrl?: string
+  licenseUrl?: string
+}
 
 export type GuideTable = { caption: string; head: string[]; rows: string[][] }

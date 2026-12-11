@@ -200,7 +200,10 @@ export default function JapanGuidePage({ params }: { params: { slug: string } })
                 {s.table && <DataTable tone="ninja" caption={s.table.caption} head={s.table.head} rows={s.table.rows} />}
                 {s.caseStudy && <CaseStudyBlock />}
                 {s.figure && <GuideFigure img={s.figure.img} caption={s.figure.caption} />}
-                {s.image && <ArticleImage src={s.image.src} alt={s.image.alt} caption={s.image.caption} width={s.image.width} height={s.image.height} />}
+                {s.images?.map((img) => (
+                  <ArticleImage key={img.src} src={img.src} alt={img.alt} caption={img.caption} width={img.width} height={img.height} creditText={img.creditText} creditUrl={img.creditUrl} licenseUrl={img.licenseUrl} />
+                ))}
+                {s.image && <ArticleImage src={s.image.src} alt={s.image.alt} caption={s.image.caption} width={s.image.width} height={s.image.height} creditText={s.image.creditText} creditUrl={s.image.creditUrl} licenseUrl={s.image.licenseUrl} />}
                 {i === mid && <ArticleCta tone="ninja" {...CTA_COPY} />}
               </section>
             ))}

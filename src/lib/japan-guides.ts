@@ -45,6 +45,8 @@ export type GuideSection = {
   checklist?: GuideChecklist
   quote?: string
   image?: GuideImageBlock
+  // image より前に、この順で出す。1節に写真が2枚以上あるときに使う。
+  images?: GuideImageBlock[]
 }
 
 export type Guide = {
@@ -105,11 +107,14 @@ export const japanGuides: Guide[] = [
           ],
         },
         image: {
-          src: '/images/guide/kleiner/kleiner-case-bottles.jpg',
-          alt: 'Small colorful unbranded shot bottles lined up on a bar counter (illustrative image, AI-generated)',
-          caption: 'Illustrative image (AI-generated)',
+          src: '/images/guide/kleiner/kf-trio-bottles.jpg',
+          alt: 'Three Kleiner Feigling mini bottles with the cartoon-eye label',
+          caption: 'Kleiner Feigling mini bottles (manufacturer product photo).',
+          creditText: 'Photo: Behn / Wikimedia Commons, CC BY-SA 3.0 de (resized)',
+          creditUrl: 'https://commons.wikimedia.org/wiki/File:KF_002_Trio_(S)2.jpg',
+          licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/de/deed.en',
           width: 1600,
-          height: 900,
+          height: 1403,
         },
       },
       {
@@ -161,6 +166,18 @@ export const japanGuides: Guide[] = [
           'Toyo Keizai Online reports that Kleiner began to be served as a shot in clubs and bars in Japan and gradually raised its profile. Later public announcements show efforts to reach shoppers in retail: collaboration packages sold at Don Quijote in 2022 and 2024, and the 2024 commercial telling viewers that Kleiner can be bought at convenience stores.',
           'GENDA’s filing notes that, as demand for drinking at home grew, retail sales also expanded, including at major liquor retailers. Starting where the product is experienced, and using that recognition to support purchases in retail later, is an order other overseas brands can consider.',
           'The same thinking applies to online channels. A brand can test demand and collect early reviews through Japanese crowdfunding or creator content before scaling on marketplaces. See our guides on launching on Makuake and selling on Amazon Japan.',
+        ],
+        images: [
+          {
+            src: '/images/guide/kleiner/kf-30pack-display.jpg',
+            alt: 'An open display box of 30 Kleiner Feigling 20 ml bottles',
+            caption: '30-bottle retail display box (manufacturer product photo).',
+            creditText: 'Photo: Behn / Wikimedia Commons, CC BY-SA 3.0 de (resized)',
+            creditUrl: 'https://commons.wikimedia.org/wiki/File:KF_30er_OFFEN_ND.jpg',
+            licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/de/deed.en',
+            width: 1600,
+            height: 1943,
+          },
         ],
         image: {
           src: '/images/guide/kleiner/kleiner-case-shelf.jpg',
@@ -255,6 +272,8 @@ export const japanGuides: Guide[] = [
           'AdverTimes, Kleiner web commercial promotes convenience-store purchase (July 19, 2024): https://www.advertimes.com/20240719/article468068/',
           'Toyo Keizai Online, why shot culture is reviving among young people (January 3, 2025): https://toyokeizai.net/articles/-/849306?page=2',
           'clubberia, Kleiner campaign at The Public Stand (April 23, 2019): https://clubberia.com/ja/news/10869/',
+          'Photo credits — Three Kleiner Feigling mini bottles (manufacturer product photo). Photo: Behn / Wikimedia Commons, CC BY-SA 3.0 de (resized): https://commons.wikimedia.org/wiki/File:KF_002_Trio_(S)2.jpg (license: https://creativecommons.org/licenses/by-sa/3.0/de/deed.en)',
+          'Photo credits — 30-bottle retail display box (manufacturer product photo). Photo: Behn / Wikimedia Commons, CC BY-SA 3.0 de (resized): https://commons.wikimedia.org/wiki/File:KF_30er_OFFEN_ND.jpg (license: https://creativecommons.org/licenses/by-sa/3.0/de/deed.en)',
         ],
         callout: {
           kind: 'point',
@@ -1940,8 +1959,10 @@ function sectionPlain(s: GuideSection): string[] {
     ...(s.steps ?? []).flatMap((st) => [st.title, st.text ?? '']),
     s.checklist?.title ?? '',
     ...(s.checklist?.items ?? []),
+    ...(s.images ?? []).flatMap((img) => [img.alt, img.caption ?? '', img.creditText ?? '']),
     s.image?.alt ?? '',
     s.image?.caption ?? '',
+    s.image?.creditText ?? '',
   ]
 }
 
