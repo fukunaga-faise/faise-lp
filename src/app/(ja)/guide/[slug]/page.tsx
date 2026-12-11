@@ -7,6 +7,7 @@ import Nav from '@/components/Nav'
 import CTA from '@/components/CTA'
 import FaqList from '@/components/FaqList'
 import GuideFigure from '@/components/guide/Figures'
+import { renderInline } from '@/components/guide/inline'
 import {
   ArticleCta,
   ArticleImage,
@@ -15,6 +16,9 @@ import {
   Callout,
   Checklist,
   DataTable,
+  FactCards,
+  FlowDiagram,
+  LessonCards,
   PullQuote,
   RelatedCards,
   SectionHeading,
@@ -67,21 +71,11 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
 }
 
 function rich(text: string): ReactNode[] {
-  const out: ReactNode[] = []
-  const re = /\[([^\]]+)\]\(([^)]+)\)/g
-  let last = 0
-  let m: RegExpExecArray | null
-  while ((m = re.exec(text))) {
-    if (m.index > last) out.push(text.slice(last, m.index))
-    out.push(
-      <Link key={m.index} href={m[2]} className="font-medium text-brand underline decoration-brand/40 underline-offset-4 hover:decoration-brand">
-        {m[1]}
-      </Link>,
-    )
-    last = m.index + m[0].length
-  }
-  if (last < text.length) out.push(text.slice(last))
-  return out
+  return renderInline(
+    text,
+    'font-medium text-brand underline decoration-brand/40 underline-offset-4 hover:decoration-brand',
+    'font-semibold text-brand-navy bg-brand-tint box-decoration-clone rounded-sm px-0.5',
+  )
 }
 
 function BlockView({ b, id }: { b: Block; id?: string }) {
@@ -114,6 +108,14 @@ function BlockView({ b, id }: { b: Block; id?: string }) {
       return <Checklist tone="faise" title={b.title} items={b.items.map((li) => rich(li))} />
     case 'quote':
       return <PullQuote tone="faise">{rich(b.text)}</PullQuote>
+    case 'facts':
+      return <FactCards tone="faise" caption={b.caption} items={b.items.map((f) => ({ value: rich(f.value), label: rich(f.label), source: f.source, href: f.href }))} />
+    case 'flow':
+      return <FlowDiagram tone="faise" caption={b.caption} items={b.items.map((s) => ({ title: rich(s.title), text: s.text ? rich(s.text) : undefined }))} />
+    case 'lessons':
+      return <LessonCards tone="faise" caption={b.caption} items={b.items.map((s) => ({ title: rich(s.title), text: rich(s.text) }))} />
+    case 'summary':
+      return <Takeaways tone="faise" title={b.title ?? 'まとめ'} items={b.items.map((t) => rich(t))} variant={b.variant === 'cards' ? 'cards' : 'list'} headingId="article-summary" />
   }
 }
 
@@ -133,8 +135,10 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
       text: s.h2,
       children: s.blocks.flatMap((b, j) => (b.t === 'h3' ? [{ id: `s${i + 1}-${j}`, text: b.text }] : [])),
     })),
+    ...(g.closing ? [{ id: 'closing', text: g.closing.title ?? 'まとめ' }] : []),
     { id: 'faq', text: 'よくあるご質問' },
   ]
+  const summaryVariant = g.summaryVariant === 'cards' ? 'cards' : 'list'
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -217,9 +221,9 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
               <p key={i} className={`mt-6 ${prose}`}>{rich(p)}</p>
             ))}
 
-            <Takeaways tone="faise" title="この記事の結論" items={g.summary} />
+            <Takeaways tone="faise" title="この記事の結論" items={g.summary.map((t) => rich(t))} variant={summaryVariant} />
 
-            <TableOfContents label="目次" items={toc} tone="faise" className="mt-10 lg:hidden" />
+            <TableOfContents label="目次" items={toc} tone="faise" collapsible className="mt-10 lg:hidden" />
 
             {g.sections.map((s, i) => (
               <section key={s.h2} className="mt-14 scroll-mt-28">
@@ -228,6 +232,16 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
                 {i === mid && <ArticleCta tone="faise" {...CTA_COPY} />}
               </section>
             ))}
+
+            {g.closing && (
+              <Takeaways
+                tone="faise"
+                title={g.closing.title ?? 'まとめ'}
+                items={g.closing.items.map((t) => rich(t))}
+                variant={g.closing.variant ?? summaryVariant}
+                headingId="closing"
+              />
+            )}
 
             <section id="faq" className="mt-16 scroll-mt-28">
               <SectionHeading tone="faise" n={g.sections.length + 1} id="faq-heading">よくあるご質問</SectionHeading>

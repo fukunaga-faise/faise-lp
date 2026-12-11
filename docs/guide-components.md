@@ -15,6 +15,10 @@
 | `steps` | 番号と線でつなぐ流れ。`items` は `{ title, text? }` |
 | `quote` | 本文中の一文を引き出す |
 | `image` | 記事中の図。`src` `alt` 必須、`caption` 任意。`width` と `height` は任意（画像ファイルのピクセル寸法。省略すると 1200×800）。`creditText` `creditUrl` `licenseUrl` は任意。キャプションの下に小さなクレジット行を出し、文中の `Wikimedia Commons` を `creditUrl`、`CC BY-SA 3.0 de` を `licenseUrl` へリンクする。`height` が `width` より大きいときは最大幅 480px で中央に置く |
+| `facts` | 出典つきの短い事実カード。狭い画面は1列、それ以上は2列。`items` は `{ value, label, source?, href? }`。`href` があると出典名がリンクになる |
+| `flow` | 矢印でつなぐ流れ。広い画面は横、768px 未満は縦。`items` は `{ title, text? }`。1つの図は5つまで |
+| `lessons` | 番号つきの教訓カード。`items` は `{ title, text }`。`text` は一文の要点 |
+| `summary` | 節の中に置くまとめボックス。見た目は冒頭の結論と同じ。`items` は文字列の配列。`variant: 'cards'` で番号つきカード、省略時は従来の箇条書き |
 
 ```ts
 {
@@ -48,11 +52,40 @@
       creditUrl: 'https://commons.wikimedia.org/wiki/File:Example.jpg',
       licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/de/deed.en',
     },
+    {
+      t: 'facts',
+      caption: '基本情報',
+      items: [{ value: '2017年', label: '日本上陸', source: '公式サイト', href: 'https://example.com' }],
+    },
+    {
+      t: 'flow',
+      caption: '飲まれる現場から、買える場所へ',
+      items: [
+        { title: 'クラブ・バー', text: '飲まれる現場' },
+        { title: 'ドン・キホーテ', text: '小売' },
+        { title: 'コンビニ', text: '買える場所' },
+      ],
+    },
+    {
+      t: 'lessons',
+      items: [{ title: '商品選び', text: '写真に撮りたくなる見た目があるか。' }],
+    },
+    { t: 'p', text: '結論は、**自社の目的に合うか**で決めます。' },
+    { t: 'summary', title: 'まとめ', items: ['日本のどの場面で楽しまれるかを先に決める。'], variant: 'cards' },
   ],
 }
 ```
 
 `ol` は番号つきの流れ、`ul` は箇条書き、`point` はポイント、`note` は注意の本文、`check` はチェックリストとして描画します。`fig` はこれまでどおり、コードで描いた図（`src/components/guide/Figures.tsx`）です。
+
+本文（`p`、`lead`、`ul`、`ol`、`steps`、`point`、`note`、`caution`、`tip`、`check`、`quote`、結論、`summary`、記事末の `closing`）では、`**太字**` を強調として描画します。`[ラベル](/path)` のリンクはそのままです。表のセルと `h3` では `**` は解釈しません。記法の無い記事の見た目は変わりません。
+
+記事データの任意フィールド:
+
+| フィールド | 役割 |
+| --- | --- |
+| `summaryVariant` | `'cards'` のとき、冒頭の「この記事の結論」を番号つきカードにする。省略時は従来の箇条書き |
+| `closing` | 記事末（FAQ の前）のまとめ。`{ title?, items, variant? }`。`variant` を省略すると `summaryVariant` に合わせ、それも無ければ箇条書き。タイトルの初期値は「まとめ」 |
 
 ## 英語 LAUNCH NINJA と美容クリニック
 
@@ -66,6 +99,21 @@
 | `quote` | 本文中の一文 |
 | `image` | `{ src, alt, caption?, width?, height?, creditText?, creditUrl?, licenseUrl? }`。英語ガイドのみ。`width` と `height` は画像ファイルのピクセル寸法（省略すると 1200×800）。クレジット行のリンクは日本語と同じ。縦長は最大幅 480px で中央 |
 | `images` | `image` と同じ形の配列。英語ガイドのみ。指定すると、同じ節の `image` より前にこの順で出す |
+| `facts` | 出典つきの事実カード。本文の直後。形は日本語の `facts` と同じ |
+| `flow` | 矢印フロー。`steps` の直後。形は日本語の `flow` と同じ |
+| `lessons` | 教訓カード。表の直前。形は日本語の `lessons` と同じ |
+| `takeaways` | 節末のまとめ。表の直後、写真の前。`{ title?, items, variant? }`。`variant` の初期値は箇条書き |
+
+`facts` `flow` `lessons` `takeaways` と、記事の `summaryVariant` `closing` は英語ガイド（`japan-guides.ts`）のフィールドです。美容クリニックの節型には入っていません。
+
+英語ガイド全体の任意フィールド（`src/lib/japan-guides.ts` の `Guide`）:
+
+| フィールド | 役割 |
+| --- | --- |
+| `summaryVariant` | `'cards'` のとき、冒頭の “Key takeaways” を番号つきカードにする。省略時は従来の箇条書き |
+| `closing` | 記事末（FAQ の前）のまとめ。`{ title?, items, variant? }`。`variant` を省略すると `summaryVariant` に合わせる。タイトルの初期値は “Key takeaways” |
+
+本文（`lead`、`body`、`list`、`steps`、`callout`、`quote`、`checklist`、結論、`takeaways`、`closing`）では `**太字**` を強調として描画します。`[ラベル](/path)` もリンクになります。表のセルでは解釈しません。記法の無い記事の見た目は変わりません。
 
 `ordered: true` の `list` は、`steps` が無いときに番号つきの流れとして描画します。
 
@@ -87,14 +135,33 @@
     title: 'Before you sign',
     items: ['Who sells the product in Japan?'],
   },
+  facts: {
+    items: [{ value: '2017', label: 'Arrival in Japan', source: 'Company site', href: 'https://example.com' }],
+  },
+  flow: {
+    caption: 'From where it is drunk to where it is bought',
+    items: [
+      { title: 'Clubs and bars', text: 'Where it was drunk' },
+      { title: 'Don Quijote', text: 'Retail stores' },
+      { title: 'Convenience stores', text: 'Easier to buy' },
+    ],
+  },
+  lessons: {
+    items: [{ title: 'Product selection', text: 'The product itself can carry part of the marketing.' }],
+  },
+  takeaways: { title: 'Key takeaways', items: ['Decide the Japanese occasion first.'], variant: 'cards' },
 }
 ```
 
-上の文は形の見本です。公開記事に足す文は、その記事に既にある文だけにしてください。
+上の文は形の見本です。公開記事に足す文は、その記事に既にある文だけにしてください。数字や出典は、その記事に既にあるものだけを書きます。
 
 ## 英語ガイドの表紙
 
-直近8本（独占契約、費用、楽天、Makuake、日本進出、Amazon、ローカライズ、PSE・技適）の `cover` は `{ type: 'typographic' }` です。ページ上はタイトルと LAUNCH NINJA の配色で描き、OGP は `public/images/guide/en/<slug>.png` です。文言を変えたら `scripts/render-guide-covers.mjs` のタイトルを揃えて再生成します。それ以外の英語記事は、これまでどおり Japan Launch の写真を使います。
+`cover` が `{ type: 'typographic' }` の記事は、`public/images/guide/en/<slug>.png` があるとき、日本語のアイキャッチと同じ位置（見出しと日付のあと、導入の前）にその画像を出します。ページ上の CSS 表紙は、その画像が無いときの予備です。OGP も同じ PNG です。文言を変えたら `scripts/render-guide-covers.mjs` のタイトルを揃えて再生成します。PNG が無い記事（Japan Launch の写真を `cover` にしているもの）は、これまでどおり写真を見出しの下に出します。
+
+## スマホの目次
+
+`/guide` と `/en/launch-ninja/guide` の狭い画面（`lg` 未満）では、目次を閉じた状態の `details` にします。開くと従来と同じリストです。デスクトップのサイド目次は開いたままです。`/clinic/guide` の目次は変えていません。
 
 ## 相談カード
 

@@ -1,10 +1,13 @@
 import type { Metadata } from 'next'
+import fs from 'node:fs'
+import path from 'node:path'
 import Link from 'next/link'
 import Image from 'next/image'
 import { display, serif } from '@/lib/jl-fonts-en'
 import { notFound } from 'next/navigation'
 import FaqList from '@/components/FaqList'
 import TypographicCover, { coverVariant } from '@/components/guide/TypographicCover'
+import { renderInline } from '@/components/guide/inline'
 import {
   ArticleCta,
   ArticleImage,
@@ -13,6 +16,9 @@ import {
   Callout,
   Checklist,
   DataTable,
+  FactCards,
+  FlowDiagram,
+  LessonCards,
   PullQuote,
   RelatedCards,
   SectionHeading,
@@ -30,6 +36,20 @@ import { SITE_URL, ORG_ID, FOUNDER_ID, FOUNDER_LINKEDIN_URL } from '@/lib/site'
 const prose = proseClass('ninja')
 const LEGAL_NOTE = 'This guide is general information, not legal advice.'
 const headingText = (h2: string) => h2.replace(/^\d+\.\s*/, '')
+
+function enCoverPng(slug: string): string | null {
+  const rel = `/images/guide/en/${slug}.png`
+  const abs = path.join(process.cwd(), 'public', 'images', 'guide', 'en', `${slug}.png`)
+  return fs.existsSync(abs) ? rel : null
+}
+
+function inline(text: string) {
+  return renderInline(
+    text,
+    'font-medium text-beni underline decoration-beni/40 underline-offset-4 hover:decoration-beni',
+    'font-semibold text-sumi bg-[#F8F1EF] box-decoration-clone rounded-sm px-0.5',
+  )
+}
 
 const CTA_COPY = {
   kicker: 'LAUNCH NINJA',
@@ -88,9 +108,9 @@ function CoverThumb({ g }: { g: Guide }) {
 
 function Body({ text }: { text: string }) {
   if (text.startsWith(LEGAL_NOTE)) {
-    return <Callout tone="ninja" kind="caution" title="Note" text={text} />
+    return <Callout tone="ninja" kind="caution" title="Note" text={inline(text)} />
   }
-  return <p className={`mt-5 ${prose}`}>{text}</p>
+  return <p className={`mt-5 ${prose}`}>{inline(text)}</p>
 }
 
 export default function JapanGuidePage({ params }: { params: { slug: string } }) {
@@ -102,9 +122,12 @@ export default function JapanGuidePage({ params }: { params: { slug: string } })
   const minutes = readingMinutes(japanGuidePlain(g), 'en')
   const mid = Math.floor(g.sections.length / 2)
   const typed = isTypographicCover(g.cover)
+  const ogImage = enCoverPng(g.slug)
+  const summaryVariant = g.summaryVariant === 'cards' ? 'cards' : 'list'
 
   const toc = [
     ...g.sections.map((s, i) => ({ id: `s${i + 1}`, text: headingText(s.h2) })),
+    ...(g.closing ? [{ id: 'closing', text: g.closing.title ?? 'Key takeaways' }] : []),
     { id: 'faq', text: 'FAQ' },
   ]
 
@@ -158,7 +181,9 @@ export default function JapanGuidePage({ params }: { params: { slug: string } })
               Japan Guide
             </p>
 
-            {typed ? (
+            {ogImage ? (
+              <h1 className="mt-5 font-mincho text-[clamp(26px,4.2vw,40px)] font-bold leading-[1.3]">{g.h1}</h1>
+            ) : typed ? (
               <TypographicCover variant={coverVariant(g.slug)} className="mt-6">
                 <p className="font-inter text-[11px] font-semibold uppercase tracking-[0.28em] text-beni">Launch Ninja</p>
                 <h1 className="max-w-[18em] font-mincho text-[clamp(26px,4vw,40px)] font-bold leading-[1.25] text-sumi">{g.h1}</h1>
@@ -181,23 +206,52 @@ export default function JapanGuidePage({ params }: { params: { slug: string } })
               By <a href={FOUNDER_LINKEDIN_URL} target="_blank" rel="noopener" className="underline decoration-[#ccc] underline-offset-4 hover:text-beni">{GUIDE_AUTHOR.name}</a>, {GUIDE_AUTHOR.jobTitle}
             </p>
 
-            <p className={`mt-8 ${prose}`}>{g.lead}</p>
-            <Takeaways tone="ninja" title="Key takeaways" items={g.summary} />
-            <TableOfContents label="Contents" items={toc} tone="ninja" className="mt-10 lg:hidden" />
+            {ogImage && (
+              <img
+                src={ogImage}
+                alt={g.h1}
+                width={1200}
+                height={630}
+                fetchPriority="high"
+                className="mt-7 aspect-[1200/630] w-full rounded-md border border-[#e6e4df] object-cover"
+              />
+            )}
+
+            <p className={`mt-8 ${prose}`}>{inline(g.lead)}</p>
+            <Takeaways tone="ninja" title="Key takeaways" items={g.summary.map((t) => inline(t))} variant={summaryVariant} />
+            <TableOfContents label="Contents" items={toc} tone="ninja" collapsible className="mt-10 lg:hidden" />
 
             {g.sections.map((s, i) => (
               <section key={s.h2} className="mt-14">
                 <SectionHeading tone="ninja" n={i + 1} id={`s${i + 1}`}>{headingText(s.h2)}</SectionHeading>
                 {s.body.map((p, j) => <Body key={j} text={p} />)}
-                {s.quote && <PullQuote tone="ninja">{s.quote}</PullQuote>}
+                {s.facts && <FactCards tone="ninja" caption={s.facts.caption} items={s.facts.items} />}
+                {s.quote && <PullQuote tone="ninja">{inline(s.quote)}</PullQuote>}
                 {s.callout && (
-                  <Callout tone="ninja" kind={s.callout.kind} title={s.callout.title} text={s.callout.text} items={s.callout.items} />
+                  <Callout
+                    tone="ninja"
+                    kind={s.callout.kind}
+                    title={s.callout.title}
+                    text={s.callout.text ? inline(s.callout.text) : undefined}
+                    items={s.callout.items?.map((li) => inline(li))}
+                  />
                 )}
-                {s.steps && <StepFlow tone="ninja" items={s.steps} />}
-                {!s.steps && s.list && s.ordered && <StepFlow tone="ninja" items={s.list.map((li) => ({ title: li }))} />}
-                {s.checklist && <Checklist tone="ninja" title={s.checklist.title} items={s.checklist.items} />}
-                {s.list && !s.ordered && !s.checklist && <BulletList tone="ninja" items={s.list} />}
+                {s.steps && <StepFlow tone="ninja" items={s.steps.map((step) => ({ title: inline(step.title), text: step.text ? inline(step.text) : undefined }))} />}
+                {s.flow && <FlowDiagram tone="ninja" caption={s.flow.caption} items={s.flow.items.map((step) => ({ title: inline(step.title), text: step.text ? inline(step.text) : undefined }))} />}
+                {!s.steps && s.list && s.ordered && <StepFlow tone="ninja" items={s.list.map((li) => ({ title: inline(li) }))} />}
+                {s.checklist && <Checklist tone="ninja" title={s.checklist.title} items={s.checklist.items.map((li) => inline(li))} />}
+                {s.list && !s.ordered && !s.checklist && <BulletList tone="ninja" items={s.list.map((li) => inline(li))} />}
+                {s.lessons && <LessonCards tone="ninja" caption={s.lessons.caption} items={s.lessons.items.map((lesson) => ({ title: inline(lesson.title), text: inline(lesson.text) }))} />}
                 {s.table && <DataTable tone="ninja" caption={s.table.caption} head={s.table.head} rows={s.table.rows} />}
+                {s.takeaways && (
+                  <Takeaways
+                    tone="ninja"
+                    title={s.takeaways.title ?? 'Key takeaways'}
+                    items={s.takeaways.items.map((t) => inline(t))}
+                    variant={s.takeaways.variant === 'cards' ? 'cards' : 'list'}
+                    headingId={`s${i + 1}-takeaways`}
+                  />
+                )}
                 {s.caseStudy && <CaseStudyBlock />}
                 {s.figure && <GuideFigure img={s.figure.img} caption={s.figure.caption} />}
                 {s.images?.map((img) => (
@@ -207,6 +261,16 @@ export default function JapanGuidePage({ params }: { params: { slug: string } })
                 {i === mid && <ArticleCta tone="ninja" {...CTA_COPY} />}
               </section>
             ))}
+
+            {g.closing && (
+              <Takeaways
+                tone="ninja"
+                title={g.closing.title ?? 'Key takeaways'}
+                items={g.closing.items.map((t) => inline(t))}
+                variant={g.closing.variant ?? summaryVariant}
+                headingId="closing"
+              />
+            )}
 
             <section id="faq" className="mt-16 scroll-mt-28">
               <SectionHeading tone="ninja" n={g.sections.length + 1} id="faq-heading">Frequently asked questions</SectionHeading>
