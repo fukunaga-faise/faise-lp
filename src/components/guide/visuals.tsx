@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react'
 import Link from 'next/link'
-import type { CalloutKind } from '@/lib/guide-blocks'
+import { ChevronDown, ChevronRight } from 'lucide-react'
+import type { CalloutKind, GuideSummaryVariant } from '@/lib/guide-blocks'
 
 export type GuideTone = 'faise' | 'ninja'
 
@@ -85,35 +86,55 @@ export function TableOfContents({
   items,
   tone,
   className = '',
+  collapsible = false,
 }: {
   label: string
   items: TocItem[]
   tone: GuideTone
   className?: string
+  /** スマホ用。details で閉じた状態から開く。デスクトップのサイド目次では付けない。 */
+  collapsible?: boolean
 }) {
   const a = accent(tone)
+  const labelClass = `text-[13px] font-medium tracking-[0.08em] ${tone === 'ninja' ? 'font-inter uppercase tracking-[0.18em] text-beni' : 'text-brand-navy'}`
+  const list = (
+    <ol className="mt-3 space-y-2 text-[14px] leading-[1.65] text-[#333]">
+      {items.map((s, i) => (
+        <li key={s.id}>
+          <a href={`#${s.id}`} className={`flex gap-2 font-medium ${a.link}`}>
+            <span className={`font-inter ${a.text}`}>{pad(i + 1)}</span>
+            <span>{s.text}</span>
+          </a>
+          {s.children && s.children.length > 0 && (
+            <ul className="ml-[1.6em] mt-1 space-y-1 border-l border-[#e0ddd6] pl-3 text-[13px] text-[#555]">
+              {s.children.map((c) => (
+                <li key={c.id}>
+                  <a href={`#${c.id}`} className={a.link}>{c.text}</a>
+                </li>
+              ))}
+            </ul>
+          )}
+        </li>
+      ))}
+    </ol>
+  )
+  if (collapsible) {
+    return (
+      <nav aria-label={label} className={`rounded-md ${tone === 'ninja' ? 'bg-washi' : 'bg-[#f7f9fc]'} ${className}`}>
+        <details className="group">
+          <summary className="flex cursor-pointer list-none items-center justify-between gap-3 px-5 py-4 md:px-6 [&::-webkit-details-marker]:hidden">
+            <span className={labelClass}>{label}</span>
+            <ChevronDown size={18} strokeWidth={1.75} aria-hidden="true" className={`shrink-0 transition-transform duration-300 group-open:rotate-180 ${a.text}`} />
+          </summary>
+          <div className="px-5 pb-5 md:px-6">{list}</div>
+        </details>
+      </nav>
+    )
+  }
   return (
     <nav aria-label={label} className={`rounded-md px-5 py-5 md:px-6 ${tone === 'ninja' ? 'bg-washi' : 'bg-[#f7f9fc]'} ${className}`}>
-      <p className={`text-[13px] font-medium tracking-[0.08em] ${tone === 'ninja' ? 'font-inter uppercase tracking-[0.18em] text-beni' : 'text-brand-navy'}`}>{label}</p>
-      <ol className="mt-3 space-y-2 text-[14px] leading-[1.65] text-[#333]">
-        {items.map((s, i) => (
-          <li key={s.id}>
-            <a href={`#${s.id}`} className={`flex gap-2 font-medium ${a.link}`}>
-              <span className={`font-inter ${a.text}`}>{pad(i + 1)}</span>
-              <span>{s.text}</span>
-            </a>
-            {s.children && s.children.length > 0 && (
-              <ul className="ml-[1.6em] mt-1 space-y-1 border-l border-[#e0ddd6] pl-3 text-[13px] text-[#555]">
-                {s.children.map((c) => (
-                  <li key={c.id}>
-                    <a href={`#${c.id}`} className={a.link}>{c.text}</a>
-                  </li>
-                ))}
-              </ul>
-            )}
-          </li>
-        ))}
-      </ol>
+      <p className={labelClass}>{label}</p>
+      {list}
     </nav>
   )
 }
@@ -122,15 +143,35 @@ export function Takeaways({
   tone,
   title,
   items,
+  variant = 'list',
+  headingId = 'summary',
 }: {
   tone: GuideTone
   title: string
   items: ReactNode[]
+  variant?: GuideSummaryVariant
+  headingId?: string
 }) {
   const a = accent(tone)
+  const headClass = `px-5 py-2.5 text-[14px] font-medium tracking-[0.06em] ${tone === 'ninja' ? 'bg-beni text-white' : 'bg-gradient-to-r from-brand-sky to-brand text-white'}`
+  if (variant === 'cards') {
+    return (
+      <section aria-labelledby={headingId} className="mt-8 scroll-mt-28">
+        <h2 id={headingId} className={`rounded-md ${headClass}`}>{title}</h2>
+        <ol className="mt-3 grid gap-3">
+          {items.map((t, i) => (
+            <li key={i} className={`flex items-start gap-3.5 rounded-md bg-white px-4 py-4 ring-1 ${a.ring}`}>
+              <span className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-md font-inter text-[18px] font-semibold text-white ${a.bg}`}>{i + 1}</span>
+              <span className={`min-w-0 pt-0.5 text-[15px] font-medium leading-[1.8] text-[#222] ${tone === 'faise' ? 'tracking-[0.02em]' : ''}`}>{t}</span>
+            </li>
+          ))}
+        </ol>
+      </section>
+    )
+  }
   return (
-    <section aria-labelledby="summary" className={`mt-8 overflow-hidden rounded-md ring-1 ${a.ring}`}>
-      <h2 id="summary" className={`px-5 py-2.5 text-[14px] font-medium tracking-[0.06em] ${tone === 'ninja' ? 'bg-beni text-white' : 'bg-gradient-to-r from-brand-sky to-brand text-white'}`}>{title}</h2>
+    <section aria-labelledby={headingId} className={`mt-8 scroll-mt-28 overflow-hidden rounded-md ring-1 ${a.ring}`}>
+      <h2 id={headingId} className={headClass}>{title}</h2>
       <ul className="space-y-3 bg-white px-5 py-5">
         {items.map((t, i) => (
           <li key={i} className={`flex gap-3 text-[15.5px] font-medium leading-[1.85] text-[#222] ${tone === 'faise' ? 'tracking-[0.02em]' : ''}`}>
@@ -140,6 +181,117 @@ export function Takeaways({
         ))}
       </ul>
     </section>
+  )
+}
+
+function sourceLink(href: string, tone: GuideTone, children: ReactNode) {
+  const className = `underline decoration-[#ccc] underline-offset-2 ${accent(tone).link}`
+  if (href.startsWith('/')) {
+    return <Link href={href} className={className}>{children}</Link>
+  }
+  return <a href={href} target="_blank" rel="noopener noreferrer" className={className}>{children}</a>
+}
+
+/** 出典つきの短い事実を、2列（狭い画面は1列）のカードで並べる。 */
+export function FactCards({
+  tone,
+  caption,
+  items,
+}: {
+  tone: GuideTone
+  caption?: string
+  items: { value: ReactNode; label: ReactNode; source?: ReactNode; href?: string }[]
+}) {
+  const a = accent(tone)
+  const sourceLabel = tone === 'ninja' ? 'Source' : '出典'
+  return (
+    <figure className="mt-8">
+      {caption && <figcaption className="mb-3 text-[13px] font-medium text-[#555]">{caption}</figcaption>}
+      <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+        {items.map((item, i) => (
+          <li key={i} className={`flex flex-col rounded-md bg-white px-4 py-4 ring-1 ${a.ring}`}>
+            <p className={`font-inter text-[26px] font-semibold leading-none tracking-tight ${tone === 'ninja' ? 'text-sumi' : 'text-brand-navy'}`}>{item.value}</p>
+            <p className="mt-2 text-[14px] font-medium leading-snug text-[#333]">{item.label}</p>
+            {item.source && (
+              <p className="mt-2 text-[12px] leading-[1.65] text-[#777]">
+                <span className={`mr-1 font-medium ${a.text}`}>{sourceLabel}</span>
+                {item.href ? sourceLink(item.href, tone, item.source) : item.source}
+              </p>
+            )}
+          </li>
+        ))}
+      </ul>
+    </figure>
+  )
+}
+
+/** 横並びの矢印フロー。md 未満では縦に積む。 */
+export function FlowDiagram({
+  tone,
+  caption,
+  items,
+}: {
+  tone: GuideTone
+  caption?: string
+  items: { title: ReactNode; text?: ReactNode }[]
+}) {
+  const a = accent(tone)
+  return (
+    <figure className="mt-8">
+      {caption && <figcaption className="mb-3 text-[13px] font-medium text-[#555]">{caption}</figcaption>}
+      <ol className="flex flex-col md:flex-row md:items-stretch">
+        {items.map((item, i) => {
+          const last = i === items.length - 1
+          return (
+            <li key={i} className="flex min-w-0 flex-1 flex-col md:flex-row md:items-stretch">
+              <div className={`flex min-w-0 flex-1 flex-col justify-center rounded-md bg-white px-3.5 py-3 ring-1 ${a.ring}`}>
+                <p className={`font-inter text-[11px] font-semibold tracking-[0.14em] ${a.text}`}>{pad(i + 1)}</p>
+                <p className={`mt-1 text-[15px] font-medium leading-snug ${tone === 'ninja' ? 'text-sumi' : 'text-brand-navy'}`}>{item.title}</p>
+                {item.text && <p className="mt-1 text-[12.5px] leading-[1.65] text-[#666]">{item.text}</p>}
+              </div>
+              {!last && (
+                <span aria-hidden="true" className={`flex items-center justify-center py-1 md:w-[26px] md:shrink-0 md:px-1 md:py-0 ${a.text}`}>
+                  <ChevronDown size={18} strokeWidth={1.75} className="md:hidden" />
+                  <ChevronRight size={18} strokeWidth={1.75} className="hidden md:block" />
+                </span>
+              )}
+              {last && <span aria-hidden="true" className="hidden w-[26px] shrink-0 md:block" />}
+            </li>
+          )
+        })}
+      </ol>
+    </figure>
+  )
+}
+
+/** 番号つきの教訓。タイトルと、一文の要点。 */
+export function LessonCards({
+  tone,
+  caption,
+  items,
+}: {
+  tone: GuideTone
+  caption?: string
+  items: { title: ReactNode; text: ReactNode }[]
+}) {
+  const a = accent(tone)
+  const kicker = tone === 'ninja' ? 'Lesson' : '教訓'
+  return (
+    <figure className="mt-8">
+      {caption && <figcaption className="mb-3 text-[13px] font-medium text-[#555]">{caption}</figcaption>}
+      <ol className="grid gap-3">
+        {items.map((item, i) => (
+          <li key={i} className={`flex items-start gap-3.5 rounded-md bg-white px-4 py-4 ring-1 ${a.ring}`}>
+            <span className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-md font-inter text-[16px] font-semibold text-white ${a.bg}`}>{pad(i + 1)}</span>
+            <div className="min-w-0">
+              <p className={`font-inter text-[11px] font-semibold uppercase tracking-[0.14em] ${a.text}`}>{kicker}</p>
+              <p className={`mt-1 text-[15.5px] font-medium leading-[1.65] ${tone === 'ninja' ? 'text-sumi' : 'text-brand-navy'}`}>{item.title}</p>
+              <p className="mt-1.5 text-[14px] leading-[1.75] text-[#555]">{item.text}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </figure>
   )
 }
 
