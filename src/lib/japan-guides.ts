@@ -17,6 +17,20 @@ export function guideImage(key: GuideImageKey) {
 // 写真の使い回しを避ける記事は、タイトルを載せたタイポグラフィ表紙にする（public/images/guide/en/<slug>.png が OGP）
 export type GuideCover = GuideImageKey | { type: 'typographic' }
 
+// 一覧カードと記事ヒーロー用の写真（public/images/guide/en/thumbs/<slug>.jpg）。OG 画像は cover のまま。
+export type GuideThumbnail = {
+  src: string
+  alt: string
+  // ヒーロー下に出す短いクレジット。例: "Photo: Behn / Wikimedia Commons, CC BY-SA 3.0 de"
+  credit: string
+  // credit の中で原典ページへリンクする語（"Wikimedia Commons" や "Pexels"）
+  sourceLabel: string
+  sourceUrl: string
+  // 帰属が必要なライセンスだけ。credit 内の語を licenseUrl へリンクする
+  licenseLabel?: string
+  licenseUrl?: string
+}
+
 export function isTypographicCover(cover: GuideCover): cover is { type: 'typographic' } {
   return typeof cover !== 'string'
 }
@@ -60,6 +74,8 @@ export type Guide = {
   updated: string
   // 記事冒頭のメイン写真、またはタイポグラフィ表紙（OG 画像・構造化データの image にも使う）
   cover: GuideCover
+  // 一覧・More guides・記事ヒーローの写真。無い記事は cover の見た目に戻る。OG は変えない
+  thumbnail?: GuideThumbnail
   sections: GuideSection[]
   faq: { q: string; a: string }[]
 }
@@ -87,6 +103,15 @@ export const japanGuides: Guide[] = [
     published: '2026-12-11',
     updated: '2026-12-11',
     cover: { type: 'typographic' },
+    thumbnail: {
+      src: '/images/guide/en/thumbs/kleiner-feigling-japan-success-case.jpg',
+      alt: 'Three small Kleiner Feigling 20 ml bottles with purple caps and dark labels with cartoon eyes, on a white background',
+      credit: 'Photo: Behn / Wikimedia Commons, CC BY-SA 3.0 de',
+      sourceLabel: 'Wikimedia Commons',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:KF_002_Trio_(S)2.jpg',
+      licenseLabel: 'CC BY-SA 3.0 de',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/de/',
+    },
     sections: [
       {
         h2: '1. What Kleiner Feigling is, and when it came to Japan',
@@ -274,6 +299,7 @@ export const japanGuides: Guide[] = [
           'clubberia, Kleiner campaign at The Public Stand (April 23, 2019): https://clubberia.com/ja/news/10869/',
           'Photo credits — Three Kleiner Feigling mini bottles (manufacturer product photo). Photo: Behn / Wikimedia Commons, CC BY-SA 3.0 de (resized): https://commons.wikimedia.org/wiki/File:KF_002_Trio_(S)2.jpg (license: https://creativecommons.org/licenses/by-sa/3.0/de/deed.en)',
           'Photo credits — 30-bottle retail display box (manufacturer product photo). Photo: Behn / Wikimedia Commons, CC BY-SA 3.0 de (resized): https://commons.wikimedia.org/wiki/File:KF_30er_OFFEN_ND.jpg (license: https://creativecommons.org/licenses/by-sa/3.0/de/deed.en)',
+          'Photo credits — Hero image (the three-bottle photo scaled onto a white 16:9 canvas). Photo: Behn / Wikimedia Commons, CC BY-SA 3.0 de: https://commons.wikimedia.org/wiki/File:KF_002_Trio_(S)2.jpg (license: https://creativecommons.org/licenses/by-sa/3.0/de/)',
         ],
         callout: {
           kind: 'point',
@@ -307,6 +333,13 @@ export const japanGuides: Guide[] = [
     published: '2026-12-09',
     updated: '2026-12-09',
     cover: { type: 'typographic' },
+    thumbnail: {
+      src: '/images/guide/en/thumbs/exclusive-license-vs-marketing-only-japan.jpg',
+      alt: 'Hands of business people at a meeting table going through contract documents in a folder, one holding a pen',
+      credit: 'Photo: Kampus Production / Pexels',
+      sourceLabel: 'Pexels',
+      sourceUrl: 'https://www.pexels.com/photo/man-hands-on-table-showing-contract-papers-8815872/',
+    },
     sections: [
       {
         h2: '1. Start with two questions: who sells, and who creates demand?',
@@ -450,6 +483,13 @@ export const japanGuides: Guide[] = [
     published: '2026-12-08',
     updated: '2026-12-08',
     cover: { type: 'typographic' },
+    thumbnail: {
+      src: '/images/guide/en/thumbs/japan-market-entry-cost.jpg',
+      alt: 'Japanese yen banknotes (10,000, 5,000 and 1,000 yen) with yen coins on a light grey surface',
+      credit: 'Photo: Qing Luo / Pexels',
+      sourceLabel: 'Pexels',
+      sourceUrl: 'https://www.pexels.com/photo/japanese-currency-yen-banknotes-and-coins-29916084/',
+    },
     sections: [
       {
         h2: '1. Why there is no single price for entering Japan',
@@ -610,6 +650,13 @@ export const japanGuides: Guide[] = [
     published: '2026-12-07',
     updated: '2026-12-07',
     cover: { type: 'typographic' },
+    thumbnail: {
+      src: '/images/guide/en/thumbs/sell-on-rakuten-japan.jpg',
+      alt: 'Miniature shopping cart with a small cardboard parcel on a laptop keyboard, next to a paper shopping bag and gift boxes, with "ONLINE SHOPPING" on the screen',
+      credit: 'Photo: Nataliya Vaitkevich / Pexels',
+      sourceLabel: 'Pexels',
+      sourceUrl: 'https://www.pexels.com/photo/brown-cardboard-box-on-stainless-steel-shopping-cart-6214474/',
+    },
     sections: [
       {
         h2: '1. What Rakuten Ichiba is, and how it differs from Amazon Japan',
@@ -746,6 +793,13 @@ export const japanGuides: Guide[] = [
     published: '2026-12-07',
     updated: '2026-12-07',
     cover: { type: 'typographic' },
+    thumbnail: {
+      src: '/images/guide/en/thumbs/makuake-japan-launch.jpg',
+      alt: 'Photographer seen from behind shooting a product photo of desserts on a white tabletop backdrop in a small studio',
+      credit: 'Photo: Luis Quintero / Pexels',
+      sourceLabel: 'Pexels',
+      sourceUrl: 'https://www.pexels.com/photo/back-view-of-man-taking-a-photo-of-a-product-12811304/',
+    },
     sections: [
       {
         h2: '1. What Makuake is — and what it is not',
@@ -871,6 +925,13 @@ export const japanGuides: Guide[] = [
     published: '2026-11-12',
     updated: '2026-12-10',
     cover: { type: 'typographic' },
+    thumbnail: {
+      src: '/images/guide/en/thumbs/japan-market-entry.jpg',
+      alt: 'Shoppers seen from behind walking along a busy shopping street in Tokyo lined with stores and tall buildings',
+      credit: 'Photo: Faheem Ahamad / Pexels',
+      sourceLabel: 'Pexels',
+      sourceUrl: 'https://www.pexels.com/photo/bustling-tokyo-street-scene-with-shoppers-40248803/',
+    },
     sections: [
       {
         h2: '1. The short answer: eight steps, in this order',
@@ -1109,6 +1170,13 @@ export const japanGuides: Guide[] = [
     published: '2026-11-12',
     updated: '2026-12-05',
     cover: 'shoot',
+    thumbnail: {
+      src: '/images/guide/en/thumbs/influencer-marketing-japan.jpg',
+      alt: 'Smartphone on a tripod with a ring light set up in a home kitchen with a laptop, ready for filming content',
+      credit: 'Photo: Anna Shvets / Pexels',
+      sourceLabel: 'Pexels',
+      sourceUrl: 'https://www.pexels.com/photo/smartphone-on-a-tripod-and-a-laptop-on-a-kitchen-counter-12674084/',
+    },
     sections: [
       {
         h2: 'Which platforms matter in Japan',
@@ -1236,6 +1304,13 @@ export const japanGuides: Guide[] = [
     published: '2026-11-12',
     updated: '2026-11-23',
     cover: 'beauty',
+    thumbnail: {
+      src: '/images/guide/en/thumbs/launch-beauty-brand-japan.jpg',
+      alt: 'Unbranded skincare products: amber dropper bottles, cream jars with wooden lids and a soap bar arranged on linen in soft daylight',
+      credit: 'Photo: Polina (@polina-kovaleva) / Pexels',
+      sourceLabel: 'Pexels',
+      sourceUrl: 'https://www.pexels.com/photo/photo-of-containers-8101520/',
+    },
     sections: [
       {
         h2: 'Regulations: cosmetics under the PMD Act',
@@ -1319,6 +1394,13 @@ export const japanGuides: Guide[] = [
     published: '2026-11-23',
     updated: '2026-12-10',
     cover: { type: 'typographic' },
+    thumbnail: {
+      src: '/images/guide/en/thumbs/marketing-in-japan.jpg',
+      alt: 'Top view of a marketing workspace on a woven rug: laptop, printed charts, sticky notes, markers and a green apple',
+      credit: 'Photo: Monstera Production / Pexels',
+      sourceLabel: 'Pexels',
+      sourceUrl: 'https://www.pexels.com/photo/materials-on-a-straw-carpet-9433331/',
+    },
     sections: [
       {
         h2: '1. How to market a product in Japan: start with the buyer',
@@ -1543,6 +1625,13 @@ export const japanGuides: Guide[] = [
     published: '2026-11-23',
     updated: '2026-12-10',
     cover: { type: 'typographic' },
+    thumbnail: {
+      src: '/images/guide/en/thumbs/choose-marketing-agency-japan.jpg',
+      alt: 'Overhead view of colleagues in a business meeting reviewing printed documents and a laptop at a white table',
+      credit: 'Photo: Pavel Danilyuk / Pexels',
+      sourceLabel: 'Pexels',
+      sourceUrl: 'https://www.pexels.com/photo/people-having-a-meeting-5520320/',
+    },
     sections: [
       {
         h2: '1. Decide the job before you compare agencies',
@@ -1751,6 +1840,13 @@ export const japanGuides: Guide[] = [
     published: '2026-12-05',
     updated: '2026-12-05',
     cover: { type: 'typographic' },
+    thumbnail: {
+      src: '/images/guide/en/thumbs/sell-on-amazon-japan.jpg',
+      alt: 'Hands packing an order, placing tissue-wrapped merchandise into an open cardboard shipping box on a wooden table',
+      credit: 'Photo: Kampus Production / Pexels',
+      sourceLabel: 'Pexels',
+      sourceUrl: 'https://www.pexels.com/photo/close-up-of-person-packing-an-order-into-a-cardboard-box-7857523/',
+    },
     sections: [
       {
         h2: '1. Set up the account and the import side',
@@ -1821,6 +1917,15 @@ export const japanGuides: Guide[] = [
     published: '2026-12-05',
     updated: '2026-12-05',
     cover: { type: 'typographic' },
+    thumbnail: {
+      src: '/images/guide/en/thumbs/localize-brand-japan.jpg',
+      alt: 'Three gift boxes wrapped in colourful Japanese furoshiki cloths on a white table in a fabric shop',
+      credit: 'Photo: Culture Japon / Wikimedia Commons, CC BY-SA 4.0 (cropped)',
+      sourceLabel: 'Wikimedia Commons',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Furoshiki,_traditional_japanese_wrapping_technique_with_cloths_(1).jpg',
+      licenseLabel: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
+    },
     sections: [
       {
         h2: '1. Copy and tone',
@@ -1873,6 +1978,13 @@ export const japanGuides: Guide[] = [
         ],
         caseStudy: true,
       },
+      {
+        h2: '7. Sources',
+        body: ['Photo credit for the image at the top of this article.'],
+        list: [
+          'Photo: Culture Japon / Wikimedia Commons, CC BY-SA 4.0 (cropped and lightly colour-graded): https://commons.wikimedia.org/wiki/File:Furoshiki,_traditional_japanese_wrapping_technique_with_cloths_(1).jpg (license: https://creativecommons.org/licenses/by-sa/4.0)',
+        ],
+      },
     ],
     faq: [
       { q: 'Is translation enough to sell in Japan?', a: 'Usually not. Japanese buyers expect natural Japanese, more product detail and a different tone. Copy should be rewritten for Japanese buyers by native speakers.' },
@@ -1897,6 +2009,13 @@ export const japanGuides: Guide[] = [
     published: '2026-12-05',
     updated: '2026-12-05',
     cover: { type: 'typographic' },
+    thumbnail: {
+      src: '/images/guide/en/thumbs/pse-giteki-japan.jpg',
+      alt: 'Smartphone connected to a charging cable with wired earphones lying on a wooden table, top view',
+      credit: 'Photo: Karolina Grabowska / Kaboompics / Pexels',
+      sourceLabel: 'Pexels',
+      sourceUrl: 'https://www.pexels.com/photo/charging-smartphone-and-white-earphones-on-wooden-table-4195335/',
+    },
     sections: [
       {
         h2: '1. PSE: electrical products',

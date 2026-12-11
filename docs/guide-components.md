@@ -94,7 +94,35 @@
 
 ## 英語ガイドの表紙
 
-直近8本（独占契約、費用、楽天、Makuake、日本進出、Amazon、ローカライズ、PSE・技適）の `cover` は `{ type: 'typographic' }` です。ページ上はタイトルと LAUNCH NINJA の配色で描き、OGP は `public/images/guide/en/<slug>.png` です。文言を変えたら `scripts/render-guide-covers.mjs` のタイトルを揃えて再生成します。それ以外の英語記事は、これまでどおり Japan Launch の写真を使います。
+`cover` が `{ type: 'typographic' }` の記事は、OGP と Twitter 画像に `public/images/guide/en/<slug>.png` を使います。文言を変えたら `scripts/render-guide-covers.mjs` のタイトルを揃えて再生成します。ページ上のヒーローとカードは、下の `thumbnail` があるときはその写真です。`thumbnail` が無いときだけ、タイトルと LAUNCH NINJA の配色で描きます。`cover` が写真キーの記事も、`thumbnail` が無いときはこれまでどおり Japan Launch の写真をヒーローに使います。
+
+## 英語ガイドのサムネイル
+
+`src/lib/japan-guides.ts` の `Guide.thumbnail` は任意です。ある記事は一覧（`/en/launch-ninja/guide`）、記事末尾の More guides、記事タイトル直下のヒーローにこの写真を出します。無い記事は上のとおり `cover` の見た目に戻ります。OGP と Twitter 画像は `cover` のままです。サムネイルには切り替えません。
+
+| フィールド | 役割 |
+| --- | --- |
+| `src` | `public/images/guide/en/thumbs/<slug>.jpg` のパス |
+| `alt` | ヒーロー画像の代替テキスト。カードでは見出しがリンク名になるため、写真の alt は空にする |
+| `credit` | ヒーロー下の短いクレジット。例: `Photo: Behn / Wikimedia Commons, CC BY-SA 3.0 de` |
+| `sourceLabel` | `credit` の中で原典へリンクする語（`Wikimedia Commons` または `Pexels`） |
+| `sourceUrl` | 原典のファイルページ、または Pexels の写真ページ |
+| `licenseLabel` | 任意。`credit` の中でライセンスへリンクする語。帰属が必要なときだけ |
+| `licenseUrl` | 任意。ライセンスページ。帰属が必要なときだけ |
+
+```ts
+thumbnail: {
+  src: '/images/guide/en/thumbs/localize-brand-japan.jpg',
+  alt: 'Three gift boxes wrapped in colourful Japanese furoshiki cloths on a white table in a fabric shop',
+  credit: 'Photo: Culture Japon / Wikimedia Commons, CC BY-SA 4.0 (cropped)',
+  sourceLabel: 'Wikimedia Commons',
+  sourceUrl: 'https://commons.wikimedia.org/wiki/File:Furoshiki,_traditional_japanese_wrapping_technique_with_cloths_(1).jpg',
+  licenseLabel: 'CC BY-SA 4.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
+}
+```
+
+新しい英語記事には `public/images/guide/en/thumbs/<slug>.jpg`（1600×900。実在のストック写真を優先）を置き、`thumbnail` を埋めてください。CC BY-SA のように帰属が必要な写真は、ヒーロー下のクレジット（出典とライセンスへのリンク）に加え、記事の Sources にもクレジット行を書きます。Pexels は表示上のクレジット義務はありません。ヒーロー下には他の写真と同じ小さな `Photo: <name> / Pexels` を出します。
 
 ## 相談カード
 

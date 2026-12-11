@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { display, serif } from '@/lib/jl-fonts-en'
 import { GuideNav, GuideBreadcrumb, FitCheckBox, Footer } from '@/components/views/JapanGuideParts'
 import Image from 'next/image'
+import GuideCardPhoto from '@/components/guide/GuideCardPhoto'
 import TypographicCover, { coverVariant } from '@/components/guide/TypographicCover'
 import { GUIDE_BASE, guideCoverAsset, isTypographicCover, japanGuides } from '@/lib/japan-guides'
 import { JAPAN_LAUNCH_PATH_EN } from '@/lib/japan-launch'
@@ -57,25 +58,36 @@ export default function JapanGuideIndex() {
           </p>
           <h1 className="mt-5 text-[clamp(26px,4.6vw,42px)] font-medium leading-[1.35]">Guides to marketing and selling in Japan</h1>
           <p className="mt-6 text-[16px] leading-[1.9] text-[#444]">{description}</p>
-          <ul className="mt-12 grid gap-10 md:grid-cols-3 md:gap-7">
+          <ul className="mt-12 grid gap-6 md:grid-cols-3 md:gap-7">
             {japanGuides.map((g) => {
               const c = guideCoverAsset(g)
               return (
                 <li key={g.slug}>
-                  <Link href={`${GUIDE_BASE}/${g.slug}`} className="group block">
-                    {isTypographicCover(g.cover) ? (
-                      <TypographicCover variant={coverVariant(g.slug)} className="rounded-sm ring-1 ring-sumi/10">
-                        <p className="font-inter text-[10px] font-semibold uppercase tracking-[0.2em] text-beni">Launch Ninja</p>
-                        <p className="font-mincho text-[15px] font-bold leading-[1.35] text-sumi">{g.h1}</p>
-                      </TypographicCover>
-                    ) : (
-                      <div className="relative aspect-[3/2] overflow-hidden rounded-sm bg-[#f3f1ec]">
-                        <Image src={c.src} alt={c.alt} fill sizes="(min-width: 768px) 270px, 100vw" className="object-cover transition-transform duration-700 group-hover:scale-[1.04]" />
+                  {g.thumbnail ? (
+                    <Link href={`${GUIDE_BASE}/${g.slug}`} className="group block h-full overflow-hidden rounded-md border border-[#e6e4df] bg-white transition-shadow hover:shadow-[0_14px_30px_-20px_rgba(20,24,40,0.45)]">
+                      <GuideCardPhoto src={g.thumbnail.src} sizes="(min-width: 768px) 270px, 100vw" />
+                      <div className="p-4">
+                        <p className="font-inter text-[10px] font-semibold uppercase tracking-[0.2em] text-beni">LAUNCH NINJA</p>
+                        <h2 className="mt-1.5 text-[17px] font-medium leading-[1.5] group-hover:text-beni md:text-[18px]">{g.h1}</h2>
+                        <p className="mt-2 line-clamp-3 text-[14px] leading-[1.8] text-[#666]">{g.description}</p>
                       </div>
-                    )}
-                    <h2 className="mt-4 text-[17px] font-medium leading-[1.5] group-hover:text-beni md:text-[18px]">{g.h1}</h2>
-                    <p className="mt-2 text-[14px] leading-[1.8] text-[#666]">{g.description}</p>
-                  </Link>
+                    </Link>
+                  ) : (
+                    <Link href={`${GUIDE_BASE}/${g.slug}`} className="group block">
+                      {isTypographicCover(g.cover) ? (
+                        <TypographicCover variant={coverVariant(g.slug)} className="rounded-sm ring-1 ring-sumi/10">
+                          <p className="font-inter text-[10px] font-semibold uppercase tracking-[0.2em] text-beni">Launch Ninja</p>
+                          <p className="font-mincho text-[15px] font-bold leading-[1.35] text-sumi">{g.h1}</p>
+                        </TypographicCover>
+                      ) : (
+                        <div className="relative aspect-[3/2] overflow-hidden rounded-sm bg-[#f3f1ec]">
+                          <Image src={c.src} alt={c.alt} fill sizes="(min-width: 768px) 270px, 100vw" className="object-cover transition-transform duration-700 group-hover:scale-[1.04]" />
+                        </div>
+                      )}
+                      <h2 className="mt-4 text-[17px] font-medium leading-[1.5] group-hover:text-beni md:text-[18px]">{g.h1}</h2>
+                      <p className="mt-2 text-[14px] leading-[1.8] text-[#666]">{g.description}</p>
+                    </Link>
+                  )}
                 </li>
               )
             })}
