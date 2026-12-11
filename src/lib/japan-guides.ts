@@ -5,7 +5,7 @@
 // ※市場規模などの数字は出典なしでは書かない。法規制は一般的な解説にとどめ、最終確認は専門家・公式資料を促す。
 
 import { hero, images } from './japan-launch'
-import type { GuideCallout, GuideChecklist, GuideImageBlock, GuideStep, GuideTable } from './guide-blocks'
+import type { GuideCallout, GuideChecklist, GuideFact, GuideFlowItem, GuideImageBlock, GuideLesson, GuideStep, GuideSummaryBox, GuideSummaryVariant, GuideTable } from './guide-blocks'
 
 // 記事で使う写真（Japan Launch LP と同じイメージ素材。public/images/japan-launch）
 export type GuideImageKey = 'hero' | 'gadgets' | 'lifestyle' | 'beauty' | 'tokyo' | 'shoot'
@@ -61,6 +61,11 @@ export type GuideSection = {
   image?: GuideImageBlock
   // image より前に、この順で出す。1節に写真が2枚以上あるときに使う。
   images?: GuideImageBlock[]
+  // 以下も任意。本文の直後に facts、steps の直後に flow、表の直前に lessons、表の直後に takeaways。
+  facts?: { caption?: string; items: GuideFact[] }
+  flow?: { caption?: string; items: GuideFlowItem[] }
+  lessons?: { caption?: string; items: GuideLesson[] }
+  takeaways?: GuideSummaryBox
 }
 
 export type Guide = {
@@ -70,6 +75,10 @@ export type Guide = {
   description: string
   lead: string
   summary: string[]
+  /** 結論ボックスの見た目。未指定は従来の箇条書き。本文の **太字** は段落・リスト・囲み・引用で解釈する。 */
+  summaryVariant?: GuideSummaryVariant
+  /** 記事末のまとめ。未指定なら出さない。variant 未指定のときは summaryVariant、それも無ければ list。 */
+  closing?: GuideSummaryBox
   published: string
   updated: string
   // 記事冒頭のメイン写真、またはタイポグラフィ表紙（OG 画像・構造化データの image にも使う）
@@ -96,10 +105,21 @@ export const japanGuides: Guide[] = [
     lead:
       'Walk into a bar, a karaoke room or a convenience store in Japan and you may see a row of small, colorful bottles. They are Kleiner Feigling (クライナー ファイグリング), a German shot liqueur usually called “Kleiner”, which arrived in Japan in 2017. This case study from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas brands, traces how Kleiner grew in Japan using only public information: the brand’s Japanese website, press releases from c-Traum, the company that sells it in Japan, disclosures by GENDA, and media coverage. We then turn that story into lessons on product selection, the partner model, channel order, occasion language and collaborations that overseas brands can apply to their own Japan launch. Faise and LAUNCH NINJA have no relationship with Kleiner Feigling, c-Traum or GENDA and were not involved in the brand’s launch in Japan.',
     summary: [
-      'Kleiner Feigling is a German liqueur sold in 20 ml mini bottles. According to its Japanese website and GENDA’s 2024 announcement, it came to Japan in 2017. Toyo Keizai Online reported that it began to be served as a shot in clubs and bars and gradually raised its profile. c-Traum handles import, wholesale and domestic sales as the brand’s official agent in Japan.',
-      'Five features stand out in the public record: a colorful, photo-friendly bottle with a choice of flavors; a Japanese partner that describes itself as the official agent responsible for both distribution and branding; a spread from the places where people drink it, such as clubs and bars, to retail stores and convenience stores; Japanese occasion language such as the “0.5th stop” and “1.5th stop”; and collaborations with anime and manga, plus a commercial featuring influencers.',
-      'For an overseas brand, the reusable idea is to decide first in which Japanese occasion, for whom and how your product will be enjoyed, and then to expand in order from the places where that occasion happens.',
+      'Kleiner Feigling is a German liqueur sold in **20 ml mini bottles**. According to its Japanese website and GENDA’s 2024 announcement, it came to Japan in **2017**. Toyo Keizai Online reported that it began to be served as a shot in clubs and bars and gradually raised its profile. c-Traum handles import, wholesale and domestic sales as the brand’s official agent in Japan.',
+      'Five features stand out in the public record: a **colorful, photo-friendly bottle** with a choice of flavors; a Japanese partner that describes itself as the **official agent** responsible for both distribution and branding; a spread from the places where people drink it, such as **clubs and bars**, to retail stores and **convenience stores**; Japanese occasion language such as the **“0.5th stop”** and **“1.5th stop”**; and **collaborations with anime and manga**, plus a commercial featuring influencers.',
+      'For an overseas brand, the reusable idea is to decide first **in which Japanese occasion, for whom and how your product will be enjoyed**, and then to expand in order from the places where that occasion happens.',
     ],
+    summaryVariant: 'cards',
+    closing: {
+      title: 'Key takeaways',
+      items: [
+        'Product selection — Colorful mini bottles, a choice of flavors, a photogenic look',
+        'Partner model — Official agent handling both distribution and branding',
+        'Channel order — Served in clubs and bars first, then retail and convenience stores',
+        'Occasion language — The “0.5th stop” and “1.5th stop”',
+        'Collaborations and influencers — Anime and manga collaborations, a commercial with influencers',
+      ],
+    },
     published: '2026-12-11',
     updated: '2026-12-11',
     cover: { type: 'typographic' },
@@ -116,8 +136,8 @@ export const japanGuides: Guide[] = [
       {
         h2: '1. What Kleiner Feigling is, and when it came to Japan',
         body: [
-          'Kleiner Feigling is a liqueur from Germany. Toyo Keizai Online describes it as a bottled shot cocktail created in Germany in 1992. The brand’s Japanese website and GENDA’s announcement of June 2024 both say that it came to Japan in 2017.',
-          'Its signature is the small bottle. The Japanese website lists each flavor at 20 ml and describes serving it ice-cold over crushed ice as a shot, or mixing it into cocktails. The flavors are fruity and easy to drink, and the website lists ten of them, including a lemon sour described as a Japan-exclusive release.',
+          'Kleiner Feigling is a liqueur from Germany. Toyo Keizai Online describes it as a bottled shot cocktail created in Germany in 1992. The brand’s Japanese website and GENDA’s announcement of June 2024 both say that it came to Japan in **2017**.',
+          'Its signature is the **small bottle**. The Japanese website lists each flavor at **20 ml** and describes serving it ice-cold over crushed ice as a shot, or mixing it into cocktails. The flavors are fruity and easy to drink, and the website lists ten of them, including a lemon sour described as a Japan-exclusive release.',
           'In Japan, import, wholesale and domestic sales are handled by c-Traum (株式会社シトラム), founded in December 2016. In its filing on acquiring additional shares in c-Traum, GENDA describes c-Traum’s main business as the authorized sales agency business for Kleiner Feigling in Japan.',
         ],
         table: {
@@ -129,6 +149,15 @@ export const japanGuides: Guide[] = [
             ['Format', '20 ml mini bottle, several fruity flavors', 'Kleiner Feigling Japanese website; c-Traum press releases'],
             ['Sales in Japan', 'c-Traum, the brand’s official agent, handles import, wholesale and domestic sales', 'c-Traum press releases'],
             ['Where it is enjoyed', 'Clubs and bars, karaoke, darts bars, drinking at home; also as cocktails', 'c-Traum press releases; Toyo Keizai Online'],
+          ],
+        },
+        facts: {
+          caption: 'Kleiner Feigling in Japan: basic facts (from public sources)',
+          items: [
+            { value: '2017', label: 'Arrival in Japan', source: 'Kleiner Feigling Japanese website; GENDA announcement (June 2024)', href: 'https://www.kleinerfeigling.jp/' },
+            { value: '20 ml', label: 'Mini bottle', source: 'Kleiner Feigling Japanese website; c-Traum press releases', href: 'https://www.kleinerfeigling.jp/' },
+            { value: 'Germany', label: 'Country of origin', source: 'Kleiner Feigling Japanese website', href: 'https://www.kleinerfeigling.jp/' },
+            { value: '1992', label: 'Created in Germany', source: 'Toyo Keizai Online', href: 'https://toyokeizai.net/articles/-/849306?page=2' },
           ],
         },
         image: {
@@ -159,7 +188,15 @@ export const japanGuides: Guide[] = [
         callout: {
           kind: 'point',
           title: 'What the timeline suggests',
-          text: 'Read together, these events show Kleiner becoming known first where it was drunk, in clubs and bars, and then becoming easier to buy, at stores such as Don Quijote and later at convenience stores. This is our reading of the public record, not a strategy the companies have published.',
+          text: 'Read together, these events show Kleiner becoming known first where it was drunk, in **clubs and bars**, and then becoming easier to buy, at stores such as **Don Quijote** and later at **convenience stores**. This is our reading of the public record, not a strategy the companies have published.',
+        },
+        flow: {
+          caption: 'From the places where it is drunk to the places where it is bought',
+          items: [
+            { title: 'Clubs and bars', text: 'Where it was drunk' },
+            { title: 'Don Quijote', text: 'Retail stores' },
+            { title: 'Convenience stores', text: 'Easier to buy' },
+          ],
         },
         image: {
           src: '/images/guide/kleiner/kleiner-case-nightlife.jpg',
@@ -174,7 +211,7 @@ export const japanGuides: Guide[] = [
         body: [
           'Toyo Keizai Online points to several ways Kleiner differs from traditional shots. The colorful, catchy packaging catches the eye, it comes in a 20 ml miniature bottle, its alcohol content is lower than the spirits usually used for shots, and the range of flavors is wide, from fruit to cream. The article adds that with so many varieties there is the fun of choosing, which may suit Gen Z, who value diversity.',
           'GENDA’s filing also describes Kleiner as a photogenic drink that is growing recognition on social media. A look people want to photograph, and the fun of picking a flavor you like, are both features that travel well on social media.',
-          'The lesson is not that every product needs to be colorful. It is that the product itself can carry part of the marketing if it gives people something to show and something to choose.',
+          'The lesson is not that every product needs to be colorful. It is that the product itself can carry part of the marketing if it gives people **something to show and something to choose**.',
         ],
       },
       {
@@ -188,7 +225,7 @@ export const japanGuides: Guide[] = [
       {
         h2: '5. Lesson 3: channel order — from the places where it is drunk to the places where it is bought',
         body: [
-          'Toyo Keizai Online reports that Kleiner began to be served as a shot in clubs and bars in Japan and gradually raised its profile. Later public announcements show efforts to reach shoppers in retail: collaboration packages sold at Don Quijote in 2022 and 2024, and the 2024 commercial telling viewers that Kleiner can be bought at convenience stores.',
+          'Toyo Keizai Online reports that Kleiner began to be served as a shot in **clubs and bars** in Japan and gradually raised its profile. Later public announcements show efforts to reach shoppers in retail: collaboration packages sold at **Don Quijote** in 2022 and 2024, and the 2024 commercial telling viewers that Kleiner can be bought at **convenience stores**.',
           'GENDA’s filing notes that, as demand for drinking at home grew, retail sales also expanded, including at major liquor retailers. Starting where the product is experienced, and using that recognition to support purchases in retail later, is an order other overseas brands can consider.',
           'The same thinking applies to online channels. A brand can test demand and collect early reviews through Japanese crowdfunding or creator content before scaling on marketplaces. See our guides on launching on Makuake and selling on Amazon Japan.',
         ],
@@ -232,6 +269,30 @@ export const japanGuides: Guide[] = [
         body: [
           'The table summarizes the five lessons and turns each into a question you can ask about your own product.',
         ],
+        lessons: {
+          items: [
+            {
+              title: 'Product selection',
+              text: 'The lesson is not that every product needs to be colorful. It is that the product itself can carry part of the marketing if it gives people something to show and something to choose.',
+            },
+            {
+              title: 'Partner model',
+              text: 'Distribution gets a product onto shelves; branding gives Japanese consumers a reason to pick it up.',
+            },
+            {
+              title: 'Channel order',
+              text: 'Starting where the product is experienced, and using that recognition to support purchases in retail later, is an order other overseas brands can consider.',
+            },
+            {
+              title: 'Occasion language',
+              text: 'Rather than translating how a product is sold overseas, putting into words when and where it fits into Japanese life and leisure is an important part of localization.',
+            },
+            {
+              title: 'Collaborations and influencers',
+              text: 'For overseas brands, the lesson is to look for partners, content and creators that the audience you want to reach already likes, and to use them to create new points of contact with the product.',
+            },
+          ],
+        },
         table: {
           caption: 'Five lessons from Kleiner Feigling in Japan, and questions for your own brand',
           head: ['Lesson', 'Kleiner Feigling (from public sources)', 'Question for your brand'],
@@ -2082,9 +2143,17 @@ function sectionPlain(s: GuideSection): string[] {
     s.image?.alt ?? '',
     s.image?.caption ?? '',
     s.image?.creditText ?? '',
+    s.facts?.caption ?? '',
+    ...(s.facts?.items ?? []).flatMap((f) => [f.value, f.label, f.source ?? '']),
+    s.flow?.caption ?? '',
+    ...(s.flow?.items ?? []).flatMap((f) => [f.title, f.text ?? '']),
+    s.lessons?.caption ?? '',
+    ...(s.lessons?.items ?? []).flatMap((f) => [f.title, f.text]),
+    s.takeaways?.title ?? '',
+    ...(s.takeaways?.items ?? []),
   ]
 }
 
 export function japanGuidePlain(g: Guide): string {
-  return [g.title, g.h1, g.description, g.lead, ...g.summary, ...g.sections.flatMap(sectionPlain), ...g.faq.flatMap((f) => [f.q, f.a])].join('\n')
+  return [g.title, g.h1, g.description, g.lead, ...g.summary, g.closing?.title ?? '', ...(g.closing?.items ?? []), ...g.sections.flatMap(sectionPlain), ...g.faq.flatMap((f) => [f.q, f.a])].join('\n')
 }

@@ -30,3 +30,18 @@ export type GuideImageBlock = {
 }
 
 export type GuideTable = { caption: string; head: string[]; rows: string[][] }
+
+/** 結論ボックスの見た目。未指定は従来の箇条書き。cards は番号つきカード。 */
+export type GuideSummaryVariant = 'list' | 'cards'
+
+/** 出典つきの短い事実。value が見出しの数字や一言、label が説明、source が出典名。href があると出典がリンクになる。 */
+export type GuideFact = { value: string; label: string; source?: string; href?: string }
+
+/** 矢印でつなぐ流れ。スマホでは縦、広い画面では横。 */
+export type GuideFlowItem = { title: string; text?: string }
+
+/** 教訓カード。title が教訓名、text が一文の要点。 */
+export type GuideLesson = { title: string; text: string }
+
+/** 記事末や節末のまとめ。見た目は結論ボックスと同じ。variant を省略したときは list。 */
+export type GuideSummaryBox = { title?: string; items: string[]; variant?: GuideSummaryVariant }
