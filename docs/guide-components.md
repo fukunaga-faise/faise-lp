@@ -14,7 +14,7 @@
 | `caution` | 注意。`note` と違い、箇条書きも置ける |
 | `steps` | 番号と線でつなぐ流れ。`items` は `{ title, text? }` |
 | `quote` | 本文中の一文を引き出す |
-| `image` | 記事中の図。`src` `alt` 必須、`caption` 任意 |
+| `image` | 記事中の図。`src` `alt` 必須、`caption` 任意。`width` と `height` は任意（画像ファイルのピクセル寸法。省略すると 1200×800）。`creditText` `creditUrl` `licenseUrl` は任意。キャプションの下に小さなクレジット行を出し、文中の `Wikimedia Commons` を `creditUrl`、`CC BY-SA 3.0 de` を `licenseUrl` へリンクする。`height` が `width` より大きいときは最大幅 480px で中央に置く |
 
 ```ts
 {
@@ -39,7 +39,15 @@
       rows: [['月額固定', '毎月決まった金額で、決めた範囲を担当']],
     },
     { t: 'check', title: '発注前の確認', items: ['担当範囲はどこまでか'] },
-    { t: 'image', src: '/images/guide/example.jpg', alt: '図の説明', caption: '図のキャプション' },
+    {
+      t: 'image',
+      src: '/images/guide/example.jpg',
+      alt: '図の説明',
+      caption: '図のキャプション',
+      creditText: '写真：Behn / Wikimedia Commons（CC BY-SA 3.0 de、リサイズ）',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Example.jpg',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/de/deed.en',
+    },
   ],
 }
 ```
@@ -56,7 +64,8 @@
 | `steps` | `{ title, text? }[]`。指定すると、同じ節の `ordered` リストは出さない |
 | `checklist` | `{ title?, items }`。指定すると、同じ節の通常リストは出さない |
 | `quote` | 本文中の一文 |
-| `image` | `{ src, alt, caption? }`。英語ガイドのみ |
+| `image` | `{ src, alt, caption?, width?, height?, creditText?, creditUrl?, licenseUrl? }`。英語ガイドのみ。`width` と `height` は画像ファイルのピクセル寸法（省略すると 1200×800）。クレジット行のリンクは日本語と同じ。縦長は最大幅 480px で中央 |
+| `images` | `image` と同じ形の配列。英語ガイドのみ。指定すると、同じ節の `image` より前にこの順で出す |
 
 `ordered: true` の `list` は、`steps` が無いときに番号つきの流れとして描画します。
 

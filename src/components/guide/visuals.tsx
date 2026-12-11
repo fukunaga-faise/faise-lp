@@ -308,12 +308,71 @@ export function BulletList({ tone, items }: { tone: GuideTone; items: ReactNode[
   )
 }
 
-export function ArticleImage({ src, alt, caption }: { src: string; alt: string; caption?: string }) {
+const CREDIT_LABEL = 'Wikimedia Commons'
+const LICENSE_LABEL = 'CC BY-SA 3.0 de'
+
+function creditNodes(text: string, creditUrl?: string, licenseUrl?: string): ReactNode[] {
+  const marks = [
+    creditUrl ? { label: CREDIT_LABEL, href: creditUrl } : null,
+    licenseUrl ? { label: LICENSE_LABEL, href: licenseUrl } : null,
+  ].filter((m): m is { label: string; href: string } => m !== null)
+  const out: ReactNode[] = []
+  let rest = text
+  let key = 0
+  while (rest.length) {
+    let best: { index: number; label: string; href: string } | null = null
+    for (const mark of marks) {
+      const index = rest.indexOf(mark.label)
+      if (index >= 0 && (best === null || index < best.index)) best = { index, label: mark.label, href: mark.href }
+    }
+    if (!best) {
+      out.push(rest)
+      break
+    }
+    if (best.index > 0) out.push(rest.slice(0, best.index))
+    out.push(
+      <a key={key++} href={best.href} target="_blank" rel="noopener noreferrer" className="underline decoration-[#ccc] underline-offset-2 hover:text-[#444]">
+        {best.label}
+      </a>,
+    )
+    rest = rest.slice(best.index + best.label.length)
+  }
+  return out
+}
+
+export function ArticleImage({
+  src,
+  alt,
+  caption,
+  width = 1200,
+  height = 800,
+  creditText,
+  creditUrl,
+  licenseUrl,
+}: {
+  src: string
+  alt: string
+  caption?: string
+  width?: number
+  height?: number
+  creditText?: string
+  creditUrl?: string
+  licenseUrl?: string
+}) {
+  // 縦長の写真は欄いっぱいに広げず、中央に収める
+  const narrow = height > width
   return (
-    <figure className="mt-8">
+    <figure className={narrow ? 'mx-auto mt-8 max-w-[480px]' : 'mt-8'}>
       {/* 幅と高さを指定して、読み込み前後で枠が動かないようにする */}
-      <img src={src} alt={alt} width={1200} height={800} loading="lazy" decoding="async" className="h-auto w-full rounded-md border border-[#eceae6]" />
-      {caption && <figcaption className="mt-2.5 text-[13px] leading-[1.7] text-[#666]">{caption}</figcaption>}
+      <img src={src} alt={alt} width={width} height={height} loading="lazy" decoding="async" className="h-auto w-full rounded-md border border-[#eceae6]" />
+      {(caption || creditText) && (
+        <figcaption className="mt-2.5 text-[13px] leading-[1.7] text-[#666]">
+          {caption}
+          {creditText && (
+            <span className="mt-0.5 block text-[12px] leading-[1.6] text-[#888]">{creditNodes(creditText, creditUrl, licenseUrl)}</span>
+          )}
+        </figcaption>
+      )}
     </figure>
   )
 }

@@ -18,7 +18,7 @@ export type Block =
   | { t: 'check'; title: string; items: string[] } // チェックリスト
   | { t: 'steps'; caption?: string; items: { title: string; text?: string }[] } // 番号つきの流れ
   | { t: 'quote'; text: string } // 本文中の一文を引き出す
-  | { t: 'image'; src: string; alt: string; caption?: string } // 記事中の図（alt 必須）
+  | { t: 'image'; src: string; alt: string; caption?: string; width?: number; height?: number; creditText?: string; creditUrl?: string; licenseUrl?: string } // 記事中の図（alt 必須。width/height はファイルの寸法）
 
 export type FigureId =
   | 'scope-bar'
@@ -1208,6 +1208,17 @@ export const marketingGuides: MarketingGuide[] = [
           { t: 'p', text: 'クライナー ファイグリングは、ドイツ生まれのリキュールです。東洋経済オンラインは、1992年にドイツで生まれたボトル入りのショットカクテルだと紹介しています。日本の公式サイトによると、クライナーは2017年に日本へやってきました。' },
           { t: 'p', text: '特徴は、20mlという小さな瓶と、フルーティーで飲みやすい複数のフレーバーです。公式サイトでは、クラッシュアイスでキンキンに冷やしてショットで楽しむ飲み方や、カクテルにして好みの味にカスタマイズする楽しみ方が紹介されています。' },
           {
+            t: 'image',
+            src: '/images/guide/kleiner/kf-trio-bottles.jpg',
+            alt: '並んだ3本のクライナーファイグリングの小瓶',
+            caption: 'クライナーファイグリングの小瓶（メーカー提供の製品写真）。',
+            creditText: '写真：Behn / Wikimedia Commons（CC BY-SA 3.0 de、リサイズ）',
+            creditUrl: 'https://commons.wikimedia.org/wiki/File:KF_002_Trio_(S)2.jpg',
+            licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/de/deed.en',
+            width: 1600,
+            height: 1403,
+          },
+          {
             t: 'table',
             caption: 'クライナーの基本情報（公開情報より）',
             head: ['項目', '内容', '出典'],
@@ -1241,6 +1252,14 @@ export const marketingGuides: MarketingGuide[] = [
           },
           { t: 'p', text: 'この流れからは、飲まれる現場であるクラブやバーで知られるようになったあと、ドン・キホーテなどの小売、さらにコンビニへと、買える場所が広がっていった様子がうかがえます。' },
           {
+            t: 'image',
+            src: '/images/guide/kleiner/kleiner-case-nightlife.jpg',
+            alt: 'ネオンが灯る夜のバーカウンターに、カラフルな小瓶を載せたトレイが置かれている様子（イメージ画像・AI生成）',
+            caption: '夜のバーカウンターに置かれた小瓶のトレイのイメージ画像（AI生成）',
+            width: 1600,
+            height: 900,
+          },
+          {
             t: 'table',
             caption: 'シトラムの売上高（GENDAの開示資料より）',
             head: ['決算期', '売上高'],
@@ -1266,6 +1285,25 @@ export const marketingGuides: MarketingGuide[] = [
           { t: 'h3', text: '教訓3　販路の順番：飲まれる現場から、買える場所へ広げた' },
           { t: 'p', text: '東洋経済オンラインは、クライナーが日本ではクラブやバーなどでショット用に提供され始め、じわじわと知名度を上げていったと報じています。その後、ドン・キホーテでのコラボ商品の販売や、コンビニで買えることを伝えるCMなど、小売で手に取ってもらうための取り組みが公開情報で確認できます。' },
           { t: 'p', text: 'GENDAの開示資料でも、自宅での飲酒需要の増加に伴い、大手酒販店をはじめとした小売販売も拡大していると説明されています。最初から全国の小売に並べるのではなく、商品が体験される場所で知ってもらい、その認知を小売での購入につなげる順番は、ほかの海外ブランドにも参考になります。' },
+          {
+            t: 'image',
+            src: '/images/guide/kleiner/kf-30pack-display.jpg',
+            alt: 'クライナーファイグリングの小瓶30本入りディスプレイボックス',
+            caption: '店頭用の30本入りディスプレイボックス（メーカー提供の製品写真）。',
+            creditText: '写真：Behn / Wikimedia Commons（CC BY-SA 3.0 de、リサイズ）',
+            creditUrl: 'https://commons.wikimedia.org/wiki/File:KF_30er_OFFEN_ND.jpg',
+            licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/de/deed.en',
+            width: 1600,
+            height: 1943,
+          },
+          {
+            t: 'image',
+            src: '/images/guide/kleiner/kleiner-case-shelf.jpg',
+            alt: 'コンビニの冷蔵ケースに、カラフルな小瓶が色別に並んでいる様子（イメージ画像・AI生成）',
+            caption: 'コンビニの棚に並ぶ小瓶のイメージ画像（AI生成）',
+            width: 1600,
+            height: 900,
+          },
           { t: 'h3', text: '教訓4　シーンの提案：「0.5軒目」「1.5軒目」という飲み方の言葉をつくった' },
           { t: 'p', text: 'シトラムのプレスリリースでは、20mlの小瓶で持ち運びやすいことから、飲む前に気分を上げたい「0.5軒目」としてのクライナー、2軒目までの間に上がった気分をキープする「1.5軒目」としてのクライナー、という新しいお酒のシーンを創造していると説明されています。' },
           { t: 'p', text: '商品の特徴（小さい、持ち運べる）を、使う人の一日の流れの中の具体的な場面に結びつけた言葉です。海外での売り方をそのまま訳すのではなく、日本の生活や遊び方の中で「いつ、どこで使うか」を言葉にすることは、ローカライズの大切な仕事です。' },
@@ -1375,6 +1413,14 @@ export const marketingGuides: MarketingGuide[] = [
               '[clubberia「クラバーの新定番ドリンク『クライナー』がパブスタでキャンペーンを実施！」（2019年4月23日）](https://clubberia.com/ja/news/10869/)',
             ],
           },
+          { t: 'h3', text: '写真クレジット' },
+          {
+            t: 'ul',
+            items: [
+              '[並んだ3本のクライナーファイグリングの小瓶](https://commons.wikimedia.org/wiki/File:KF_002_Trio_%28S%292.jpg)（メーカー提供の製品写真）。写真：Behn / Wikimedia Commons（[CC BY-SA 3.0 de](https://creativecommons.org/licenses/by-sa/3.0/de/deed.en)、リサイズ）',
+              '[クライナーファイグリングの小瓶30本入りディスプレイボックス](https://commons.wikimedia.org/wiki/File:KF_30er_OFFEN_ND.jpg)（メーカー提供の製品写真）。写真：Behn / Wikimedia Commons（[CC BY-SA 3.0 de](https://creativecommons.org/licenses/by-sa/3.0/de/deed.en)、リサイズ）',
+            ],
+          },
           { t: 'note', title: '免責事項', text: '本記事は公開情報をもとにした事例の紹介であり、クライナー ファイグリング、株式会社シトラム、株式会社GENDAとは関係ありません。商品名・ブランド名は各社に帰属します。お酒は20歳になってから。' },
         ],
       },
@@ -1413,7 +1459,7 @@ function blockPlain(b: Block): string[] {
     case 'fig':
       return [b.caption]
     case 'image':
-      return [b.alt, b.caption ?? '']
+      return [b.alt, b.caption ?? '', b.creditText ?? '']
   }
 }
 
