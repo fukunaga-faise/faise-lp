@@ -463,11 +463,8 @@ export function BulletList({ tone, items }: { tone: GuideTone; items: ReactNode[
 const CREDIT_LABEL = 'Wikimedia Commons'
 const LICENSE_LABEL = 'CC BY-SA 3.0 de'
 
-function creditNodes(text: string, creditUrl?: string, licenseUrl?: string): ReactNode[] {
-  const marks = [
-    creditUrl ? { label: CREDIT_LABEL, href: creditUrl } : null,
-    licenseUrl ? { label: LICENSE_LABEL, href: licenseUrl } : null,
-  ].filter((m): m is { label: string; href: string } => m !== null)
+export function CreditText({ text, links }: { text: string; links: { label: string; href: string }[] }) {
+  const marks = links.filter((m) => m.label && m.href)
   const out: ReactNode[] = []
   let rest = text
   let key = 0
@@ -489,7 +486,15 @@ function creditNodes(text: string, creditUrl?: string, licenseUrl?: string): Rea
     )
     rest = rest.slice(best.index + best.label.length)
   }
-  return out
+  return <>{out}</>
+}
+
+function creditNodes(text: string, creditUrl?: string, licenseUrl?: string): ReactNode[] {
+  const links = [
+    creditUrl ? { label: CREDIT_LABEL, href: creditUrl } : null,
+    licenseUrl ? { label: LICENSE_LABEL, href: licenseUrl } : null,
+  ].filter((m): m is { label: string; href: string } => m !== null)
+  return [<CreditText key="credit" text={text} links={links} />]
 }
 
 export function ArticleImage({
@@ -584,7 +589,9 @@ export function RelatedCards({
   footer?: ReactNode
 }) {
   const hover = tone === 'ninja' ? 'group-hover:text-beni' : 'group-hover:text-brand'
-  const cat = tone === 'ninja' ? 'text-beni' : 'text-brand'
+  const cat = tone === 'ninja'
+    ? 'font-inter text-[10px] font-semibold uppercase tracking-[0.2em] text-beni'
+    : 'text-[11.5px] font-medium text-brand'
   return (
     <div className="mx-auto mt-16 w-full max-w-[1000px] px-5 md:px-8">
       <p className={`text-[14px] font-medium tracking-[0.08em] ${tone === 'ninja' ? 'text-sumi' : 'text-brand-navy'}`}>{title}</p>
@@ -594,7 +601,7 @@ export function RelatedCards({
             <Link href={o.href} className="group block h-full overflow-hidden rounded-md border border-[#e6e4df] bg-white transition-shadow hover:shadow-[0_14px_30px_-20px_rgba(20,24,40,0.45)]">
               <div className="overflow-hidden">{o.cover}</div>
               <div className="p-4">
-                {o.category && <p className={`text-[11.5px] font-medium ${cat}`}>{o.category}</p>}
+                {o.category && <p className={cat}>{o.category}</p>}
                 <p className={`mt-1.5 text-[15.5px] font-medium leading-[1.6] ${hover}`}>{o.heading}</p>
               </div>
             </Link>

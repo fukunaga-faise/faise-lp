@@ -157,7 +157,39 @@
 
 ## 英語ガイドの表紙
 
-`cover` が `{ type: 'typographic' }` の記事は、`public/images/guide/en/<slug>.png` があるとき、日本語のアイキャッチと同じ位置（見出しと日付のあと、導入の前）にその画像を出します。ページ上の CSS 表紙は、その画像が無いときの予備です。OGP も同じ PNG です。文言を変えたら `scripts/render-guide-covers.mjs` のタイトルを揃えて再生成します。PNG が無い記事（Japan Launch の写真を `cover` にしているもの）は、これまでどおり写真を見出しの下に出します。
+`cover` が `{ type: 'typographic' }` の記事は、OGP と Twitter 画像に `public/images/guide/en/<slug>.png` を使います。文言を変えたら `scripts/render-guide-covers.mjs` のタイトルを揃えて再生成します。
+
+`thumbnail` がある記事は、見出しと日付のあと、導入の前にその写真を出します。この位置は PNG アイキャッチと同じで、写真があるときは PNG をページ上に出しません。OGP は PNG のままです。
+
+`thumbnail` が無く PNG がある記事は、見出しと日付のあと、導入の前にその PNG を出します。ページ上の CSS 表紙は、PNG も `thumbnail` も無いときの予備です。`cover` が写真キーで `thumbnail` も無い記事は、これまでどおり Japan Launch の写真を見出しの下に出します。
+
+## 英語ガイドのサムネイル
+
+`src/lib/japan-guides.ts` の `Guide.thumbnail` は任意です。ある記事は一覧（`/en/launch-ninja/guide`）、記事末尾の More guides、記事の見出しと日付のあと（導入の前）にこの写真を出します。無い記事は上のとおり `cover` の見た目に戻ります。OGP と Twitter 画像は `cover` のままです。サムネイルには切り替えません。
+
+| フィールド | 役割 |
+| --- | --- |
+| `src` | `public/images/guide/en/thumbs/<slug>.jpg` のパス |
+| `alt` | ヒーロー画像の代替テキスト。カードでは見出しがリンク名になるため、写真の alt は空にする |
+| `credit` | ヒーロー下の短いクレジット。例: `Photo: Behn / Wikimedia Commons, CC BY-SA 3.0 de` |
+| `sourceLabel` | `credit` の中で原典へリンクする語（`Wikimedia Commons` または `Pexels`） |
+| `sourceUrl` | 原典のファイルページ、または Pexels の写真ページ |
+| `licenseLabel` | 任意。`credit` の中でライセンスへリンクする語。帰属が必要なときだけ |
+| `licenseUrl` | 任意。ライセンスページ。帰属が必要なときだけ |
+
+```ts
+thumbnail: {
+  src: '/images/guide/en/thumbs/localize-brand-japan.jpg',
+  alt: 'Three gift boxes wrapped in colourful Japanese furoshiki cloths on a white table in a fabric shop',
+  credit: 'Photo: Culture Japon / Wikimedia Commons, CC BY-SA 4.0 (cropped)',
+  sourceLabel: 'Wikimedia Commons',
+  sourceUrl: 'https://commons.wikimedia.org/wiki/File:Furoshiki,_traditional_japanese_wrapping_technique_with_cloths_(1).jpg',
+  licenseLabel: 'CC BY-SA 4.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
+}
+```
+
+新しい英語記事には `public/images/guide/en/thumbs/<slug>.jpg`（1600×900。実在のストック写真を優先）を置き、`thumbnail` を埋めてください。CC BY-SA のように帰属が必要な写真は、ヒーロー下のクレジット（出典とライセンスへのリンク）に加え、記事の Sources にもクレジット行を書きます。Pexels は表示上のクレジット義務はありません。ヒーロー下には他の写真と同じ小さな `Photo: <name> / Pexels` を出します。
 
 ## スマホの目次
 

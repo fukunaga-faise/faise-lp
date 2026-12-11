@@ -6,6 +6,7 @@ import Image from 'next/image'
 import { display, serif } from '@/lib/jl-fonts-en'
 import { notFound } from 'next/navigation'
 import FaqList from '@/components/FaqList'
+import GuideCardPhoto from '@/components/guide/GuideCardPhoto'
 import TypographicCover, { coverVariant } from '@/components/guide/TypographicCover'
 import { renderInline } from '@/components/guide/inline'
 import {
@@ -15,6 +16,7 @@ import {
   BulletList,
   Callout,
   Checklist,
+  CreditText,
   DataTable,
   FactCards,
   FlowDiagram,
@@ -28,7 +30,7 @@ import {
   proseClass,
 } from '@/components/guide/visuals'
 import { GuideNav, GuideBreadcrumb, AuthorBox, CaseStudyBlock, GuideFigure, Footer, CONTACT_HREF } from '@/components/views/JapanGuideParts'
-import { GUIDE_AUTHOR, GUIDE_BASE, guideCoverAsset, isTypographicCover, japanGuideBySlug, japanGuidePlain, japanGuides, type Guide } from '@/lib/japan-guides'
+import { GUIDE_AUTHOR, GUIDE_BASE, guideCoverAsset, isTypographicCover, japanGuideBySlug, japanGuidePlain, japanGuides, type Guide, type GuideThumbnail } from '@/lib/japan-guides'
 import { JAPAN_LAUNCH_PATH_EN } from '@/lib/japan-launch'
 import { readingMinutes } from '@/lib/reading-time'
 import { SITE_URL, ORG_ID, FOUNDER_ID, FOUNDER_LINKEDIN_URL } from '@/lib/site'
@@ -88,6 +90,13 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
 }
 
 const fmtDate = (d: string) => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })
+
+function thumbnailLinks(thumb: GuideThumbnail) {
+  return [
+    { label: thumb.sourceLabel, href: thumb.sourceUrl },
+    ...(thumb.licenseLabel && thumb.licenseUrl ? [{ label: thumb.licenseLabel, href: thumb.licenseUrl }] : []),
+  ]
+}
 
 function CoverThumb({ g }: { g: Guide }) {
   if (isTypographicCover(g.cover)) {
@@ -181,7 +190,7 @@ export default function JapanGuidePage({ params }: { params: { slug: string } })
               Japan Guide
             </p>
 
-            {ogImage ? (
+            {g.thumbnail || ogImage ? (
               <h1 className="mt-5 font-mincho text-[clamp(26px,4.2vw,40px)] font-bold leading-[1.3]">{g.h1}</h1>
             ) : typed ? (
               <TypographicCover variant={coverVariant(g.slug)} className="mt-6">
@@ -206,7 +215,16 @@ export default function JapanGuidePage({ params }: { params: { slug: string } })
               By <a href={FOUNDER_LINKEDIN_URL} target="_blank" rel="noopener" className="underline decoration-[#ccc] underline-offset-4 hover:text-beni">{GUIDE_AUTHOR.name}</a>, {GUIDE_AUTHOR.jobTitle}
             </p>
 
-            {ogImage && (
+            {g.thumbnail ? (
+              <figure className="mt-7">
+                <div className="relative aspect-[16/9] overflow-hidden rounded-md border border-[#e6e4df] bg-[#f3f1ec]">
+                  <Image src={g.thumbnail.src} alt={g.thumbnail.alt} fill priority sizes="(min-width: 1024px) 720px, 100vw" className="object-cover" />
+                </div>
+                <figcaption className="mt-2 text-[12px] leading-[1.6] text-[#888]">
+                  <CreditText text={g.thumbnail.credit} links={thumbnailLinks(g.thumbnail)} />
+                </figcaption>
+              </figure>
+            ) : ogImage ? (
               <img
                 src={ogImage}
                 alt={g.h1}
@@ -215,7 +233,7 @@ export default function JapanGuidePage({ params }: { params: { slug: string } })
                 fetchPriority="high"
                 className="mt-7 aspect-[1200/630] w-full rounded-md border border-[#e6e4df] object-cover"
               />
-            )}
+            ) : null}
 
             <p className={`mt-8 ${prose}`}>{inline(g.lead)}</p>
             <Takeaways tone="ninja" title="Key takeaways" items={g.summary.map((t) => inline(t))} variant={summaryVariant} />
@@ -294,7 +312,8 @@ export default function JapanGuidePage({ params }: { params: { slug: string } })
           items={others.map((o) => ({
             href: `${GUIDE_BASE}/${o.slug}`,
             heading: o.h1,
-            cover: <CoverThumb g={o} />,
+            category: o.thumbnail ? 'LAUNCH NINJA' : undefined,
+            cover: o.thumbnail ? <GuideCardPhoto src={o.thumbnail.src} sizes="(min-width: 640px) 480px, 100vw" /> : <CoverThumb g={o} />,
           }))}
           footer={<Link href={GUIDE_BASE} className="font-medium text-beni underline underline-offset-4">All guides</Link>}
         />
