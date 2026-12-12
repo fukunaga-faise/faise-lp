@@ -1215,22 +1215,33 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'influencer-marketing-japan',
-    title: 'Influencer Marketing in Japan: Platforms, Examples, Costs and How to Start',
-    h1: 'Influencer marketing in Japan: platforms, examples, costs and how to start',
+    title: 'Influencer Marketing in Japan: Costs, Pricing Models and What to Budget, by LAUNCH NINJA by Faise',
+    h1: 'Influencer marketing in Japan: what it costs, how it is priced and what is billed separately',
     description:
-      'A practical guide to influencer marketing in Japan for overseas brands: which platforms matter, campaign types and examples, what drives cost, how to choose Japanese creators and agencies, disclosure rules, and how to turn creator content into sales.',
+      'What does influencer marketing cost in Japan? A guide for overseas brands: published price ranges and why they differ, what drives cost, pricing models (fixed fee, gifting, performance-based, ambassador), what is billed separately (usage rights, shipping, agency fees, ad boosting), the ad-disclosure rule, and how to plan a first campaign.',
     lead:
-      'For many overseas brands, Japanese creators are the fastest way to be discovered in Japan. But influencer marketing in Japan has its own platforms, tone and rules. This guide covers what to know before you start working with Japanese influencers — and how to make the content keep working after the post goes live.',
+      'If you ask “how much do Japanese influencers charge?”, you will find tables with very different numbers. That is because there is no standard price list: the fee depends on who the creator is, what you ask them to make and where the content will be used. This guide from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas brands, explains what drives cost, which ranges third parties have published (with sources), what is usually billed separately, and how to budget a first campaign. It also covers platforms, creator selection and Japan’s ad-disclosure rule.',
     summary: [
-      'Japanese consumers often discover products through creators they already trust on Instagram, TikTok and YouTube; X is also widely used in Japan.',
-      'Choose creators for fit and trust, not follower count alone — detailed, honest reviews work better than hard selling.',
-      'Costs depend on creator size, platform, content format and usage rights; many launches combine a few larger creators with many smaller ones.',
-      'Paid posts must be clearly disclosed as ads: Japan regulates stealth marketing under its misleading-representations law.',
-      'Plan for reuse: good creator content can become ads, product page assets and proof for marketplaces and retailers.',
+      '**There is no fixed price list.** Published per-post ranges for the same follower tier differ by several times between sources, so treat them as rough references, not quotes.',
+      'Five things move the price: **creator size and engagement, platform and format, number of posts, usage rights, and who sits between you and the creator** (talent agency, casting agency, campaign agency).',
+      'Budget more than the creator fee: **usage rights for ads, product shipping, agency or casting fees, production and reporting** are often separate lines.',
+      'Choose the pricing model to match the goal: fixed fee for a defined post, gifting for early reviews, performance-based for sales-linked pay, and an ambassador deal for long-term trust.',
+      '**Posts that are ads must be clearly marked as ads.** Since October 2023, hidden advertising is a violation of Japan’s misleading-representations law, and the advertiser is the party regulated.',
     ],
+    summaryVariant: 'cards',
+    closing: {
+      title: 'Key takeaways',
+      items: [
+        'Price — No standard list; published ranges are third-party estimates that vary widely',
+        'Drivers — Creator size and engagement, platform and format, volume, usage rights, agency layers',
+        'Separate lines — Usage rights, exclusivity, shipping, casting or agency fees, production, ad boosting, reporting',
+        'Models — Fixed fee, gifting, performance-based, ambassador, or a mix',
+        'Rules — Mark ads clearly; keep claims accurate',
+      ],
+    },
     published: '2026-11-12',
-    updated: '2026-12-05',
-    cover: 'shoot',
+    updated: '2026-12-12',
+    cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/influencer-marketing-japan.jpg',
       alt: 'Smartphone on a tripod with a ring light set up in a home kitchen with a laptop, ready for filming content',
@@ -1240,16 +1251,155 @@ export const japanGuides: Guide[] = [
     },
     sections: [
       {
+        h2: 'What influencer marketing in Japan costs: the public numbers',
+        body: [
+          'Several agencies and data providers publish per-post ranges for Japan. They are useful for orientation, but they are estimates from vendors that sell influencer services, not market-wide statistics.',
+          'The micro-influencer tier (roughly 10,000 to 100,000 followers) shows the problem clearly. Four public guides give four different ranges for one sponsored post.',
+        ],
+        table: {
+          caption: 'Published per-post ranges for micro-influencers (about 10K–100K followers), by source',
+          head: ['Source', 'Range for one sponsored post', 'Note'],
+          rows: [
+            ['StarNgage (July 2026)', '¥30,000–¥200,000', 'Sponsored post; video is listed separately at ¥50,000–¥300,000'],
+            ['RePrompt (updated October 2026)', '¥30,000–¥300,000', 'Reference fee per post'],
+            ['Rakubo (April 2026, Japanese)', '¥30,000–¥300,000', 'Also cites about ¥2–6 per follower as a common basis'],
+            ['Hashi Media (updated January 2026)', '¥100,000–¥400,000', 'Instagram post; TikTok video listed at ¥150,000–¥500,000'],
+          ],
+        },
+        callout: {
+          kind: 'point',
+          title: 'How to read these numbers',
+          text: 'The sources define tiers differently and mix creator fees with agency margins. Use them to sanity-check a proposal, then **ask for every cost line in writing**. We do not publish a price list here because the right figure depends on your product, creators and rights.',
+        },
+      },
+      {
+        h2: 'What drives the price of a creator campaign',
+        body: [
+          'Follower count is only the starting point. Public guides agree that engagement, content format and usage terms can change a quote materially.',
+        ],
+        table: {
+          caption: 'The main cost drivers and what to ask about each',
+          head: ['Driver', 'How it affects price', 'What to ask'],
+          rows: [
+            ['Creator size and engagement', 'Larger and more engaged audiences cost more. Rakubo cites about ¥2–6 per follower as a common basis, and unin cites ¥1–3 per follower as a creator’s own base fee.', 'Average views and saves, not only followers'],
+            ['Platform and format', 'A YouTube video usually takes more work than an Instagram Story. Short videos are often priced above feed posts.', 'Which format fits the product?'],
+            ['Number of creators and posts', 'More creators means more fees and more coordination.', 'One large creator or many smaller ones?'],
+            ['Usage rights', 'Running a post as an ad or on a product page is usually agreed separately.', 'Where, for how long, in which media?'],
+            ['Layers between you and the creator', 'Talent agencies, casting agencies and campaign agencies can each add a margin.', 'Who is paid what, and for which work?'],
+            ['Timing', 'unin notes that busy periods such as before White Day or Christmas can push fees up.', 'Is the date flexible?'],
+          ],
+        },
+        image: {
+          src: '/images/guide/en/influencer-marketing-japan/creator-filming.jpg',
+          alt: 'A mirrorless camera on a tripod with its screen showing a woman presenting food in a kitchen, the same woman blurred in the background',
+          caption: 'A creator’s fee reflects the work behind the post: planning, filming, editing and the audience they have built.',
+          creditText: 'Photo: Mikael Blomkvist / Pexels',
+          creditUrl: 'https://www.pexels.com/photo/4152607/',
+          width: 1067,
+          height: 1600,
+        },
+      },
+      {
+        h2: 'Pricing models: fixed fee, gifting, performance-based and ambassador',
+        body: [
+          'Most Japan campaigns use one of the models below, or a mix. The best model depends on what you want from the campaign.',
+        ],
+        table: {
+          caption: 'Common pricing models for influencer campaigns in Japan',
+          head: ['Model', 'How it works', 'Good for', 'Watch out for'],
+          rows: [
+            ['Fixed fee per post or video', 'You pay an agreed fee for a defined deliverable', 'Reaching a specific audience on a set date', 'Fee is paid whatever the result'],
+            ['Gifting and reviews', 'Creators receive the product and post an honest review', 'New products that need early reviews; small creators', 'Not every creator accepts product only; gifted posts still need ad disclosure'],
+            ['Performance-based', 'Pay depends on results such as sales through a tracked link or code', 'Brands with a store or marketplace that can track orders', 'Creators choose whether to accept; reporting must be set up first'],
+            ['Ambassador or retainer', 'A long-term relationship with a few creators', 'Building trust over time', 'Needs a clear scope and renewal terms'],
+            ['Hybrid', 'A fixed fee plus a bonus or commission', 'Balancing certainty and results', 'More contract detail to agree'],
+          ],
+        },
+        callout: {
+          kind: 'tip',
+          title: 'Gifting is not free of rules',
+          text: 'StarNgage notes that small creators, especially nano-influencers, often accept product-only deals for new overseas brands, while more creators now ask for defined cash rates. Whichever route you take, a gifted post can still count as an ad (see the disclosure section below).',
+        },
+      },
+      {
+        h2: 'What is usually billed separately',
+        body: [
+          'A creator fee rarely covers everything. Overseas brands tend to underestimate the lines around it, so ask for them to be listed one by one.',
+        ],
+        list: [
+          '**Usage rights (secondary use):** running a creator’s post as an ad, on your site or in stores. Hashi Media says paid-ad rights typically add 30–100% to the base fee, and Rakubo gives a similar 30–100% range depending on use, period and media.',
+          '**Exclusivity:** a commitment not to promote competitors for a period. Hashi Media cites 20–50% depending on duration.',
+          '**Casting and agency fees:** selecting creators, briefing, content checks and management. Rakubo cites 10–30% for direction fees and Hashi Media 15–25%. unin describes stacked margins from talent, casting and campaign agencies.',
+          '**Product shipping:** samples to creators in Japan, including from overseas stock.',
+          '**Production and translation:** filming or editing support if the creator does not handle it, and a Japanese brief.',
+          '**Ad boosting:** the media budget to promote the best posts on Instagram, TikTok or YouTube is separate from creator fees.',
+          '**Ad-disclosure handling:** checking that posts are clearly labeled and that claims are accurate.',
+          '**Reporting:** collecting results and reporting them to you in English.',
+        ],
+        image: {
+          src: '/images/guide/en/influencer-marketing-japan/packing-shipment.jpg',
+          alt: 'Hands wrapping a product in tissue paper inside a cardboard shipping box on a wooden table',
+          caption: 'Product samples, shipping and the work around the post are separate lines in a realistic budget.',
+          creditText: 'Photo: Kampus Production / Pexels',
+          creditUrl: 'https://www.pexels.com/photo/7857523/',
+          width: 1600,
+          height: 1068,
+        },
+        facts: {
+          caption: 'Add-on ranges published by third parties (not LAUNCH NINJA prices)',
+          items: [
+            { value: '+30–100%', label: 'Usage rights for paid ads, on top of the base fee', source: 'Hashi Media', href: 'https://hashimedia.com/influencer-marketing-in-japan-2026/' },
+            { value: '+20–50%', label: 'Category exclusivity, depending on duration', source: 'Hashi Media', href: 'https://hashimedia.com/influencer-marketing-in-japan-2026/' },
+            { value: '10–30%', label: 'Agency direction fee on top of creator fees', source: 'Rakubo (Japanese)', href: 'https://www.rakubo.co.jp/2026/04/30/influencer-marketing-cost-2026/' },
+            { value: '+30–50%', label: 'Managed campaign margin, depending on the service', source: 'unin', href: 'https://unin.agency/en/services/creator-pricing/' },
+          ],
+        },
+      },
+      {
+        h2: 'Disclosure rules: Japan’s stealth marketing regulation',
+        body: [
+          'Since October 1, 2023, advertising that hides the fact that it is an ad is a violation of Japan’s Act against Unjustifiable Premiums and Misleading Representations. The Consumer Affairs Agency says this covers ads that companies ask or instruct influencers to post, including SNS posts and review posts.',
+          'The regulated party is the advertiser, not the influencer. The agency says expressions such as “広告” (ad), “宣伝”, “プロモーション” and “PR”, or a sentence such as “posted with a product provided by Company A”, can make it clear. For video, it considers it desirable to show the label throughout, and a label placed only in a reply thread is often not clear enough.',
+          'For violations, the agency can order the advertiser to correct the misleading impression and prevent a recurrence.',
+        ],
+        callout: {
+          kind: 'caution',
+          title: 'Plan disclosure into the brief and the budget',
+          items: [
+            'Paid posts and posts based on provided products can both be treated as the advertiser’s own representation.',
+            'Put the required label and wording in the brief, and check posts after they go live.',
+            'Claims must be accurate, and categories such as cosmetics have their own limits on what can be said.',
+          ],
+        },
+      },
+      {
+        h2: 'How to plan the budget for a first campaign',
+        body: [
+          'A first campaign is a test. Rakubo suggests that a small test with one to three nano-influencers can run at about ¥50,000–¥300,000, and Hashi Media suggests that a serious 90-day program for a foreign brand needs a much larger budget, ¥10–30 million, with paid amplification layered on top. The gap shows how much depends on scope.',
+          'Rather than anchor on a number, work backwards from the goal.',
+        ],
+        flow: {
+          caption: 'A budgeting path for an overseas brand’s first influencer campaign',
+          items: [
+            { title: 'Set the goal', text: 'Reviews, awareness or sales' },
+            { title: 'List the cost lines', text: 'Fees, rights, shipping, agency, ads' },
+            { title: 'Run a small test', text: 'A few creators, tracked results' },
+            { title: 'Scale what works', text: 'Add creators and ad boosting' },
+            { title: 'Reuse the content', text: 'Ads, product pages, retailers' },
+          ],
+        },
+      },
+      {
         h2: 'Which platforms matter in Japan',
         body: [
-          'The main platforms for product discovery in Japan overlap with other markets, but how people use them differs. Choosing the platform depends on your category and who you want to reach.',
+          'The main platforms for product discovery in Japan overlap with other markets, but how people use them differs. Choose the platform by your category and who you want to reach.',
         ],
         table: {
           caption: 'How major platforms are typically used for products in Japan',
           head: ['Platform', 'Typical use', 'Good for'],
           rows: [
             ['Instagram', 'Visual discovery, saving posts, short videos', 'Beauty, skincare, lifestyle goods'],
-            ['TikTok', 'Short videos that spread quickly', 'Products with a visible effect or a clear "wow" moment'],
+            ['TikTok', 'Short videos that spread quickly', 'Products with a visible effect or a clear “wow” moment'],
             ['YouTube', 'Longer reviews and explanations', 'Gadgets and products that need detailed explanation'],
             ['X', 'Real-time conversation and word of mouth', 'Launches, gadgets, products with a fan community'],
           ],
@@ -1258,7 +1408,7 @@ export const japanGuides: Guide[] = [
       {
         h2: 'How to choose Japanese creators',
         body: [
-          'Follower count alone is a weak signal. What matters is whether the creator’s audience matches your customers and whether their followers trust their recommendations. In Japan, careful and honest reviews tend to work better than aggressive selling.',
+          'Follower count alone is a weak signal. What matters is whether the creator’s audience matches your customers and whether followers trust their recommendations. In Japan, careful and honest reviews tend to work better than aggressive selling.',
         ],
         list: [
           'Audience fit: age, interests and lifestyle that match your product.',
@@ -1269,21 +1419,6 @@ export const japanGuides: Guide[] = [
         figure: { img: 'beauty', caption: 'For beauty products, creators who show texture and how they use the product in a daily routine tend to earn more trust.' },
       },
       {
-        h2: 'Types of influencer campaigns in Japan',
-        body: ['Most influencer marketing in Japan falls into a few formats. Many launches combine several of them.'],
-        table: {
-          caption: 'Common influencer campaign types in Japan',
-          head: ['Type', 'How it works', 'Good for'],
-          rows: [
-            ['Gifting and reviews', 'Creators receive the product and post an honest review', 'New products that need genuine early reviews'],
-            ['Paid posts and short videos', 'Creators are paid for a post, Reel or video', 'Reaching a specific audience quickly'],
-            ['Launch campaigns', 'Many creators post around the same date', 'Creating buzz at launch'],
-            ['Ambassadors', 'A long-term relationship with a few creators', 'Building trust over time'],
-            ['Creator content as ads', 'The best posts are run as paid ads with permission', 'Scaling what already works'],
-          ],
-        },
-      },
-      {
         h2: 'Examples of influencer marketing in Japan',
         body: [
           'The influencer posts that work best in Japan usually show the product in daily life and explain it in detail. Typical examples include a beauty creator showing a skincare routine and the texture of a product, a lifestyle creator using a product at home or while travelling, and a tech creator unboxing a gadget and explaining its features on YouTube.',
@@ -1292,36 +1427,36 @@ export const japanGuides: Guide[] = [
         caseStudy: true,
       },
       {
-        h2: 'What influencer marketing in Japan costs',
-        body: [
-          'There is no fixed price list. The main factors that drive cost are:',
-        ],
-        list: [
-          'Creator size and engagement: larger and more engaged audiences cost more.',
-          'Platform and format: a YouTube video usually takes more work than an Instagram Story.',
-          'Number of creators and posts in the campaign.',
-          'Usage rights: running creator content as ads or on product pages is usually agreed separately.',
-          'Agency work: casting, Japanese briefing, content checks and reporting.',
-        ],
-      },
-      {
         h2: 'Working with a Japanese influencer marketing agency',
         body: [
-          'Without a Japanese team, most overseas brands work with an agency in Japan. A good agency brings its own creator network, briefs creators in Japanese, checks content against Japanese rules and reports results in English. Ask how many creators they work with in your category, how they choose them, and how they measure sales — not just reach.',
+          'Without a Japanese team, most overseas brands work with an agency in Japan. A good agency brings its own creator network, briefs creators in Japanese, checks content against Japanese rules and reports results in English.',
+          'Ask how many creators they work with in your category, how they choose them, and how they measure sales, not just reach. For a broader view, see our guide on how to choose a marketing agency in Japan.',
         ],
-      },
-      {
-        h2: 'Disclosure rules: avoid stealth marketing',
-        body: [
-          'Japan regulates stealth marketing. Since October 2023, advertising that hides the fact that it is an ad is treated as a misleading representation under the Act against Unjustifiable Premiums and Misleading Representations. In practice, paid or gifted posts should be clearly labeled as ads or promotions, and the claims in the post must also be accurate.',
-          'Categories such as cosmetics also have limits on what can be claimed in advertising, and those limits apply to influencer posts as well.',
-          REG_NOTE,
-        ],
+        checklist: {
+          title: 'Before you brief creators or an agency',
+          items: [
+            'Your goal for the campaign: reviews, awareness or sales',
+            'Which creator fee, rights and agency lines each quote includes',
+            'Where and for how long content may be reused as ads',
+            'How samples will reach creators in Japan, and who pays shipping',
+            'The ad label wording and who checks it',
+            'How results will be tracked and reported',
+          ],
+        },
+        image: {
+          src: '/images/guide/en/influencer-marketing-japan/review-footage.jpg',
+          alt: 'A hand holding a camera’s flip-out screen showing a person on a sofa, with the camera mounted on a tripod',
+          caption: 'Agree on what you will review, and when, before filming starts.',
+          creditText: 'Photo: Wolf Art / Pexels',
+          creditUrl: 'https://www.pexels.com/photo/40057914/',
+          width: 1067,
+          height: 1600,
+        },
       },
       {
         h2: 'Make creator content work beyond the post',
         body: [
-          'A single post fades quickly. The brands that get the most from Japanese creators plan for the content to be reused — with the creator’s permission and proper disclosure.',
+          'A single post fades quickly. The brands that get the most from Japanese creators plan for the content to be reused, with the creator’s permission and proper disclosure. That is also why usage rights belong in the budget from the start.',
         ],
         ordered: true,
         list: [
@@ -1335,17 +1470,45 @@ export const japanGuides: Guide[] = [
       {
         h2: 'How LAUNCH NINJA by Faise runs influencer marketing in Japan',
         body: [
-          'LAUNCH NINJA by Faise is a Tokyo-based marketing and influencer agency with a network of more than 1,000 Japanese influencers across Instagram, TikTok, YouTube and X. Our team includes marketers who specialize in Japanese consumers and active influencers. For Cyspera, a skincare brand from the Swiss company scientis, we cast Japanese influencers and managed their content alongside the Japanese online store and paid ads — and sold more than 10,000 units within three months of launch.',
+          'LAUNCH NINJA by Faise is a Tokyo-based marketing and influencer agency with a network of more than 1,000 Japanese influencers across Instagram, TikTok, YouTube and X. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and from Katana, where he led marketing for the Immersive Fort Tokyo theme park.',
+          'For Cyspera, a skincare brand from the Swiss company scientis, we cast Japanese influencers and managed their content alongside the Japanese online store and paid ads, and sold more than 10,000 units within three months of launch. That is one launch, not a result we guarantee.',
+          'We work in two ways: an Exclusive License, where we run the launch as one team, or Marketing Only, where you keep your current channels and we handle localization, ads and influencer marketing. See also our guides on the total cost of entering Japan, marketing in Japan, Makuake and Rakuten.',
+          'If you are planning influencer marketing in Japan, start with a free one-page Japan Scan: tell us about your product through the Japan Scan form on the LAUNCH NINJA page, and we will reply within 2 business days.',
         ],
+      },
+      {
+        h2: 'Sources',
+        body: [
+          'Price figures in this guide are quoted from the third-party sources below, as of December 12, 2026. They are published estimates, not LAUNCH NINJA prices, and they change over time.',
+        ],
+        list: [
+          'Consumer Affairs Agency (Japan), Stealth marketing is a violation of the Act against Unjustifiable Premiums and Misleading Representations from October 1, 2023 (Japanese): https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing',
+          'Consumer Affairs Agency (Japan), Q&A on stealth marketing (Japanese): https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/stealth_marketing',
+          'DLA Piper, Consumer protection in Japan: new law prohibits stealth marketing (July 2023): https://www.dlapiper.com/en/insights/publications/2023/07/consumer-protection-in-japan-new-law-prohibits-stealth-marketing',
+          'StarNgage, How much do influencers charge in Japan? Complete rate card (July 2026): https://starngage.com/plus/en-us/blog/how-much-do-influencers-charge-in-japan-complete-rate-card',
+          'RePrompt, Influencer marketing costs in Japan: a budget guide for international brands (updated October 2026): https://reprompt.jp/en/japan-market/insights/japan-influencer-cost',
+          'Rakubo, Influencer campaign cost benchmarks 2026 (April 30, 2026, Japanese): https://www.rakubo.co.jp/2026/04/30/influencer-marketing-cost-2026/',
+          'Hashi Media, Guide to influencer marketing in Japan (updated January 2026): https://hashimedia.com/influencer-marketing-in-japan-2026/',
+          'unin, How creator pricing works in Japan: https://unin.agency/en/services/creator-pricing/',
+          'Photo credits — Photo: Mikael Blomkvist / Pexels (Pexels License): https://www.pexels.com/photo/4152607/',
+          'Photo credits — Photo: Kampus Production / Pexels (Pexels License): https://www.pexels.com/photo/7857523/',
+          'Photo credits — Photo: Wolf Art / Pexels (Pexels License): https://www.pexels.com/photo/40057914/',
+          'Photo credits — Thumbnail: Anna Shvets / Pexels (Pexels License): https://www.pexels.com/photo/smartphone-on-a-tripod-and-a-laptop-on-a-kitchen-counter-12674084/',
+        ],
+        callout: {
+          kind: 'point',
+          title: 'Disclaimer',
+          text: REG_NOTE,
+        },
       },
     ],
     faq: [
-      { q: 'Do Japanese influencers need to disclose sponsored posts?', a: 'Yes. Japan regulates stealth marketing, so posts that are paid for or otherwise arranged by a brand should be clearly identified as ads or promotions.' },
+      { q: 'How much do Japanese influencers charge per post?', a: 'There is no standard price. Public guides give very different ranges for the same tier: for micro-influencers (about 10,000–100,000 followers), published figures run from ¥30,000 to ¥400,000 per post depending on the source. Treat these as rough references and ask for a written quote.' },
+      { q: 'What costs extra on top of the creator fee?', a: 'Usage rights for ads, exclusivity, product shipping, casting or agency fees, production support, ad-boosting budget and reporting are often separate lines. Ask for each one to be listed.' },
+      { q: 'Is gifting enough, or do we need to pay creators?', a: 'Small creators sometimes accept product-only deals, but more creators now ask for defined fees. Either way, a post based on provided products can still count as an ad and should be labeled.' },
+      { q: 'Do Japanese influencers need to disclose sponsored posts?', a: 'Yes. Since October 2023, ads that hide the fact that they are ads violate Japan’s misleading-representations law. The advertiser is the regulated party, so label posts clearly with wording such as “PR” or “広告” and keep claims accurate.' },
       { q: 'Should we work with large or small influencers in Japan?', a: 'It depends on the goal. Large creators reach many people quickly, while smaller creators with a close audience can drive trust and detailed reviews. Many launches combine both.' },
-      { q: 'Can we run influencer marketing in Japan without a Japanese team?', a: 'Yes, by working with a partner in Japan who handles creator selection, Japanese briefing, content checks and reporting.' },
-      { q: 'How much does influencer marketing in Japan cost?', a: 'It depends on creator size and engagement, platform and format, the number of creators, usage rights for ads and the agency work involved. Ask for a proposal that lists each cost line.' },
-      { q: 'Which platforms are best for influencer marketing in Japan?', a: 'Instagram, TikTok, YouTube and X are the main platforms. Instagram suits beauty and lifestyle, YouTube suits products that need explaining, TikTok suits products with a visible effect, and X is strong for word of mouth.' },
-      { q: 'How many influencers does LAUNCH NINJA work with?', a: 'LAUNCH NINJA by Faise works with a network of more than 1,000 Japanese influencers across Instagram, TikTok, YouTube and X.' },
+      { q: 'Can we run influencer marketing in Japan without a Japanese team?', a: 'Yes, by working with a partner in Japan who handles creator selection, Japanese briefing, content checks and reporting. LAUNCH NINJA by Faise works with a network of more than 1,000 Japanese influencers across Instagram, TikTok, YouTube and X.' },
     ],
   },
   {
