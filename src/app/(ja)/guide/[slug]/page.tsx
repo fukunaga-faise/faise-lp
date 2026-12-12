@@ -97,7 +97,7 @@ function BlockView({ b, id }: { b: Block; id?: string }) {
     case 'image':
       return <ArticleImage src={b.src} alt={b.alt} caption={b.caption} width={b.width} height={b.height} creditText={b.creditText} creditUrl={b.creditUrl} licenseUrl={b.licenseUrl} />
     case 'point':
-      return <Callout tone="faise" kind="point" title={b.title} items={b.items.map((li) => rich(li))} />
+      return <Callout tone="faise" kind="point" title={b.title} text={b.text ? rich(b.text) : undefined} items={b.items?.map((li) => rich(li))} />
     case 'note':
       return <Callout tone="faise" kind="caution" title={b.title} text={rich(b.text)} />
     case 'caution':
