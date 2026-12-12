@@ -13,7 +13,7 @@ export type Block =
   | { t: 'ol'; items: string[] }
   | { t: 'table'; caption: string; head: string[]; rows: string[][] }
   | { t: 'fig'; id: FigureId; caption: string }
-  | { t: 'point'; title?: string; text?: string; items?: string[] } // 「ポイント」ボックス（text と items はどちらか、または両方）
+  | { t: 'point'; title?: string; items: string[] } // 「ポイント」ボックス
   | { t: 'note'; title?: string; text: string } // 「注意」ボックス（本文1つ）
   | { t: 'caution'; title?: string; text?: string; items?: string[] } // 注意（箇条書き可）
   | { t: 'tip'; title?: string; text?: string; items?: string[] } // ヒント
@@ -1773,7 +1773,7 @@ export const marketingGuides: MarketingGuide[] = [
             ],
           },
           { t: 'p', text: '日本での販売を担ってきたのは、当時の株式会社ウェブシャーク（2022年8月に株式会社Yogiboへ社名変更）です。2021年12月には、この日本の販売会社が米国のYogibo LLC.の持分100%を取得したと発表しています。日本の代理店がブランド本体を買収した、珍しいケースです。' },
-          { t: 'point', title: 'ここがポイント', text: '日経クロストレンドは、Yogiboが販売する8の国と地域のうち、売上実績1位は日本で、グローバル全体の約6割を占めると紹介しています。日本は、このブランドにとって最大の市場に育ちました。' },
+          { t: 'point', title: 'ここがポイント', items: ['日経クロストレンドは、Yogiboが販売する8の国と地域のうち、売上実績1位は日本で、グローバル全体の約6割を占めると紹介しています。日本は、このブランドにとって最大の市場に育ちました。'] },
         ],
       },
       {
@@ -1862,7 +1862,7 @@ export const marketingGuides: MarketingGuide[] = [
             licenseUrl: 'https://creativecommons.org/licenses/by/2.0/',
           },
           { t: 'p', text: 'また、Yogiboは2021年に格闘技イベント「RIZIN」の年間冠スポンサーになりました（公式サイトの告知）。くつろぎとは違う場にも接点を広げたことが分かります。' },
-          { t: 'point', title: 'ここがポイント', text: '店舗が少ないうちに広告を打っても、買える場所がなければ売上にはつながりにくくなります。逆に、店舗を増やしても知られていなければ回収に時間がかかります。**配荷と認知の順番とタイミング**が、投資の効率を左右します。' },
+          { t: 'point', title: 'ここがポイント', items: ['店舗が少ないうちに広告を打っても、買える場所がなければ売上にはつながりにくくなります。逆に、店舗を増やしても知られていなければ回収に時間がかかります。**配荷と認知の順番とタイミング**が、投資の効率を左右します。'] },
         ],
       },
       {
@@ -1988,10 +1988,9 @@ function blockPlain(b: Block): string[] {
       return [b.text]
     case 'ul':
     case 'ol':
+    case 'point':
     case 'check':
       return b.items
-    case 'point':
-      return [...(b.text ? [b.text] : []), ...(b.items ?? [])]
     case 'caution':
     case 'tip':
       return [b.title ?? '', b.text ?? '', ...(b.items ?? [])]
