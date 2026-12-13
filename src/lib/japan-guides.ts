@@ -97,6 +97,265 @@ const REG_NOTE =
 
 export const japanGuides: Guide[] = [
   {
+    slug: 'yogibo-japan-success-case',
+    title: 'How Yogibo Won in Japan: Lessons for Overseas Brands, by LAUNCH NINJA by Faise',
+    h1: 'How Yogibo won in Japan: lessons for overseas brands',
+    description:
+      'A case study of how Yogibo, the US bean bag furniture brand, grew in Japan after its Japanese distributor signed on in November 2014, based on public sources: press releases, a published financial statement, Nikkei and other media. Four lessons for overseas brands on the partner model, stores plus e-commerce, the order of distribution and awareness, and describing the product in Japanese life.',
+    lead:
+      'In Japan, Yogibo is often called “the sofa that makes you useless” (人をダメにするソファ), because once you sink into it, you do not want to get up. The bean bag brand from the United States grew so much in Japan that, in 2021, its Japanese distributor bought the American company behind the brand. This case study from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas brands, traces how Yogibo grew in Japan using only public information: press releases from the Japanese company, a published financial statement, and coverage by Nikkei and Japanese marketing media. We then turn the story into four lessons that overseas brands can apply to their own Japan launch. Faise and LAUNCH NINJA have no relationship with Yogibo, Yogibo LLC or Yogibo Inc. (formerly Web Shark) and were not involved in the brand’s growth in Japan.',
+    summary: [
+      'Yogibo is a US bean bag furniture brand that changes shape to work as a sofa, chair or bed. Its Japanese distributor, then called Web Shark (now Yogibo Inc.), signed an **exclusive distribution agreement for Japan in November 2014**. In the year to July 2021 the company reported sales of **¥16.8 billion, up 76.8%**, and it ran **86 stores** in Japan as of December 2021.',
+      'In December 2021 the Japanese distributor **acquired 100% of Yogibo LLC**, the US company behind the brand. Nikkei xTrend reported that Japan was the brand’s largest market by sales, at about 60% of the global total.',
+      'Four features stand out in the public record: a **Japanese partner that built the brand**, not only imported it; **stores where people can sit on the product**, combined with e-commerce at about 40% of sales; an order of **distribution first, then TV commercials** to build awareness; and messages that place the product **in Japanese daily life**.',
+      'For an overseas brand, the reusable idea is to decide early **where Japanese consumers will first experience your product, and where they will buy it**, and then add awareness spending in step with how easy you are to buy.',
+    ],
+    summaryVariant: 'cards',
+    closing: {
+      title: 'Key takeaways',
+      items: [
+        'Partner model — A Japanese distributor that took on branding and advertising, not only sales',
+        'Experience plus e-commerce — Stores to sit on the product, online sales at about 40%',
+        'Order of investment — Store network first, TV commercials layered on as distribution grew',
+        'Japanese daily life — Remote work at home, inns, glamping and offices as use occasions',
+      ],
+    },
+    published: '2026-12-13',
+    updated: '2026-12-13',
+    cover: { type: 'typographic' },
+    thumbnail: {
+      src: '/images/guide/en/thumbs/yogibo-japan-success-case.jpg',
+      alt: 'Large red and grey bean bags spread across the carpet of a quiet lounge with tall windows',
+      credit: 'Photo: college.library / Wikimedia Commons, CC BY 2.0 (cropped, color-adjusted)',
+      sourceLabel: 'Wikimedia Commons',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Beanbag_Lounge_-_Dec._2007_(2117825827).jpg',
+      licenseLabel: 'CC BY 2.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by/2.0/',
+    },
+    sections: [
+      {
+        h2: '1. Yogibo in Japan at a glance',
+        body: [
+          '**Short answer: Yogibo grew in Japan through a Japanese distributor that treated the brand as its own, a network of stores where people could try the product, strong online sales, and TV commercials added as the store network grew.**',
+          'According to the Japanese company’s January 2022 press release, Yogibo began in 2004, when founder Eyal Levy made a bean bag sofa for his pregnant wife, who could no longer sleep comfortably on her front. Yogibo LLC was set up in New Hampshire in 2009 and opened stores mainly in shopping malls on the US East Coast.',
+          'In Japan, the brand has been sold since November 2014 by an Osaka company then called Web Shark, which changed its name to Yogibo Inc. in August 2022. Its press releases describe it as Yogibo’s exclusive distributor for Japan (日本総代理店).',
+        ],
+        facts: {
+          caption: 'Yogibo in Japan: key figures (from public sources)',
+          items: [
+            { value: 'Nov 2014', label: 'Exclusive distribution agreement for Japan signed, sales begin', source: 'Yogibo Inc. press release (January 13, 2022)', href: 'https://prtimes.jp/main/html/rd/p/000000069.000018338.html' },
+            { value: '¥16.8 billion', label: 'Sales in the year to July 2021, up 76.8%', source: 'Web Shark financial statement (官報決算データベース)', href: 'https://catr.jp/companies/5f3a1/130814/settlements/71a14/231581' },
+            { value: '86 stores', label: 'Stores in Japan as of December 2021', source: 'Yogibo Inc. press release (January 13, 2022)', href: 'https://prtimes.jp/main/html/rd/p/000000069.000018338.html' },
+            { value: 'About 40%', label: 'Share of sales from e-commerce', source: 'Netshop Tantosha Forum (January 13, 2022)', href: 'https://netshop.impress.co.jp/node/9412' },
+          ],
+        },
+        callout: {
+          kind: 'point',
+          title: 'Japan became the brand’s largest market',
+          text: 'Nikkei xTrend reported in January 2023 that, of the eight countries and regions where Yogibo is sold, Japan ranked first by sales, at about 60% of the global total. Nikkei Asia noted in January 2022 that Japan was home to nearly 70% of Yogibo stores worldwide.',
+        },
+      },
+      {
+        h2: '2. How Yogibo came to Japan: a timeline',
+        body: [
+          'The Japan story started with a customer. Marketing Native, a Japanese marketing publication, citing an interview with him, reports that Web Shark’s president, Seiji Kimura, imported a Yogibo for himself from the United States, paying about ¥30,000 for the product and about ¥70,000 for shipping. He could not find a Japanese distributor, so he emailed the president of the US company, met him in person in Shanghai and signed a distribution agreement for Japan.',
+          'The timeline below lists events that can be confirmed in public sources. The companies’ internal strategy is not public, so we stay with what was announced or reported and label our reading of it as interpretation.',
+        ],
+        steps: [
+          { title: 'November 2014: sales begin in Japan', text: 'Web Shark signs an exclusive distribution agreement for Japan and starts selling Yogibo.' },
+          { title: 'July 2017: first TV commercial in Japan', text: 'A story ad aired in the Kanto and Kinki regions. Marketing Native reports that Yogibo also began recruiting authorized retailers in 2017.' },
+          { title: 'July 2020: first commercial with a Japanese model, aired nationwide', text: 'Aimed at people working from home.' },
+          { title: 'March to July 2021: new logo and a commercial with NiziU', text: 'Nikkei xTrend reports the logo change; the NiziU commercial began airing on July 1, 2021.' },
+          { title: 'December 2021: the Japanese distributor acquires Yogibo LLC', text: 'The equity transfer was completed on December 30, 2021. The price was not disclosed.' },
+          { title: 'August 2022: Web Shark becomes Yogibo Inc.', text: 'Nikkei xTrend reported sales of ¥21.2 billion for the year to July 2022, up 26.6%.' },
+        ],
+        callout: {
+          kind: 'tip',
+          title: 'What this suggests',
+          text: 'The partner who grew Yogibo in Japan started as a fan of the product. For an overseas brand, a Japanese partner who believes in the product, and who will keep investing in it, can matter as much as the terms of the deal.',
+        },
+      },
+      {
+        h2: '3. Lesson 1: a Japanese partner that builds the brand, not just imports it',
+        body: [
+          'Yogibo’s Japanese company did more than move boxes. Its July 2017 press release says that, as Yogibo’s exclusive distributor for Japan, it made a story commercial “that you will not forget once you see it” so that more people would remember the brand. Sales, stores and advertising were run by the same company, which makes it easier to keep how the product is sold and how it is presented consistent.',
+          'The 2022 acquisition release adds two reasons for buying the US company that are useful for any overseas brand to read. Brand design was not consistent across countries, which could confuse customers who travel. And the company noted that other Japanese distributors of overseas brands had seen their contracts terminated and their business suffer, so owning the brand was also a defensive move.',
+          'In other words, the Japanese partner had invested so much in the brand that losing the contract had become a real business risk. Both sides of a Japan partnership should think about that early. Our guide [Exclusive license vs marketing only vs distributor](/en/launch-ninja/guide/exclusive-license-vs-marketing-only-japan) compares partner models by who sells and who creates demand.',
+        ],
+        quote: 'A partner that builds your brand in Japan is making a long-term investment. Agree the terms that protect both sides before the investment starts.',
+      },
+      {
+        h2: '4. Lesson 2: let people sit on it, then make it easy to buy online',
+        body: [
+          'A bean bag that reshapes itself into a sofa, chair or bed is hard to explain in a photo. Yogibo’s answer in Japan was physical stores. Its July 2020 press release says the brand had about 70 stores across Japan as of March 2020, and the January 2022 release counts 86 stores as of December 2021.',
+          'Marketing Native describes Yogibo’s stores as experience-led, notes that many locations appear to run as limited-time pop-ups, and says that while the brand recruited authorized retailers from 2017 and had Yogibo sections in stores such as Bic Camera, directly run Yogibo Stores later made up most of the network.',
+          'At the same time, online sales were strong. Netshop Tantosha Forum reported that e-commerce accounted for about 40% of sales, and Marketing Native lists Yogibo’s own online store, Rakuten and Amazon among its channels. Stores let people feel the product; online channels let them buy when they are ready, including people who live far from a store. See our guides on [selling on Rakuten Ichiba](/en/launch-ninja/guide/sell-on-rakuten-japan) and [selling on Amazon Japan](/en/launch-ninja/guide/sell-on-amazon-japan).',
+        ],
+        image: {
+          src: '/images/guide/yogibo-japan-success-case/furniture-store-interior.jpg',
+          alt: 'A shopper browsing beds and furniture inside a bright furniture store in Jiyugaoka, Tokyo',
+          caption: 'A furniture store in Jiyugaoka, Tokyo, where shoppers can see and try products in person (not a Yogibo store).',
+          creditText: 'Photo: w00kie / Wikimedia Commons, CC BY 2.0 (resized)',
+          creditUrl: 'https://commons.wikimedia.org/wiki/File:Cool_furniture_store_in_jiyugaoka_-_J-PERIOD_(2460869660).jpg',
+          licenseUrl: 'https://creativecommons.org/licenses/by/2.0/',
+          width: 1600,
+          height: 1200,
+        },
+        table: {
+          caption: 'How stores and e-commerce worked together (from public sources)',
+          head: ['Channel', 'Role', 'What public sources say'],
+          rows: [
+            ['Stores and pop-ups', 'Let people sit on the product and check size and color', 'About 70 stores (March 2020); 86 stores (December 2021); pop-ups also used'],
+            ['Own online store, Rakuten, Amazon', 'Make it easy to buy, including far from a store', 'E-commerce at about 40% of sales'],
+            ['Hotels, inns, glamping, offices', 'More places to try the product without visiting a store', 'Listed as places where Yogibo is used in the 2021 and 2022 press releases'],
+          ],
+        },
+      },
+      {
+        h2: '5. Lesson 3: build distribution first, then add awareness',
+        body: [
+          'Yogibo did not start with nationwide TV. Its first commercial in July 2017 aired only in the Kanto and Kinki regions, from July 24 to August 31. In it, detectives, police officers, a museum director and even the thief are all too comfortable on Yogibo to stand up, under the tagline “the magic sofa so comfortable you cannot move”.',
+          'Nationwide TV followed in July 2020, and a commercial with the girl group NiziU began in July 2021. Yogibo also became the annual title sponsor of the RIZIN mixed martial arts events in 2021, according to its official website.',
+          'Marketing Native, analyzing Google Trends data, found that searches for the brand name rose sharply in July 2020, and that before then the trend in brand searches tracked the growth in store numbers. It concludes that Yogibo steadily added distribution through new stores and, at the right moment, raised awareness with TV. This is the publication’s interpretation, not a strategy Yogibo has published.',
+        ],
+        flow: {
+          caption: 'TV commercials layered on top of a growing store network',
+          items: [
+            { title: 'July 2017', text: 'First commercial, Kanto and Kinki only' },
+            { title: 'July 2020', text: 'Japanese model, nationwide' },
+            { title: 'July 2021', text: 'NiziU, major regions' },
+            { title: 'August 2022', text: 'Commercial with a retired racehorse' },
+          ],
+        },
+        callout: {
+          kind: 'point',
+          title: 'Why the order matters',
+          text: 'Advertising before people can easily buy tends to waste reach; opening stores before anyone knows the brand makes them slow to pay back. The lesson is to plan **distribution and awareness together**, and to grow awareness spending as it becomes easier to buy.',
+        },
+      },
+      {
+        h2: '6. Lesson 4: show the product in Japanese daily life',
+        body: [
+          'Yogibo’s Japanese communication kept placing the product in specific moments. The 2020 commercial was aimed at people working from home more often, and showed how one Yogibo fits different parts of the day, from remote work to a break. Press releases list homes, hotels, hot-spring inns (onsen ryokan), camping and glamping sites, and offices as places where Yogibo is used.',
+          'The brand also adjusted its look. Nikkei xTrend reports that in March 2021 Yogibo replaced a green and yellow logo aimed at families with small children with cooler blue and grey colors, so that a wider range of people would feel close to the brand.',
+          'Social media played a part too. Nikkei xTrend describes how a video of the retired racehorse Admire Japan lying down on a Yogibo became a big talking point on social media, and how, after the response, the company signed the horse for a commercial that began airing in August 2022. Content that takes off on social media can become the starting point for a larger campaign.',
+        ],
+        image: {
+          src: '/images/guide/en/yogibo-japan-success-case/glamping-dome-japan.jpg',
+          alt: 'Inside a glamping dome in Hokkaido, Japan, with wooden armchairs and a small table by a large window looking onto grass',
+          caption: 'Inside a glamping dome in Esashi, Hokkaido. Places like this, where people stay and relax, are one way a furniture brand can be tried outside its own stores (not a Yogibo installation).',
+          creditText: 'Photo: DONANENTHUSIAST / Wikimedia Commons, CC BY-SA 4.0 (cropped, color-adjusted)',
+          creditUrl: 'https://commons.wikimedia.org/wiki/File:In_Glamping_(Marineping)_dome_-_1.jpg',
+          licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+          width: 1600,
+          height: 1200,
+        },
+      },
+      {
+        h2: '7. Four lessons at a glance',
+        body: [
+          'The table turns each lesson into a question you can ask about your own product before launching in Japan.',
+        ],
+        lessons: {
+          items: [
+            { title: 'Partner model', text: 'Choose a Japanese partner who will build the brand, and agree long-term terms that protect both sides.' },
+            { title: 'Experience plus e-commerce', text: 'If your product must be felt to be understood, plan where people will try it and where they will buy it as one journey.' },
+            { title: 'Order of investment', text: 'Grow awareness spending in step with how easy your product is to buy.' },
+            { title: 'Japanese daily life', text: 'Describe when, where and for whom your product fits into life in Japan, not how it is sold elsewhere.' },
+          ],
+        },
+        table: {
+          caption: 'Four lessons from Yogibo in Japan, and questions for your own brand',
+          head: ['Lesson', 'Yogibo (from public sources)', 'Question for your brand'],
+          rows: [
+            ['Partner model', 'Japanese distributor ran sales, stores and advertising, then bought the US company', 'Who will build your brand in Japan, and what happens to their investment if the contract ends?'],
+            ['Experience plus e-commerce', 'Stores and pop-ups to try the product; e-commerce at about 40% of sales', 'Where will Japanese consumers first try your product, and where will they buy it?'],
+            ['Order of investment', 'Store network grew first; TV moved from two regions (2017) to nationwide (2020)', 'Are you easy enough to buy to make awareness spending pay back?'],
+            ['Japanese daily life', 'Remote work, inns, glamping and offices; logo changed to reach a wider audience', 'Can you say in one line when your product fits into life in Japan?'],
+          ],
+        },
+      },
+      {
+        h2: '8. Applying the Yogibo playbook on a smaller budget',
+        body: [
+          'Most overseas brands entering Japan cannot open 80 stores or buy nationwide TV in year one. The principles still scale down: give people a way to experience the product, make it easy to buy, and add awareness as distribution grows.',
+          'A practical order many brands can consider is to test demand first, build buying channels next and then scale awareness. Japanese crowdfunding is one way to test, as covered in our guide to [launching on Makuake](/en/launch-ninja/guide/makuake-japan-launch). Creators can act as the “try it” moment for people who will never visit a store; see [influencer marketing in Japan](/en/launch-ninja/guide/influencer-marketing-japan). For the full sequence, read [how to enter the Japanese market](/en/launch-ninja/guide/japan-market-entry).',
+        ],
+        steps: [
+          { title: 'Test', text: 'Check demand and Japanese messaging with crowdfunding, a pop-up or a small creator campaign.' },
+          { title: 'Make it easy to buy', text: 'Open your own Japanese online store and marketplaces such as Amazon Japan and Rakuten.' },
+          { title: 'Add places to try it', text: 'Pop-ups, retail partners, or venues such as hotels and cafés where the product is used.' },
+          { title: 'Scale awareness', text: 'Grow ads and influencer campaigns as distribution and reviews build up.' },
+        ],
+        checklist: {
+          title: 'Before you launch in Japan',
+          items: [
+            'You know whether your Japan partner will handle branding and advertising, or only import and distribution.',
+            'Your contract covers exclusivity, term, renewal, termination and brand guidelines.',
+            'You have decided where Japanese consumers will first experience your product.',
+            'Your product can be bought online in Japan when that first experience happens.',
+            'Your awareness budget is planned in step with your distribution.',
+            'You can say in one line when and where your product fits into life in Japan.',
+            'You have a process for labeling sponsored influencer posts as advertising, for example with a PR label.',
+          ],
+        },
+        callout: {
+          kind: 'caution',
+          title: 'Do not copy a case study directly',
+          items: [
+            'Yogibo’s growth also depended on the nature of the product and on the market at the time, including more people staying and working at home from 2020. The same order will not fit every product.',
+            'Stores and TV commercials need large budgets. Smaller brands can test with e-commerce, crowdfunding or pop-ups first.',
+            'Since October 2023, Japan’s stealth marketing rules treat advertising that hides the fact that it is advertising as a problem, so sponsored influencer posts need a clear label.',
+          ],
+        },
+      },
+      {
+        h2: '9. How LAUNCH NINJA by Faise can help a similar launch',
+        body: [
+          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas consumer brands in gadgets, lifestyle and beauty and skincare. Three parts of the Yogibo story overlap with what we do: putting a product into Japanese words and daily-life occasions, planning how people will experience and buy it, and building awareness through Japanese creators, social media and ads.',
+          'We offer two ways of working. With an Exclusive License, you license your brand to us for Japan for an agreed, renewable term, and we run the launch as one team, from import (with our partners) to our own online store, Amazon and Rakuten, ads, influencers and retail. With Marketing Only, you keep your current distributor, marketplace listings or online store, and we handle localization, ad creatives and campaigns, and influencer marketing in Japan. We can also support Japanese crowdfunding such as Makuake.',
+          'Our team works with you in English and does the work in Japanese, with a network of more than 1,000 Japanese influencers across Instagram, TikTok, YouTube and X. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and from Katana, a Japanese marketing firm, where he led marketing for the newly opened Immersive Fort Tokyo theme park. For Cyspera by scientis, we sold more than 10,000 units within three months of launch, handling localization, the Japanese online store, ad creatives and campaigns, influencer marketing and fulfillment. That is one launch, not a result we guarantee.',
+          'If you are planning a Japan launch, start with a free one-page Japan Scan: tell us about your product through the [Japan Scan form](/en/launch-ninja#scan) on the [LAUNCH NINJA page](/en/launch-ninja), and we will reply within 2 business days with your likely buyers, price range, key selling points and best channels, and an honest view on whether Japan is right for you. You can also read our other case study, [how Kleiner Feigling won in Japan](/en/launch-ninja/guide/kleiner-feigling-japan-success-case).',
+        ],
+      },
+      {
+        h2: '10. Sources',
+        body: [
+          'This case study is based on the following public sources, checked on December 13, 2026. Figures are quoted as each source states them.',
+        ],
+        list: [
+          'Yogibo Inc. (then Web Shark) press release, acquisition of Yogibo LLC (January 13, 2022, Japanese): https://prtimes.jp/main/html/rd/p/000000069.000018338.html',
+          'Yogibo Japan press release, first TV commercial in Japan, the “art theft” story (July 24, 2017, Japanese): https://prtimes.jp/main/html/rd/p/000000018.000018338.html',
+          'Web Shark press release, first commercial with a Japanese model, aired nationwide (July 10, 2020, Japanese): https://prtimes.jp/main/html/rd/p/000000043.000018338.html',
+          'Web Shark press release, NiziU named as new commercial characters (July 1, 2021, Japanese): https://prtimes.jp/main/html/rd/p/000000056.000018338.html',
+          'Yogibo official website, annual title sponsorship of RIZIN (March 19, 2021, Japanese): https://yogibo.jp/life/event/1549/',
+          'Web Shark, 21st fiscal year financial statement (year to July 31, 2021), via 官報決算データベース: https://catr.jp/companies/5f3a1/130814/settlements/71a14/231581',
+          'Netshop Tantosha Forum, Web Shark acquires Yogibo LLC (January 13, 2022, Japanese): https://netshop.impress.co.jp/node/9412',
+          'Burns & Levinson via PR Newswire, “Burns & Levinson Represents Yogibo in Sale to Web Shark” (January 18, 2022): https://www.prnewswire.com/news-releases/burns--levinson-represents-yogibo-in-sale-to-web-shark-301463007.html',
+          'Nikkei Asia, “Cozy fit: Beanbag chair maker Yogibo bought by Japanese distributor” (January 13, 2022): https://asia.nikkei.com/business/business-deals/cozy-fit-beanbag-chair-maker-yogibo-bought-by-japanese-distributor',
+          'Nikkei xTrend, Yogibo’s marketing strategy, commercials and martial arts (January 6, 2023, Japanese; opening section): https://xtrend.nikkei.com/atcl/contents/casestudy/00012/01098/',
+          'Marketing Native, Yogibo’s path to a hit (February 17, 2022, last updated January 26, 2023, Japanese): https://marketingnative.jp/con31/',
+          'Photo credits — Hero image: bean bag lounge. Photo: college.library / Wikimedia Commons, CC BY 2.0 (cropped, color-adjusted, TV screen blurred): https://commons.wikimedia.org/wiki/File:Beanbag_Lounge_-_Dec._2007_(2117825827).jpg (license: https://creativecommons.org/licenses/by/2.0/)',
+          'Photo credits — Furniture store in Jiyugaoka, Tokyo. Photo: w00kie / Wikimedia Commons, CC BY 2.0 (resized): https://commons.wikimedia.org/wiki/File:Cool_furniture_store_in_jiyugaoka_-_J-PERIOD_(2460869660).jpg (license: https://creativecommons.org/licenses/by/2.0/)',
+          'Photo credits — Glamping dome in Esashi, Hokkaido. Photo: DONANENTHUSIAST / Wikimedia Commons, CC BY-SA 4.0 (cropped, color-adjusted; this adapted image is shared under the same license): https://commons.wikimedia.org/wiki/File:In_Glamping_(Marineping)_dome_-_1.jpg (license: https://creativecommons.org/licenses/by-sa/4.0/)',
+        ],
+        callout: {
+          kind: 'point',
+          title: 'Disclaimer',
+          text: 'This article introduces a case based on public information. Faise and LAUNCH NINJA are not affiliated with Yogibo, Yogibo LLC or Yogibo Inc. Product and brand names belong to their respective owners. Where we say a source “analyzes” or “suggests” something, the text includes interpretation by that source or by us.',
+        },
+      },
+    ],
+    faq: [
+      { q: 'When did Yogibo come to Japan?', a: 'In November 2014. The Osaka company then called Web Shark (now Yogibo Inc.) signed an exclusive distribution agreement for Japan and began selling Yogibo, according to the company’s press releases.' },
+      { q: 'Why did Yogibo succeed in Japan?', a: 'From public sources, four features stand out: a Japanese distributor that ran sales, stores and advertising; stores where people could sit on the product, combined with e-commerce at about 40% of sales; store growth first, with TV commercials added from 2017 and nationwide from 2020; and messages that placed the product in Japanese daily life. This is an interpretation of public information, not a strategy Yogibo has published.' },
+      { q: 'How big is Yogibo in Japan?', a: 'The company’s published financial statement shows sales of ¥16.8 billion in the year to July 2021, up 76.8%, and Nikkei xTrend reported ¥21.2 billion for the year to July 2022. The company had 86 stores in Japan as of December 2021. Check the latest official disclosures for current figures.' },
+      { q: 'Did a Japanese company buy Yogibo?', a: 'Yes. Web Shark, Yogibo’s distributor in Japan, announced that it acquired 100% of Yogibo LLC in the United States, with the transfer completed on December 30, 2021. Web Shark changed its name to Yogibo Inc. in August 2022.' },
+      { q: 'What can overseas brands learn from Yogibo’s success in Japan?', a: 'Decide early where Japanese consumers will first experience your product and where they will buy it, and grow awareness spending in step with distribution. Also choose a Japanese partner who will build the brand, and agree clear long-term terms with them.' },
+      { q: 'Was LAUNCH NINJA or Faise involved in Yogibo’s growth in Japan?', a: 'No. Faise and LAUNCH NINJA have no relationship with Yogibo, Yogibo LLC or Yogibo Inc. This article is a case study based on public information, and it ends with how LAUNCH NINJA by Faise can support a similar launch for other overseas brands.' },
+    ],
+  },
+  {
     slug: 'kleiner-feigling-japan-success-case',
     title: 'How Kleiner Feigling Won in Japan: Lessons for Overseas Brands, by LAUNCH NINJA by Faise',
     h1: 'How Kleiner Feigling won in Japan: lessons for overseas brands',
