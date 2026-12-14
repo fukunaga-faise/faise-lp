@@ -1730,10 +1730,10 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'influencer-marketing-japan',
-    title: 'Influencer Marketing in Japan: Costs for Brands',
-    h1: 'Influencer marketing in Japan: costs for brands',
+    title: 'Influencer Marketing in Japan: Costs, Platforms & How It Works (2026)',
+    h1: 'Influencer marketing in Japan: costs, platforms and how it works',
     description:
-      'Influencer marketing in Japan for brands hiring creators: what it costs, how fees are set, and what is billed separately. Not a guide to becoming a creator.',
+      'How influencer marketing in Japan works for overseas brands: what creators charge and why, which platforms to use, how to pick creators, and Japan’s ad-disclosure rule. For brands hiring creators.',
     lead:
       'If you ask “how much do Japanese influencers charge?”, you will find tables with very different numbers. That is because there is no standard price list: the fee depends on who the creator is, what you ask them to make and where the content will be used. This guide from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas brands, explains what drives cost, which ranges third parties have published (with sources), what is usually billed separately, and how to budget a first campaign. It also covers platforms, creator selection and Japan’s ad-disclosure rule.',
     summary: [
