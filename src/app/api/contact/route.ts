@@ -49,6 +49,30 @@ function isEmail(v: string) {
   return v.length <= 200 && !/[\r\n]/.test(v) && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)
 }
 
+function isWebUrl(v: string) {
+  if (!v || v.length > 500 || /[\s\r\n]/.test(v)) return false
+  try {
+    const u = new URL(v)
+    return (u.protocol === 'http:' || u.protocol === 'https:') && !!u.hostname.includes('.')
+  } catch {
+    return false
+  }
+}
+
+const UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'] as const
+
+function sourceLines(body: Record<string, unknown>, fromPage: string, pageUrl: string) {
+  const landing = oneLine(body.landing_page, 500) || '不明'
+  const ref = oneLine(body.referrer, 500) || 'なし（直接・不明）'
+  return [
+    `問い合わせページ: ${fromPage}`,
+    `ページURL: ${pageUrl}`,
+    `着地ページ: ${landing}`,
+    `参照元: ${ref}`,
+    ...UTM_KEYS.map((k) => `${k}: ${oneLine(body[k], 200) || 'なし'}`),
+  ]
+}
+
 // RESEND_FROM が未設定ならテスト送信元。自動返信は認証済みの送信元が設定されているときだけ。
 function resolveFrom() {
   const configured = process.env.RESEND_FROM?.replace(/[\r\n]/g, '').trim()
@@ -135,33 +159,57 @@ export async function POST(req: NextRequest) {
   const name = oneLine(body.name, 200)
   const email = text(body.email, 200)
   const message = text(body.message, 4000)
-  const fromPage = typeof body.page === 'string' && body.page.startsWith('/') ? body.page.slice(0, 200) : '不明'
-  const ref = text(body.referrer, 300) || 'なし（直接・不明）'
+  const fromPage = typeof body.page === 'string' && body.page.startsWith('/') ? oneLine(body.page, 300) : '不明'
   const isClinic = /^(\/en)?\/clinic/.test(fromPage)
   const isEnglish = fromPage.startsWith('/en')
+  const formName = oneLine(body.form_name, 40)
+  const articleSlug = oneLine(body.article_slug, 80)
+  const isArticleScan = formName === 'article_scan'
   const isJapanLaunch = body.inquiryType === 'japan-launch'
   const company = oneLine(body.company, 200)
+  const website = oneLine(body.website, 500)
 
-  if (!name || !isEmail(email) || (!message && !isJapanLaunch)) {
+  if (!name || !isEmail(email)) {
+    return NextResponse.json({ error: '必須項目を入力してください' }, { status: 400 })
+  }
+  if (isArticleScan) {
+    if (!isWebUrl(website)) return NextResponse.json({ error: '必須項目を入力してください' }, { status: 400 })
+  } else if (!message && !isJapanLaunch) {
     return NextResponse.json({ error: '必須項目を入力してください' }, { status: 400 })
   }
 
   const { from, autoReply: sendAutoReply } = resolveFrom()
-  const pageUrl = fromPage.startsWith('/') ? `${SITE_URL}${fromPage}` : fromPage
+  const pageUrl = fromPage.startsWith('/') ? `${SITE_URL}${fromPage.split('?')[0]}` : fromPage
+  const source = sourceLines(body, fromPage, pageUrl)
   const subject = (
-    isJapanLaunch
-      ? `【Japan Launch${isEnglish ? '・英語' : ''}】${company || name} 様より Japan Fit Check のお申し込み`
-      : `【無料相談${isClinic ? '・美容クリニック' : ''}${isEnglish ? '・英語' : ''}】${company || name} 様よりお問い合わせ`
+    isArticleScan
+      ? `【Japan Scan・記事】${name} 様より（${articleSlug || fromPage}）`
+      : isJapanLaunch
+        ? `【Japan Launch${isEnglish ? '・英語' : ''}】${company || name} 様より Japan Fit Check のお申し込み`
+        : `【無料相談${isClinic ? '・美容クリニック' : ''}${isEnglish ? '・英語' : ''}】${company || name} 様よりお問い合わせ`
   )
     .replace(/[\r\n]+/g, ' ')
     .slice(0, 180)
 
-  const adminText = isJapanLaunch
+  const adminText = isArticleScan
+    ? [
+        '問い合わせ種別: Japan Scan（英語ガイド記事）',
+        'フォーム: article_scan',
+        `記事スラッグ: ${articleSlug || '不明'}`,
+        ...source,
+        '',
+        `お名前: ${name}`,
+        `メールアドレス: ${email}`,
+        `ブランド・商品URL: ${website}`,
+        '',
+        'メッセージ:',
+        block(message),
+      ].join('\n')
+    : isJapanLaunch
     ? [
         '問い合わせ種別: Japan Launch（海外ブランドの日本上陸支援）',
-        `問い合わせページ: ${fromPage}`,
-        `ページURL: ${pageUrl}`,
-        `参照元: ${ref}`,
+        ...(formName ? [`フォーム: ${formName}`] : []),
+        ...source,
         '',
         `お名前: ${name}`,
         `会社名・ブランド名: ${orBlank(company)}`,
@@ -177,9 +225,8 @@ export async function POST(req: NextRequest) {
       ].join('\n')
     : [
         '問い合わせ種別: 無料相談',
-        `問い合わせページ: ${fromPage}`,
-        `ページURL: ${pageUrl}`,
-        `参照元: ${ref}`,
+        ...(formName ? [`フォーム: ${formName}`] : []),
+        ...source,
         '',
         `お名前: ${name}`,
         `会社名・店舗名: ${orBlank(company)}`,
@@ -210,7 +257,7 @@ export async function POST(req: NextRequest) {
 
   // 自動返信の失敗は、オーナーへの通知も画面上の成功も壊さない。
   if (sendAutoReply) {
-    const reply = autoReply({ name, isEnglish, isJapanLaunch })
+    const reply = autoReply({ name, isEnglish: isEnglish || isArticleScan, isJapanLaunch: isJapanLaunch || isArticleScan })
     try {
       const result = await resend.emails.send({
         from,

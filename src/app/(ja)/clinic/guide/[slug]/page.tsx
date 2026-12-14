@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { ChevronRight } from 'lucide-react'
+import GuideStickyCta from '@/components/GuideStickyCta'
 import Nav from '@/components/Nav'
 import CTA from '@/components/CTA'
 import { renderInline } from '@/components/guide/inline'
@@ -167,7 +168,7 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
                 {s.checklist && <Checklist tone="faise" title={s.checklist.title} items={s.checklist.items} />}
                 {s.list && !s.ordered && !s.checklist && <BulletList tone="faise" items={s.list} />}
                 {s.table && <DataTable tone="faise" caption={s.table.caption} head={s.table.head} rows={s.table.rows} />}
-                {i === mid && <ArticleCta tone="faise" {...CTA_COPY} />}
+                {i === mid && <ArticleCta tone="faise" {...CTA_COPY} placement="article_inline" ctaId="clinic_guide_inline" />}
               </section>
             ))}
 
@@ -176,7 +177,7 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
               <FaqList items={g.faq} className="mt-2" />
             </section>
 
-            <ArticleCta tone="faise" {...CTA_COPY} />
+            <ArticleCta tone="faise" {...CTA_COPY} placement="article_end" ctaId="clinic_guide_end" />
           </div>
 
           <aside className="hidden lg:block">
@@ -202,7 +203,8 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
         />
       </article>
 
-      <BackToTop href="#guide-top" label="ページ上部へ戻る" />
+      <BackToTop href="#guide-top" label="ページ上部へ戻る" className="bottom-24 md:bottom-5" />
+      <GuideStickyCta mode="modal" tone="faise" label="無料で相談する" ctaId="clinic_guide_sticky" />
       <CTA />
     </main>
   )

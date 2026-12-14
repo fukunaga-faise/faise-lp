@@ -306,7 +306,7 @@ export function InfluencerSection({ full }: { full: boolean }) {
             </div>
             <CreatorReels />
             <div data-fx className="mt-12 flex flex-wrap items-center justify-center gap-x-7 gap-y-4">
-              <CtaButton light />
+              <CtaButton light placement="mid" ctaId="ninja_influencer" />
               <Link href={`${GUIDE_BASE}/influencer-marketing-japan`} className="text-[15px] font-semibold underline decoration-1 underline-offset-[6px] hover:text-[#F2B4A2]">
                 Read our guide to influencer marketing in Japan
               </Link>
@@ -515,7 +515,7 @@ export function CtaBand() {
             <p className="mt-2 text-[15px] text-white/85">Tell us about your product. We reply within 2 business days with a free one-page Japan Scan.</p>
           </div>
         </div>
-        <CtaButton light className="shrink-0" />
+        <CtaButton light className="shrink-0" placement="page_end" ctaId="ninja_band" />
       </div>
     </section>
   )
@@ -682,7 +682,7 @@ export function PricingSection() {
         </div>
         <p className="mt-5 text-center text-[13px] text-[#595959]">{pricing.note}</p>
         <div data-fx className="mt-8 flex justify-center">
-          <CtaButton />
+          <CtaButton placement="mid" ctaId="ninja_pricing" />
         </div>
       </div>
     </section>

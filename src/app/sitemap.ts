@@ -25,6 +25,16 @@ function japanLaunch(lastModified: Date): Entry[] {
   ]
 }
 
+// ガイドは公開日・更新日がある。一覧はその中の新しい日付。ビルド時刻は使わない。
+function guideDate(g: { updated?: string; published?: string }) {
+  return new Date(g.updated || g.published || '2026-01-01')
+}
+
+function latestGuideDate(items: { updated?: string; published?: string }[]) {
+  const stamps = items.map((g) => (g.updated || g.published || '2026-01-01'))
+  return new Date(stamps.reduce((a, b) => (a > b ? a : b)))
+}
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date()
   // 旧 /en/japan-launch は 301 の転送元なのでサイトマップに入れない。英語ガイドは GUIDE_BASE（/en/launch-ninja/guide）だけ。
@@ -41,24 +51,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // LAUNCH NINJA の下層ページ（About・インフルエンサー・事例・FAQ）
     ...ninjaPages.map((p) => ({ url: `${SITE_URL}${p.path}`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.7 })),
     // 英語のガイド記事（Japan Launch LP の配下）
-    { url: `${SITE_URL}${GUIDE_BASE}`, lastModified: now, changeFrequency: 'weekly', priority: 0.6 },
+    { url: `${SITE_URL}${GUIDE_BASE}`, lastModified: latestGuideDate(japanGuides), changeFrequency: 'weekly', priority: 0.6 },
     ...japanGuides.map((g) => ({
       url: `${SITE_URL}${GUIDE_BASE}/${g.slug}`,
-      lastModified: new Date(g.updated),
+      lastModified: guideDate(g),
       changeFrequency: 'monthly' as const,
       priority: 0.6,
     })),
-    { url: `${SITE_URL}${MARKETING_GUIDE_BASE}`, lastModified: now, changeFrequency: 'weekly', priority: 0.7 },
+    { url: `${SITE_URL}${MARKETING_GUIDE_BASE}`, lastModified: latestGuideDate(marketingGuides), changeFrequency: 'weekly', priority: 0.7 },
     ...marketingGuides.map((g) => ({
       url: `${SITE_URL}${MARKETING_GUIDE_BASE}/${g.slug}`,
-      lastModified: new Date(g.updated),
+      lastModified: guideDate(g),
       changeFrequency: 'monthly' as const,
       priority: 0.7,
     })),
-    { url: `${SITE_URL}/clinic/guide`, lastModified: now, changeFrequency: 'weekly', priority: 0.6 },
+    { url: `${SITE_URL}/clinic/guide`, lastModified: latestGuideDate(guides), changeFrequency: 'weekly', priority: 0.6 },
     ...guides.map((g) => ({
       url: `${SITE_URL}/clinic/guide/${g.slug}`,
-      lastModified: new Date(g.updated),
+      lastModified: guideDate(g),
       changeFrequency: 'monthly' as const,
       priority: 0.6,
     })),

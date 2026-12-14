@@ -1,6 +1,7 @@
 'use client'
 
 import Link from 'next/link'
+import { trackCtaClick } from '@/lib/analytics'
 import { ChevronRight, ArrowRight } from 'lucide-react'
 import { clinicContent as c } from '@/lib/clinic-content'
 import { guides } from '@/lib/clinic-guides'
@@ -15,6 +16,18 @@ import FaqList from '@/components/FaqList'
 // ※特定のクリニック様の事例（投稿ごとの数値・院名）は掲載しない。
 const GOLD = 'text-[#a8854f]'
 const img = (n: string) => `/images/buzzkuru/${n}.jpg`
+const photo = {
+  hero: { w: 1349, h: 1080 },
+  worry: { w: 1052, h: 1058 },
+  post: { w: 330, h: 610 },
+  'case-post': { w: 340, h: 525 },
+  'case-ad': { w: 335, h: 525 },
+  network: { w: 945, h: 1080 },
+  'contact-bg': { w: 1600, h: 900 },
+  'face-a': { w: 301, h: 360 },
+  'face-b': { w: 340, h: 418 },
+  'face-c': { w: 316, h: 320 },
+} as const
 
 function Kicker({ children, className = '' }: { children: React.ReactNode; className?: string }) {
   return (
@@ -29,10 +42,11 @@ function H2({ children, className = '' }: { children: React.ReactNode; className
   return <h2 className={`mt-5 text-[clamp(24px,3.2vw,40px)] font-bold leading-[1.5] tracking-[0.06em] text-[#1c1a17] ${className}`}>{children}</h2>
 }
 
-function ConsultButton() {
+function ConsultButton({ placement = 'hero' }: { placement?: string }) {
   return (
     <a
       href="#contact"
+      onClick={() => trackCtaClick({ cta_id: 'clinic_consult', cta_text: '集客について相談する', page_path: window.location.pathname, placement })}
       className="group inline-flex items-center gap-3 bg-[#1c1a17] px-8 py-4 text-[14px] font-bold tracking-[0.1em] text-white transition-colors duration-300 hover:bg-[#a8854f]"
     >
       集客について相談する
@@ -51,11 +65,11 @@ function Phone({ children, label }: { children: React.ReactNode; label?: string 
 }
 
 // 広告クリエイティブのイメージ（院名は入れない）
-function CreativeCard({ src, small, big, sub }: { src: string; small: string; big: string; sub: string }) {
+function CreativeCard({ src, width, height, small, big, sub }: { src: string; width: number; height: number; small: string; big: string; sub: string }) {
   return (
     <div>
       <div className="relative aspect-[4/5] overflow-hidden">
-        <img src={src} alt="" loading="lazy" className="h-full w-full object-cover" />
+        <img src={src} alt="" width={width} height={height} loading="lazy" className="h-full w-full object-cover" />
         <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/60 via-black/25 to-transparent px-3 pb-3 pt-10 font-serif text-white">
           <p className="text-[10px] tracking-[0.06em]">{small}</p>
           <p className="text-[19px] leading-[1.25]">{big}</p>
@@ -78,7 +92,7 @@ const values = [
 
 const steps = ['インフルエンサー選定', '来院・施術', 'コンテンツ制作', '広告配信', '効果検証・改善', '予約獲得']
 
-const ads = [
+const ads: { name: string; src: keyof typeof photo; small: string; big: string; sub: string; cost: string; count: string; best: boolean }[] = [
   { name: '広告 A', src: 'face-a', small: '施術体験レポート', big: '人気の施術を', sub: '受けてきました', cost: '高い', count: '少ない', best: false },
   { name: '広告 B', src: 'face-b', small: '施術体験レポート', big: '美肌治療を', sub: '体験してきました', cost: '低い', count: '多い', best: true },
   { name: '広告 C', src: 'face-c', small: 'カウンセリング体験', big: '初めての', sub: 'カウンセリングへ', cost: '高い', count: '少ない', best: false },
@@ -99,7 +113,7 @@ export default function ClinicPage() {
 
       {/* Hero */}
       <section className="relative overflow-hidden bg-[#efe9df]">
-        <img src={img('hero')} alt="自然光の中で微笑む女性のイメージ" className="absolute inset-y-0 right-0 h-full w-full object-cover object-[70%_center] md:w-[62%]" />
+        <img src={img('hero')} alt="自然光の中で微笑む女性のイメージ" width={photo.hero.w} height={photo.hero.h} className="absolute inset-y-0 right-0 h-full w-full object-cover object-[70%_center] md:w-[62%]" />
         <div className="absolute inset-0 bg-gradient-to-r from-[#efe9df] via-[#efe9df]/85 to-[#efe9df]/10 md:via-[#efe9df]/60 md:to-transparent" />
         <div className={`${container} relative pb-16 pt-28 md:pb-32 md:pt-40`}>
           <nav aria-label="breadcrumb" className="mb-10 flex items-center gap-2 text-[12.5px] tracking-[0.04em] text-[#777]">
@@ -133,7 +147,7 @@ export default function ClinicPage() {
       <section className="py-16 md:py-28">
         <div className={`${container} grid items-center gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:gap-20`}>
           <Reveal className="relative">
-            <img src={img('worry')} alt="スマートフォンで口コミを見ている女性のイメージ" loading="lazy" className="w-full" />
+            <img src={img('worry')} alt="スマートフォンで口コミを見ている女性のイメージ" width={photo.worry.w} height={photo.worry.h} loading="lazy" className="h-auto w-full" />
             {[
               ['痛みは？', 'left-[6%] top-[12%]'],
               ['雰囲気は？', 'left-[2%] top-[38%]'],
@@ -176,19 +190,19 @@ export default function ClinicPage() {
           <div className="mt-12 grid items-start gap-12 lg:grid-cols-[minmax(0,2.2fr)_minmax(0,1fr)] lg:gap-14">
             <Reveal className="grid grid-cols-1 items-center gap-6 sm:grid-cols-[1fr_auto_1fr_auto_1fr]">
               <Phone label="実際の投稿">
-                <img src={img('post')} alt="インフルエンサーの投稿のイメージ" loading="lazy" className="w-full" />
+                <img src={img('post')} alt="インフルエンサーの投稿のイメージ" width={photo.post.w} height={photo.post.h} loading="lazy" className="h-auto w-full" />
               </Phone>
               <ArrowRight aria-hidden="true" className="mx-auto rotate-90 text-[#c4a06a] sm:rotate-0" size={28} />
               <Phone label="広告クリエイティブ化">
-                <CreativeCard src={img('face-b')} small="施術体験レポート" big="美肌治療を" sub="体験してきました" />
+                <CreativeCard src={img('face-b')} width={photo['face-b'].w} height={photo['face-b'].h} small="施術体験レポート" big="美肌治療を" sub="体験してきました" />
               </Phone>
               <ArrowRight aria-hidden="true" className="mx-auto rotate-90 text-[#c4a06a] sm:rotate-0" size={28} />
               <figure className="flex flex-col items-center">
                 <figcaption className="mb-3 text-[13px] font-bold tracking-[0.08em]">多くのユーザーへ配信</figcaption>
                 <div className="grid w-full max-w-[230px] grid-cols-3 gap-2">
-                  {['face-a', 'face-b', 'face-c', 'face-b', 'face-a', 'face-c'].map((f, i) => (
+                  {(['face-a', 'face-b', 'face-c', 'face-b', 'face-a', 'face-c'] as const).map((f, i) => (
                     <div key={i} className="overflow-hidden rounded-lg border-[3px] border-[#1c1a17] bg-white">
-                      <img src={img(f)} alt="" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+                      <img src={img(f)} alt="" width={photo[f].w} height={photo[f].h} loading="lazy" className="aspect-[3/4] w-full object-cover" />
                     </div>
                   ))}
                 </div>
@@ -229,14 +243,14 @@ export default function ClinicPage() {
           <div className="mt-12 grid items-center gap-10 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)]">
             <Reveal className="grid grid-cols-[1fr_auto_1fr] items-center gap-3 md:gap-6">
               <Phone label="投稿のみ">
-                <img src={img('case-post')} alt="インフルエンサー投稿のイメージ" loading="lazy" className="w-full" />
+                <img src={img('case-post')} alt="インフルエンサー投稿のイメージ" width={photo['case-post'].w} height={photo['case-post'].h} loading="lazy" className="h-auto w-full" />
               </Phone>
               <div className="flex flex-col items-center text-center">
                 <p className="hidden text-[11.5px] font-bold leading-[1.6] md:block">反応の良い投稿を<br />＋ 広告運用</p>
                 <ArrowRight aria-hidden="true" className="mt-1 text-[#c4a06a]" size={30} />
               </div>
               <Phone label="広告として配信">
-                <img src={img('case-ad')} alt="広告として配信したクリエイティブのイメージ" loading="lazy" className="w-full" />
+                <img src={img('case-ad')} alt="広告として配信したクリエイティブのイメージ" width={photo['case-ad'].w} height={photo['case-ad'].h} loading="lazy" className="h-auto w-full" />
               </Phone>
             </Reveal>
             <Reveal delay={0.1} className="bg-[#f4efe7] px-8 py-10 text-center">
@@ -316,7 +330,7 @@ export default function ClinicPage() {
             </p>
           </Reveal>
           <Reveal delay={0.1}>
-            <img src={img('network')} alt="美容系インフルエンサーのイメージ" loading="lazy" className="w-full" />
+            <img src={img('network')} alt="美容系インフルエンサーのイメージ" width={photo.network.w} height={photo.network.h} loading="lazy" className="h-auto w-full" />
           </Reveal>
         </div>
       </section>
@@ -339,7 +353,7 @@ export default function ClinicPage() {
                 <div key={a.name} className={`px-2 pb-4 pt-2 md:px-4 ${a.best ? 'bg-[#ece3d4] ring-2 ring-[#c4a06a]' : 'bg-white'}`}>
                   <p className={`mx-auto -mt-5 w-fit px-3 py-1 text-[12px] font-bold text-white md:text-[13px] ${a.best ? 'bg-[#c4a06a]' : 'bg-[#1c1a17]'}`}>{a.name}</p>
                   <div className="mx-auto mt-3 max-w-[150px] overflow-hidden rounded-[16px] border-[4px] border-[#1c1a17] bg-white">
-                    <CreativeCard src={img(a.src)} small={a.small} big={a.big} sub={a.sub} />
+                    <CreativeCard src={img(a.src)} width={photo[a.src].w} height={photo[a.src].h} small={a.small} big={a.big} sub={a.sub} />
                   </div>
                   <dl className="mt-4 grid gap-2 text-center">
                     <div>
@@ -456,7 +470,7 @@ export default function ClinicPage() {
 
       {/* クロージング */}
       <section className="relative overflow-hidden bg-[#efe9df]">
-        <img src={img('contact-bg')} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover object-right" />
+        <img src={img('contact-bg')} alt="" width={photo['contact-bg'].w} height={photo['contact-bg'].h} loading="lazy" className="absolute inset-0 h-full w-full object-cover object-right" />
         <div className={`${container} relative py-20 md:py-32`}>
           <Reveal className="max-w-[640px]">
             <h2 className="text-[clamp(26px,3.6vw,44px)] font-bold leading-[1.5] tracking-[0.06em]">
@@ -470,7 +484,7 @@ export default function ClinicPage() {
               貴院に合ったインフルエンサー活用・広告施策をご提案します。
             </p>
             <div className="mt-9">
-              <ConsultButton />
+              <ConsultButton placement="page_end" />
             </div>
           </Reveal>
         </div>

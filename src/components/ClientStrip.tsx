@@ -76,6 +76,8 @@ export default function ClientStrip() {
                 <img
                   src={c.logo}
                   alt={i < clients.length ? (lang === 'ja' ? c.name : c.nameEn) : ''}
+                  width={c.logoWidth}
+                  height={c.logoHeight}
                   loading="eager"
                   decoding="async"
                   draggable={false}

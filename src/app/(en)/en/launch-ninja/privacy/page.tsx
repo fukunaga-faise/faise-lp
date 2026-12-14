@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { ChevronRight } from 'lucide-react'
+import TrackedAnchor from '@/components/TrackedAnchor'
 import { GuideNav } from '@/components/views/JapanGuideParts'
 import { NinjaFooter } from '@/components/ninja/ui'
 import { display, serif } from '@/lib/jl-fonts-en'
@@ -56,7 +57,7 @@ export default function PrivacyPage() {
             Faise Inc.<br />
             CEO: Haruto Fukunaga<br />
             4-18-25 Oi, Shinagawa-ku, Tokyo 140-0014, Japan<br />
-            Contact: <a href={`mailto:${CONTACT_EMAIL}`} className="underline underline-offset-4 hover:text-beni">{CONTACT_EMAIL}</a>
+            Contact: <TrackedAnchor href={`mailto:${CONTACT_EMAIL}`} event="contact" ctaText={CONTACT_EMAIL} className="underline underline-offset-4 hover:text-beni">{CONTACT_EMAIL}</TrackedAnchor>
           </p>
 
           <h2 className={h2}>What we collect</h2>
@@ -106,7 +107,7 @@ export default function PrivacyPage() {
           <h2 className={h2}>Contact</h2>
           <p className={p}>
             Faise Inc.<br />
-            Email: <a href={`mailto:${CONTACT_EMAIL}`} className="underline underline-offset-4 hover:text-beni">{CONTACT_EMAIL}</a>
+            Email: <TrackedAnchor href={`mailto:${CONTACT_EMAIL}`} event="contact" ctaText={CONTACT_EMAIL} className="underline underline-offset-4 hover:text-beni">{CONTACT_EMAIL}</TrackedAnchor>
           </p>
           <p className={p}>
             Japanese version: <Link href="/privacy" className="underline underline-offset-4 hover:text-beni">個人情報保護方針</Link>.

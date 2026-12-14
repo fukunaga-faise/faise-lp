@@ -1,6 +1,7 @@
 'use client'
 
 import { Children, useEffect, useRef, useState, type ReactNode } from 'react'
+import { trackCtaClick } from '@/lib/analytics'
 
 // LAUNCH NINJA（英語LP）の動き用の小さなクライアント部品。アニメーションライブラリは使わない。
 
@@ -126,6 +127,7 @@ export function StickyCta({ href, label, external }: { href: string; label: stri
       <a
         href={href}
         tabIndex={show ? 0 : -1}
+        onClick={() => trackCtaClick({ cta_id: 'ninja_sticky', cta_text: label, page_path: window.location.pathname, placement: 'sticky' })}
         {...(external ? { target: '_blank', rel: 'noopener' } : {})}
         className="ninja-shine relative flex w-full items-center justify-center gap-2 overflow-hidden rounded-full border-2 border-sumi bg-beni py-3.5 text-[15px] font-bold text-white shadow-[3px_3px_0_#1D1B1A]"
       >

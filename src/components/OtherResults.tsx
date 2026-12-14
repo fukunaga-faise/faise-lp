@@ -28,7 +28,7 @@ export default function OtherResults() {
           <div className="shrink-0">
             <p className="font-inter text-[10px] tracking-widest uppercase text-[#999] mb-2">EC Growth / Luxora様</p>
             <div className="flex items-end gap-2">
-              <span className="font-inter text-[clamp(28px,5vw,48px)] font-black leading-none text-[#ccc]">400万</span>
+              <span className="font-inter text-[clamp(28px,5vw,48px)] font-black leading-none text-[#ccc]">300万</span>
               <span className="text-lg font-black text-[#bbb] mb-1">→</span>
               <span className="font-inter text-[clamp(28px,5vw,48px)] font-black leading-none text-[#0f0f0f]">3,000<span className="text-gradient">万</span></span>
             </div>

@@ -41,6 +41,9 @@ export type FigureId =
   | 'stealth-ok-ng'
   | 'faise-scope'
 
+/** 記事末と中間の相談カードが案内する自社サービス。未指定は general。 */
+export type CtaTopic = 'clinic' | 'tourism' | 'overseas' | 'general'
+
 export type MarketingGuide = {
   slug: string
   title: string
@@ -50,6 +53,7 @@ export type MarketingGuide = {
   description: string
   eyecatch: string // 1200x630（記事上部の画像と OGP で共通）
   category: string
+  ctaTopic?: CtaTopic
   lead: string[]
   summary: string[]
   /** 結論ボックスの見た目。未指定は従来の箇条書き。 */
@@ -68,6 +72,7 @@ export const marketingGuides: MarketingGuide[] = [
   // ───────────────────────────────────────────────────────────────
   {
     slug: 'choose-marketing-company',
+    ctaTopic: 'general',
     title: 'マーケティングを依頼するならどこ？失敗しないマーケティング会社の選び方と比較ポイント',
     h1: 'マーケティングを依頼するならどこ？失敗しないマーケティング会社の選び方と比較ポイント',
     description:
@@ -221,6 +226,7 @@ export const marketingGuides: MarketingGuide[] = [
   // ───────────────────────────────────────────────────────────────
   {
     slug: 'marketing-company-types',
+    ctaTopic: 'general',
     title: 'マーケティング会社の種類と違い｜広告代理店・コンサル・運用代行・インフルエンサー会社を図解で比較',
     h1: 'マーケティング会社の種類と違い｜広告代理店・コンサル・運用代行・インフルエンサー会社を図解で比較',
     description:
@@ -331,6 +337,7 @@ export const marketingGuides: MarketingGuide[] = [
   // ───────────────────────────────────────────────────────────────
   {
     slug: 'choose-influencer-marketing-company',
+    ctaTopic: 'general',
     title: 'インフルエンサーマーケティング会社の選び方｜依頼前に確認したい7つのポイントとステマ規制',
     h1: 'インフルエンサーマーケティング会社の選び方｜依頼前に確認したい7つのポイントとステマ規制',
     description:
@@ -439,6 +446,7 @@ export const marketingGuides: MarketingGuide[] = [
   // ───────────────────────────────────────────────────────────────
   {
     slug: 'influencer-trip-tourism-pr',
+    ctaTopic: 'tourism',
     title: '観光PRでインフルエンサーを旅に招くには？宿泊施設・自治体向けの進め方、費用の考え方、ステマ規制の注意点',
     h1: '観光PRでインフルエンサーを旅に招くには？宿泊施設・自治体向けの進め方、費用の考え方、ステマ規制の注意点',
     description:
@@ -643,6 +651,7 @@ export const marketingGuides: MarketingGuide[] = [
   // ───────────────────────────────────────────────────────────────
   {
     slug: 'overseas-brand-japan-launch-marketing',
+    ctaTopic: 'overseas',
     title: '海外ブランドの日本進出マーケティング支援とは？依頼先の種類と、独占契約・マーケティング代理の選び方',
     h1: '海外ブランドの日本進出マーケティング支援とは？依頼先の種類と、独占契約・マーケティング代理の選び方',
     description:
@@ -821,6 +830,7 @@ export const marketingGuides: MarketingGuide[] = [
   // ───────────────────────────────────────────────────────────────
   {
     slug: 'beauty-clinic-influencer-cost',
+    ctaTopic: 'clinic',
     title: '美容クリニックのインフルエンサー集客の費用は何で決まる？依頼先の種類と、会社を比べるポイント',
     h1: '美容クリニックのインフルエンサー集客の費用は何で決まる？依頼先の種類と、会社を比べるポイント',
     description:
@@ -1021,6 +1031,7 @@ export const marketingGuides: MarketingGuide[] = [
   // ───────────────────────────────────────────────────────────────
   {
     slug: 'beauty-clinic-performance-based-agency',
+    ctaTopic: 'clinic',
     title: '美容クリニックの成果報酬型集客は代理店でどう違う？依頼先の4タイプと、契約前に比べたい条件',
     h1: '美容クリニックの成果報酬型集客は代理店でどう違う？依頼先の4タイプと、契約前に比べたい条件',
     description:
@@ -1195,6 +1206,7 @@ export const marketingGuides: MarketingGuide[] = [
   // ───────────────────────────────────────────────────────────────
   {
     slug: 'kleiner-feigling-japan-success-case',
+    ctaTopic: 'overseas',
     title: 'クライナーとは？ドイツの酒が日本で広がった理由',
     seoTitle: 'クライナーとは？ドイツの酒が日本で広がった理由',
     h1: 'クライナーとは？ドイツの酒が日本で広がった理由',
@@ -1503,6 +1515,7 @@ export const marketingGuides: MarketingGuide[] = [
   },
   {
     slug: 'korean-clinic-cosme-japan-instagram',
+    ctaTopic: 'clinic',
     title: '韓国クリニック・コスメの日本向けInstagram運用｜日本人に届ける進め方と、守りたい3つのルール',
     h1: '韓国クリニック・コスメの日本向けInstagram運用｜日本人に届ける進め方と、守りたい3つのルール',
     description:
@@ -1732,6 +1745,7 @@ export const marketingGuides: MarketingGuide[] = [
   // ───────────────────────────────────────────────────────────────
   {
     slug: 'yogibo-japan-success-case',
+    ctaTopic: 'overseas',
     title: 'Yogibo（ヨギボー）はなぜ日本で広がった？米国発ビーズソファの成功事例と、海外ブランドが学べる4つのポイント',
     h1: 'Yogibo（ヨギボー）はなぜ日本で広がった？米国発ビーズソファの成功事例と、海外ブランドが学べる4つのポイント',
     description:
@@ -1981,6 +1995,7 @@ export const marketingGuides: MarketingGuide[] = [
   // ───────────────────────────────────────────────────────────────
   {
     slug: 'ryokan-hotel-influencer-invitation',
+    ctaTopic: 'tourism',
     title: '旅館・ホテルがインフルエンサーを宿泊に招待するには？費用の考え方、提供範囲の決め方、受け入れ前の準備',
     h1: '旅館・ホテルがインフルエンサーを宿泊に招待するには？費用の考え方、提供範囲の決め方、受け入れ前の準備',
     description:

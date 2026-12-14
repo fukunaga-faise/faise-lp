@@ -1,5 +1,6 @@
 import { Inter } from 'next/font/google'
 import type { ReactNode } from 'react'
+import AttributionCapture from '@/components/AttributionCapture'
 import { LanguageProvider, type Lang } from '@/lib/language'
 import { SITE_URL, ORG_ID, FOUNDER_ID, PRTIMES_COMPANY_URL, FOUNDER_LINKEDIN_URL, CONTACT_EMAIL } from '@/lib/site'
 import '@/app/globals.css'
@@ -109,7 +110,10 @@ export default function RootShell({ lang, fontClassName = '', children }: { lang
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       </head>
       <body className="font-sans bg-white text-[#111]">
-        <LanguageProvider lang={lang}>{children}</LanguageProvider>
+        <LanguageProvider lang={lang}>
+          <AttributionCapture />
+          {children}
+        </LanguageProvider>
       </body>
     </html>
   )
