@@ -97,6 +97,262 @@ const REG_NOTE =
 
 export const japanGuides: Guide[] = [
   {
+    slug: 'japanese-instagram-marketing-overseas-brands',
+    title: 'Instagram Marketing in Japan for Overseas Brands: A Guide by LAUNCH NINJA by Faise',
+    h1: 'Instagram marketing in Japan for overseas brands: accounts, localization, creators and ads',
+    description:
+      'How overseas brands can market on Instagram in Japan: whether to open a separate Japanese account, how to localize captions and visuals, how creators, UGC and partnership ads fit together, Japan’s stealth marketing rule for sponsored posts, a 90-day plan, what to measure and a checklist. Usage figures from Japan’s Ministry of Internal Affairs and Communications.',
+    lead:
+      'Your global Instagram account looks great, and some Japanese followers already like your posts. But will people in Japan find you, understand you and buy? This guide from LAUNCH NINJA by Faise, a Tokyo-based marketing agency that runs Japanese Instagram accounts and creator campaigns in-house, explains how to market on Instagram in Japan as an overseas brand: when to open a Japanese account, how to localize it, how creators and ads fit in, and which disclosure rule applies.',
+    summary: [
+      '**Instagram is a mainstream channel in Japan:** 54.8% of people aged 13–79 use it, and 82.6% of people in their 20s, according to a 2025 government survey.',
+      '**Open a separate Japanese account** once Japan is a priority market. Write it in native Japanese, for Japanese questions, not as a translated copy.',
+      'Grow it with **Japanese creators and partnership ads**, link it to a place to buy, and **label every sponsored post** as an ad.',
+    ],
+    summaryVariant: 'cards',
+    closing: {
+      title: 'Key takeaways',
+      items: [
+        'Account — A separate Japanese account once Japan is a priority market',
+        'Localization — Native Japanese captions, Japanese use scenes, answers to Japanese questions',
+        'Growth — Creators and UGC for trust, partnership ads to reach beyond followers',
+        'Rules — Label sponsored and gifted posts; keep product claims within Japanese law',
+        'Measure — Saves, profile visits, link clicks and branded search, not followers alone',
+      ],
+    },
+    published: '2026-12-14',
+    updated: '2026-12-14',
+    cover: { type: 'typographic' },
+    thumbnail: {
+      src: '/images/guide/en/thumbs/japanese-instagram-marketing-overseas-brands.jpg',
+      alt: 'Hands holding a smartphone to photograph a cup of latte art on a round café table, with a laptop in the background',
+      credit: 'Photo: Yaroslav Shuraev / Pexels',
+      sourceLabel: 'Pexels',
+      sourceUrl: 'https://www.pexels.com/photo/shallow-focus-photo-of-a-person-taking-photo-of-a-coffee-4472968/',
+    },
+    sections: [
+      {
+        h2: '1. Why Instagram matters for overseas brands in Japan',
+        body: [
+          '**Short answer: Instagram is one of the main places where people in Japan discover products, especially in beauty, food, fashion and lifestyle, and a Japanese account gives your brand a home there.**',
+          'The latest government figures show how broad it has become. In a survey by the Ministry of Internal Affairs and Communications (MIC), 54.8% of people aged 13 to 79 said they use Instagram. Use is highest among people in their 20s, and higher among women than men.',
+          'Instagram is still a place for discovery, not the whole sales journey. People see a product there, then check reviews, product pages and marketplaces before they buy. Your plan needs both parts.',
+        ],
+        facts: {
+          caption: 'Instagram use in Japan (MIC survey, December 2025, 1,800 people aged 13–79)',
+          items: [
+            { value: '54.8%', label: 'of people aged 13–79 use Instagram (up from 36.1% in 2020)', source: 'MIC Institute for Information and Communications Policy (Japanese)', href: 'https://www.soumu.go.jp/main_content/001079136.pdf' },
+            { value: '82.6%', label: 'of people in their 20s use Instagram, the highest of any age group', source: 'MIC Institute for Information and Communications Policy (Japanese)', href: 'https://www.soumu.go.jp/main_content/001079136.pdf' },
+            { value: '63.4% / 46.2%', label: 'of women / men use Instagram', source: 'MIC Institute for Information and Communications Policy (Japanese)', href: 'https://www.soumu.go.jp/main_content/001079136.pdf' },
+            { value: '92.9%', label: 'use LINE, the messaging app; Instagram is not the only channel', source: 'MIC Institute for Information and Communications Policy (Japanese)', href: 'https://www.soumu.go.jp/main_content/001079136.pdf' },
+          ],
+        },
+        callout: {
+          kind: 'point',
+          title: 'How to read these numbers',
+          text: 'The figures are the share of people who say they use each service, from a survey of 1,800 people. They are not monthly active users and say nothing about your category. Use them to judge **who you can reach**, then test with your own audience.',
+        },
+      },
+      {
+        h2: '2. Should you open a separate Japanese Instagram account?',
+        body: [
+          '**Short answer: if Japan is a priority market, yes. A Japanese-language account lets you speak to Japanese buyers directly, while your global account keeps its own voice.**',
+          'It is common for international brands to run a Japan account, often with a handle ending in _jp or _japan, next to their global one. For a smaller brand, the question is less “should we?” and more “can we keep it going every week in natural Japanese?”',
+          'If you cannot yet, there is a middle path: start with Japanese creators and a Japanese product page, and open the account once you have content and a team to run it.',
+        ],
+        table: {
+          caption: 'Three ways to start on Instagram in Japan',
+          head: ['Option', 'Good for', 'Watch out for'],
+          rows: [
+            ['Global account only, with some Japanese posts', 'Testing interest before you commit', 'Japanese posts get lost among English ones; mixed signals for both audiences'],
+            ['Separate Japanese account (e.g. @brand_jp)', 'Brands where Japan is a priority market', 'Needs a steady posting plan and someone who can reply in Japanese'],
+            ['Creators first, account later', 'Brands that need proof before they build an audience', 'Creator posts need somewhere to send people: an account, a store or a marketplace page'],
+          ],
+        },
+        callout: {
+          kind: 'tip',
+          title: 'Decide who answers in Japanese',
+          text: 'Comments and direct messages arrive in Japanese. **Before you launch, decide who replies, how fast, and what they can and cannot say** about price, stock and product claims.',
+        },
+      },
+      {
+        h2: '3. How to localize your account for Japanese buyers',
+        body: [
+          '**Short answer: rewrite for Japanese decisions, not only Japanese words.** Japanese shoppers tend to research carefully before they buy, so posts that answer practical questions often do more than a beautiful mood shot alone.',
+          'In our work on Japanese Instagram accounts, the same areas come up again and again:',
+        ],
+        list: [
+          '**Captions written in Japanese, not translated:** a natural tone for your category, with the key point in the first line.',
+          '**Japanese use scenes:** small homes, commutes, seasonal events and gifting, shot or styled for Japan.',
+          '**Practical detail:** size, ingredients or materials, how to use it, price in yen and where to buy in Japan.',
+          '**Saveable formats:** carousels that explain step by step, and short Reels that show the product in use.',
+          '**Japanese hashtags and keywords** that people actually search for in your category.',
+          '**A profile that says where to buy:** a link to your Japanese store, Amazon Japan or Rakuten page.',
+        ],
+        image: {
+          src: '/images/guide/en/japanese-instagram-marketing-overseas-brands/product-shoot-studio.jpg',
+          alt: 'A photographer in an orange beanie uses a smartphone to photograph ceramic bowls and a jug styled on linen in a small studio with lights',
+          caption: 'Localizing an account often means new photos and videos made for Japanese use scenes, not only translated captions.',
+          creditText: 'Photo: MART PRODUCTION / Pexels',
+          creditUrl: 'https://www.pexels.com/photo/a-woman-in-white-shirt-holding-her-mobile-phone-while-taking-picture-of-ceramic-plate-and-bowls-on-a-wooden-table-7667451/',
+          width: 1600,
+          height: 1066,
+        },
+        quote: 'A Japanese account is not a translation of your global feed. It is the answer to the questions Japanese buyers ask before they buy.',
+      },
+      {
+        h2: '4. How creators and UGC grow a Japanese account',
+        body: [
+          '**Short answer: a new account rarely grows on its own posts. Japanese creators bring reach and trust, and their content can then work on your account, in ads and on product pages.**',
+          'A first campaign often starts with product seeding: sending products with a brief written in Japanese to creators whose audience fits. Choose creators by audience fit and engagement, not follower count alone.',
+          'With the creator’s permission, the best posts can be reposted, used on product pages, or run as ads. Agree these uses in writing before the post goes live. Our [guide to influencer marketing in Japan](/en/launch-ninja/guide/influencer-marketing-japan) covers fees and what is billed separately.',
+        ],
+        flow: {
+          caption: 'How creator content can keep working',
+          items: [
+            { title: 'Creator post', text: 'Seeded or paid, labeled as an ad' },
+            { title: 'Your Japanese account', text: 'Reposts and Japanese answers' },
+            { title: 'Partnership ads', text: 'The best posts, to new audiences' },
+            { title: 'Place to buy', text: 'Own store, Amazon Japan, Rakuten' },
+          ],
+        },
+        image: {
+          src: '/images/guide/en/japanese-instagram-marketing-overseas-brands/phone-at-station-japan.jpg',
+          alt: 'A woman in a dark coat looks at her smartphone while standing on a quiet open-air train platform in Japan, with trees behind the station roof',
+          caption: 'People often check their phones in short moments, such as on a station platform, so posts need to make their point quickly.',
+          creditText: 'Photo: Dương Nhân / Pexels (cropped)',
+          creditUrl: 'https://www.pexels.com/photo/woman-waiting-at-a-japanese-train-station-29914722/',
+          width: 1600,
+          height: 2000,
+        },
+      },
+      {
+        h2: '5. Instagram ads in Japan: boost what already works',
+        body: [
+          '**Short answer: use paid ads to put your best-performing posts, including creator posts, in front of people who do not follow you yet.**',
+          'Meta’s partnership ads (formerly called branded content ads) let an advertiser run an ad with a creator, with both accounts shown in the ad header. The creator gives permission, either for a single post or for the account, and can revoke it.',
+          'Ads only pay off if the click lands somewhere useful. Send people to a Japanese product page with prices in yen, Japanese payment options and reviews, not to an English page. Our [guide to localizing your brand for Japan](/en/launch-ninja/guide/localize-brand-japan) has a checklist for that page.',
+        ],
+        steps: [
+          { title: 'Find the posts that work', text: 'Look at saves, shares and profile visits on organic and creator posts.' },
+          { title: 'Get permission', text: 'Agree ad use, period and media with the creator in writing.' },
+          { title: 'Run as partnership ads', text: 'Test a few posts against a clear audience in Japan.' },
+          { title: 'Send traffic to a Japanese page', text: 'Your own store, Amazon Japan or Rakuten, in Japanese.' },
+        ],
+      },
+      {
+        h2: '6. Japan’s stealth marketing rule: label every sponsored post',
+        body: [
+          '**Short answer: since October 1, 2023, advertising that hides the fact that it is an ad is a violation of Japan’s Act against Unjustifiable Premiums and Misleading Representations.**',
+          'The Consumer Affairs Agency says the rule covers ads that a company asks or instructs a third party, such as an influencer, to post. The regulated party is the advertiser, not the influencer. Wording such as “広告” (ad) or “PR” can make clear that a post is an ad.',
+          'Instagram has its own rules too. Its branded content policies require creators to use the paid partnership label for content they were paid for, including with free products.',
+        ],
+        callout: {
+          kind: 'caution',
+          title: 'Build disclosure and claims into the brief',
+          items: [
+            'Gifted posts can count as ads, not only paid ones. Label both.',
+            'Put the required label and wording in the Japanese brief, and check posts after they go live.',
+            'Keep product claims within Japanese law. For cosmetics and supplements, what you may say is limited under the Pharmaceuticals and Medical Devices Act (薬機法). Have claims checked before posting.',
+          ],
+        },
+      },
+      {
+        h2: '7. A 90-day plan for a new Japanese account',
+        body: [
+          '**Short answer: spend the first month on foundations, the second on creators and content, and the third on ads and learning.** The exact pace depends on your product, team and budget.',
+        ],
+        steps: [
+          { title: 'Days 1–30: foundations', text: 'Japanese profile and handle, content pillars, first posts, a Japanese product page to link to, and a reply rule for comments and DMs.' },
+          { title: 'Days 31–60: creators and content', text: 'Seed products with a small group of fitting creators, repost with permission, and post regularly in Japanese.' },
+          { title: 'Days 61–90: ads and learning', text: 'Run the best posts as partnership ads, compare results, and keep the formats and topics that Japanese followers save and share.' },
+        ],
+        callout: {
+          kind: 'point',
+          title: 'One channel first',
+          text: 'Learn on Instagram before you open TikTok, X and YouTube at once. Our [marketing in Japan guide](/en/launch-ninja/guide/marketing-in-japan) shows how Instagram fits with the other channels and a 90-day plan for the whole launch.',
+        },
+      },
+      {
+        h2: '8. What to measure on a Japanese Instagram account',
+        body: [
+          '**Short answer: measure whether people move closer to buying, not only follower numbers.** A slow-growing account that sends buyers to your store can be worth more than a fast-growing one that does not.',
+        ],
+        table: {
+          caption: 'Signals to track, by stage',
+          head: ['Stage', 'What to look at', 'Why it matters'],
+          rows: [
+            ['Reach', 'Reach and views of Reels and creator posts', 'Are new people in Japan seeing you?'],
+            ['Interest', 'Saves, shares and profile visits', 'Saving is a sign someone wants to come back to the product'],
+            ['Intent', 'Link clicks and searches for your brand name in Japanese', 'Are people looking for you after seeing a post?'],
+            ['Sales', 'Orders and reviews on your store, Amazon Japan or Rakuten', 'Did Instagram activity lead to buying?'],
+          ],
+        },
+        checklist: {
+          title: 'Before you launch a Japanese Instagram account',
+          items: [
+            'Japan is a priority market, and someone can post and reply in natural Japanese every week',
+            'You know who the account is for and what they need to know before buying',
+            'There is a Japanese page to link to: your store, Amazon Japan or Rakuten',
+            'Captions, hashtags and visuals are made for Japan, not only translated',
+            'Creator briefs include ad labeling and permitted product claims',
+            'Ad use of creator posts is agreed in writing',
+            'You have chosen the signals you will report on each month',
+          ],
+        },
+      },
+      {
+        h2: '9. How LAUNCH NINJA by Faise can help',
+        body: [
+          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas brands. **We run Japanese Instagram accounts in-house**, including the Japanese account of a Korean aesthetic clinic aimed at Japanese patients, and we work with a network of more than 1,000 Japanese influencers across Instagram, TikTok, YouTube and X.',
+          'Our in-house crew, led by a former film director, shoots ad creatives, and specialists who used to work at Meta and Google run the campaigns. We also manage Amazon Japan and Rakuten listings and support crowdfunding launches on Makuake. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and from Katana, where he led marketing for the Immersive Fort Tokyo theme park.',
+          'For Cyspera, a skincare brand from the Swiss company scientis, we led the Japan launch, including localization, a Japanese online store, ads and influencer marketing, and sold more than 10,000 units within three months of launch. That is one launch, not a result we guarantee.',
+          'We work in two ways: an Exclusive License, where we run the launch as one team, or Marketing Only, where you keep your current channels and we handle localization, social media, ads and influencers. Social media management is priced as a monthly fee based on posting volume. To start, request a free one-page Japan Scan through the [Japan Scan form](/en/launch-ninja#scan), and we will reply within 2 business days.',
+        ],
+        table: {
+          caption: 'Who does what on a Japanese Instagram launch with LAUNCH NINJA by Faise',
+          head: ['Task', 'Your team', 'LAUNCH NINJA by Faise'],
+          rows: [
+            ['Brand guidelines, product facts and approvals', 'Provide and approve', 'Adapt for Japan'],
+            ['Japanese account: captions, posting and replies', 'Review', 'Plan, write and run'],
+            ['Creator casting, Japanese briefs and ad labeling', 'Approve the shortlist', 'Select, brief, check and report'],
+            ['Ad creatives and paid campaigns', 'Set budget', 'Shoot, run and improve'],
+            ['Store, Amazon Japan or Rakuten pages', 'Decide the channel', 'Localize and manage'],
+          ],
+        },
+      },
+      {
+        h2: 'Sources',
+        body: [
+          'Figures and rules in this guide are taken from the sources below, as checked on December 14, 2026. Rules and platform features change, so confirm the current versions before you act.',
+        ],
+        list: [
+          'Ministry of Internal Affairs and Communications (MIC), Institute for Information and Communications Policy, Survey on usage time of information and communication media and information behavior, FY2025, summary (June 2026, Japanese): https://www.soumu.go.jp/main_content/001079136.pdf',
+          'Consumer Affairs Agency (Japan), Stealth marketing is a violation of the Act against Unjustifiable Premiums and Misleading Representations from October 1, 2023 (Japanese): https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing',
+          'Consumer Affairs Agency (Japan), Q&A on stealth marketing (Japanese): https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/stealth_marketing',
+          'Instagram Help Center, Get started with branded content on Instagram: https://help.instagram.com/1123581461537025',
+          'Instagram Help Center, About partnership ad permissions: https://help.instagram.com/442108830566254',
+          'Meta Business Help Center, Partnership ad specifications for creators: https://www.facebook.com/business/help/443649089828680',
+          'Photo credits — Thumbnail: Yaroslav Shuraev / Pexels (Pexels License): https://www.pexels.com/photo/shallow-focus-photo-of-a-person-taking-photo-of-a-coffee-4472968/',
+          'Photo credits — Photo: MART PRODUCTION / Pexels (Pexels License): https://www.pexels.com/photo/a-woman-in-white-shirt-holding-her-mobile-phone-while-taking-picture-of-ceramic-plate-and-bowls-on-a-wooden-table-7667451/',
+          'Photo credits — Photo: Dương Nhân / Pexels (Pexels License, cropped): https://www.pexels.com/photo/woman-waiting-at-a-japanese-train-station-29914722/',
+        ],
+        callout: {
+          kind: 'point',
+          title: 'Disclaimer',
+          text: REG_NOTE,
+        },
+      },
+    ],
+    faq: [
+      { q: 'Do overseas brands need a separate Japanese Instagram account?', a: 'If Japan is a priority market, a separate Japanese-language account usually works better than mixing Japanese posts into a global feed. It needs someone who can post and reply in natural Japanese every week. If that is not possible yet, start with Japanese creators and a Japanese product page.' },
+      { q: 'How many people use Instagram in Japan?', a: 'In a government survey from December 2025, 54.8% of people aged 13 to 79 said they use Instagram, and 82.6% of people in their 20s. The survey was run by Japan’s Ministry of Internal Affairs and Communications with 1,800 respondents.' },
+      { q: 'Can we just translate our English captions into Japanese?', a: 'Translation is a start, but Japanese buyers respond better to captions written in Japanese for their questions: how to use the product, size, ingredients or materials, price in yen and where to buy in Japan. Visuals made for Japanese use scenes also help.' },
+      { q: 'Do sponsored Instagram posts need to be labeled in Japan?', a: 'Yes. Since October 1, 2023, ads that hide the fact that they are ads violate Japan’s Act against Unjustifiable Premiums and Misleading Representations, and the advertiser is the regulated party. Use clear wording such as “広告” or “PR”, and Instagram’s paid partnership label, including for gifted products.' },
+      { q: 'Can LAUNCH NINJA by Faise run our Japanese Instagram account?', a: 'Yes. We run Japanese Instagram accounts in-house, cast Japanese creators from a network of more than 1,000 influencers, and run ads. Social media management is a monthly fee based on posting volume. Start with a free one-page Japan Scan through the form on the LAUNCH NINJA page.' },
+    ],
+  },
+  {
     slug: 'yogibo-japan-success-case',
     title: 'How Yogibo Won in Japan: Lessons for Overseas Brands, by LAUNCH NINJA by Faise',
     h1: 'How Yogibo won in Japan: lessons for overseas brands',

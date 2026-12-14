@@ -9,6 +9,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const outDir = join(root, 'public/images/guide/en')
 
 const TITLES = [
+  ['japanese-instagram-marketing-overseas-brands', 'Instagram marketing in Japan for overseas brands: accounts, localization, creators and ads'],
   ['yogibo-japan-success-case', 'How Yogibo won in Japan: lessons for overseas brands'],
   ['kleiner-feigling-japan-success-case', 'How Kleiner Feigling won in Japan: lessons for overseas brands'],
   ['exclusive-license-vs-marketing-only-japan', 'Exclusive license vs marketing only vs distributor: choosing a Japan partner model'],
