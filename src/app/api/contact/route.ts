@@ -254,6 +254,8 @@ export async function POST(req: NextRequest) {
   } catch {
     return NextResponse.json({ error: '送信に失敗しました' }, { status: 500 })
   }
+  // 問い合わせ件数の集計用（個人情報は出さない）。毎日の SEO/AIO タスクが Vercel のログで数える
+  console.log(`[contact] received lang=${isEnglish ? 'en' : 'ja'} form=${isJapanLaunch ? 'japan-launch' : formName || 'contact'} page=${fromPage.split('?')[0]}`)
 
   // 自動返信の失敗は、オーナーへの通知も画面上の成功も壊さない。
   if (sendAutoReply) {
