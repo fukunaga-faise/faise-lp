@@ -5,6 +5,7 @@ import { ChevronRight } from 'lucide-react'
 import type { ReactNode } from 'react'
 import Nav from '@/components/Nav'
 import CTA from '@/components/CTA'
+import GuideStickyCta from '@/components/GuideStickyCta'
 import FaqList from '@/components/FaqList'
 import GuideFigure from '@/components/guide/Figures'
 import { renderInline } from '@/components/guide/inline'
@@ -29,18 +30,44 @@ import {
   proseClass,
 } from '@/components/guide/visuals'
 import { GUIDE_AUTHOR } from '@/lib/clinic-guides'
-import { MARKETING_GUIDE_BASE as BASE, marketingGuideBySlug, marketingGuidePlain, marketingGuides, type Block } from '@/lib/marketing-guides'
+import { MARKETING_GUIDE_BASE as BASE, marketingGuideBySlug, marketingGuidePlain, marketingGuides, type Block, type CtaTopic } from '@/lib/marketing-guides'
 import { readingMinutes } from '@/lib/reading-time'
 import { SITE_URL, ORG_ID, FOUNDER_ID, FOUNDER_LINKEDIN_URL } from '@/lib/site'
 
 const prose = proseClass('faise')
 
-const CTA_COPY = {
-  kicker: 'CONTACT',
-  title: 'マーケティングのご相談は、株式会社Faiseへ',
-  body: '戦略・コンセプト設計、広告制作、インフルエンサーマーケティング、SNS運用、広告運用を、戦略から実行まで一貫して支援します。一部のサービスだけのご相談も可能です。お問い合わせから2営業日以内にご連絡します。',
-  primary: { href: '#contact-form', label: '無料で相談する →' },
-  secondary: { href: '/#service', label: '支援内容を見る' },
+const contact = { href: '#contact-form', label: '無料で相談する →' }
+
+// 件名に合わせて既存のサービスページへつなぐ。数字はサイトに既にある料金条件だけ。
+const TOPIC_CTA: Record<CtaTopic, { kicker: string; title: string; body: string; primary: { href: string; label: string }; secondary: { href: string; label: string } }> = {
+  general: {
+    kicker: 'CONTACT',
+    title: 'マーケティングのご相談は、株式会社Faiseへ',
+    body: '戦略・コンセプト設計、広告制作、インフルエンサーマーケティング、SNS運用、広告運用を、戦略から実行まで一貫して支援します。一部のサービスだけのご相談も可能です。お問い合わせから2営業日以内にご連絡します。',
+    primary: contact,
+    secondary: { href: '/#service', label: '支援内容を見る' },
+  },
+  clinic: {
+    kicker: 'CLINIC',
+    title: '美容クリニックの集客は、キレイキャストとバズクルへ',
+    body: '美容クリニック向けに、インフルエンサーキャスティング「キレイキャスト」と、成果報酬型の集客サービス「バズクル」を提供しています。バズクルは初期費用・キャスティング費・月額固定費が0円で、広告費はクリニック様のご負担、成果報酬は成果1件ごとに個別に設定します。',
+    primary: contact,
+    secondary: { href: '/clinic', label: 'バズクルのページを見る' },
+  },
+  tourism: {
+    kicker: 'TOURISM',
+    title: '観光・施設のPRは、グループキャスティング割へ',
+    body: '宿泊施設・レジャー施設・自治体・観光協会向けに、仲の良いインフルエンサー複数組を同じ旅に招き、それぞれのInstagramで発信してもらうサービスです。1組ずつ個別に招く場合と比べて、費用は1/3以下です。',
+    primary: contact,
+    secondary: { href: '/group-casting', label: 'グループキャスティング割を見る' },
+  },
+  overseas: {
+    kicker: 'JAPAN LAUNCH',
+    title: '海外ブランドの日本進出は、LAUNCH NINJAへ',
+    body: '海外ブランドの日本進出を、日本語での伝え直し、インフルエンサー、広告、販売の支援としてご相談いただけます。日本語の案内は Japan Launch、英語の案内は LAUNCH NINJA です。無料の Japan Fit Check は、2営業日以内にご連絡します。',
+    primary: contact,
+    secondary: { href: '/japan-launch', label: '日本進出支援を見る' },
+  },
 }
 
 export function generateStaticParams() {
@@ -128,6 +155,8 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
   const others = marketingGuides.filter((o) => o.slug !== g.slug)
   const minutes = readingMinutes(marketingGuidePlain(g), 'ja')
   const mid = Math.floor(g.sections.length / 2)
+  const topic = g.ctaTopic ?? 'general'
+  const cta = TOPIC_CTA[topic]
 
   const toc = [
     ...g.sections.map((s, i) => ({
@@ -229,7 +258,7 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
               <section key={s.h2} className="mt-14 scroll-mt-28">
                 <SectionHeading tone="faise" n={i + 1} id={`s${i + 1}`}>{s.h2}</SectionHeading>
                 {s.blocks.map((b, j) => <BlockView key={j} b={b} id={b.t === 'h3' ? `s${i + 1}-${j}` : undefined} />)}
-                {i === mid && <ArticleCta tone="faise" {...CTA_COPY} />}
+                {i === mid && <ArticleCta tone="faise" {...cta} placement="article_inline" ctaId={`guide_${topic}_inline`} />}
               </section>
             ))}
 
@@ -248,7 +277,7 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
               <FaqList items={g.faq} className="mt-2" />
             </section>
 
-            <ArticleCta tone="faise" {...CTA_COPY} />
+            <ArticleCta tone="faise" {...cta} placement="article_end" ctaId={`guide_${topic}_end`} />
 
             <aside aria-label="執筆者" className="mt-12 flex flex-col gap-5 rounded-md border border-[#e6e9f0] p-6 sm:flex-row">
               <img src="/images/founder.jpg" alt={GUIDE_AUTHOR.name} width={96} height={96} className="h-24 w-24 shrink-0 rounded-full object-cover" />
@@ -291,7 +320,8 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
         />
       </article>
 
-      <BackToTop href="#guide-top" label="ページ上部へ戻る" />
+      <BackToTop href="#guide-top" label="ページ上部へ戻る" className="bottom-24 md:bottom-5" />
+      <GuideStickyCta mode="modal" tone="faise" label="無料で相談する" ctaId={`guide_${topic}_sticky`} />
       <CTA />
     </main>
   )

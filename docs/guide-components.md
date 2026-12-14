@@ -86,6 +86,11 @@
 | --- | --- |
 | `summaryVariant` | `'cards'` のとき、冒頭の「この記事の結論」を番号つきカードにする。省略時は従来の箇条書き |
 | `closing` | 記事末（FAQ の前）のまとめ。`{ title?, items, variant? }`。`variant` を省略すると `summaryVariant` に合わせ、それも無ければ箇条書き。タイトルの初期値は「まとめ」 |
+| `ctaTopic` | 記事の中ほど（中央付近の h2 のあと）と末尾の相談カードが案内する自社サービス。`'clinic'` はキレイキャストとバズクル（`/clinic`）、`'tourism'` はグループキャスティング割（`/group-casting`）、`'overseas'` は海外ブランドの日本進出支援（Japan Launch `/japan-launch`、英語の案内は LAUNCH NINJA）、`'general'` は会社全体の支援（`/#service`）。省略時は `'general'`。どの件名も、既存の問い合わせモーダル（`#contact-form`）を残す。文言はサイトに既にある事実だけ |
+
+```ts
+ctaTopic: 'clinic'
+```
 
 ## 英語 LAUNCH NINJA と美容クリニック
 
@@ -197,4 +202,6 @@ thumbnail: {
 
 ## 相談カード
 
-記事の途中と末尾に、既存の相談導線へのカードを出します。日本語は `#contact-form`（既存の問い合わせモーダル）、英語は LAUNCH NINJA の `#scan` です。フォームの処理と GA4 の `generate_lead` は変えていません。
+記事の途中と末尾に、既存の相談導線へのカードを出します。日本語の `/guide` は `ctaTopic` ごとに見出しと、既存のサービスページへのリンクを出し、あわせて `#contact-form`（既存の問い合わせモーダル）を残します。英語は LAUNCH NINJA の `#scan` に加え、記事末に短い Japan Scan フォーム（`ArticleScanForm`、`/api/contact` の `form_name: article_scan`）を出します。送信成功時の GA4 は従来どおり `generate_lead` です。相談カードとスティッキーのクリックは `cta_click`、モーダルを開いたときは `form_open`、最初の入力は `form_start` です。
+
+スマホでは、ページの約30%を過ぎると下部に閉じられる相談ボタンを出します。デスクトップには出しません。日本語は問い合わせモーダル、英語は記事末の Japan Scan フォームへ移動します。

@@ -1,9 +1,10 @@
 'use client'
 
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import Link from 'next/link'
 import { ArrowRight, CheckCircle, Loader2 } from 'lucide-react'
-import { trackGenerateLead } from '@/lib/analytics'
+import { contactContext, trackGenerateLead } from '@/lib/analytics'
+import { useFormStart, useFormVisible } from '@/lib/form-analytics'
 import { form as f } from '@/lib/japan-launch'
 import type { Lang } from '@/lib/locale'
 
@@ -18,6 +19,9 @@ const labelClass = 'mb-1.5 block text-[12.5px] font-medium tracking-[0.03em] tex
 export default function JapanLaunchForm({ lang }: { lang: Lang }) {
   const [form, setForm] = useState(empty)
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle')
+  const root = useRef<HTMLFormElement>(null)
+  useFormVisible('japan_launch', root)
+  const onStart = useFormStart('japan_launch', 'japan_launch')
   const set = (k: Key) => (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) =>
     setForm((p) => ({ ...p, [k]: e.target.value }))
 
@@ -29,7 +33,7 @@ export default function JapanLaunchForm({ lang }: { lang: Lang }) {
       const res = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ ...form, inquiryType: 'japan-launch', page, referrer: document.referrer }),
+        body: JSON.stringify({ ...form, inquiryType: 'japan-launch', form_name: 'japan_launch', ...contactContext() }),
       })
       if (!res.ok) return setStatus('error')
       setStatus('success')
@@ -77,7 +81,7 @@ export default function JapanLaunchForm({ lang }: { lang: Lang }) {
   )
 
   return (
-    <form onSubmit={submit} className="grid gap-4 rounded-sm bg-white p-5 shadow-[0_24px_60px_-36px_rgba(20,24,92,0.6)] sm:grid-cols-2 sm:p-8 md:p-10">
+    <form ref={root} onSubmit={submit} onFocus={onStart} className="grid gap-4 rounded-sm bg-white p-5 shadow-[0_24px_60px_-36px_rgba(20,24,92,0.6)] sm:grid-cols-2 sm:p-8 md:p-10">
       {text('name', 'text', true, undefined, 'name')}
       {text('company', 'text', true, undefined, 'organization')}
       {text('email', 'email', true, 'name@brand.com', 'email')}

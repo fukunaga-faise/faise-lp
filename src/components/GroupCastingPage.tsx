@@ -9,6 +9,7 @@ import CTA from './CTA'
 import PageCurtain from './PageCurtain'
 import FaqList from '@/components/FaqList'
 import { Reveal, ScrollProgress, container } from './ui'
+import { trackCtaClick } from '@/lib/analytics'
 import { groupCasting as g } from '@/lib/group-casting'
 
 // グループキャスティング割の LP。
@@ -31,10 +32,11 @@ function H2({ children, light = false }: { children: React.ReactNode; light?: bo
   )
 }
 
-function ConsultButton({ light = false }: { light?: boolean }) {
+function ConsultButton({ light = false, placement = 'hero' }: { light?: boolean; placement?: string }) {
   return (
     <a
       href="#contact"
+      onClick={() => trackCtaClick({ cta_id: 'group_casting_consult', cta_text: g.cta, page_path: window.location.pathname, placement })}
       className={`group inline-flex items-center gap-3 rounded-full px-8 py-4 text-[14px] font-bold tracking-[0.06em] transition-all duration-300 hover:shadow-[0_14px_30px_-14px_rgba(14,59,46,0.6)] ${
         light ? 'bg-[#ffc53a] text-[#0e3b2e] hover:bg-white' : 'bg-[#0e3b2e] text-white hover:bg-[#145c47]'
       }`}
@@ -509,7 +511,7 @@ export default function GroupCastingPage() {
                 施設や地域の魅力、訴求したい層、ご予算とスケジュールをお聞かせください。参加メンバーと旅程をご提案します。
               </p>
               <div className="mt-8">
-                <ConsultButton />
+                <ConsultButton placement="page_end" />
               </div>
               <p className="mt-6 text-[13px] leading-[1.9] text-[#666]">
                 1組ずつのキャスティングや、投稿の広告活用は

@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { ChevronRight } from 'lucide-react'
 import Nav from '@/components/Nav'
+import TrackedAnchor from '@/components/TrackedAnchor'
 import CTA from '@/components/CTA'
 import { services } from '@/lib/services'
 import { CONTACT_EMAIL, FOUNDER_LINKEDIN_URL, SITE_URL } from '@/lib/site'
@@ -91,7 +92,7 @@ export default function CompanyPage() {
                 <dt className="text-[13.5px] tracking-[0.08em] text-brand">{row.label}</dt>
                 <dd className="text-[15px] leading-[1.9] tracking-[0.03em] text-[#111]">
                   {row.href ? (
-                    <a href={row.href} className="underline underline-offset-4 hover:text-brand">{row.value}</a>
+                    <TrackedAnchor href={row.href} event="contact" ctaText={row.value} className="underline underline-offset-4 hover:text-brand">{row.value}</TrackedAnchor>
                   ) : (
                     row.value
                   )}

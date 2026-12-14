@@ -8,17 +8,141 @@ export type LeadParams = {
   lead_language: string
 }
 
+export type CtaClickParams = {
+  cta_id: string
+  cta_text: string
+  page_path: string
+  placement: string
+}
+
+export type ContactClickParams = {
+  link_url: string
+  link_text: string
+  page_path: string
+}
+
+const UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'] as const
+export type UtmKey = (typeof UTM_KEYS)[number]
+
+export type VisitAttribution = {
+  landing_page: string
+  referrer: string
+} & Record<UtmKey, string>
+
+const ATTR_KEY = 'faise_visit_v1'
+
 declare global {
   interface Window {
     gtag?: (...args: unknown[]) => void
   }
 }
 
-export function trackGenerateLead(params: LeadParams) {
+function safeEvent(event: string, params: Record<string, string>) {
   try {
-    if (typeof window.gtag !== 'function') return
-    window.gtag('event', 'generate_lead', params)
+    if (typeof window === 'undefined' || typeof window.gtag !== 'function') return
+    window.gtag('event', event, params)
   } catch {
-    // 計測の失敗は送信成功と無関係
+    // 計測の失敗は画面の動作と無関係
+  }
+}
+
+function pagePath() {
+  return typeof window === 'undefined' ? '' : window.location.pathname
+}
+
+function clip(v: string, max: number) {
+  return v.replace(/\s+/g, ' ').trim().slice(0, max)
+}
+
+export function trackGenerateLead(params: LeadParams) {
+  safeEvent('generate_lead', params)
+}
+
+export function trackCtaClick(params: CtaClickParams) {
+  safeEvent('cta_click', {
+    cta_id: clip(params.cta_id, 80),
+    cta_text: clip(params.cta_text, 120),
+    page_path: clip(params.page_path || pagePath(), 200),
+    placement: clip(params.placement, 40),
+  })
+}
+
+export function trackFormOpen(form_name: string) {
+  safeEvent('form_open', { form_name: clip(form_name, 40), page_path: pagePath() })
+}
+
+export function trackFormStart(form_name: string) {
+  safeEvent('form_start', { form_name: clip(form_name, 40), page_path: pagePath() })
+}
+
+export function trackContactClick(params: ContactClickParams) {
+  safeEvent('contact_click', {
+    link_url: params.link_url.slice(0, 300),
+    link_text: clip(params.link_text, 120),
+    page_path: clip(params.page_path || pagePath(), 200),
+  })
+}
+
+function emptyAttr(): VisitAttribution {
+  return {
+    landing_page: '',
+    referrer: '',
+    utm_source: '',
+    utm_medium: '',
+    utm_campaign: '',
+    utm_content: '',
+    utm_term: '',
+  }
+}
+
+// そのタブの最初の表示だけを残す。あとからページを移動しても、着地と UTM は上書きしない。
+export function captureVisitAttribution() {
+  if (typeof window === 'undefined') return
+  try {
+    if (sessionStorage.getItem(ATTR_KEY)) return
+    const q = new URLSearchParams(window.location.search)
+    const attr = emptyAttr()
+    attr.landing_page = `${window.location.pathname}${window.location.search}`.slice(0, 500)
+    attr.referrer = (document.referrer || '').slice(0, 500)
+    for (const k of UTM_KEYS) attr[k] = (q.get(k) || '').slice(0, 200)
+    sessionStorage.setItem(ATTR_KEY, JSON.stringify(attr))
+  } catch {
+    // ストレージが使えない環境でもフォームは送れる
+  }
+}
+
+export function readVisitAttribution(): VisitAttribution {
+  const attr = emptyAttr()
+  if (typeof window === 'undefined') return attr
+  try {
+    const raw = sessionStorage.getItem(ATTR_KEY)
+    if (!raw) return attr
+    const parsed = JSON.parse(raw) as Partial<VisitAttribution>
+    if (typeof parsed.landing_page === 'string') attr.landing_page = parsed.landing_page.slice(0, 500)
+    if (typeof parsed.referrer === 'string') attr.referrer = parsed.referrer.slice(0, 500)
+    for (const k of UTM_KEYS) {
+      const v = parsed[k]
+      if (typeof v === 'string') attr[k] = v.slice(0, 200)
+    }
+    return attr
+  } catch {
+    return emptyAttr()
+  }
+}
+
+// /api/contact に載せる、問い合わせ時点のページと最初の訪問の流入。
+export function contactContext() {
+  captureVisitAttribution()
+  const attr = readVisitAttribution()
+  const page = pagePath()
+  return {
+    page,
+    referrer: attr.referrer || (typeof document !== 'undefined' ? document.referrer : ''),
+    landing_page: attr.landing_page || page,
+    utm_source: attr.utm_source,
+    utm_medium: attr.utm_medium,
+    utm_campaign: attr.utm_campaign,
+    utm_content: attr.utm_content,
+    utm_term: attr.utm_term,
   }
 }

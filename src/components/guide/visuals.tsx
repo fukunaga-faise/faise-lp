@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react'
 import Link from 'next/link'
+import TrackedAnchor from '@/components/TrackedAnchor'
 import { ChevronDown, ChevronRight } from 'lucide-react'
 import type { CalloutKind, GuideSummaryVariant } from '@/lib/guide-blocks'
 
@@ -541,6 +542,8 @@ export function ArticleCta({
   body,
   primary,
   secondary,
+  placement = 'article_end',
+  ctaId = 'article_cta',
 }: {
   tone: GuideTone
   kicker: string
@@ -548,29 +551,32 @@ export function ArticleCta({
   body: string
   primary: { href: string; label: string }
   secondary?: { href: string; label: string }
+  placement?: string
+  ctaId?: string
 }) {
   const dark = tone === 'ninja'
+  const btn = `rounded-full bg-white px-6 py-3 text-[14px] font-medium transition-opacity hover:opacity-90 ${dark ? 'text-beni' : 'text-brand-navy'}`
   return (
     <aside className={`mt-12 overflow-hidden rounded-md px-6 py-7 text-white md:px-8 ${dark ? 'bg-beni bg-seigaiha-light' : 'bg-gradient-to-br from-brand-navy to-brand'}`}>
       <p className="font-inter text-[11px] font-medium tracking-[0.28em] text-white/75">{kicker}</p>
       <p className="mt-2 text-[19px] font-medium leading-[1.55] md:text-[21px]">{title}</p>
       <p className="mt-3 text-[14.5px] leading-[1.85] text-white/88">{body}</p>
       <div className="mt-6 flex flex-wrap gap-3">
-        <a href={primary.href} className={`rounded-full bg-white px-6 py-3 text-[14px] font-medium transition-opacity hover:opacity-90 ${dark ? 'text-beni' : 'text-brand-navy'}`}>{primary.label}</a>
+        <TrackedAnchor href={primary.href} ctaId={`${ctaId}_contact`} ctaText={primary.label} placement={placement} className={btn}>{primary.label}</TrackedAnchor>
         {secondary && (
-          <Link href={secondary.href} className="rounded-full border border-white/60 px-6 py-3 text-[14px] font-medium text-white hover:bg-white/10">{secondary.label}</Link>
+          <TrackedAnchor href={secondary.href} ctaId={`${ctaId}_service`} ctaText={secondary.label} placement={placement} className="rounded-full border border-white/60 px-6 py-3 text-[14px] font-medium text-white hover:bg-white/10">{secondary.label}</TrackedAnchor>
         )}
       </div>
     </aside>
   )
 }
 
-export function BackToTop({ href, label }: { href: string; label: string }) {
+export function BackToTop({ href, label, className = 'bottom-5' }: { href: string; label: string; className?: string }) {
   return (
     <a
       href={href}
       aria-label={label}
-      className="fixed bottom-5 right-4 z-30 flex h-11 w-11 items-center justify-center rounded-full bg-white text-[18px] text-[#222] shadow-[0_8px_24px_-12px_rgba(0,0,0,0.45)] ring-1 ring-black/10 transition-colors hover:text-brand"
+      className={`fixed right-4 z-30 flex h-11 w-11 items-center justify-center rounded-full bg-white text-[18px] text-[#222] shadow-[0_8px_24px_-12px_rgba(0,0,0,0.45)] ring-1 ring-black/10 transition-colors hover:text-brand ${className}`}
     >
       <span aria-hidden="true">↑</span>
     </a>

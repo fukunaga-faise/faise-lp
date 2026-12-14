@@ -187,7 +187,7 @@ export default function JapanNinjaView() {
             </h1>
             <p className="mt-6 max-w-[34em] text-[16px] leading-[1.8] text-white/85 md:text-[17px]">{ninjaHero.sub}</p>
             <div className="mt-8 flex flex-wrap items-center gap-x-7 gap-y-4">
-              <CtaButton />
+              <CtaButton placement="hero" ctaId="ninja_hero" />
               <a href="#about" className="text-[15px] font-semibold text-white underline decoration-1 underline-offset-[6px] hover:text-[#F2B4A2]">
                 Meet the clan
               </a>
@@ -307,7 +307,7 @@ export default function JapanNinjaView() {
             <p className="mt-2 text-[15px] text-white/85">{midCta.body}</p>
           </div>
           <div data-fx="pop" className="flex shrink-0 flex-wrap items-center gap-x-7 gap-y-4">
-            <CtaButton light />
+            <CtaButton light placement="mid" ctaId="ninja_mid" />
           </div>
         </div>
       </section>
