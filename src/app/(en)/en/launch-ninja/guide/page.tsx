@@ -58,6 +58,23 @@ export default function JapanGuideIndex() {
           </p>
           <h1 className="mt-5 text-[clamp(26px,4.6vw,42px)] font-medium leading-[1.35]">Guides to marketing and selling in Japan</h1>
           <p className="mt-6 text-[16px] leading-[1.9] text-[#444]">{description}</p>
+          <div className="mt-10 rounded-md border border-[#e6e4df] bg-[#faf8f6] p-5">
+            <h2 className="font-mincho text-[18px] font-bold">Latest guides</h2>
+            <ul className="mt-3 space-y-3 text-[15px] leading-[1.7] text-[#444]">
+              <li>
+                <Link href={`${GUIDE_BASE}/japanese-instagram-marketing-overseas-brands`} className="font-medium text-beni underline underline-offset-4">
+                  Instagram marketing in Japan for overseas brands
+                </Link>
+                {' '}— accounts, localization, creators and ads for brands selling into Japan.
+              </li>
+              <li>
+                <Link href={`${GUIDE_BASE}/yogibo-japan-success-case`} className="font-medium text-beni underline underline-offset-4">
+                  How Yogibo won in Japan
+                </Link>
+                {' '}— what a public record of one product’s expansion in Japan shows.
+              </li>
+            </ul>
+          </div>
           <ul className="mt-12 grid gap-6 md:grid-cols-3 md:gap-7">
             {japanGuides.map((g) => {
               const c = guideCoverAsset(g)

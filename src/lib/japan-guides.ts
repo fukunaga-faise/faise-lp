@@ -98,8 +98,8 @@ const REG_NOTE =
 export const japanGuides: Guide[] = [
   {
     slug: 'japanese-instagram-marketing-overseas-brands',
-    title: 'Instagram Marketing in Japan for Overseas Brands: A Guide by LAUNCH NINJA by Faise',
-    h1: 'Instagram marketing in Japan for overseas brands: accounts, localization, creators and ads',
+    title: 'Instagram Marketing in Japan for Overseas Brands',
+    h1: 'Instagram marketing in Japan for overseas brands',
     description:
       'How overseas brands can market on Instagram in Japan: whether to open a separate Japanese account, how to localize captions and visuals, how creators, UGC and partnership ads fit together, Japan’s stealth marketing rule for sponsored posts, a 90-day plan, what to measure and a checklist. Usage figures from Japan’s Ministry of Internal Affairs and Communications.',
     lead:
@@ -354,7 +354,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'yogibo-japan-success-case',
-    title: 'How Yogibo Won in Japan: Lessons for Overseas Brands, by LAUNCH NINJA by Faise',
+    title: 'How Yogibo Won in Japan: Lessons for Overseas Brands',
     h1: 'How Yogibo won in Japan: lessons for overseas brands',
     description:
       'A case study of how Yogibo, the US bean bag furniture brand, grew in Japan after its Japanese distributor signed on in November 2014, based on public sources: press releases, a published financial statement, Nikkei and other media. Four lessons for overseas brands on the partner model, stores plus e-commerce, the order of distribution and awareness, and describing the product in Japanese life.',
@@ -377,7 +377,7 @@ export const japanGuides: Guide[] = [
       ],
     },
     published: '2026-12-13',
-    updated: '2026-12-13',
+    updated: '2026-12-14',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/yogibo-japan-success-case.jpg',
@@ -613,8 +613,8 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'kleiner-feigling-japan-success-case',
-    title: 'How Kleiner Feigling Won in Japan: Lessons for Overseas Brands, by LAUNCH NINJA by Faise',
-    h1: 'How Kleiner Feigling won in Japan: lessons for overseas brands',
+    title: 'How Kleiner Feigling Won in Japan',
+    h1: 'How Kleiner Feigling won in Japan',
     description:
       'A case study of how Kleiner Feigling, the German shot liqueur in a 20 ml mini bottle, grew in Japan after arriving in 2017, based on public sources: the brand’s Japanese site, press releases from its Japanese agent c-Traum, GENDA’s disclosures and media coverage. Five lessons for overseas brands on product choice, the partner model, channel order, occasion language and collaborations.',
     lead:
@@ -636,7 +636,7 @@ export const japanGuides: Guide[] = [
       ],
     },
     published: '2026-12-11',
-    updated: '2026-12-11',
+    updated: '2026-12-14',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/kleiner-feigling-japan-success-case.jpg',
@@ -894,8 +894,8 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'exclusive-license-vs-marketing-only-japan',
-    title: 'Exclusive License vs Marketing Only vs Distributor: Choosing a Japan Partner Model, by LAUNCH NINJA by Faise',
-    h1: 'Exclusive license vs marketing only vs distributor: choosing a Japan partner model',
+    title: 'Japan Partner: License, Marketing, or Distributor',
+    h1: 'Japan partner: license, marketing, or distributor',
     description:
       'How overseas consumer brands can compare three common Japan partner models — a wholesale-purchase distributor, an exclusive license partner that also runs marketing, and a marketing-only agency — by who sells, who creates demand, how the partner is paid, and what to put in the agreement.',
     lead:
@@ -907,7 +907,7 @@ export const japanGuides: Guide[] = [
       'Exclusivity can secure commitment, but scope it carefully: products, channels, territory, term and renewal, what happens if agreed targets are missed, and what happens to accounts, content and reviews when the agreement ends.',
     ],
     published: '2026-12-09',
-    updated: '2026-12-09',
+    updated: '2026-12-14',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/exclusive-license-vs-marketing-only-japan.jpg',
@@ -1044,7 +1044,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'japan-market-entry-cost',
-    title: 'How Much Does It Cost to Enter the Japanese Market? A Budget Guide for Overseas Brands by LAUNCH NINJA by Faise',
+    title: 'How Much Does It Cost to Enter the Japanese Market?',
     h1: 'How much does it cost to enter the Japanese market?',
     description:
       'What it really costs an overseas brand to enter Japan: the cost lines in a market entry budget, which fees and taxes are published (Amazon Japan, Rakuten, import consumption tax, incorporation), what a Japanese subsidiary adds according to JETRO, and how the partnership model you choose changes who pays for what.',
@@ -1057,7 +1057,7 @@ export const japanGuides: Guide[] = [
       'The variable lines — localization, certification, logistics, influencer marketing and ads — usually decide whether a launch works. Budget them first, prove demand, and add fixed infrastructure later.',
     ],
     published: '2026-12-08',
-    updated: '2026-12-08',
+    updated: '2026-12-14',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/japan-market-entry-cost.jpg',
@@ -1211,7 +1211,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'sell-on-rakuten-japan',
-    title: 'How to Sell on Rakuten Ichiba as an Overseas Brand: A Guide by LAUNCH NINJA by Faise',
+    title: 'How to Sell on Rakuten Ichiba as an Overseas Brand',
     h1: 'How to sell on Rakuten Ichiba as an overseas brand',
     description:
       'Can a foreign company sell on Rakuten Ichiba? What Rakuten officially requires of overseas merchants (direct contract or service partner, Japanese-language operations, logistics, compliance), how fees and onboarding work, how to bring buyers to your shop, and how Rakuten fits with Amazon Japan and Makuake.',
@@ -1224,7 +1224,7 @@ export const japanGuides: Guide[] = [
       'A shop does not bring buyers by itself. Japanese product pages, reviews, Rakuten ads and events, and creator content that sends people to the shop decide results.',
     ],
     published: '2026-12-07',
-    updated: '2026-12-07',
+    updated: '2026-12-14',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/sell-on-rakuten-japan.jpg',
@@ -1354,8 +1354,8 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'makuake-japan-launch',
-    title: 'Launching on Makuake as an Overseas Brand: Using Japanese Crowdfunding to Test the Market',
-    h1: 'Launching on Makuake as an overseas brand: using Japanese crowdfunding to test the market',
+    title: 'Launching on Makuake to Test the Japan Market',
+    h1: 'Launching on Makuake to test the Japan market',
     description:
       'How overseas brands can launch on Makuake, a Japanese purchase-style crowdfunding platform: who can apply, what Makuake requires (Japanese page, Japanese support, delivery inside Japan, certification), the exclusive-agreement rule for imported products, the review steps, and how to decide between Makuake, Amazon Japan and Rakuten.',
     lead:
@@ -1367,7 +1367,7 @@ export const japanGuides: Guide[] = [
       'A campaign is not only a page. The work that decides results is localization, creator content and advertising that bring the right Japanese buyers to the page.',
     ],
     published: '2026-12-07',
-    updated: '2026-12-07',
+    updated: '2026-12-14',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/makuake-japan-launch.jpg',
@@ -1485,8 +1485,8 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'japan-market-entry',
-    title: 'How to Enter the Japanese Market: A Step-by-Step Guide for Overseas Consumer Brands, by LAUNCH NINJA by Faise',
-    h1: 'How to enter the Japanese market: a step-by-step guide for overseas consumer brands',
+    title: 'How to Enter the Japanese Market, Step by Step',
+    h1: 'How to enter the Japanese market, step by step',
     description:
       'A step-by-step guide to Japan market entry for overseas consumer brands from LAUNCH NINJA by Faise: checking product fit, regulations and certification, how to be present in Japan without your own entity, choosing a partner model, localization, the first sales channel, building trust with Japanese creators, budgeting and choosing who helps you.',
     lead:
@@ -1499,7 +1499,7 @@ export const japanGuides: Guide[] = [
       'When choosing help, compare partners on who sells and who creates demand in Japan, then on cost. LAUNCH NINJA by Faise offers a free one-page Japan Scan to check fit before you commit budget.',
     ],
     published: '2026-11-12',
-    updated: '2026-12-10',
+    updated: '2026-12-14',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/japan-market-entry.jpg',
@@ -1730,10 +1730,10 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'influencer-marketing-japan',
-    title: 'Influencer Marketing in Japan: Costs, Pricing Models and What to Budget, by LAUNCH NINJA by Faise',
-    h1: 'Influencer marketing in Japan: what it costs, how it is priced and what is billed separately',
+    title: 'Influencer Marketing in Japan: Costs for Brands',
+    h1: 'Influencer marketing in Japan: costs for brands',
     description:
-      'What does influencer marketing cost in Japan? A guide for overseas brands: published price ranges and why they differ, what drives cost, pricing models (fixed fee, gifting, performance-based, ambassador), what is billed separately (usage rights, shipping, agency fees, ad boosting), the ad-disclosure rule, and how to plan a first campaign.',
+      'Influencer marketing in Japan for brands hiring creators: what it costs, how fees are set, and what is billed separately. Not a guide to becoming a creator.',
     lead:
       'If you ask “how much do Japanese influencers charge?”, you will find tables with very different numbers. That is because there is no standard price list: the fee depends on who the creator is, what you ask them to make and where the content will be used. This guide from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas brands, explains what drives cost, which ranges third parties have published (with sources), what is usually billed separately, and how to budget a first campaign. It also covers platforms, creator selection and Japan’s ad-disclosure rule.',
     summary: [
@@ -1755,7 +1755,7 @@ export const japanGuides: Guide[] = [
       ],
     },
     published: '2026-11-12',
-    updated: '2026-12-12',
+    updated: '2026-12-14',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/influencer-marketing-japan.jpg',
@@ -1765,6 +1765,13 @@ export const japanGuides: Guide[] = [
       sourceUrl: 'https://www.pexels.com/photo/smartphone-on-a-tripod-and-a-laptop-on-a-kitchen-counter-12674084/',
     },
     sections: [
+      {
+        h2: 'What influencer marketing in Japan means for a brand',
+        body: [
+          'Influencer marketing in Japan means a company pays, or gifts a product to, Japanese creators so they introduce it to people in Japan. This page is for the brand making that decision: what it costs, how the fee is set, and which lines are billed separately. It does not explain how a person becomes a creator.',
+          'That work is what [LAUNCH NINJA](/en/launch-ninja) does for overseas brands. Instagram has its own steps in [Instagram marketing in Japan for overseas brands](/en/launch-ninja/guide/japanese-instagram-marketing-overseas-brands). A product that became widely known after entering Japan is covered in [how Yogibo won in Japan](/en/launch-ninja/guide/yogibo-japan-success-case).',
+        ],
+      },
       {
         h2: 'What influencer marketing in Japan costs: the public numbers',
         body: [
@@ -2041,7 +2048,7 @@ export const japanGuides: Guide[] = [
       'Common launch channels include Amazon Japan, Rakuten, Qoo10 and your own online store, followed by specialty retail.',
     ],
     published: '2026-11-12',
-    updated: '2026-11-23',
+    updated: '2026-12-14',
     cover: 'beauty',
     thumbnail: {
       src: '/images/guide/en/thumbs/launch-beauty-brand-japan.jpg',
@@ -2117,10 +2124,10 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'marketing-in-japan',
-    title: 'Marketing in Japan for Overseas Brands: Channels, Localization and a 90-Day Plan, by LAUNCH NINJA by Faise',
-    h1: 'Marketing in Japan for overseas brands',
+    title: 'Marketing in Japan: Channels and a 90-Day Plan',
+    h1: 'Marketing in Japan: channels and a 90-day plan',
     description:
-      'A practical hub on marketing in Japan for foreign brands, from LAUNCH NINJA by Faise: what Japanese buyers expect, which channels to use, how to localize, how to budget and measure, the advertising rules that apply, and a 90-day plan.',
+      'Marketing in Japan for overseas brands: what buyers expect, which channels to use, how to localize, and a 90-day plan.',
     lead:
       'Marketing in Japan for foreign brands is rarely a translation project. Buyers read specifications, ingredients and reviews, and they notice a page carried over from English. Channels look familiar — Instagram, X, YouTube, TikTok, Amazon, Rakuten — but the order is not: make the product legible in Japanese, earn some proof, then spend. This hub from LAUNCH NINJA by Faise is a Japan marketing strategy you can run, including how to market a product in Japan over 90 days. Where a step has its own page, we name that guide.',
     summary: [
@@ -2131,7 +2138,7 @@ export const japanGuides: Guide[] = [
       'Since October 2023, stealth marketing must be identifiable as advertising. The Premiums and Representations Act also limits misleading claims and premiums, and cosmetics claims are limited under the Pharmaceutical and Medical Device Act.',
     ],
     published: '2026-11-23',
-    updated: '2026-12-10',
+    updated: '2026-12-14',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/marketing-in-japan.jpg',
@@ -2141,6 +2148,13 @@ export const japanGuides: Guide[] = [
       sourceUrl: 'https://www.pexels.com/photo/materials-on-a-straw-carpet-9433331/',
     },
     sections: [
+      {
+        h2: 'Marketing in Japan, in short',
+        body: [
+          'Marketing in Japan, for an overseas brand, means making the product understandable to Japanese buyers, then using the channels they already use to discover it and to buy it. This page is that channel map and a 90-day order of work. It is not a media rate card.',
+          'The team that runs this is [LAUNCH NINJA](/en/launch-ninja). Closer reads: [Instagram marketing in Japan for overseas brands](/en/launch-ninja/guide/japanese-instagram-marketing-overseas-brands) and [how Yogibo won in Japan](/en/launch-ninja/guide/yogibo-japan-success-case).',
+        ],
+      },
       {
         h2: '1. How to market a product in Japan: start with the buyer',
         body: [
@@ -2348,10 +2362,10 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'choose-marketing-agency-japan',
-    title: 'How to Choose a Marketing Agency in Japan for Foreign Brands, by LAUNCH NINJA by Faise',
-    h1: 'How to choose a marketing agency in Japan',
+    title: 'Marketing Agencies in Japan: How to Choose',
+    h1: 'Marketing agencies in Japan: how to choose',
     description:
-      'How to choose a marketing agency in Japan for foreign brands: large ad agencies, digital and influencer agencies, PR firms, market-entry consultancies and specialist boutiques, plus pricing, a checklist, red flags, first-call questions and a small pilot.',
+      'How to choose marketing agencies in Japan, and what to ask a marketing agency in Japan before you sign a long contract.',
     lead:
       'Choosing a marketing agency in Japan decides the Japanese you publish, the creators you are tied to, and who is responsible for demand. A firm that knows buyers and marketplaces, and can work in English, shortens the learning. The wrong type of firm spends the budget on tactics that do not fit. This guide from LAUNCH NINJA by Faise sorts the partners you will meet, how they charge, and how to run a small pilot. It compares types, not named companies.',
     summary: [
@@ -2362,7 +2376,7 @@ export const japanGuides: Guide[] = [
       'A short pilot with one product, a written scope and a date to decide is a better test than a long contract signed from a credentials deck.',
     ],
     published: '2026-11-23',
-    updated: '2026-12-10',
+    updated: '2026-12-14',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/choose-marketing-agency-japan.jpg',
@@ -2372,6 +2386,13 @@ export const japanGuides: Guide[] = [
       sourceUrl: 'https://www.pexels.com/photo/people-having-a-meeting-5520320/',
     },
     sections: [
+      {
+        h2: 'Marketing agencies in Japan',
+        body: [
+          'A search for marketing agencies in Japan, or for a marketing agency in Japan, is usually a search for a firm that can plan or run promotion for the Japanese market. This page is how an overseas brand chooses among those firms. It compares types of work. It is not a ranked list of agencies.',
+          'LAUNCH NINJA is one Tokyo team for overseas brands. See [how the service works](/en/launch-ninja). Related guides: [Instagram marketing in Japan for overseas brands](/en/launch-ninja/guide/japanese-instagram-marketing-overseas-brands) and [how Yogibo won in Japan](/en/launch-ninja/guide/yogibo-japan-success-case).',
+        ],
+      },
       {
         h2: '1. Decide the job before you compare agencies',
         body: [
@@ -2577,7 +2598,7 @@ export const japanGuides: Guide[] = [
       'Amazon works best as part of a mix with Rakuten Ichiba, your own online store and creator content that sends people to the listing.',
     ],
     published: '2026-12-05',
-    updated: '2026-12-05',
+    updated: '2026-12-14',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/sell-on-amazon-japan.jpg',
@@ -2641,8 +2662,8 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'localize-brand-japan',
-    title: 'How to Localize Your Brand for Japan: A Checklist for Overseas Brands',
-    h1: 'How to localize your brand for Japan: a checklist for overseas brands',
+    title: 'How to Localize Your Brand for Japan',
+    h1: 'How to localize your brand for Japan',
     description:
       'A practical localization checklist for overseas brands entering Japan: Japanese copy and tone, product page details, pricing with consumption tax, sizes and units, payment and delivery expectations, customer support and visuals.',
     lead:
@@ -2654,7 +2675,7 @@ export const japanGuides: Guide[] = [
       'Make support easy in Japanese, and check every claim against Japanese advertising rules.',
     ],
     published: '2026-12-05',
-    updated: '2026-12-05',
+    updated: '2026-12-14',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/localize-brand-japan.jpg',
@@ -2733,8 +2754,8 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'pse-giteki-japan',
-    title: 'PSE and Giteki: Certification Basics for Gadget Brands Selling in Japan',
-    h1: 'PSE and Giteki: certification basics for gadget brands selling in Japan',
+    title: 'PSE and Giteki for Gadgets Sold in Japan',
+    h1: 'PSE and Giteki for gadgets sold in Japan',
     description:
       'An overview of Japan’s PSE mark for electrical products and Giteki certification for radio equipment such as Bluetooth and Wi-Fi devices: what they cover, who is responsible, and how to plan them into a Japan launch.',
     lead:
@@ -2746,7 +2767,7 @@ export const japanGuides: Guide[] = [
       'Plan certification into the launch timeline, and confirm the exact requirements for your product with a specialist.',
     ],
     published: '2026-12-05',
-    updated: '2026-12-05',
+    updated: '2026-12-14',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/pse-giteki-japan.jpg',

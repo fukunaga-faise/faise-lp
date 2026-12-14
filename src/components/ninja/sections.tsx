@@ -466,11 +466,24 @@ export function FaqSection({ items, title, more }: { items: { q: string; a: stri
 }
 
 // ---- ガイド記事への内部リンク
-export function GuidesList({ limit }: { limit?: number }) {
+export function GuidesList({ limit, latest = false }: { limit?: number; latest?: boolean }) {
   const list = limit ? japanGuides.slice(0, limit) : japanGuides
   return (
     <div data-fx className="mx-auto w-full max-w-[920px] px-5 md:px-10">
-      <p className="text-center font-mincho text-[19px] font-bold">Guides to marketing and selling in Japan</p>
+      <p className="text-center font-mincho text-[19px] font-bold">{latest ? 'Latest guides' : 'Guides to marketing and selling in Japan'}</p>
+      {latest && (
+        <p className="mx-auto mt-3 max-w-[42em] text-center text-[14.5px] leading-[1.7] text-[#444]">
+          New:{' '}
+          <Link href={`${GUIDE_BASE}/japanese-instagram-marketing-overseas-brands`} className="font-semibold text-beni underline underline-offset-4">
+            Instagram marketing in Japan for overseas brands
+          </Link>
+          {' '}and{' '}
+          <Link href={`${GUIDE_BASE}/yogibo-japan-success-case`} className="font-semibold text-beni underline underline-offset-4">
+            how Yogibo won in Japan
+          </Link>
+          .
+        </p>
+      )}
       <ul className="mt-5 grid gap-3 sm:grid-cols-2">
         {list.map((g) => (
           <li key={g.slug}>

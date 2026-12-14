@@ -27,7 +27,8 @@ function japanLaunch(lastModified: Date): Entry[] {
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date()
-  return [
+  // 旧 /en/japan-launch は 301 の転送元なのでサイトマップに入れない。英語ガイドは GUIDE_BASE（/en/launch-ninja/guide）だけ。
+  const entries: MetadataRoute.Sitemap = [
     ...page('/', 1, now),
     ...page('/clinic', 0.8, now),
     ...page('/group-casting', 0.8, now),
@@ -62,4 +63,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
     })),
   ]
+  return entries.filter((entry) => !entry.url.includes('/en/japan-launch'))
 }

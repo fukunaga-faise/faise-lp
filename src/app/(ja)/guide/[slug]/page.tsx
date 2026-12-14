@@ -51,12 +51,14 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   const g = marketingGuideBySlug(params.slug)
   if (!g) return {}
   const path = `${BASE}/${g.slug}`
+  const socialTitle = g.seoTitle ?? g.title
+  const documentTitle = g.seoTitle ?? `${g.title} | 株式会社Faise`
   return {
-    title: `${g.title} | 株式会社Faise`,
+    title: { absolute: documentTitle },
     description: g.description,
     alternates: { canonical: path },
     openGraph: {
-      title: g.title,
+      title: socialTitle,
       description: g.description,
       type: 'article',
       locale: 'ja_JP',
@@ -66,7 +68,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
       modifiedTime: g.updated,
       images: [{ url: g.eyecatch, width: 1200, height: 630, alt: g.h1 }],
     },
-    twitter: { card: 'summary_large_image', title: g.title, description: g.description, images: [g.eyecatch] },
+    twitter: { card: 'summary_large_image', title: socialTitle, description: g.description, images: [g.eyecatch] },
   }
 }
 

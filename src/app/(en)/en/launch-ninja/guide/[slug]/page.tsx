@@ -71,7 +71,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   const path = `${GUIDE_BASE}/${g.slug}`
   const cover = guideCoverAsset(g)
   return {
-    title: `${g.title} | Faise`,
+    title: { absolute: g.title },
     description: g.description,
     alternates: { canonical: path },
     openGraph: {
