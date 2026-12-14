@@ -5,7 +5,7 @@ import LaunchNinjaLogo from '@/components/LaunchNinjaLogo'
 import { GUIDE_BASE } from '@/lib/japan-guides'
 import { JAPAN_LAUNCH_PATH_EN } from '@/lib/japan-launch'
 import { CTA_LABEL, NINJA_NAME, SCAN_ANCHOR, ninjaPages } from '@/lib/japan-ninja'
-import { copyrightYear } from '@/lib/site'
+import { COMPANY_LINKEDIN_URL, copyrightYear } from '@/lib/site'
 
 // LAUNCH NINJA（英語LP と下層ページ）で共通の小さな部品。サーバーコンポーネント。
 
@@ -164,6 +164,11 @@ export function NinjaFooter() {
                 </Link>
               </li>
             ))}
+            <li>
+              <a href={COMPANY_LINKEDIN_URL} target="_blank" rel="noopener" className="transition-colors hover:text-beni">
+                LinkedIn ↗
+              </a>
+            </li>
           </ul>
           <p className="text-[10.5px] tracking-[0.04em] text-[#666]">© {copyrightYear()} Faise Inc. All rights reserved.</p>
         </nav>

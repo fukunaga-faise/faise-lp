@@ -13,3 +13,4 @@ export function copyrightYear() {
 // 外部の公式プロフィール（構造化データの sameAs と、ページ上のリンクで共通利用）
 export const PRTIMES_COMPANY_URL = 'https://prtimes.jp/main/html/searchrlp/company_id/190735'
 export const FOUNDER_LINKEDIN_URL = 'https://www.linkedin.com/in/haruto-fukunaga'
+export const COMPANY_LINKEDIN_URL = 'https://www.linkedin.com/company/144162900/'

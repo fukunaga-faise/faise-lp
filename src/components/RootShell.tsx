@@ -2,7 +2,7 @@ import { Inter } from 'next/font/google'
 import type { ReactNode } from 'react'
 import AttributionCapture from '@/components/AttributionCapture'
 import { LanguageProvider, type Lang } from '@/lib/language'
-import { SITE_URL, ORG_ID, FOUNDER_ID, PRTIMES_COMPANY_URL, FOUNDER_LINKEDIN_URL, CONTACT_EMAIL } from '@/lib/site'
+import { SITE_URL, ORG_ID, FOUNDER_ID, PRTIMES_COMPANY_URL, COMPANY_LINKEDIN_URL, FOUNDER_LINKEDIN_URL, CONTACT_EMAIL } from '@/lib/site'
 import '@/app/globals.css'
 
 // 日本語（/）と英語（/en）の2つのルートレイアウトで共通の <html> 骨組み。
@@ -30,7 +30,7 @@ const jsonLd = {
       email: CONTACT_EMAIL,
       foundingDate: '2025-12',
       founder: { '@id': FOUNDER_ID },
-      sameAs: [PRTIMES_COMPANY_URL],
+      sameAs: [PRTIMES_COMPANY_URL, COMPANY_LINKEDIN_URL],
       address: {
         '@type': 'PostalAddress',
         postalCode: '140-0014',

@@ -8,7 +8,7 @@ import { ScrollFx, StickyCta } from '@/components/NinjaFx'
 import { CaseSection, ClanCards, FaqSection, FounderSection, GuidesList, InfluencerSection, PromisesCompact } from '@/components/ninja/sections'
 import { CtaButton, Eyebrow, H2, MoreLink, NinjaFooter, Pose, SectionHead, W, container, delay, edoAlt, print, section } from '@/components/ninja/ui'
 import { display, serif } from '@/lib/jl-fonts-en'
-import { SITE_URL, ORG_ID, FOUNDER_LINKEDIN_URL } from '@/lib/site'
+import { SITE_URL, ORG_ID, FOUNDER_LINKEDIN_URL, COMPANY_LINKEDIN_URL } from '@/lib/site'
 import { GUIDE_BASE, japanGuides } from '@/lib/japan-guides'
 import { JAPAN_LAUNCH_PATH, JAPAN_LAUNCH_PATH_EN, form } from '@/lib/japan-launch'
 import {
@@ -81,7 +81,7 @@ const ld = {
       foundingDate: '2025-12',
       founder: { '@type': 'Person', name: 'Haruto Fukunaga', sameAs: [FOUNDER_LINKEDIN_URL] },
       address: { '@type': 'PostalAddress', streetAddress: '4-18-25 Oi', addressLocality: 'Shinagawa-ku', addressRegion: 'Tokyo', postalCode: '140-0014', addressCountry: 'JP' },
-      sameAs: [FOUNDER_LINKEDIN_URL],
+      sameAs: [COMPANY_LINKEDIN_URL],
       areaServed: { '@type': 'Country', name: 'Japan' },
       knowsAbout: [
         'Marketing in Japan',

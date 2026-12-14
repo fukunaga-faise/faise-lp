@@ -42,7 +42,6 @@ const nextConfig = {
     }))
     const renamed = [
       { source: '/en/japan-launch', destination: '/en/launch-ninja', statusCode: 301 },
-      { source: '/en/launch-ninja/case-studies', destination: '/en/launch-ninja/case-studies/cyspera', permanent: true },
       { source: '/en/japan-launch/:path*', destination: '/en/launch-ninja/:path*', statusCode: 301 },
     ]
     // 受付ネコの手は終了。旧URLはトップへ恒久転送（308）。
