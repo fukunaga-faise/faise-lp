@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import TrackedAnchor from '@/components/TrackedAnchor'
 import { ArrowRight } from 'lucide-react'
 import LaunchNinjaLogo from '@/components/LaunchNinjaLogo'
 import { GUIDE_BASE } from '@/lib/japan-guides'
@@ -80,17 +81,20 @@ export function SectionHead({ en, label, title, light = false }: { en: string; l
 }
 
 // 主CTA：問い合わせフォームへ
-export function CtaButton({ light = false, className = '' }: { light?: boolean; className?: string }) {
+export function CtaButton({ light = false, className = '', placement = 'hero', ctaId = 'ninja_cta' }: { light?: boolean; className?: string; placement?: string; ctaId?: string }) {
   return (
-    <a
+    <TrackedAnchor
       href={CONTACT_HREF}
+      ctaId={ctaId}
+      ctaText={CTA_LABEL}
+      placement={placement}
       className={`ninja-shine group relative inline-flex items-center justify-center gap-3 overflow-hidden rounded-full px-7 py-4 text-[15px] font-bold tracking-[0.02em] transition-colors ${
         light ? 'bg-white text-beni hover:bg-washi' : 'bg-beni text-white hover:bg-beni-deep'
       } ${className}`}
     >
       {CTA_LABEL}
       <ArrowRight size={17} strokeWidth={2} aria-hidden="true" className="transition-transform group-hover:translate-x-1" />
-    </a>
+    </TrackedAnchor>
   )
 }
 

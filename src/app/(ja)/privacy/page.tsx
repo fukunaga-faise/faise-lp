@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { ChevronRight } from 'lucide-react'
 import Nav from '@/components/Nav'
+import TrackedAnchor from '@/components/TrackedAnchor'
 import { Footer } from '@/components/CTA'
 import { CONTACT_EMAIL, SITE_URL } from '@/lib/site'
 
@@ -56,7 +57,7 @@ export default function PrivacyPage() {
             株式会社Faise<br />
             代表取締役 福永 遥斗<br />
             〒140-0014 東京都品川区大井4-18-25<br />
-            連絡先: <a href={`mailto:${CONTACT_EMAIL}`} className="underline underline-offset-4 hover:text-brand">{CONTACT_EMAIL}</a>
+            連絡先: <TrackedAnchor href={`mailto:${CONTACT_EMAIL}`} event="contact" ctaText={CONTACT_EMAIL} className="underline underline-offset-4 hover:text-brand">{CONTACT_EMAIL}</TrackedAnchor>
           </p>
 
           <h2 className={h2}>取得する情報</h2>
@@ -106,7 +107,7 @@ export default function PrivacyPage() {
           <h2 className={h2}>お問い合わせ窓口</h2>
           <p className={p}>
             株式会社Faise<br />
-            メール: <a href={`mailto:${CONTACT_EMAIL}`} className="underline underline-offset-4 hover:text-brand">{CONTACT_EMAIL}</a>
+            メール: <TrackedAnchor href={`mailto:${CONTACT_EMAIL}`} event="contact" ctaText={CONTACT_EMAIL} className="underline underline-offset-4 hover:text-brand">{CONTACT_EMAIL}</TrackedAnchor>
           </p>
           <p className={p}>
             英語版は <Link href="/en/launch-ninja/privacy" className="underline underline-offset-4 hover:text-brand">Privacy policy</Link> です。会社の概要は<Link href="/company" className="underline underline-offset-4 hover:text-brand">会社概要</Link>をご覧ください。

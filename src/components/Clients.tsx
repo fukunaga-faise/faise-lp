@@ -89,6 +89,8 @@ export default function Clients() {
                         <img
                           src={c.logo}
                           alt={lang === 'ja' ? c.name : c.nameEn}
+                          width={c.logoWidth}
+                          height={c.logoHeight}
                           loading="lazy"
                           decoding="async"
                           draggable={false}

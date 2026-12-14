@@ -3,6 +3,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowRight, Check, ChevronRight, Handshake } from 'lucide-react'
 import Nav from '@/components/Nav'
+import TrackedAnchor from '@/components/TrackedAnchor'
 import { Footer } from '@/components/CTA'
 import FaqList from '@/components/FaqList'
 import PageCurtain from '@/components/PageCurtain'
@@ -215,13 +216,16 @@ export default function JapanLaunchView({ lang }: { lang: Lang }) {
                 <span className="text-beni">{hero.h1[lang][1]}</span>
               </h1>
               <p className={`mt-6 ${bodyClass}`}>{hero.sub[lang]}</p>
-              <a
+              <TrackedAnchor
                 href={`#${FORM_ANCHOR}`}
+                ctaId="japan_launch_hero"
+                ctaText={hero.cta[lang]}
+                placement="hero"
                 className="group mt-8 inline-flex items-center gap-3 rounded-sm bg-beni px-7 py-4 text-[14px] font-bold tracking-[0.06em] text-white transition-colors hover:bg-beni-deep"
               >
                 {hero.cta[lang]}
                 <ArrowRight size={16} strokeWidth={1.75} aria-hidden="true" className="transition-transform group-hover:translate-x-1" />
-              </a>
+              </TrackedAnchor>
               <p className="mt-4 max-w-[30em] text-[12.5px] leading-[1.8] tracking-[0.03em] text-[#6b625e]">{hero.note[lang]}</p>
             </Reveal>
           </div>

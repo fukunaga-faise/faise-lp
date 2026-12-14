@@ -19,16 +19,18 @@ type Tile = {
   pos?: string
   z?: number
   depth: number
+  width: number
+  height: number
 }
 
 const tiles: Tile[] = [
-  { src: 'hero-mall', alt: { ja: '商業施設', en: 'Commercial facility' }, l: 7, t: 22, w: 44, h: 50, clip: 'polygon(6% 0,100% 0,94% 100%,0 100%)', z: 2, depth: 40 },
-  { src: 'hero-dining', alt: { ja: '飲食店', en: 'Restaurant' }, l: 38, t: 0, w: 25, h: 21, clip: 'polygon(0 0,100% 0,93% 100%,7% 100%)', z: 3, depth: 90 },
-  { src: 'hero-resort', alt: { ja: 'ホテル・リゾート', en: 'Hotel & resort' }, l: 64, t: 0, w: 36, h: 45, clip: 'polygon(9% 0,100% 0,100% 100%,0 100%)', z: 1, depth: 20 },
-  { src: 'hero-building', alt: { ja: '商業施設の外観', en: 'Building exterior' }, l: 52, t: 38, w: 26, h: 62, clip: 'polygon(12% 0,100% 0,88% 100%,0 100%)', pos: '55% 50%', z: 3, depth: 70 },
-  { src: 'hero-leisure', alt: { ja: 'テーマパーク・レジャー', en: 'Theme park & leisure' }, l: 79.5, t: 47, w: 20.5, h: 24, clip: 'polygon(8% 0,100% 0,100% 100%,0 100%)', pos: '55% 50%', z: 2, depth: 50 },
-  { src: 'hero-clinic', alt: { ja: '美容クリニック', en: 'Beauty clinic' }, l: 79.5, t: 73, w: 20.5, h: 27, clip: 'polygon(8% 0,100% 0,100% 100%,0 100%)', pos: '50% 60%', z: 2, depth: 30 },
-  { src: 'hero-cosmetics', alt: { ja: 'コスメ・美容ブランド', en: 'Cosmetics & beauty brands' }, l: 17, t: 69, w: 22, h: 31, clip: 'polygon(7% 0,100% 0,93% 100%,0 100%)', pos: '50% 45%', z: 4, depth: 100 },
+  { src: 'hero-mall', alt: { ja: '商業施設', en: 'Commercial facility' }, l: 7, t: 22, w: 44, h: 50, clip: 'polygon(6% 0,100% 0,94% 100%,0 100%)', z: 2, depth: 40, width: 1400, height: 933 },
+  { src: 'hero-dining', alt: { ja: '飲食店', en: 'Restaurant' }, l: 38, t: 0, w: 25, h: 21, clip: 'polygon(0 0,100% 0,93% 100%,7% 100%)', z: 3, depth: 90, width: 1400, height: 933 },
+  { src: 'hero-resort', alt: { ja: 'ホテル・リゾート', en: 'Hotel & resort' }, l: 64, t: 0, w: 36, h: 45, clip: 'polygon(9% 0,100% 0,100% 100%,0 100%)', z: 1, depth: 20, width: 1400, height: 933 },
+  { src: 'hero-building', alt: { ja: '商業施設の外観', en: 'Building exterior' }, l: 52, t: 38, w: 26, h: 62, clip: 'polygon(12% 0,100% 0,88% 100%,0 100%)', pos: '55% 50%', z: 3, depth: 70, width: 1400, height: 933 },
+  { src: 'hero-leisure', alt: { ja: 'テーマパーク・レジャー', en: 'Theme park & leisure' }, l: 79.5, t: 47, w: 20.5, h: 24, clip: 'polygon(8% 0,100% 0,100% 100%,0 100%)', pos: '55% 50%', z: 2, depth: 50, width: 1400, height: 933 },
+  { src: 'hero-clinic', alt: { ja: '美容クリニック', en: 'Beauty clinic' }, l: 79.5, t: 73, w: 20.5, h: 27, clip: 'polygon(8% 0,100% 0,100% 100%,0 100%)', pos: '50% 60%', z: 2, depth: 30, width: 933, height: 1400 },
+  { src: 'hero-cosmetics', alt: { ja: 'コスメ・美容ブランド', en: 'Cosmetics & beauty brands' }, l: 17, t: 69, w: 22, h: 31, clip: 'polygon(7% 0,100% 0,93% 100%,0 100%)', pos: '50% 45%', z: 4, depth: 100, width: 933, height: 1400 },
 ]
 
 const MARQUEE = ['EXPERIENCE DESIGN MARKETING / EXPERIENCE DESIGN MARKETING / ', 'FAISE INC. — FAISE INC. — FAISE INC. — ']
@@ -70,6 +72,8 @@ function ParallaxTile({ tile, index, progress, reduce, lang, k }: { tile: Tile; 
         <img
           src={`/images/redesign/${tile.src}.jpg`}
           alt={tile.alt[lang]}
+          width={tile.width}
+          height={tile.height}
           loading="eager"
           decoding="async"
           className="h-full w-full object-cover"
@@ -133,6 +137,8 @@ export default function Hero() {
         <img
           src="/logo-mark.png"
           alt=""
+          width={276}
+          height={322}
           aria-hidden="true"
           className="pointer-events-none select-none absolute left-[-4%] bottom-[-8%] hidden h-[70%] w-auto opacity-[0.09] lg:block"
         />

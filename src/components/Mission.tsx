@@ -41,7 +41,7 @@ export default function Mission() {
 
   return (
     <section id="mission" className="relative border-t border-[#ecebe7] bg-brand-tint py-14 md:py-28 overflow-hidden">
-      <img src="/logo-mark.png" alt="" aria-hidden="true" className="pointer-events-none select-none absolute -right-[4%] top-1/2 hidden h-[110%] w-auto -translate-y-1/2 opacity-[0.07] md:block" />
+      <img src="/logo-mark.png" alt="" width={276} height={322} aria-hidden="true" className="pointer-events-none select-none absolute -right-[4%] top-1/2 hidden h-[110%] w-auto -translate-y-1/2 opacity-[0.07] md:block" />
       <div className={`${container} relative`} ref={ref}>
         <div className="grid gap-8 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-20">
           <div>

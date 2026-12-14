@@ -5,7 +5,9 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { display, serif } from '@/lib/jl-fonts-en'
 import { notFound } from 'next/navigation'
+import ArticleScanForm from '@/components/ArticleScanForm'
 import FaqList from '@/components/FaqList'
+import GuideStickyCta from '@/components/GuideStickyCta'
 import GuideCardPhoto from '@/components/guide/GuideCardPhoto'
 import TypographicCover, { coverVariant } from '@/components/guide/TypographicCover'
 import { renderInline } from '@/components/guide/inline'
@@ -276,7 +278,7 @@ export default function JapanGuidePage({ params }: { params: { slug: string } })
                   <ArticleImage key={img.src} src={img.src} alt={img.alt} caption={img.caption} width={img.width} height={img.height} creditText={img.creditText} creditUrl={img.creditUrl} licenseUrl={img.licenseUrl} />
                 ))}
                 {s.image && <ArticleImage src={s.image.src} alt={s.image.alt} caption={s.image.caption} width={s.image.width} height={s.image.height} creditText={s.image.creditText} creditUrl={s.image.creditUrl} licenseUrl={s.image.licenseUrl} />}
-                {i === mid && <ArticleCta tone="ninja" {...CTA_COPY} />}
+                {i === mid && <ArticleCta tone="ninja" {...CTA_COPY} placement="article_inline" ctaId="en_guide_inline" />}
               </section>
             ))}
 
@@ -295,7 +297,8 @@ export default function JapanGuidePage({ params }: { params: { slug: string } })
               <FaqList items={g.faq} className="mt-4" qClass="text-beni" />
             </section>
 
-            <ArticleCta tone="ninja" {...CTA_COPY} />
+            <ArticleCta tone="ninja" {...CTA_COPY} placement="article_end" ctaId="en_guide_end" />
+            <ArticleScanForm slug={g.slug} />
             <AuthorBox />
           </div>
 
@@ -319,7 +322,8 @@ export default function JapanGuidePage({ params }: { params: { slug: string } })
         />
       </article>
 
-      <BackToTop href="#guide-top" label="Back to top" />
+      <BackToTop href="#guide-top" label="Back to top" className="bottom-24 md:bottom-5" />
+      <GuideStickyCta mode="anchor" tone="ninja" href="#article-scan" label="Free Japan Scan" ctaId="en_guide_sticky" />
       <Footer />
     </main>
   )

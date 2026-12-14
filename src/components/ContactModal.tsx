@@ -4,7 +4,8 @@ import { useState } from 'react'
 import Link from 'next/link'
 import { motion, AnimatePresence } from 'framer-motion'
 import { X, ArrowRight, Loader2, CheckCircle } from 'lucide-react'
-import { trackGenerateLead } from '@/lib/analytics'
+import { contactContext, trackGenerateLead } from '@/lib/analytics'
+import { useFormOpen, useFormStart } from '@/lib/form-analytics'
 import { useLanguage } from '@/lib/language'
 
 interface Props {
@@ -42,17 +43,19 @@ export default function ContactModal({ isOpen, onClose }: Props) {
   const [form, setForm] = useState({ name: '', company: '', email: '', phone: '', message: '' })
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle')
   const { lang } = useLanguage()
+  useFormOpen('contact', isOpen)
+  const onStart = useFormStart('contact', isOpen)
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
     setStatus('loading')
     try {
-      // どのページから問い合わせたか（/clinic など）を記録し、メールとGA4の両方で分かるようにする
+      // どのページから問い合わせたか（/clinic など）と、最初の訪問の流入を記録する
       const page = window.location.pathname
       const res = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ ...form, page, referrer: document.referrer }),
+        body: JSON.stringify({ ...form, form_name: 'contact', ...contactContext() }),
       })
       if (res.ok) {
         setStatus('success')
@@ -122,7 +125,7 @@ export default function ContactModal({ isOpen, onClose }: Props) {
                   {t.intro[lang]}
                 </p>
 
-                <form onSubmit={handleSubmit} className="flex flex-col gap-3">
+                <form onSubmit={handleSubmit} onFocus={onStart} className="flex flex-col gap-3">
                   <div className="grid grid-cols-2 gap-3">
                     <div>
                       <label className="text-[12px] text-[#999] mb-1.5 block tracking-wide">

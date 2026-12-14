@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
+import { trackCtaClick } from '@/lib/analytics'
 import { useLanguage, type Lang } from '@/lib/language'
 import { phases, services, type Service } from '@/lib/services'
 import { Label, Reveal, container } from './ui'
@@ -114,7 +115,7 @@ function MobileCarousel({ lang, localize }: { lang: Lang; localize: (h: string) 
           <li key={s.slug} className="w-[84%] shrink-0 snap-start sm:w-[60%] md:w-[46%]">
             <Link href={localize(`/services/${s.slug}`)} className="block h-full overflow-hidden bg-[#f6f5f2]">
               <div className="relative aspect-[4/3] overflow-hidden">
-                <img src={`/images/redesign/${s.img}.jpg`} alt={s.alt[lang]} loading="lazy" decoding="async" className="h-full w-full object-cover" />
+                <img src={`/images/redesign/${s.img}.jpg`} alt={s.alt[lang]} width={1400} height={933} loading="lazy" decoding="async" className="h-full w-full object-cover" />
               </div>
               <div className="p-5">
                 <p className="font-inter text-[12px] tracking-[0.18em] text-[#999]">{s.num}</p>
@@ -201,6 +202,8 @@ export default function Services() {
                       <img
                         src={`/images/redesign/${s.img}.jpg`}
                         alt={s.alt[lang]}
+                        width={1400}
+                        height={933}
                         loading="lazy"
                         decoding="async"
                         className="h-full w-full object-cover grayscale-[35%] transition duration-500 group-hover:scale-[1.05] group-hover:grayscale-0"
@@ -240,6 +243,7 @@ export default function Services() {
             <p className="text-[20px] md:text-[24px] font-medium leading-[1.6] tracking-[0.04em] text-[#111]">{t.cta.title[lang]}</p>
             <a
               href="#contact-form"
+              onClick={() => trackCtaClick({ cta_id: 'services_contact', cta_text: t.cta.button[lang], page_path: window.location.pathname, placement: 'services' })}
               className="group mt-6 inline-flex items-center gap-3 border-b border-[#111] pb-1.5 text-[15px] font-medium tracking-[0.06em] text-[#111] transition-colors hover:border-brand hover:text-brand"
             >
               {t.cta.button[lang]}

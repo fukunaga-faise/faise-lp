@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { ArrowRight } from 'lucide-react'
 import ContactModal from './ContactModal'
 import { usePathname } from 'next/navigation'
+import { trackCtaClick } from '@/lib/analytics'
 import { alternatePath, useLanguage } from '@/lib/language'
 
 const links = [
@@ -53,7 +54,8 @@ export default function Nav({
 
   // Contact：ページ専用フォームがあればそこへスクロール、なければ問い合わせモーダル
   // （別ページのフォームを指す場合はそのページへ移動）
-  const openContact = () => {
+  const openContact = (text: string) => {
+    trackCtaClick({ cta_id: 'nav_contact', cta_text: text, page_path: pathname, placement: 'nav' })
     if (contactHref && !contactHref.startsWith('#')) {
       window.location.href = contactHref
       return
@@ -91,7 +93,7 @@ export default function Nav({
         }`}
       >
         <a href={base || '#'} className="flex items-center gap-2.5" aria-label="Faise">
-          <img src="/logo-mark.png" alt="" className="h-7 md:h-8 w-auto" />
+          <img src="/logo-mark.png" alt="" width={276} height={322} className="h-7 md:h-8 w-auto" />
           <span className="font-inter font-semibold tracking-[0.14em] text-[18px] md:text-[20px] text-[#111]">Faise</span>
         </a>
 
@@ -119,7 +121,7 @@ export default function Nav({
           </a>
 
           <button
-            onClick={openContact}
+            onClick={() => openContact(contactLabel ?? t.contact[lang])}
             className={`group relative inline-flex items-center gap-3 overflow-hidden rounded-full text-white font-inter text-[12px] 2xl:text-[13px] font-medium pl-7 pr-6 py-3.5 transition-all duration-500 ${
               ctaTone === 'beni'
                 ? 'bg-beni tracking-[0.04em] hover:bg-beni-deep'
@@ -134,7 +136,7 @@ export default function Nav({
 
         {contactLabel && (
           <button
-            onClick={openContact}
+            onClick={() => openContact(contactLabel)}
             className={`ml-auto mr-3 inline-flex items-center rounded-full px-3.5 py-2 text-[11.5px] font-semibold text-white xl:hidden ${ctaTone === 'beni' ? 'bg-beni' : 'bg-brand'}`}
           >
             {contactLabel}
@@ -178,7 +180,7 @@ export default function Nav({
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.35 }}
-              onClick={() => { setOpen(false); openContact() }}
+              onClick={() => { setOpen(false); openContact(contactLabel ?? t.mobileCta[lang]) }}
               className={`mt-4 inline-flex items-center gap-3 rounded-full text-white font-inter text-[12px] font-medium px-9 py-4 ${ctaTone === 'beni' ? 'bg-beni tracking-[0.04em]' : 'bg-gradient-to-r from-brand-sky via-brand to-brand-navy tracking-[0.2em] uppercase'}`}
             >
               {contactLabel ?? t.mobileCta[lang]}

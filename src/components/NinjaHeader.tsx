@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import { ArrowRight } from 'lucide-react'
 import LaunchNinjaLogo from '@/components/LaunchNinjaLogo'
+import { trackCtaClick } from '@/lib/analytics'
 
 // LAUNCH NINJA（英語LP）用の軽量ヘッダー。共通の Nav（framer-motion を使用）と同じ見た目・リンクを、
 // アニメーションライブラリなしで実装して、ページの JavaScript を減らす。
@@ -18,6 +19,9 @@ type Props = {
 
 export default function NinjaHeader({ home, links, ctaHref, ctaLabel, ctaShort = ctaLabel, altHref }: Props) {
   const [open, setOpen] = useState(false)
+  const trackNav = (text: string) => {
+    trackCtaClick({ cta_id: 'ninja_nav', cta_text: text, page_path: window.location.pathname, placement: 'nav' })
+  }
   return (
     <>
       <header className="fixed inset-x-0 top-0 z-50 flex h-16 items-center justify-between border-b border-[#ecebe7] bg-white/95 px-5 backdrop-blur-md md:h-[76px] md:px-10 lg:px-14">
@@ -43,6 +47,7 @@ export default function NinjaHeader({ home, links, ctaHref, ctaLabel, ctaShort =
           </a>
           <a
             href={ctaHref}
+            onClick={() => trackNav(ctaLabel)}
             className="group inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-beni px-3.5 py-2 text-[11.5px] font-semibold text-white transition-colors hover:bg-beni-deep xl:px-7 xl:py-3.5 xl:text-[13px]"
           >
             {/* スマホはロゴと並ぶので短い表記にする（読み上げは正式な文言） */}
@@ -75,7 +80,7 @@ export default function NinjaHeader({ home, links, ctaHref, ctaLabel, ctaShort =
             {l.label}
           </a>
         ))}
-        <a href={ctaHref} tabIndex={open ? 0 : -1} onClick={() => setOpen(false)} className="mt-4 inline-flex items-center gap-3 rounded-full bg-beni px-9 py-4 text-[13px] font-semibold text-white">
+        <a href={ctaHref} tabIndex={open ? 0 : -1} onClick={() => { trackNav(ctaLabel); setOpen(false) }} className="mt-4 inline-flex items-center gap-3 rounded-full bg-beni px-9 py-4 text-[13px] font-semibold text-white">
           {ctaLabel}
           <ArrowRight size={15} strokeWidth={1.5} aria-hidden="true" />
         </a>
