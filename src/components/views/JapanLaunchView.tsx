@@ -56,7 +56,7 @@ export function japanLaunchMetadata(lang: Lang): Metadata {
   // 生成: node scripts/generate-og-japan-launch.mjs
   const og = lang === 'ja' ? '/og/japan-launch.jpg' : '/og/japan-launch-en.jpg'
   return {
-    title: m.title,
+    title: { absolute: m.title },
     description: m.description,
     alternates: { canonical: path, languages },
     openGraph: {
@@ -82,7 +82,7 @@ const buildLd = (lang: Lang) => {
         '@type': 'Service',
         '@id': `${url}#service`,
         name: SERVICE_NAME,
-        serviceType: lang === 'ja' ? '海外ブランドの日本市場参入支援' : 'Japan market entry for overseas brands',
+        serviceType: lang === 'ja' ? '海外ブランドの日本上陸支援' : 'Japan market entry for overseas brands',
         description: hero.sub[lang],
         url,
         inLanguage: lang,
@@ -231,6 +231,24 @@ export default function JapanLaunchView({ lang }: { lang: Lang }) {
           </div>
         </div>
       </section>
+
+      {lang === 'ja' && (
+        <section id="nihon-joriku" className="scroll-mt-16 bg-white px-6 py-14 md:px-10 md:py-20">
+          <div className={container}>
+            <h2 className="font-mincho text-[clamp(24px,4vw,34px)] font-bold leading-[1.45] tracking-[0.03em] text-sumi">日本上陸とは</h2>
+            <p className={`mt-6 max-w-[46em] ${bodyClass}`}>
+              「日本上陸」とは、海外で売っている商品やブランドを、日本の買い手に合わせて売り始めることです。説明の言葉、知ってもらう場所、買える場所を日本向けに整えます。このページは、日本に拠点やチームがない海外ブランド向けの日本上陸支援です。
+            </p>
+            <p className={`mt-4 max-w-[46em] ${bodyClass}`}>
+              公開情報にもとづく事例は、
+              <Link href="/guide/kleiner-feigling-japan-success-case" className="mx-1 text-beni underline underline-offset-4">クライナーが日本で広がった経緯</Link>
+              と
+              <Link href="/guide/yogibo-japan-success-case" className="mx-1 text-beni underline underline-offset-4">Yogiboが日本で広がった経緯</Link>
+              に整理しています。
+            </p>
+          </div>
+        </section>
+      )}
 
       {/* 機会：日本という市場（日本展開を考えていなかったブランド向けに冒頭へ） */}
       <section id="why-japan" className={`${section} relative scroll-mt-16 bg-white`}>

@@ -6,12 +6,12 @@ import CTA from '@/components/CTA'
 import { guides } from '@/lib/clinic-guides'
 import { SITE_URL } from '@/lib/site'
 
-const title = '美容クリニックの集客ガイド | 株式会社Faise'
+const title = '美容皮膚科・美容クリニックの集客ガイド'
 const description =
-  'インフルエンサー活用、広告のCPA改善、成果報酬型マーケティングなど、美容クリニックの集客に役立つ考え方と進め方を解説します。'
+  '美容皮膚科・美容クリニックの集客担当者向けのガイドです。インフルエンサー、広告、検索、成果報酬型の考え方と、医療広告ガイドライン上の注意点を解説します。'
 
 export const metadata: Metadata = {
-  title,
+  title: { absolute: title },
   description,
   alternates: { canonical: '/clinic/guide' },
   openGraph: {
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     locale: 'ja_JP',
     url: `${SITE_URL}/clinic/guide`,
     siteName: '株式会社Faise',
-    images: [{ url: '/og/clinic.jpg', width: 1200, height: 630, alt: '美容クリニックの集客ガイド' }],
+    images: [{ url: '/og/clinic.jpg', width: 1200, height: 630, alt: title }],
   },
   twitter: { card: 'summary_large_image', title, description, images: ['/og/clinic.jpg'] },
 }
@@ -32,7 +32,7 @@ const jsonLd = {
     {
       '@type': 'CollectionPage',
       '@id': `${SITE_URL}/clinic/guide#page`,
-      name: '美容クリニックの集客ガイド',
+      name: title,
       description,
       url: `${SITE_URL}/clinic/guide`,
       inLanguage: 'ja',
@@ -67,8 +67,15 @@ export default function GuideIndex() {
             <span className="block h-px w-7 bg-gradient-to-r from-brand-sky to-brand" />
             Clinic Guide
           </p>
-          <h1 className="mt-5 text-[clamp(26px,4.6vw,42px)] font-medium leading-[1.5] tracking-[0.02em]">美容クリニックの集客ガイド</h1>
+          <h1 className="mt-5 text-[clamp(26px,4.6vw,42px)] font-medium leading-[1.5] tracking-[0.02em]">{title}</h1>
           <p className="mt-6 text-[15px] leading-[2.05] tracking-[0.03em] text-[#444]">{description}</p>
+          <p className="mt-4 text-[15px] leading-[2.05] tracking-[0.03em] text-[#444]">
+            「美容皮膚科 集客」も、ここで扱う美容クリニックの集客と同じ枠です。美容皮膚科は医療機関なので、体験談や治療前後の写真は
+            <Link href="/clinic/guide/medical-ad-guidelines" className="mx-1 text-brand underline underline-offset-4">医療広告ガイドライン</Link>
+            の対象です。支援メニューは
+            <Link href="/clinic" className="mx-1 text-brand underline underline-offset-4">美容クリニックの集客支援</Link>
+            にまとめています。
+          </p>
           <ul className="mt-12 divide-y divide-[#ecebe7] border-y border-[#ecebe7]">
             {guides.map((g) => (
               <li key={g.slug}>

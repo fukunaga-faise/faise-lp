@@ -22,9 +22,9 @@ export const meta: Record<Lang, { title: string; description: string }> = {
       'Launch your brand in Japan without a local team or office. Faise handles Japan market entry for overseas beauty, lifestyle and gadget brands — localization, Japanese influencer marketing, Amazon Japan and e-commerce, and retail.',
   },
   ja: {
-    title: '海外ブランドの日本上陸支援 Japan Launch | 株式会社Faise',
+    title: '日本上陸支援｜海外ブランドの販促と販売',
     description:
-      '日本での販売を計画していなかった海外ブランドを、日本で愛されるブランドに。拠点やチームがなくても、Faiseの日本チーム（マーケティングに強いメンバーと現役インフルエンサー）がプロモーションから販売までを担います。ブランド側の負担はわずかです。',
+      '海外ブランドの日本上陸を支援します。拠点や現地チームがなくても、日本語の販促、インフルエンサー、販売をFaiseの日本チームが担います。',
   },
 }
 
@@ -45,7 +45,7 @@ export const hero = {
     } as L,
   },
   split: { abroad: { en: 'Abroad', ja: '海外' } as L, japan: { en: 'Japan', ja: '日本' } as L },
-  h1: { en: ['Your brand,', 'loved in Japan too.'], ja: ['そのブランドを、', '日本でも愛される存在に。'] } as LL,
+  h1: { en: ['Your brand,', 'loved in Japan too.'], ja: ['海外ブランドの', '日本上陸を支援します。'] } as LL,
   sub: {
     en: 'Never planned to sell in Japan? You don’t need a plan, a team or an office there. Our Japan team handles your entry into the Japanese market — localization, Japanese influencer marketing and sales — with very little effort on your side.',
     ja: '日本での販売を考えていなかった海外ブランドでも大丈夫です。日本に拠点もチームも必要ありません。Faiseの日本チームがブランドを日本の消費者に届け、売上を育てます。ブランド側の負担はわずかです。',

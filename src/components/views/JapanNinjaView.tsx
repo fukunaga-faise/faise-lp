@@ -427,7 +427,7 @@ export default function JapanNinjaView() {
       {/* 10. FAQ（上位の質問だけ。全問は FAQ ページ）＋ガイド */}
       <FaqSection items={lpFaq} title={ninjaFaq.h2} more />
       <section className="bg-white pb-20 md:pb-28">
-        <GuidesList limit={4} />
+        <GuidesList limit={4} latest />
       </section>
 
       {/* 11. Final CTA：問い合わせフォーム */}

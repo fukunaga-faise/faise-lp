@@ -5,6 +5,7 @@ import { ChevronRight } from 'lucide-react'
 import GuideStickyCta from '@/components/GuideStickyCta'
 import Nav from '@/components/Nav'
 import CTA from '@/components/CTA'
+import { renderInline } from '@/components/guide/inline'
 import { GUIDE_AUTHOR, clinicGuidePlain, guideBySlug, guides } from '@/lib/clinic-guides'
 import { SITE_URL, ORG_ID, FOUNDER_ID, FOUNDER_LINKEDIN_URL } from '@/lib/site'
 import FaqList from '@/components/FaqList'
@@ -27,6 +28,14 @@ import { readingMinutes } from '@/lib/reading-time'
 
 const prose = proseClass('faise')
 
+function rich(text: string) {
+  return renderInline(
+    text,
+    'font-medium text-brand underline decoration-brand/40 underline-offset-4 hover:decoration-brand',
+    'font-semibold text-brand-navy bg-brand-tint box-decoration-clone rounded-sm px-0.5',
+  )
+}
+
 const CTA_COPY = {
   kicker: 'BAZUKURU',
   title: '美容クリニックの集客について相談する',
@@ -43,12 +52,14 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   const g = guideBySlug(params.slug)
   if (!g) return {}
   const path = `/clinic/guide/${g.slug}`
+  const socialTitle = g.seoTitle ?? g.title
+  const documentTitle = g.seoTitle ?? `${g.title} | 株式会社Faise`
   return {
-    title: `${g.title} | 株式会社Faise`,
+    title: { absolute: documentTitle },
     description: g.description,
     alternates: { canonical: path },
     openGraph: {
-      title: g.title,
+      title: socialTitle,
       description: g.description,
       type: 'article',
       locale: 'ja_JP',
@@ -58,7 +69,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
       modifiedTime: g.updated,
       images: [{ url: '/og/clinic.jpg', width: 1200, height: 630, alt: g.h1 }],
     },
-    twitter: { card: 'summary_large_image', title: g.title, description: g.description, images: ['/og/clinic.jpg'] },
+    twitter: { card: 'summary_large_image', title: socialTitle, description: g.description, images: ['/og/clinic.jpg'] },
   }
 }
 
@@ -149,7 +160,7 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
             {g.sections.map((s, i) => (
               <section key={s.h2} className="mt-14">
                 <SectionHeading tone="faise" n={i + 1} id={`s${i + 1}`}>{s.h2}</SectionHeading>
-                {s.body.map((p, j) => <p key={j} className={`mt-5 ${prose}`}>{p}</p>)}
+                {s.body.map((p, j) => <p key={j} className={`mt-5 ${prose}`}>{rich(p)}</p>)}
                 {s.quote && <PullQuote tone="faise">{s.quote}</PullQuote>}
                 {s.callout && <Callout tone="faise" kind={s.callout.kind} title={s.callout.title} text={s.callout.text} items={s.callout.items} />}
                 {s.steps && <StepFlow tone="faise" items={s.steps} />}

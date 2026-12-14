@@ -31,17 +31,19 @@ const nextConfig = {
     ]
   },
   async redirects() {
-    // 英語サイトは LAUNCH NINJA の LP（/en/launch-ninja）だけ。旧 URL（/en/japan-launch 以下）は新しい URL へ転送する。
-    // 以前の英訳ページ（/en、/en/clinic、/en/services/…、/en/works/…）は LP へ転送する。
+    // 英語サイトは LAUNCH NINJA の LP（/en/launch-ninja）だけ。旧 URL（/en/japan-launch 以下）は新しい URL へ 301 で恒久転送する。
+    // permanent: true は 308 になる。Search Console が旧ガイド URL を正規のまま残しているため、ここでは 301 を明示する。
+    // /en/japan-launch/guide/* は :path* に含まれる。末尾スラッシュは middleware が先に 301 する。
+    // 以前の英訳ページ（/en、/en/clinic、/en/services/…、/en/works/…）も LP へ 301 する。
     const englishRetired = ['/en', '/en/clinic/:path*', '/en/services/:path*', '/en/works/:path*'].map((source) => ({
       source,
       destination: '/en/launch-ninja',
-      permanent: true,
+      statusCode: 301,
     }))
     const renamed = [
-      { source: '/en/japan-launch', destination: '/en/launch-ninja', permanent: true },
+      { source: '/en/japan-launch', destination: '/en/launch-ninja', statusCode: 301 },
       { source: '/en/launch-ninja/case-studies', destination: '/en/launch-ninja/case-studies/cyspera', permanent: true },
-      { source: '/en/japan-launch/:path*', destination: '/en/launch-ninja/:path*', permanent: true },
+      { source: '/en/japan-launch/:path*', destination: '/en/launch-ninja/:path*', statusCode: 301 },
     ]
     // 受付ネコの手は終了。旧URLはトップへ恒久転送（308）。
     const retired = [{ source: '/uketsuke-neko', destination: '/', permanent: true }]
