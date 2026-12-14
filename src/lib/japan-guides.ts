@@ -2820,6 +2820,109 @@ export const japanGuides: Guide[] = [
       { q: 'Can we use our FCC or CE test reports in Japan?', a: 'They can help with preparation, but Japanese certification is still required where it applies. Confirm the requirements for your product with a specialist or certification body.' },
     ],
   },
+  {
+    slug: 'japan-ecommerce-market-entry',
+    title: 'Best Way to Enter the Japan Ecommerce Market',
+    h1: 'The best way to enter the Japan ecommerce market',
+    description:
+      'The best way for an overseas brand to enter the Japan ecommerce market: the main routes (your own Japanese store, Amazon Japan, Rakuten, a crowdfunding launch), how to choose one, what to prepare first (import, certification, Japanese content, support) and why demand creation matters more than the storefront.',
+    lead:
+      'Overseas brands often ask us for the best way to enter the Japan ecommerce market. The honest answer is that there is no single best channel. The best way is the one that matches your product, your readiness on the import and certification side, and who will run it every day in Japanese. This guide from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas consumer brands, compares the main routes, shows how to choose, and explains what to prepare before any store goes live.',
+    summary: [
+      'The best way to enter Japanese ecommerce is to start with one or two channels you can run well, in natural Japanese, rather than listing everywhere at once.',
+      'The four main routes are your own Japanese online store, Amazon Japan, Rakuten Ichiba and a crowdfunding launch in Japan. They can be combined, usually in stages.',
+      'Before any store opens, settle three things: who imports the stock, whether your product needs Japanese certification, and who answers customers in Japanese.',
+      'A store does not create demand by itself. Japanese creator content, reviews and ads that send buyers to the store decide whether a launch sells.',
+    ],
+    published: '2026-12-14',
+    updated: '2026-12-14',
+    cover: { type: 'typographic' },
+    sections: [
+      {
+        h2: '1. The short answer: start small, in Japanese, and build demand',
+        body: [
+          'Japan ecommerce market entry is the process of getting an overseas brand’s products in front of Japanese shoppers through online channels: your own store, a marketplace or a crowdfunding project. The best way to do it is usually staged: pick the first channel that fits your product, make everything around it genuinely Japanese, and add channels once pages and reviews are in place.',
+          'Brands that struggle tend to do the opposite. They list on every marketplace with a translated English page, no reviews and no plan to bring buyers. Opening a store is the easy part. What decides results is the work around it.',
+        ],
+      },
+      {
+        h2: '2. The four main routes into Japanese ecommerce',
+
+        table: {
+          caption: 'A rough comparison of the main routes',
+          head: ['Route', 'Best for', 'What it asks of you'],
+          rows: [
+            ['Your own Japanese online store', 'Brands that want control of the brand story, pricing and customer data', 'Japanese site and content, payment and delivery set-up, and your own traffic from creators and ads'],
+            ['Amazon Japan', 'Products that people find by searching, with clear specifications', 'A Japanese listing, an importer of record if you use Amazon fulfillment, early reviews and advertising'],
+            ['Rakuten Ichiba', 'Brands that want their own shop inside a Japanese mall, with campaigns and events', 'Japanese-language operations, logistics to Japanese customers and compliance with Japanese law'],
+            ['A crowdfunding launch in Japan', 'A new product with a story, tested before a full launch', 'A Japanese project page, support and delivery in Japan during the project, and screening by the platform'],
+          ],
+        },
+        body: [
+          'Most overseas consumer brands choose from these four, alone or in combination. We cover the marketplace routes in detail in How to sell on Amazon Japan as an overseas brand and How to sell on Rakuten Ichiba as an overseas brand.',
+        ],
+      },
+      {
+        h2: '3. How to choose your first channel',
+        body: ['Answer these questions in order. The first channel is usually clear after the third.'],
+        ordered: true,
+        list: [
+          'Is the product ready to be sold legally in Japan? Electrical products may need PSE marking, wireless devices need Giteki certification, and cosmetics and food have their own rules. If certification is not done, nothing else can start.',
+          'Does it sell by search or by story? Products people already search for by type suit Amazon. Products that need explaining, such as a new category, suit your own store, Rakuten shop pages or a crowdfunding launch.',
+          'Who will run it every day in Japanese? Pages, customer messages, orders, returns and campaigns all need a Japanese-speaking owner, in-house or at a partner.',
+          'How will buyers find you? If the answer is only that the store exists, add creator content and ads to the plan before you choose.',
+        ],
+      },
+      {
+        h2: '4. What to prepare before the store goes live',
+        body: ['Whichever route you choose, these four items come first:'],
+        steps: [
+          { title: 'Import and logistics', text: 'Stock sent into Japan needs an importer of record. Many overseas brands work with a Japanese partner for this rather than setting up their own entity. Decide between shipping from abroad and holding stock in Japan.' },
+          { title: 'Certification and rules', text: 'Check PSE, Giteki, cosmetics and food requirements early, and check every product claim against Japanese advertising rules.' },
+          { title: 'Japanese content', text: 'Product pages, images and a brand story written for Japanese buyers, with full specifications, prices including consumption tax and clear policies. See How to localize your brand for Japan.' },
+          { title: 'Customer support and returns', text: 'Fast, polite support in Japanese and a clear returns policy. These affect reviews as much as the product does.' },
+        ],
+        callout: { kind: 'caution', title: 'Regulations', text: REG_NOTE },
+      },
+      {
+        h2: '5. Create demand: reviews, creators and ads',
+        body: [
+          'Japanese shoppers read reviews and product pages closely before they buy. A new store with no reviews and no traffic rarely sells, however well it is built. The usual way to start the loop is to combine three things:',
+        ],
+        list: [
+          'Content from Japanese creators on Instagram, TikTok, YouTube and X, which introduces the product and sends interested people to the store.',
+          'Genuine early reviews from real buyers. Never offer rewards in exchange for reviews.',
+          'Paid ads that reuse the best creator content and Japanese creatives, with sponsored posts clearly disclosed under Japan’s stealth marketing rules.',
+        ],
+      },
+      {
+        h2: '6. Common mistakes to avoid',
+        body: [],
+        list: [
+          'Listing a translated English page instead of Japanese copy written for Japanese buyers.',
+          'Opening several channels at once without the people to run them.',
+          'Setting different prices on different channels so that one undercuts the others.',
+          'Skipping certification checks until after the stock is produced.',
+          'Treating the store as the finish line instead of the start of the demand work.',
+        ],
+      },
+      {
+        h2: '7. How LAUNCH NINJA by Faise helps',
+        body: [
+          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas brands. One bilingual team handles Japanese influencer marketing, website and social localization, PR and crowdfunding, performance marketing, and Amazon, Rakuten and online store operations. Import, certification, logistics and customer support are handled together with partners. You can hire us for the services you need, as a package, or through an Exclusive License for Japan. In our network are more than 1,000 Japanese influencers with 9M+ combined followers, and we have supported 40+ product launches in Japan.',
+          'For Cyspera by scientis, we led the Japan launch, covering localization, our own online store, ads, influencers and delivery, and sold more than 10,000 units within three months of launch. If you are not sure which channel fits, the free one-page Japan Scan is a good place to start.',
+        ],
+        caseStudy: true,
+      },
+    ],
+    faq: [
+      { q: 'What is the best way to enter the Japan ecommerce market?', a: 'Start with one or two channels that fit your product and that you can run well in Japanese, then add more. The main routes are your own Japanese online store, Amazon Japan, Rakuten Ichiba and a crowdfunding launch. Import, certification, Japanese content and demand creation matter more than which storefront you pick.' },
+      { q: 'Do we need a Japanese company to sell online in Japan?', a: 'Not to start. Many overseas brands begin with a Japanese partner that acts as importer and seller, or ship to Japanese customers from abroad. Each marketplace has its own conditions for overseas sellers, so check them before you apply.' },
+      { q: 'Should an overseas brand start with Amazon Japan or Rakuten?', a: 'It depends on the product and your team. Amazon suits products people find by searching and that have clear specifications. Rakuten suits brands that want their own shop and campaigns and can operate in Japanese. Many brands start with one marketplace plus their own store.' },
+      { q: 'How do we get our first sales on a Japanese ecommerce channel?', a: 'Bring buyers to the page. Content from Japanese creators, genuine early reviews and ads that reuse the best creator posts are the usual combination. A store on its own rarely produces sales.' },
+      { q: 'Can LAUNCH NINJA by Faise run our Japan ecommerce launch?', a: 'Yes. We are a Tokyo-based marketing agency that runs Japanese listings, Amazon, Rakuten and online store operations, influencer marketing and ads, with import and certification handled together with partners. Start with the free Japan Scan at faise-inc.com/en/launch-ninja.' },
+    ],
+  },
 ]
 
 export const japanGuideBySlug = (slug: string) => japanGuides.find((g) => g.slug === slug)
