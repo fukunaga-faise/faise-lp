@@ -1,0 +1,35 @@
+# Notify Bing (IndexNow) about the pages a push to master changed.
+# Put one or more lines "IndexNow: https://www.faise-inc.com/..." in the commit message.
+# Waits for each URL to return 200 (Vercel deploy) before notifying, for up to 15 minutes.
+name: IndexNow
+on:
+  push:
+    branches: [master]
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Collect URLs from commit messages
+        id: urls
+        env:
+          MESSAGES: ${{ toJSON(github.event.commits.*.message) }}
+        run: |
+          URLS=$(printf '%s' "$MESSAGES" | grep -oE 'IndexNow: https://www\.faise-inc\.com/[^" \\]*' | sed 's/^IndexNow: //' | sort -u | tr '\n' ' ')
+          echo "list=$URLS" >> "$GITHUB_OUTPUT"
+          echo "URLs: $URLS"
+      - name: Wait for deploy, then notify
+        if: steps.urls.outputs.list != ''
+        run: |
+          for u in ${{ steps.urls.outputs.list }}; do
+            for i in $(seq 30); do
+              c=$(curl -s -o /dev/null -w '%{http_code}' "$u"); [ "$c" = 200 ] && break; sleep 30
+            done
+            echo "$c $u"
+          done
+          sleep 60
+          node scripts/indexnow.mjs ${{ steps.urls.outputs.list }}
