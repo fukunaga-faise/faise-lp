@@ -11,3 +11,9 @@
 - Not verified: production fetch blocked by the sandbox proxy (www.faise-inc.com 403), so live check and IndexNow were skipped.
 - Next: verify live + run `node scripts/indexnow.mjs <url>` from an allowed network; add link from /en/launch-ninja/guide/japan-market-entry to the new guide.
 - Backlog: distributor/importer guide; TikTok/Instagram; budget thinking; crowdfunding (no platform names); consumer behavior; PR/press releases; support & returns; country manager vs agency. Next types: D (CTR for 'japanese tips for content creators'), B (FAQPage/HowTo), C.
+
+## 2026-12-15 (JST) — P3, Type A: new guide (scheduled run)
+- Added /en/launch-ninja/guide/marketing-agency-vs-country-manager-japan ("Marketing agency in Japan vs hiring a country manager"), P3 (choosing a partner; supports "marketing agencies japan"). Comparison table, when each fits, combined set-up, decision questions, FAQ (5), CTA via caseStudy block. No prices.
+- Internal links added from choose-marketing-agency-japan and exclusive-license-vs-marketing-only-japan. Added OG PNGs for this guide and for japan-ecommerce-market-entry (was missing) via scripts/render-guide-covers.mjs.
+- tsc/build passed; pushed to master (c675316). Production fetch and IndexNow blocked by the sandbox proxy, so not verified live.
+- Backlog: check CTR of influencer guide (after 2–4 weeks); Type D for 'japanese tips for content creators'; distributor/importer guide; TikTok; budget thinking; crowdfunding (no platform names); consumer behavior; PR; support & returns; Type B FAQPage/llms.txt entries for the English guides.
