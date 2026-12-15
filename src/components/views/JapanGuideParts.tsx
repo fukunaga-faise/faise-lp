@@ -134,7 +134,10 @@ export function AuthorBox() {
         <p className="mt-3 text-[13px] leading-[1.75] text-[#666]">
           <span className="font-medium text-[#444]">How we make these guides:</span> we write them to answer the questions overseas brands ask us about launching in Japan. Drafts are prepared with help from AI tools, then checked against official sources and our own launch work before they go live. Facts about Faise come only from our published work.
         </p>
-        <a href={FOUNDER_LINKEDIN_URL} target="_blank" rel="noopener" className="mt-2 inline-block text-[13px] font-medium text-brand hover:text-brand-navy">LinkedIn ↗</a>
+        <p className="mt-2 flex flex-wrap gap-x-4 gap-y-1">
+          <a href="/en/launch-ninja/founder" className="inline-block text-[13px] font-medium text-brand hover:text-brand-navy">About the author →</a>
+          <a href={FOUNDER_LINKEDIN_URL} target="_blank" rel="noopener" className="inline-block text-[13px] font-medium text-brand hover:text-brand-navy">LinkedIn ↗</a>
+        </p>
       </div>
     </aside>
   )

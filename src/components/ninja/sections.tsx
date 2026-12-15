@@ -25,7 +25,10 @@ import {
   type AnonCase,
   type ServiceArea,
 } from '@/lib/japan-ninja'
+import { serviceLinkByAreaKey } from '@/lib/ninja-detail'
 import { CtaButton, Eyebrow, H2, MoreLink, Pose, SectionHead, W, container, delay } from './ui'
+
+const OVERVIEW_PATH = '/en/launch-ninja/overview'
 
 // LAUNCH NINJA のセクション部品。LP では要約（compact）、下層ページでは全文（full）を使う。
 
@@ -535,7 +538,12 @@ export function CtaBand() {
             <p className="mt-2 text-[15px] text-white/85">Tell us about your product. We reply within 2 business days with a free one-page Japan Scan.</p>
           </div>
         </div>
-        <CtaButton light className="shrink-0" placement="page_end" ctaId="ninja_band" />
+        <div className="flex shrink-0 flex-col items-center gap-3 md:items-end">
+          <CtaButton light placement="page_end" ctaId="ninja_band" />
+          <Link href={`${OVERVIEW_PATH}#get-pdf`} data-cta="ninja_overview_band" className="text-[14px] font-semibold text-white underline decoration-white/50 underline-offset-4 hover:decoration-white">
+            Not ready to talk? Get the 3-minute overview (PDF)
+          </Link>
+        </div>
       </div>
     </section>
   )
@@ -559,7 +567,15 @@ function ServiceAreaCard({ a, i, full }: { a: ServiceArea; i: number; full: bool
         <p className="truncate text-[12px] text-[#595959]">{c.name}</p>
       </div>
       <div className="flex flex-1 flex-col p-5">
-        <h3 className="font-mincho text-[20px] font-bold leading-[1.3]">{a.title}</h3>
+        <h3 className="font-mincho text-[20px] font-bold leading-[1.3]">
+          {serviceLinkByAreaKey[a.key] ? (
+            <Link href={serviceLinkByAreaKey[a.key]} className="underline decoration-sumi/25 underline-offset-4 hover:text-beni">
+              {a.title}
+            </Link>
+          ) : (
+            a.title
+          )}
+        </h3>
         <p className="mt-1.5 text-[14.5px] font-bold leading-[1.45]" style={{ color: c.color }}>
           {a.headline}
         </p>
@@ -731,7 +747,11 @@ export function AnonCaseCard({ c, n, detailed }: { c: AnonCase; n: number; detai
       </div>
       <div className="flex flex-1 flex-col p-5 md:p-6">
         <p className="font-inter text-[11px] font-bold uppercase tracking-[0.2em] text-beni">{c.product}</p>
-        <h3 className="mt-2 font-mincho text-[19px] font-bold leading-[1.4]">{c.title}</h3>
+        <h3 className="mt-2 font-mincho text-[19px] font-bold leading-[1.4]">
+          <Link href={`/en/launch-ninja/case-studies/${c.key}`} className="hover:text-beni">
+            {c.title}
+          </Link>
+        </h3>
         {detailed && <p className="mt-3 text-[15px] leading-[1.75] text-[#444]">{c.summary}</p>}
         <ul className={`mt-4 grid gap-2 ${c.stats.length > 3 ? 'grid-cols-2' : 'grid-cols-3'}`}>
           {c.stats.map((s) => (
@@ -762,6 +782,11 @@ export function AnonCaseCard({ c, n, detailed }: { c: AnonCase; n: number; detai
             ))}
           </ul>
         )}
+        <p className="pt-4">
+          <Link href={`/en/launch-ninja/case-studies/${c.key}`} className="inline-flex items-center gap-1.5 text-[13.5px] font-bold text-beni hover:text-beni-deep">
+            Read the case study <ArrowRight size={14} aria-hidden="true" />
+          </Link>
+        </p>
       </div>
     </article>
   )

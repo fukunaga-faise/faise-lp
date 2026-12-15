@@ -16,7 +16,7 @@ export default function Page() {
       name: 'Japan launch case studies',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: ninjaPage('case').h1, url: `${SITE_URL}${ninjaPage('case').path}` },
-        ...moreCases.map((c, i) => ({ '@type': 'ListItem', position: i + 2, name: c.title, url: `${url}#${c.key}` })),
+        ...moreCases.map((c, i) => ({ '@type': 'ListItem', position: i + 2, name: c.title, url: `${url}/${c.key}` })),
       ],
     },
   ]

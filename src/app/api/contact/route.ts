@@ -148,6 +148,28 @@ ${SITE_URL}`,
   }
 }
 
+// 資料請求の自動返信（PDF のリンク付き）
+function overviewReply(name: string) {
+  return {
+    subject: 'Your LAUNCH NINJA overview (PDF) — Faise Inc.',
+    text: `Hello ${name},
+
+Thank you for your interest in LAUNCH NINJA by Faise.
+Here is the 3-minute overview you requested:
+${SITE_URL}/downloads/launch-ninja-overview.pdf
+
+If you'd like to talk about your product, just reply to this email. We can also send you a free one-page Japan Scan within 2 business days:
+${SITE_URL}/en/launch-ninja#scan
+
+Privacy policy: ${SITE_URL}/en/launch-ninja/privacy
+
+LAUNCH NINJA by Faise
+Faise Inc.
+4-18-25 Oi, Shinagawa-ku, Tokyo
+${SITE_URL}/en/launch-ninja`,
+  }
+}
+
 export async function POST(req: NextRequest) {
   let body: Record<string, unknown>
   try {
@@ -165,6 +187,7 @@ export async function POST(req: NextRequest) {
   const formName = oneLine(body.form_name, 40)
   const articleSlug = oneLine(body.article_slug, 80)
   const isArticleScan = formName === 'article_scan'
+  const isOverviewPdf = formName === 'overview_pdf'
   const isJapanLaunch = body.inquiryType === 'japan-launch'
   const company = oneLine(body.company, 200)
   const website = oneLine(body.website, 500)
@@ -172,7 +195,9 @@ export async function POST(req: NextRequest) {
   if (!name || !isEmail(email)) {
     return NextResponse.json({ error: '必須項目を入力してください' }, { status: 400 })
   }
-  if (isArticleScan) {
+  if (isOverviewPdf) {
+    // 資料請求は名前とメールだけ
+  } else if (isArticleScan) {
     if (!isWebUrl(website)) return NextResponse.json({ error: '必須項目を入力してください' }, { status: 400 })
   } else if (!message && !isJapanLaunch) {
     return NextResponse.json({ error: '必須項目を入力してください' }, { status: 400 })
@@ -182,7 +207,9 @@ export async function POST(req: NextRequest) {
   const pageUrl = fromPage.startsWith('/') ? `${SITE_URL}${fromPage.split('?')[0]}` : fromPage
   const source = sourceLines(body, fromPage, pageUrl)
   const subject = (
-    isArticleScan
+    isOverviewPdf
+      ? `【資料請求・英語】${company || name} 様が LAUNCH NINJA の3分資料（PDF）を請求`
+      : isArticleScan
       ? `【Japan Scan・記事】${name} 様より（${articleSlug || fromPage}）`
       : isJapanLaunch
         ? `【Japan Launch${isEnglish ? '・英語' : ''}】${company || name} 様より Japan Fit Check のお申し込み`
@@ -191,7 +218,18 @@ export async function POST(req: NextRequest) {
     .replace(/[\r\n]+/g, ' ')
     .slice(0, 180)
 
-  const adminText = isArticleScan
+  const adminText = isOverviewPdf
+    ? [
+        '問い合わせ種別: 資料請求（LAUNCH NINJA 3分資料・PDF）',
+        'フォーム: overview_pdf',
+        '※ 相談の前段階の見込み客です。2営業日以内に、こちらから一度ご連絡ください。',
+        ...source,
+        '',
+        `お名前: ${name}`,
+        `会社名・ブランド名: ${orBlank(company)}`,
+        `メールアドレス: ${email}`,
+      ].join('\n')
+    : isArticleScan
     ? [
         '問い合わせ種別: Japan Scan（英語ガイド記事）',
         'フォーム: article_scan',
@@ -259,7 +297,7 @@ export async function POST(req: NextRequest) {
 
   // 自動返信の失敗は、オーナーへの通知も画面上の成功も壊さない。
   if (sendAutoReply) {
-    const reply = autoReply({ name, isEnglish: isEnglish || isArticleScan, isJapanLaunch: isJapanLaunch || isArticleScan })
+    const reply = isOverviewPdf ? overviewReply(name) : autoReply({ name, isEnglish: isEnglish || isArticleScan, isJapanLaunch: isJapanLaunch || isArticleScan })
     try {
       const result = await resend.emails.send({
         from,

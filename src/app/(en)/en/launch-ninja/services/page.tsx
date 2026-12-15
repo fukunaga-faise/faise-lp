@@ -1,5 +1,6 @@
 import SubPage, { subPageMetadata } from '@/components/ninja/SubPage'
 import { FaqSection, LaunchPlanSection, PricingSection, ServiceSection } from '@/components/ninja/sections'
+import { ServiceIndex } from '@/components/ninja/detail'
 import { LP_PATH, ninjaFaq, ninjaPage, pricing, service } from '@/lib/japan-ninja'
 import { SITE_URL, ORG_ID } from '@/lib/site'
 
@@ -39,6 +40,7 @@ export default function Page() {
   return (
     <SubPage page="services" ld={ld} lead={service.lead}>
       <ServiceSection full />
+      <ServiceIndex />
       <LaunchPlanSection />
       <PricingSection />
       <FaqSection items={faq} title="Questions about services and pricing" more />

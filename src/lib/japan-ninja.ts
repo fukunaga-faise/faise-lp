@@ -79,6 +79,33 @@ export const ninjaPages = [
     h1: 'FAQ: marketing and selling in Japan with LAUNCH NINJA',
     crumb: 'FAQ',
   },
+  {
+    key: 'founder',
+    path: '/en/launch-ninja/founder',
+    navLabel: 'Founder',
+    title: 'Haruto Fukunaga, CEO of Faise Inc. — Founder of LAUNCH NINJA',
+    description: 'Haruto Fukunaga is the CEO of Faise Inc. and founder of LAUNCH NINJA, a Tokyo marketing agency for overseas brands. Former Sony marketer and Katana marketer, raised partly in the United States.',
+    h1: 'Haruto Fukunaga, CEO of Faise Inc. and founder of LAUNCH NINJA',
+    crumb: 'Founder',
+  },
+  {
+    key: 'reviews',
+    path: '/en/launch-ninja/reviews',
+    navLabel: 'Reviews & reputation',
+    title: 'Faise Inc. Reviews & Reputation: Is LAUNCH NINJA Legit? | LAUNCH NINJA',
+    description: 'Checking Faise Inc. and LAUNCH NINJA before you work with us? Here is what you can verify yourself — company registration, our founder, named results — and what we keep confidential, and why.',
+    h1: 'Faise Inc. reviews and reputation: what you can check before working with us',
+    crumb: 'Reviews & reputation',
+  },
+  {
+    key: 'overview',
+    path: '/en/launch-ninja/overview',
+    navLabel: '3-minute overview (PDF)',
+    title: 'LAUNCH NINJA in 3 Minutes: Company Overview for Overseas Brands (PDF) | Faise',
+    description: 'A 3-minute overview of LAUNCH NINJA by Faise, a Tokyo marketing agency for overseas brands: who we help, services, how a Japan launch runs, fee models and results. Read it here or get the PDF.',
+    h1: 'LAUNCH NINJA in 3 minutes: company overview',
+    crumb: '3-minute overview',
+  },
 ] as const
 export type NinjaPageKey = (typeof ninjaPages)[number]['key']
 export const ninjaPage = (key: NinjaPageKey) => ninjaPages.find((p) => p.key === key)!
@@ -88,7 +115,7 @@ export const ninjaNav = [
   { label: 'About', href: '/en/launch-ninja/about' },
   { label: 'Influencers', href: '/en/launch-ninja/influencer-marketing' },
   { label: 'Case', href: '/en/launch-ninja/case-studies' },
-  { label: 'Service', href: '/en/launch-ninja#service' },
+  { label: 'Services', href: '/en/launch-ninja/services' },
   { label: 'Guides', href: '/en/launch-ninja/guide' },
   { label: 'FAQ', href: '/en/launch-ninja/faq' },
 ]

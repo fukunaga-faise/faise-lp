@@ -156,7 +156,7 @@ export default function JapanGuidePage({ params }: { params: { slug: string } })
         datePublished: g.published,
         dateModified: g.updated,
         image: `${SITE_URL}${cover.src}`,
-        author: { '@type': 'Person', '@id': FOUNDER_ID, name: GUIDE_AUTHOR.name, jobTitle: GUIDE_AUTHOR.jobTitle, worksFor: { '@id': ORG_ID }, sameAs: [FOUNDER_LINKEDIN_URL] },
+        author: { '@type': 'Person', '@id': FOUNDER_ID, name: GUIDE_AUTHOR.name, jobTitle: GUIDE_AUTHOR.jobTitle, worksFor: { '@id': ORG_ID }, url: `${SITE_URL}/en/launch-ninja/founder`, sameAs: [FOUNDER_LINKEDIN_URL] },
         publisher: { '@id': ORG_ID },
         about: { '@id': `${SITE_URL}${JAPAN_LAUNCH_PATH_EN}#service` },
       },

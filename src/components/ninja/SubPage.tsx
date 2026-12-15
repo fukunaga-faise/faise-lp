@@ -6,14 +6,17 @@ import { ScrollFx, StickyCta } from '@/components/NinjaFx'
 import { display, serif } from '@/lib/jl-fonts-en'
 import { SITE_URL, ORG_ID } from '@/lib/site'
 import { CTA_LABEL, CTA_SHORT, LP_PATH, NINJA_NAME, ninjaNav, ninjaPage, type NinjaPageKey } from '@/lib/japan-ninja'
+import type { PageMeta } from '@/lib/ninja-detail'
 import { CtaBand } from './sections'
 import { CONTACT_HREF, NinjaFooter, container } from './ui'
 
 // LAUNCH NINJA の下層ページ共通の枠：ヘッダー・パンくず・ページ見出し・問い合わせ帯・フッター・構造化データ
 const OG = '/og/launch-ninja.jpg'
 
-export function subPageMetadata(key: NinjaPageKey): Metadata {
-  const p = ninjaPage(key)
+const resolve = (page: NinjaPageKey | PageMeta): PageMeta => (typeof page === 'string' ? ninjaPage(page) : page)
+
+export function subPageMetadata(key: NinjaPageKey | PageMeta): Metadata {
+  const p = resolve(key)
   return {
     title: { absolute: p.title },
     description: p.description,
@@ -31,13 +34,13 @@ export default function SubPage({
   pageType = 'WebPage',
   children,
 }: {
-  page: NinjaPageKey
+  page: NinjaPageKey | PageMeta
   lead: string
   ld?: Record<string, unknown>[]
   pageType?: string
   children: React.ReactNode
 }) {
-  const p = ninjaPage(page)
+  const p = resolve(page)
   const url = `${SITE_URL}${p.path}`
   const graph = {
     '@context': 'https://schema.org',
@@ -49,7 +52,7 @@ export default function SubPage({
         name: p.title,
         description: p.description,
         inLanguage: 'en',
-        dateModified: '2026-12-06',
+        dateModified: '2026-12-15',
         isPartOf: { '@id': `${SITE_URL}/#website` },
         about: { '@id': `${SITE_URL}${LP_PATH}#service` },
         publisher: { '@id': ORG_ID },
@@ -61,7 +64,8 @@ export default function SubPage({
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Faise', item: SITE_URL },
           { '@type': 'ListItem', position: 2, name: NINJA_NAME, item: `${SITE_URL}${LP_PATH}` },
-          { '@type': 'ListItem', position: 3, name: p.crumb, item: url },
+          ...(p.parent ? [{ '@type': 'ListItem', position: 3, name: p.parent.name, item: `${SITE_URL}${p.parent.path}` }] : []),
+          { '@type': 'ListItem', position: p.parent ? 4 : 3, name: p.crumb, item: url },
         ],
       },
       ...ld,
@@ -84,6 +88,14 @@ export default function SubPage({
               {NINJA_NAME}
             </Link>
             <ChevronRight size={13} strokeWidth={1.5} aria-hidden="true" />
+            {p.parent && (
+              <>
+                <Link href={p.parent.path} className="hover:text-white">
+                  {p.parent.name}
+                </Link>
+                <ChevronRight size={13} strokeWidth={1.5} aria-hidden="true" />
+              </>
+            )}
             <span aria-current="page" className="text-white">
               {p.crumb}
             </span>
