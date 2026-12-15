@@ -966,6 +966,7 @@ export const japanGuides: Guide[] = [
           'In this model, your sales setup stays as it is. You, or your existing Japanese distributor, continue to sell through your Amazon Japan listings, Rakuten shop, online store or retail partners. The agency runs marketing in Japan: localization of your message and product pages, influencer marketing, ad creatives and paid campaigns.',
           'This model often suits brands that already sell in Japan but whose sales are flat, or that work with a distributor strong on distribution but not on consumer marketing. There is no change of sales partner, and you keep full control over your brand and channels.',
           'The point to plan is coordination. If a distributor runs your storefronts, agree early who updates product pages, who answers customer questions that come from campaigns, and how the results of marketing are shared between you. For how agencies price their work and how to compare them, see How to choose a marketing agency in Japan.',
+          'If you are deciding between an agency and a permanent hire, see [Marketing agency in Japan vs hiring a country manager](/en/launch-ninja/guide/marketing-agency-vs-country-manager-japan).',
         ],
       },
       {
@@ -2453,6 +2454,7 @@ export const japanGuides: Guide[] = [
         h2: '4. An evaluation checklist',
         body: [
           'Use the same checklist on every firm, including a boutique like ours. A credentials deck is not a substitute for answers about this product. How to localize your brand for Japan: a checklist for overseas brands is a useful attachment to the brief: it shows a firm whether you care about a rewrite or a translation.',
+          'Weighing an agency against a permanent hire? Read [Marketing agency in Japan vs hiring a country manager](/en/launch-ninja/guide/marketing-agency-vs-country-manager-japan).',
         ],
         checklist: {
           title: 'Before you shortlist',
@@ -2921,6 +2923,110 @@ export const japanGuides: Guide[] = [
       { q: 'Should an overseas brand start with Amazon Japan or Rakuten?', a: 'It depends on the product and your team. Amazon suits products people find by searching and that have clear specifications. Rakuten suits brands that want their own shop and campaigns and can operate in Japanese. Many brands start with one marketplace plus their own store.' },
       { q: 'How do we get our first sales on a Japanese ecommerce channel?', a: 'Bring buyers to the page. Content from Japanese creators, genuine early reviews and ads that reuse the best creator posts are the usual combination. A store on its own rarely produces sales.' },
       { q: 'Can LAUNCH NINJA by Faise run our Japan ecommerce launch?', a: 'Yes. We are a Tokyo-based marketing agency that runs Japanese listings, Amazon, Rakuten and online store operations, influencer marketing and ads, with import and certification handled together with partners. Start with the free Japan Scan at faise-inc.com/en/launch-ninja.' },
+    ],
+  },
+  {
+    slug: 'marketing-agency-vs-country-manager-japan',
+    title: 'Marketing Agency in Japan vs Country Manager: Which to Choose?',
+    h1: 'Marketing agency in Japan vs hiring a country manager',
+    description:
+      'Should an overseas brand hire a marketing agency in Japan or a Japan country manager? What each one does, how they differ on cost structure, speed and risk, and when a staged approach (agency first, hire later) makes sense.',
+    lead:
+      'Overseas brands entering Japan often ask whether to hire a marketing agency in Japan or a country manager. The short answer: an agency is usually the faster, lower-commitment way to learn what works, and a country manager makes sense once there is enough Japan business to manage. This guide from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas consumer brands, compares the two on scope, cost structure, speed and risk, and shows how to combine them. We are an agency, so we say plainly where hiring is the better choice.',
+    summary: [
+      'A marketing agency in Japan gives you a team with existing creator relationships and local know-how from day one. A country manager gives you one dedicated person who learns your brand deeply but has to build everything around them.',
+      'Agencies are paid per project, per month, per creative or on performance. A country manager is a fixed, long-term commitment that also needs a legal entity or an employer of record, and a budget for the work they direct.',
+      'For a brand with no Japan sales yet, the common path is agency first, then a hire once demand is proven. For a brand that already sells in Japan at scale, a country manager who directs agencies is often the right next step.',
+      'Whichever you choose, define one owner for Japan decisions, a written scope, and a date to review results.',
+    ],
+    published: '2026-12-15',
+    updated: '2026-12-15',
+    cover: { type: 'typographic' },
+    sections: [
+      {
+        h2: '1. The short answer: agency first, country manager when demand is proven',
+        body: [
+          'A Japan country manager is one person, usually based in Tokyo, who owns your brand’s business in Japan: partners, sales channels, budget and results. A marketing agency in Japan is a team that plans and runs marketing for you, such as influencer campaigns, Japanese content, PR and ads. The two are not direct substitutes. A country manager decides what to do and who does it. An agency does a defined part of the work.',
+          'If you have no sales in Japan yet and are not sure which channel or message will work, an agency lets you test with a small, time-boxed scope before you make a permanent hire. If you already sell in Japan and the work is now coordinating several partners, a country manager is often worth the commitment. Many brands do both in sequence.',
+        ],
+      },
+      {
+        h2: '2. What each option actually gives you',
+        table: {
+          caption: 'Agency vs country manager at a glance',
+          head: ['', 'Marketing agency in Japan', 'Country manager'],
+          rows: [
+            ['What you get', 'A team: strategy, Japanese content, creators, PR, ads, marketplace operations (varies by firm)', 'One person who owns Japan results and directs partners'],
+            ['Speed to start', 'Weeks, if the firm already has creators and templates', 'Months: search, hiring, onboarding, and a legal and payroll set-up'],
+            ['Cost structure', 'One-time, monthly, per creative or performance-based fees, plus ad spend', 'A long-term fixed commitment, plus the budget for the work they commission'],
+            ['Commitment', 'Can be a short pilot with a written scope', 'Long-term; hard to reverse'],
+            ['Breadth of skills', 'Several specialists, but only in the firm’s service areas', 'One person’s experience, which may not cover creators, PR and ads equally'],
+            ['Control and brand depth', 'Depends on how closely you work with the firm', 'High: dedicated to your brand, in your team’s time zone and chat'],
+          ],
+        },
+        body: [
+          'Neither is better in the abstract. The question is which risk you would rather carry first: paying for a team before you know what works, or hiring a person before you know what to ask them to build.',
+        ],
+      },
+      {
+        h2: '3. When a marketing agency in Japan is the better first step',
+        body: ['An agency usually fits when:'],
+        list: [
+          'You have no Japan sales yet, or only a few, and need to find out which channel and message work.',
+          'Your product needs Japanese creator content, localization and a launch plan more than it needs daily management.',
+          'You cannot yet justify a permanent hire, or you do not want to set up an entity in Japan.',
+          'You want to test quickly with a defined scope, such as a single product launch, and decide afterwards.',
+        ],
+      },
+      {
+        h2: '4. When a country manager is the better step',
+        body: ['A country manager usually fits when:'],
+        list: [
+          'You already sell in Japan and the work is now coordinating distributors, marketplaces, agencies and customer support.',
+          'Japan is a long-term market for your company, with budget to match.',
+          'You need someone who can negotiate with Japanese retailers and partners in person on your behalf.',
+          'You are comfortable setting goals for, and managing, a senior hire from abroad.',
+        ],
+        callout: {
+          kind: 'caution',
+          title: 'Watch for the single point of failure',
+          text: 'A country manager is one person. If they leave, the knowledge and relationships leave too, so keep brand assets, accounts, partner contracts and creator relationships in your company’s name and well documented. The same applies to an agency: make sure you own the accounts and content it creates.',
+        },
+      },
+      {
+        h2: '5. How the two work together',
+        body: [
+          'The strongest set-up for many brands is both: a country manager who owns the plan and the budget, and an agency that executes the marketing. The manager brings brand depth and decision-making. The agency brings creators, a production team and daily operations. This split also makes it easier to change agencies later, because the manager holds the strategy.',
+          'If you are not ready to hire, a good agency can act as your interim Japan lead: one named contact, a written plan and a regular review. Then, when volume justifies it, you hire a manager who inherits a documented plan rather than a blank page.',
+        ],
+      },
+      {
+        h2: '6. Questions to answer before you decide',
+        body: [],
+        ordered: true,
+        list: [
+          'Do we have Japan sales yet, and what do we need to learn first?',
+          'Who will make decisions about Japan in our company, and how quickly can they reply?',
+          'What is the first 90-day goal, and can a short pilot test it?',
+          'Which work needs to be done in Japanese every day, such as customer messages, pages and creator coordination, and who will do it?',
+          'Which accounts, content and contracts must sit in our company’s name from the start?',
+        ],
+      },
+      {
+        h2: '7. How LAUNCH NINJA by Faise fits',
+        body: [
+          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas brands. One bilingual team handles Japanese influencer marketing, website and social localization, PR and crowdfunding, performance marketing, and Amazon, Rakuten and online store operations. Import, certification, logistics and customer support are handled together with partners. You can hire us for just the services you need, as a package, or through an Exclusive License for Japan. In our network are more than 1,000 Japanese influencers with 9M+ combined followers, and we have supported 40+ product launches in Japan.',
+          'For Cyspera by scientis, we led the Japan launch, covering localization, our own online store, ads, influencers and delivery, and sold more than 10,000 units within three months of launch. If you are weighing an agency against a hire, the free one-page Japan Scan shows what we would do first. For how to compare agencies, see [Marketing agencies in Japan: how to choose](/en/launch-ninja/guide/choose-marketing-agency-japan).',
+        ],
+        caseStudy: true,
+      },
+    ],
+    faq: [
+      { q: 'Should I hire a marketing agency in Japan or a country manager?', a: 'If you have little or no Japan business yet, start with a marketing agency on a small, defined scope, because it is faster and easier to reverse. Hire a country manager once there is enough Japan business to manage, and let them direct the agency or agencies.' },
+      { q: 'What is the difference between a marketing agency and a country manager in Japan?', a: 'A country manager is one person who owns your Japan business, including partners, channels, budget and results. A marketing agency is a team that carries out defined marketing work such as influencer campaigns, Japanese content, PR and ads. One decides and coordinates, the other executes.' },
+      { q: 'Do I need a legal entity in Japan to hire a country manager?', a: 'Employing someone in Japan generally requires a Japanese entity or an employer of record service. Confirm the exact set-up with a legal or HR specialist. An agency can start without any entity on your side.' },
+      { q: 'Can a marketing agency act as my Japan lead?', a: 'Yes, for a time. A good agency can act as your day-to-day Japan contact with a written plan and regular reviews. Make sure you own the accounts and content, so a later in-house hire inherits a documented plan.' },
+      { q: 'How does LAUNCH NINJA by Faise work with overseas brands?', a: 'We are a Tokyo-based marketing agency with a bilingual team. You can hire us for individual services, a package, or an Exclusive License for Japan. Start with the free Japan Scan at faise-inc.com/en/launch-ninja.' },
     ],
   },
 ]

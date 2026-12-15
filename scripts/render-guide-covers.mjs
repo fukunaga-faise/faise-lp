@@ -20,6 +20,8 @@ const TITLES = [
   ['sell-on-amazon-japan', 'How to sell on Amazon Japan as an overseas brand'],
   ['localize-brand-japan', 'How to localize your brand for Japan: a checklist for overseas brands'],
   ['pse-giteki-japan', 'PSE and Giteki: certification basics for gadget brands selling in Japan'],
+  ['japan-ecommerce-market-entry', 'The best way to enter the Japan ecommerce market'],
+  ['marketing-agency-vs-country-manager-japan', 'Marketing agency in Japan vs hiring a country manager'],
 ]
 
 function variant(slug) {
