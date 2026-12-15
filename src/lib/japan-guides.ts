@@ -97,6 +97,301 @@ const REG_NOTE =
 
 export const japanGuides: Guide[] = [
   {
+    slug: 'anker-japan-success-case',
+    title: 'How Anker Won in Japan: Lessons for Overseas Brands',
+    h1: 'How Anker won in Japan: lessons for overseas brands',
+    description:
+      'A case study of how Anker, the charging and gadget brand, grew in Japan from its first Amazon.co.jp listing in 2012 and the founding of Anker Japan in January 2013, based on public sources: Nikkei xTrend, Japanese trade media, the company’s website and its Hong Kong listing document. Five lessons for overseas brands on channel focus, Japanese reviews, in-house customer support, testing small and adding stores later.',
+    lead:
+      'Search Amazon Japan for a power bank or a charger, and Anker is likely to be among the results. It is not a luxury brand, yet many Japanese shoppers ask for it by name. This case study from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas brands, traces how Anker grew in Japan using only public information, and turns the story into five lessons you can apply to your own Japan launch. Faise and LAUNCH NINJA have no relationship with Anker, Anker Innovations or Anker Japan and were not involved in the brand’s growth in Japan.',
+    summary: [
+      'Anker started selling on **Amazon.co.jp in May 2012** and set up **Anker Japan in January 2013**. Nikkei xTrend reports its Japan sales grew from about **¥0.9 billion in 2013 to over ¥21 billion in 2020**.',
+      'Five features stand out: **Amazon first**, **Japanese reviews used to fix products**, **in-house customer support**, **small test batches**, and **stores added only after the brand was known online**.',
+      'The reusable idea: **pick one place to win first, and build a loop that sends Japanese feedback straight back into the product.**',
+    ],
+    summaryVariant: 'cards',
+    closing: {
+      title: 'Key takeaways',
+      items: [
+        'Channel focus — Start where you can sell with the fewest people and the least infrastructure',
+        'Reviews — Treat strict Japanese reviews as a to-do list, with set fix times',
+        'Support — Keep customer support close to the product team',
+        'Testing — Launch in small batches and scale what the data supports',
+        'Stores — Add physical stores as brand experiences once online trust exists',
+      ],
+    },
+    published: '2026-12-16',
+    updated: '2026-12-16',
+    cover: { type: 'typographic' },
+    thumbnail: {
+      src: '/images/guide/en/thumbs/anker-japan-success-case.jpg',
+      alt: 'A smartphone resting on a black power bank and charging through a short orange cable on a light wooden table',
+      credit: 'Photo: Eleonora Vokueva / Pexels',
+      sourceLabel: 'Pexels',
+      sourceUrl: 'https://www.pexels.com/photo/smartphone-charging-with-power-bank-on-wooden-surface-37475662/',
+    },
+    sections: [
+      {
+        h2: '1. Anker in Japan at a glance',
+        body: [
+          '**Short answer: Anker grew in Japan by selling almost only on Amazon at first, using Japanese reviews and its own customer support to improve products, and adding retail and its own stores once shoppers already knew the name.**',
+          'Anker was founded in China in 2011 by Steven Yang, a former Google engineer, according to ITmedia and GetNavi web. It began selling on Amazon.co.jp in May 2012. Anker Japan Co., Ltd. was set up in January 2013 and, by Amazon Japan’s September 2014 seller newsletter, had five employees.',
+          'Today Japan is one of the group’s biggest markets. In its 2026 Hong Kong listing document, Anker Innovations reports that Japan made up 13.0% of group revenue in 2025 and calls Japan one of its most mature markets.',
+        ],
+        facts: {
+          caption: 'Anker in Japan: key facts (from public sources)',
+          items: [
+            { value: 'May 2012', label: 'Sales begin on Amazon.co.jp', source: 'Netshop Tantosha Forum (February 2015, Japanese)', href: 'https://netshop.impress.co.jp/node/1240' },
+            { value: 'January 2013', label: 'Anker Japan Co., Ltd. founded', source: 'Anker Japan company information', href: 'https://corp.ankerjapan.com/company' },
+            { value: '¥0.9bn → ¥21bn+', label: 'Japan sales, about ¥0.9 billion in 2013 to over ¥21 billion in 2020', source: 'Nikkei xTrend (January 28, 2022, Japanese)', href: 'https://xtrend.nikkei.com/atcl/contents/18/00573/00007/' },
+            { value: '48 stores', label: 'Anker’s own stores in Japan at December 31, 2025 (49 worldwide)', source: 'Anker Innovations, HKEX listing document (July 2026, Chinese)', href: 'https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0702/12224766/sehk26061400117_c.pdf' },
+          ],
+        },
+        callout: {
+          kind: 'point',
+          title: 'Read the company’s claims as claims',
+          text: 'The same listing document says that, citing Frost & Sullivan, Anker ranked first in mobile charging products and second in wireless earphones in Japan by retail sales in 2025. These are the company’s statements, not an independent audit.',
+        },
+      },
+      {
+        h2: '2. How Anker grew in Japan: a timeline',
+        body: [
+          'Anker’s Japan story moves in a clear order: one marketplace first, more product categories next, and physical retail last. The timeline lists only events confirmed in public sources.',
+        ],
+        steps: [
+          { title: 'May 2012: first sales on Amazon.co.jp', text: 'Sold through its own Amazon storefront, AnkerDirect, using Fulfillment by Amazon (FBA).' },
+          { title: 'January 2013: Anker Japan is founded', text: 'Founded by Yoshitsune Ido, who had worked in finance and was drawn to the brand’s products, according to GetNavi web.' },
+          { title: 'September 2014: five people, a category best seller', text: 'Amazon Japan’s seller newsletter lists five employees and an Anker power bank ranked No. 1 in its Amazon best seller category.' },
+          { title: 'May–June 2018: own online store, then own stores', text: 'MarkeZine reports the official online store opened in May 2018 and the first Anker stores, in Minami-Aoyama, Yokohama and elsewhere, from June.' },
+          { title: 'April 2021: Anker Store Co., Ltd. founded', text: 'A separate company to plan, open and run stores.' },
+          { title: 'End of 2025: 48 own stores in Japan', text: 'Plus retail partners such as Yodobashi Camera, named in the listing document.' },
+        ],
+        callout: {
+          kind: 'tip',
+          title: 'What this suggests',
+          text: 'Anker spent about six years online before opening its own stores in Japan. Early on, **doing fewer things well** can be a strategy in itself.',
+        },
+      },
+      {
+        h2: '3. Lesson 1: start where you can win with the fewest resources',
+        body: [
+          '**Anker’s first decision in Japan was to sell on Amazon, not to build its own online store.** Nikkei xTrend calls this an “Amazon first” strategy. A 2025 Nikkei xTrend article adds that, in the early days, more than 90% of Anker Japan’s sales came from Amazon.co.jp.',
+          'Ayumu Sawatari, now CEO of Anker Japan, told MarkeZine in 2019 that the aim was to start the business with the fewest possible people and physical resources. In Nikkei xTrend’s 2022 article he gave two reasons. An own online store needs a full supply chain from order to delivery, with high running costs. And for a brand nobody knows, digital ads tend to bring a high cost per acquisition, leaving less money for the product.',
+          'In 2015, then-president Yoshitsune Ido said FBA let the company outsource stock management, payment collection, shipping and customer service in one system. He added that gadgets are things people want right away, which fits Amazon’s fast delivery.',
+        ],
+        quote: '“If FBA had not been available in Japan, we might never have fully entered the market.” — Yoshitsune Ido, president of Anker Japan, 2015 (translated)',
+        table: {
+          caption: 'What selling through Amazon (FBA) took off a small team’s plate (from public sources)',
+          head: ['Task', 'With an own online store', 'With Amazon and FBA'],
+          rows: [
+            ['Stock, shipping, delivery', 'Build your own warehouse and delivery setup', 'Handled by Amazon, Ido said in 2015'],
+            ['Finding customers', 'Pay for ads to bring people to your site', 'Shoppers already search on Amazon; Ido described them as well informed about new products'],
+            ['Where the money goes', 'Part of the budget goes to running sales infrastructure', 'More can go to developing and improving products (Nikkei xTrend)'],
+          ],
+        },
+        callout: {
+          kind: 'tip',
+          title: 'Apply it to your brand',
+          text: 'Ask whether your product is something Japanese shoppers **compare and want quickly**. If it is, a marketplace-first start can work. Our guide to [selling on Amazon Japan](/en/launch-ninja/guide/sell-on-amazon-japan) covers the setup, and [selling on Rakuten](/en/launch-ninja/guide/sell-on-rakuten-japan) covers the other big marketplace.',
+        },
+      },
+      {
+        h2: '4. Lesson 2: treat Japanese reviews as a to-do list',
+        body: [
+          '**Anker turned strict Japanese reviews into a product-improvement system.** Nikkei xTrend reports that the team tracks the share of reviews at three stars or below against four stars and above on each Amazon product page. When negative reviews rise quickly, it checks the details and asks headquarters for fixes.',
+          'The target speed is a few weeks for packaging and within a few months for hardware. Sawatari said ratings in Japan can drop for reasons unrelated to quality, such as a crushed box. When headquarters asked why such detail mattered, he argued that a product rated four stars in Japan can earn five stars in the US.',
+          'The Soundcore 3 speaker, released in December 2020, is Nikkei xTrend’s example: more output, app-based equalizer settings and a switch to USB-C, all based on Amazon reviews in Japan.',
+        ],
+        flow: {
+          caption: 'How Anker feeds reviews back into products (from Nikkei xTrend)',
+          items: [
+            { title: 'Watch', text: 'Track the share of low and high ratings' },
+            { title: 'Diagnose', text: 'Defect, packaging or usability?' },
+            { title: 'Escalate', text: 'Ask headquarters for a fix' },
+            { title: 'Fix', text: 'Packaging in weeks, hardware in months' },
+            { title: 'Re-check', text: 'Follow the ratings after the change' },
+          ],
+        },
+        callout: {
+          kind: 'point',
+          title: 'Why this matters for overseas brands',
+          text: 'Japanese reviewers often comment on packaging, manuals and small details that other markets ignore. That is free, specific feedback, but only if **someone owns it and has a way to get it to the product team**.',
+        },
+      },
+      {
+        h2: '5. Lesson 3: keep customer support close to the product',
+        body: [
+          '**Anker Japan kept customer support in-house so customer voices could reach product decisions quickly.** In 2018 Ido told GetNavi web that support is always handled by the company’s own full-time employees, who listen to customers and feed what they hear into later products.',
+          'In a 2019 MarkeZine interview, Sawatari described support as a front-line team, not a back office. Staff can decide on their own to send a replacement to a customer in trouble, and can ask development directly to fix issues raised in negative reviews. Ratings are checked daily and analyzed weekly.',
+          'At group level, CEO Steven Yang told ITmedia in 2018 that Anker had more than 100 customer support staff worldwide reading some 350,000 online reviews, with close attention to Japan, then its second-largest market by sales.',
+        ],
+        image: {
+          src: '/images/guide/en/anker-japan-success-case/customer-support-desk.jpg',
+          alt: 'A support agent wearing a headset types on a laptop at a white desk under a black desk lamp, with a grey mug beside him',
+          caption: 'Customer support as a source of product feedback, not only a cost (stock photo, not Anker’s team).',
+          creditText: 'Photo: MART PRODUCTION / Pexels',
+          creditUrl: 'https://www.pexels.com/photo/a-call-center-agent-typing-on-a-laptop-7709113/',
+          width: 1600,
+          height: 1067,
+        },
+      },
+      {
+        h2: '6. Lesson 4: test in small batches, then scale',
+        body: [
+          '**Anker lowered its risk by launching products in small quantities and scaling only what sold.** Ido called it a “hit and away” approach: a new product first goes out in the minimum lot, split across countries, and the sales data decides whether to mass-produce it.',
+          'He also said Anker does not own factories and focuses on development and quality control, so it avoids large equipment investments. Selling through platforms such as Amazon, by the shortest route to customers, avoids layered middleman margins and helps keep prices down.',
+          'MarkeZine describes the same idea in Sawatari’s words: launch a product built on your own hypothesis once safety is assured, and if customers respond well, add spec and color variations.',
+        ],
+        table: {
+          caption: 'What testing small protects you from (from public sources)',
+          head: ['Practice', 'Risk it reduces'],
+          rows: [
+            ['Minimum lot, split across countries', 'Being stuck with unsold stock'],
+            ['Mass production decided by sales data', 'Losses from misjudging demand'],
+            ['No own factories', 'Heavy equipment investment'],
+            ['Variations added after a good response', 'Spreading the budget over options nobody wants'],
+          ],
+        },
+        callout: {
+          kind: 'tip',
+          title: 'Apply it to your brand',
+          text: 'You do not need to localize your whole range at once. Start Japan with **one or two products**, and use a limited first order, a marketplace listing or a [Japanese crowdfunding launch](/en/launch-ninja/guide/makuake-japan-launch) to see what Japanese buyers actually want.',
+        },
+      },
+      {
+        h2: '7. Lesson 5: add stores once people already trust you online',
+        body: [
+          '**Anker opened its own stores in Japan after it was established online, and it uses them mainly to build awareness.** ITmedia reported in 2018 that, even before major electronics chains stocked Anker power banks, shoppers who had heard about them online sometimes came into stores asking for them by name.',
+          'The 2026 listing document is unusually direct about the stores’ role. Revenue from Anker’s own stores was under 1% of the group total, and they are run strategically to raise brand awareness and customer engagement. It explains that Japan’s developed retail infrastructure, and shoppers’ habit of trying electronics in a store before buying, make prime locations in major cities effective for foot traffic and awareness.',
+          'A newer format goes further. In May 2025 Anker opened Anker Store & Cafe in Shiodome, Tokyo, with charging cables at every seat. Nikkei xTrend reports it aims to reach people who did not know Anker yet.',
+        ],
+        flow: {
+          caption: 'How Anker’s channels in Japan widened over time (from public sources)',
+          items: [
+            { title: 'Amazon', text: 'From 2012, the first channel' },
+            { title: 'Own online store', text: 'From May 2018' },
+            { title: 'Retail partners', text: 'Electronics chains such as Yodobashi Camera' },
+            { title: 'Own stores', text: 'From 2018; 48 in Japan by end of 2025' },
+          ],
+        },
+        image: {
+          src: '/images/guide/anker-japan-success-case/anker-store.jpg',
+          alt: 'The bright entrance of an Anker store in an underground shopping street, with chargers and power banks on white shelves',
+          caption: 'Anker Store at Sakae Chika, an underground shopping street in Nagoya. Stores let Japanese shoppers try products before they buy.',
+          creditText: 'Photo: KKPCW (Kyu3) / Wikimedia Commons, CC BY-SA 4.0 (resized)',
+          creditUrl: 'https://commons.wikimedia.org/wiki/File:Anker_Store_%E3%82%B5%E3%82%AB%E3%82%A8%E3%83%81%E3%82%AB.jpg',
+          licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+          width: 1600,
+          height: 834,
+        },
+      },
+      {
+        h2: '8. Five lessons at a glance',
+        body: [
+          'Each lesson becomes a question you can ask about your own product before launching in Japan.',
+        ],
+        lessons: {
+          items: [
+            { title: 'Channel focus', text: 'Win one channel before you add the next.' },
+            { title: 'Reviews', text: 'Decide who reads Japanese reviews and how fast fixes happen.' },
+            { title: 'Support', text: 'Make sure support feedback reaches the people who change the product.' },
+            { title: 'Testing', text: 'Start with a small range and a small first order.' },
+            { title: 'Stores', text: 'Treat physical retail as a way to build awareness once demand exists.' },
+          ],
+        },
+        table: {
+          caption: 'Five lessons from Anker in Japan, and questions for your own brand',
+          head: ['Lesson', 'Anker (from public sources)', 'Question for your brand'],
+          rows: [
+            ['Channel focus', 'Over 90% of early sales on Amazon.co.jp; own online store only from 2018', 'Which single channel will you win first in Japan?'],
+            ['Reviews', 'Tracks rating shares; packaging fixed in weeks, hardware in months', 'Who reads Japanese reviews, and who can change the product?'],
+            ['Support', 'Full-time in-house staff; can send replacements and escalate fixes', 'Does Japanese customer feedback reach your product team?'],
+            ['Testing', 'Minimum lots across countries; scale by data', 'What is your first order size, and what result triggers a reorder?'],
+            ['Stores', 'Own stores from 2018; under 1% of group revenue, run for awareness', 'At what point would a pop-up or store pay off for you?'],
+          ],
+        },
+      },
+      {
+        h2: '9. Applying the Anker playbook on a smaller budget',
+        body: [
+          'Most overseas brands cannot run a Japanese support team or open dozens of stores in year one. The principles still scale down: focus on one channel, listen hard, fix fast, and grow only what works.',
+          'For the bigger picture, read our guides on [how to enter the Japanese market](/en/launch-ninja/guide/japan-market-entry) and [localizing your brand for Japan](/en/launch-ninja/guide/localize-brand-japan). If you sell gadgets, check [PSE and giteki certification](/en/launch-ninja/guide/pse-giteki-japan) early.',
+        ],
+        steps: [
+          { title: 'Pick one channel', text: 'Usually Amazon Japan or Rakuten for gadgets that people compare and want quickly.' },
+          { title: 'Localize the listing', text: 'Native Japanese copy, clear specs, sturdy packaging and a Japanese manual.' },
+          { title: 'Build the feedback loop', text: 'Weekly review checks, a Japanese support inbox, and an owner who reports to the product team.' },
+          { title: 'Grow awareness', text: 'Japanese creators and ads once reviews and stock can support demand.' },
+          { title: 'Add places to try it', text: 'Retail partners, pop-ups or events, when people already search for you.' },
+        ],
+        checklist: {
+          title: 'Before you launch in Japan',
+          items: [
+            'You have chosen one channel to win first.',
+            'Your product meets Japanese certification rules, such as PSE or giteki for electronics, where they apply.',
+            'Your packaging, manual and listing have been checked by a native Japanese speaker.',
+            'Someone reads Japanese reviews every week and can raise fixes with your product team.',
+            'You have a Japanese-language customer support contact.',
+            'Your first order size and reorder rule are set.',
+            'Sponsored influencer posts will carry a clear ad label, such as PR.',
+          ],
+        },
+        callout: {
+          kind: 'caution',
+          title: 'Do not copy a case study directly',
+          items: [
+            'Anker’s path relied on products that people compare and need quickly. Products that must be felt or explained may need stores, samples or creators earlier.',
+            'Relying on one marketplace exposes you to its fees, rules and changes. Plan when you will add other channels.',
+            'Figures are as each source states them. Check the companies’ latest disclosures for current numbers.',
+          ],
+        },
+      },
+      {
+        h2: '10. How LAUNCH NINJA by Faise can help a similar launch',
+        body: [
+          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas consumer brands in gadgets, lifestyle and beauty. We were not part of Anker’s story, but three of its themes are our daily work: choosing where to launch first, building Japanese reviews and word of mouth, and turning Japanese feedback into better messaging.',
+          'We offer two ways of working. With Marketing Only, you keep your current setup and we run your marketing in Japan: localization, influencer marketing, ads, and [Amazon Japan and Rakuten](/en/launch-ninja/services/amazon-japan-rakuten). With an Exclusive License, you grant us the license for Japan and we run the whole launch, from our own online store to retail. Import and certification are handled with partners.',
+          'Our network includes more than 1,000 Japanese influencers with over 9 million followers combined. For a portable power station brand, we cast 100+ creators who showed the product in everyday Japanese life, reaching 50M+ views. For [Cyspera by scientis](/en/launch-ninja/case-studies/cyspera), we sold more than 10,000 units within three months of launch. Those are past results, not guarantees. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and from Katana, where he led marketing for the Immersive Fort Tokyo theme park.',
+          'If you are planning a Japan launch, start with a free Japan Scan through the [form on the LAUNCH NINJA page](/en/launch-ninja#scan). Tell us about your product, and we will give you an honest view of your likely buyers, channels and whether Japan is right for you. You can also read our other case studies on [Yogibo](/en/launch-ninja/guide/yogibo-japan-success-case) and [Kleiner Feigling](/en/launch-ninja/guide/kleiner-feigling-japan-success-case).',
+        ],
+      },
+      {
+        h2: '11. Sources',
+        body: [
+          'This case study is based on the following public sources, checked on December 16, 2026. Figures are quoted as each source states them. Non-English titles are summarized in English.',
+        ],
+        list: [
+          'Nikkei xTrend, why Anker is bought by name: its “Amazon first” strategy (January 28, 2022, Japanese): https://xtrend.nikkei.com/atcl/contents/18/00573/00007/',
+          'Nikkei xTrend, Anker Japan’s KPI design (March 7, 2025, Japanese; opening section): https://xtrend.nikkei.com/atcl/contents/18/01134/00006/',
+          'Nikkei xTrend, Anker opens a café with charging at every seat (June 19, 2025, Japanese): https://xtrend.nikkei.com/atcl/contents/casestudy/00012/01682/',
+          'Netshop Tantosha Forum, how Anker uses Fulfillment by Amazon (February 18, 2015, Japanese): https://netshop.impress.co.jp/node/1240',
+          'Amazon Japan, Amazon Marketplace monthly newsletter Vol. 8, seller story: Anker Japan (September 26, 2014, Japanese): https://prtimes.jp/main/html/rd/p/000000265.000004612.html',
+          'GetNavi web, why Anker Japan grew so fast in five years (July 23, 2018, Japanese): https://getnavi.jp/appliances/275218/',
+          'ITmedia NEWS, interview with Anker CEO Steven Yang and Anker Japan’s Yoshitsune Ido (November 9, 2018, Japanese): https://www.itmedia.co.jp/news/articles/1811/09/news036.html',
+          'MarkeZine (CommerceZine), Anker widens its channels after success in e-commerce (November 5, 2019, Japanese): https://markezine.jp/article/detail/66037',
+          'Anker Japan, company information (Japanese): https://corp.ankerjapan.com/company',
+          'Anker Innovations, listing document filed with the Hong Kong Stock Exchange (July 2, 2026, Chinese): https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0702/12224766/sehk26061400117_c.pdf',
+          'Photo credits — Hero image: smartphone charging from a power bank. Photo: Eleonora Vokueva / Pexels (Pexels License, resized): https://www.pexels.com/photo/smartphone-charging-with-power-bank-on-wooden-surface-37475662/',
+          'Photo credits — Customer support desk. Photo: MART PRODUCTION / Pexels (Pexels License, resized): https://www.pexels.com/photo/a-call-center-agent-typing-on-a-laptop-7709113/',
+          'Photo credits — Anker Store Sakae Chika, Nagoya. Photo: KKPCW (Kyu3) / Wikimedia Commons, CC BY-SA 4.0 (resized; this adapted image is shared under the same license): https://commons.wikimedia.org/wiki/File:Anker_Store_%E3%82%B5%E3%82%AB%E3%82%A8%E3%83%81%E3%82%AB.jpg (license: https://creativecommons.org/licenses/by-sa/4.0/)',
+        ],
+        callout: {
+          kind: 'point',
+          title: 'Disclaimer',
+          text: 'This article introduces a case based on public information. Faise and LAUNCH NINJA are not affiliated with Anker, Anker Innovations, Anker Japan or Anker Store. Product and brand names belong to their respective owners. Where we say a source “describes” or “suggests” something, or draw a lesson, the text includes interpretation by that source or by us.',
+        },
+      },
+    ],
+    faq: [
+      { q: 'When did Anker enter Japan?', a: 'Anker began selling on Amazon.co.jp in May 2012, and its Japanese company, Anker Japan Co., Ltd., was founded in January 2013. The sales start date is from Netshop Tantosha Forum (2015) and Amazon Japan’s 2014 seller newsletter; the founding date is from Anker Japan’s company information.' },
+      { q: 'Why did Anker succeed in Japan?', a: 'From public sources, five features stand out: an Amazon-first start, Japanese reviews used to improve products, in-house customer support, small test batches before scaling, and own stores added only after the brand was known online. This is an interpretation of public information, not a strategy Anker has published as its reasons for success.' },
+      { q: 'How big is Anker in Japan?', a: 'Nikkei xTrend reported that Anker’s Japan sales grew from about ¥0.9 billion in 2013 to over ¥21 billion in 2020. Anker Innovations’ 2026 listing document says Japan was 13.0% of group revenue in 2025, with 48 of its 49 own stores in Japan. Check the latest official disclosures for current figures.' },
+      { q: 'Is Anker a Japanese company?', a: 'No. Anker was founded in China in 2011, and the listed group company is Anker Innovations. Its business in Japan is run by Anker Japan Co., Ltd., founded in January 2013.' },
+      { q: 'What can overseas brands learn from Anker’s success in Japan?', a: 'Pick one channel to win first, treat Japanese reviews and support requests as product feedback with set fix times, launch small and scale what sells, and add physical retail once people already search for you. Whether each step fits depends on your product.' },
+      { q: 'Was LAUNCH NINJA or Faise involved in Anker’s growth in Japan?', a: 'No. Faise and LAUNCH NINJA have no relationship with Anker, Anker Innovations or Anker Japan. This article is a case study based on public information, and it ends with how LAUNCH NINJA by Faise can support a similar launch for other overseas brands.' },
+    ],
+  },
+  {
     slug: 'japanese-instagram-marketing-overseas-brands',
     title: 'Instagram Marketing in Japan for Overseas Brands',
     h1: 'Instagram marketing in Japan for overseas brands',
