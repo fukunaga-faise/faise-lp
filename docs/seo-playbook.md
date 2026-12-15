@@ -40,6 +40,27 @@ At least one inquiry from an overseas brand every two days, through the form at 
   - Next: check its CTR after 2–4 weeks.
 - "japanese tips for content creators" is creator-side intent, not buyers. Don't chase it.
 
+## Site structure: one topic per page (rebuilt 2026-12-15)
+Based on an X article on AI-search site structure (a 3-page site rebuilt into ~20 pages; the case was a company helping overseas brands enter Japan, as we do).
+- Services, one page each:
+  - /en/launch-ninja/influencer-marketing
+  - /en/launch-ninja/services/{japanese-localization, japan-pr-crowdfunding, japan-ads-management, amazon-japan-rakuten, exclusive-distribution-japan}
+  - Data lives in src/lib/ninja-detail.ts.
+- Cases, one page each:
+  - /en/launch-ninja/case-studies/{cyspera, translation-earbuds, power-station, ergonomic-chair}
+  - Add a new case only when the user provides the facts.
+- People and trust pages:
+  - /en/launch-ninja/founder, for searches like "Haruto Fukunaga" and "Faise CEO".
+  - /en/launch-ninja/reviews, for searches like "Faise reviews" and "LAUNCH NINJA legit". It holds verifiable facts only, with no ratings or testimonials.
+- Two entry points:
+  - Japan Scan (contact).
+  - 3-minute overview: /en/launch-ninja/overview, plus the PDF at public/downloads/launch-ninja-overview.pdf.
+  - The PDF is built from docs/overview-pdf/launch-ninja-overview.html with headless Chrome; the command is in the file header.
+  - Overview requests arrive as form_name=overview_pdf; follow up on each one personally.
+- Backlog from the article:
+  - Comparison pages such as "best Japan market entry agencies" and "Japan marketing agency for overseas brands" (P3).
+  - Turn founder videos or posts into articles, once the user shares them.
+
 ## Rules (always)
 - Only facts already published on the site. Never invent numbers, case studies, logos or testimonials.
 - No client company names, product brand names, logos or creator handles.
