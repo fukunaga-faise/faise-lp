@@ -17,3 +17,9 @@
 - Internal links added from choose-marketing-agency-japan and exclusive-license-vs-marketing-only-japan. Added OG PNGs for this guide and for japan-ecommerce-market-entry (was missing) via scripts/render-guide-covers.mjs.
 - tsc/build passed; pushed to master (c675316). Production fetch and IndexNow blocked by the sandbox proxy, so not verified live.
 - Backlog: check CTR of influencer guide (after 2–4 weeks); Type D for 'japanese tips for content creators'; distributor/importer guide; TikTok; budget thinking; crowdfunding (no platform names); consumer behavior; PR; support & returns; Type B FAQPage/llms.txt entries for the English guides.
+
+## 2026-12-16 (JST) — P4, Type A: new guide (scheduled run)
+- Added /en/launch-ninja/guide/customer-support-japan-overseas-brands ("Customer support in Japan for overseas brands"), P4 (localization & Japanese consumers). Pre-launch checklist, channel table, returns/warranty wording, support-to-listing feedback loop, in-house vs partner vs distributor, FAQ (5), CTA via caseStudy block. No prices, no client names beyond the existing Anker guide link.
+- Internal link added from localize-brand-japan (section 4). OG PNG added via render-guide-covers.mjs (only the new PNG committed; re-rendering others changed them, so reverted). Added to public/llms.txt.
+- tsc/build passed; pushed to master (f924dc0); Vercel deployment READY (verified via Vercel connector).
+- Backlog: P1 next (e.g. influencer marketing examples / choosing creators in Japan, disclosure rules); check CTR of influencer guide (2–4 weeks); Type D for 'japanese tips for content creators'; distributor/importer guide; TikTok; budget thinking; crowdfunding (no platform names); consumer behavior; PR; Type B FAQPage entries for other English guides.
