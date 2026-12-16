@@ -4,12 +4,14 @@ import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import { trackCtaClick } from '@/lib/analytics'
 import { useLanguage, type Lang } from '@/lib/language'
-import { phases, services, type Service } from '@/lib/services'
-import { Label, Reveal, container } from './ui'
+import { services, type Service } from '@/lib/services'
+import { Reveal, container } from './ui'
 
 // トップの「サービス」。
-// PC：サービスの一覧表。各サービスがどの段階（考える・つくる・届ける・伸ばす）を担うかを横棒で見せる。
-// スマホ：横にスワイプするカード（縦に長くしない）。
+// 中央寄せの大きな英字見出し → 説明文 → 写真つきの大きなサービスカード、という雑誌的な構図。
+// カードは「写真」と「下に少しずらして重ねた淡色パネル（番号・サービス名・説明・矢印）」の2層。
+// PC：2列で、右列を少し下げて互い違いに並べる。最後のマスは相談カード。
+// スマホ：同じカードを横スワイプで1枚ずつ見せる（縦に長くしない）。
 
 const faqs: Record<Lang, string[]> = {
   ja: [
@@ -27,12 +29,11 @@ const faqs: Record<Lang, string[]> = {
 }
 
 const t = {
-  h2: { ja: ['戦略から実行まで、', '一つのチームで。'], en: ['From strategy to execution,', 'with one team.'] },
+  sub: { ja: 'Faiseが提供するサービス', en: 'What Faise does' },
   lead: {
-    ja: '考えて、つくって、届けて、数字を見て伸ばす。Faiseは、そのすべてを一つのチームで担当します。必要なサービスだけのご依頼も可能です。',
-    en: 'Plan, create, deliver, then grow with the numbers. Faise handles it all as one team — or just the services you need.',
+    ja: ['戦略づくりから、広告・インフルエンサー・SNSの実行まで。', '必要なところだけでも、まとめてでも、一つのチームで支援します。'],
+    en: ['From strategy to ads, influencers and social media —', 'one team for all of it, or just the part you need.'],
   },
-  more: { ja: '詳しく', en: 'More' },
   swipe: { ja: '横にスワイプ', en: 'Swipe' },
   cta: {
     title: { ja: 'どこから始めるか、一緒に考えます。', en: 'Not sure where to start? Let’s work it out together.' },
@@ -50,211 +51,155 @@ const t = {
   },
 }
 
-const phaseIndex = (s: Service) => s.phases.map((id) => phases.findIndex((p) => p.id === id))
-
-// 4段階のうち担当する範囲を横棒で示す
-function PhaseBar({ s, compact = false }: { s: Service; compact?: boolean }) {
-  const idx = phaseIndex(s)
-  const start = Math.min(...idx)
-  const span = Math.max(...idx) - start + 1
+function Arrow() {
   return (
-    <div className="relative grid grid-cols-4">
-      {phases.map((p) => (
-        <span key={p.id} aria-hidden="true" className={`border-l border-dashed border-[#dfe2e8] first:border-l-0 ${compact ? 'h-2' : 'h-3'}`} />
-      ))}
-      <span
-        className={`absolute inset-y-0 rounded-full bg-brand ${compact ? '' : 'shadow-[0_6px_14px_-8px_rgba(37,99,214,0.9)]'}`}
-        style={{ left: `calc(${(start / 4) * 100}% + 4px)`, width: `calc(${(span / 4) * 100}% - 8px)` }}
-      />
-    </div>
+    <span
+      aria-hidden="true"
+      className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-navy text-white transition-all duration-300 group-hover:translate-x-1 group-hover:bg-brand md:h-12 md:w-12"
+    >
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+        <path d="M6 3l5 5-5 5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    </span>
   )
 }
 
-function MobileCarousel({ lang, localize }: { lang: Lang; localize: (h: string) => string }) {
-  const ref = useRef<HTMLUListElement>(null)
-  const [active, setActive] = useState(0)
-
-  useEffect(() => {
-    const el = ref.current
-    if (!el) return
-    const onScroll = () => {
-      const w = (el.firstElementChild as HTMLElement | null)?.offsetWidth ?? 1
-      setActive(Math.min(services.length - 1, Math.round(el.scrollLeft / (w + 12))))
-    }
-    el.addEventListener('scroll', onScroll, { passive: true })
-    return () => el.removeEventListener('scroll', onScroll)
-  }, [])
-
-  const go = (i: number) => {
-    const el = ref.current
-    const card = el?.children[i] as HTMLElement | undefined
-    if (el && card) el.scrollTo({ left: card.offsetLeft - el.offsetLeft, behavior: 'smooth' })
-  }
-
+// 写真＋重ねたパネルのカード。カード全体が詳細ページへのリンク。
+function ServiceCard({ s, lang, href }: { s: Service; lang: Lang; href: string }) {
   return (
-    <div className="lg:hidden">
-      <div className="mb-4 flex items-center justify-between">
-        <p className="font-inter text-[12px] tracking-[0.2em] text-[#999]">
-          <span className="text-[#111]">{String(active + 1).padStart(2, '0')}</span> / {String(services.length).padStart(2, '0')}
-        </p>
-        <div className="flex gap-2">
-          <button type="button" aria-label={lang === 'ja' ? '前へ' : 'Previous'} onClick={() => go(Math.max(0, active - 1))} className="flex h-10 w-10 items-center justify-center rounded-full border border-[#dcdcd8] text-[#333] disabled:opacity-30" disabled={active === 0}>
-            ←
-          </button>
-          <button type="button" aria-label={lang === 'ja' ? '次へ' : 'Next'} onClick={() => go(Math.min(services.length - 1, active + 1))} className="flex h-10 w-10 items-center justify-center rounded-full border border-[#dcdcd8] text-[#333] disabled:opacity-30" disabled={active === services.length - 1}>
-            →
-          </button>
+    <Link href={href} className="group relative block h-full pb-2">
+      <div className="relative mr-4 aspect-[16/10] overflow-hidden bg-[#eef1f6] md:mr-12">
+        <img
+          src={`/images/redesign/${s.img}.jpg`}
+          alt={s.alt[lang]}
+          width={1400}
+          height={933}
+          loading="lazy"
+          decoding="async"
+          className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
+        />
+      </div>
+      <div className="relative -mt-8 ml-4 bg-brand-tint px-5 pb-6 pt-6 transition-colors duration-300 group-hover:bg-[#e8f0fb] md:-mt-16 md:ml-12 md:px-8 md:pb-8 md:pt-8">
+        <span aria-hidden="true" className="absolute left-0 top-0 h-[3px] w-14 bg-gradient-to-r from-brand-sky to-brand" />
+        <div className="flex items-start gap-3 md:gap-4">
+          <div className="min-w-0 flex-1">
+            <h3 className="flex items-baseline gap-3">
+              <span className="font-inter text-[24px] font-semibold leading-none text-brand-sky md:text-[32px]">{s.num}</span>
+              <span className="text-[17px] font-bold leading-[1.45] tracking-[0.03em] text-[#111] transition-colors group-hover:text-brand md:text-[22px]">
+                {s.title[lang]}
+              </span>
+            </h3>
+            <p className="mt-3 text-[14px] leading-[1.85] tracking-[0.03em] text-[#555] md:text-[14.5px]">{s.catch[lang]}</p>
+            <p className="mt-3 text-[12.5px] leading-[1.8] tracking-[0.02em] text-[#7a8090]">{s.items[lang].join(' ／ ')}</p>
+          </div>
+          <div className="self-end">
+            <Arrow />
+          </div>
         </div>
       </div>
-
-      <ul
-        ref={ref}
-        className="-mx-6 flex snap-x snap-mandatory scroll-px-6 gap-3 overflow-x-auto px-6 pb-2 md:scroll-px-10 [scrollbar-width:none] md:-mx-10 md:px-10 [&::-webkit-scrollbar]:hidden"
-      >
-        {services.map((s) => (
-          <li key={s.slug} className="w-[84%] shrink-0 snap-start sm:w-[60%] md:w-[46%]">
-            <Link href={localize(`/services/${s.slug}`)} className="block h-full overflow-hidden bg-[#f6f5f2]">
-              <div className="relative aspect-[4/3] overflow-hidden">
-                <img src={`/images/redesign/${s.img}.jpg`} alt={s.alt[lang]} width={1400} height={933} loading="lazy" decoding="async" className="h-full w-full object-cover" />
-              </div>
-              <div className="p-5">
-                <p className="font-inter text-[12px] tracking-[0.18em] text-[#999]">{s.num}</p>
-                <h3 className="mt-1 text-[21px] font-medium leading-[1.45] tracking-[0.04em] text-[#111]">{s.title[lang]}</h3>
-                <p className="mt-1.5 text-[13.5px] leading-[1.8] text-[#555]">{s.catch[lang]}</p>
-
-                <div className="mt-4">
-                  <div className="mb-1.5 grid grid-cols-4 text-center text-[10.5px] tracking-[0.04em] text-[#999]">
-                    {phases.map((p) => (
-                      <span key={p.id} className={s.phases.includes(p.id) ? 'font-medium text-brand' : ''}>{p.label[lang]}</span>
-                    ))}
-                  </div>
-                  <PhaseBar s={s} compact />
-                </div>
-
-                <ul className="mt-4 space-y-1 border-t border-[#e6e4de] pt-4">
-                  {s.items[lang].map((it) => (
-                    <li key={it} className="text-[13.5px] leading-[1.75] text-[#333]">— {it}</li>
-                  ))}
-                </ul>
-                <p className="mt-4 text-[13px] font-medium text-brand">{t.more[lang]} →</p>
-              </div>
-            </Link>
-          </li>
-        ))}
-      </ul>
-
-      <div className="mt-4 flex justify-center gap-1.5" aria-hidden="true">
-        {services.map((s, i) => (
-          <span key={s.slug} className={`h-[3px] rounded-full transition-all duration-300 ${i === active ? 'w-6 bg-brand' : 'w-3 bg-[#d9d9d5]'}`} />
-        ))}
-      </div>
-    </div>
+    </Link>
   )
 }
 
 export default function Services() {
   const { lang, localize } = useLanguage()
+  const listRef = useRef<HTMLUListElement>(null)
+  const [active, setActive] = useState(0)
+
+  // スマホのスワイプ位置（ドット表示用）
+  useEffect(() => {
+    const el = listRef.current
+    if (!el) return
+    const onScroll = () => {
+      const w = (el.firstElementChild as HTMLElement | null)?.offsetWidth ?? 1
+      setActive(Math.min(services.length - 1, Math.round(el.scrollLeft / (w + 16))))
+    }
+    el.addEventListener('scroll', onScroll, { passive: true })
+    return () => el.removeEventListener('scroll', onScroll)
+  }, [])
+
+  const contactClick = () =>
+    trackCtaClick({ cta_id: 'services_contact', cta_text: t.cta.button[lang], page_path: window.location.pathname, placement: 'services' })
 
   return (
     <section id="service" className="border-t border-[#ecebe7] bg-white py-16 md:py-28">
       <div className={container}>
-        <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-end lg:gap-16">
-          <Reveal>
-            <Label>Our Services</Label>
-            <h2 className="mt-6 text-[clamp(26px,3vw,42px)] font-medium leading-[1.5] tracking-[0.02em] text-[#111]">
-              {t.h2[lang][0]}
-              <br />
-              {t.h2[lang][1]}
-            </h2>
-          </Reveal>
-          <Reveal delay={0.08}>
-            <p className="text-[15px] leading-[2.05] tracking-[0.03em] text-[#555] lg:pb-2">{t.lead[lang]}</p>
-          </Reveal>
-        </div>
+        {/* 中央寄せの見出し */}
+        <Reveal className="text-center">
+          <p className="font-inter text-[46px] font-bold leading-none tracking-[-0.01em] text-[#111] md:text-[84px]">Services</p>
+          <span aria-hidden="true" className="mx-auto mt-5 block h-[3px] w-20 bg-gradient-to-r from-brand-sky to-brand md:mt-7 md:w-28" />
+          <h2 className="mt-7 text-[15px] font-bold tracking-[0.08em] text-[#111] md:mt-9 md:text-[17px]">{t.sub[lang]}</h2>
+          <p className="mx-auto mt-5 max-w-[720px] text-[14.5px] leading-[2.05] tracking-[0.04em] text-[#444] md:mt-6 md:text-[16px]">
+            {t.lead[lang].map((line) => (
+              <span key={line} className="md:block">
+                {line}
+              </span>
+            ))}
+          </p>
+        </Reveal>
 
-        <div className="mt-10 md:mt-16">
-          <MobileCarousel lang={lang} localize={localize} />
-
-          {/* PC：サービス一覧 */}
-          <Reveal className="hidden lg:block">
-            <div className="grid grid-cols-[120px_minmax(0,1fr)_minmax(0,1fr)_44px] xl:grid-cols-[150px_390px_minmax(0,1fr)_44px] items-end gap-x-10 border-b border-[#111] pb-4">
-              <span />
-              <p className="font-inter text-[11px] tracking-[0.24em] text-[#999]">SERVICE</p>
-              <div className="grid grid-cols-4">
-                {phases.map((p) => (
-                  <div key={p.id} className="text-center">
-                    <p className="font-inter text-[10px] tracking-[0.24em] text-[#aaa]">{p.en}</p>
-                    <p className="mt-1 text-[15px] font-medium tracking-[0.08em] text-[#111]">{p.label[lang]}</p>
-                  </div>
-                ))}
-              </div>
-              <span />
-            </div>
-
-            <ul>
-              {services.map((s) => (
-                <li key={s.slug} className="border-b border-[#e6e4de]">
-                  <Link
-                    href={localize(`/services/${s.slug}`)}
-                    className="group grid grid-cols-[120px_minmax(0,1fr)_minmax(0,1fr)_44px] xl:grid-cols-[150px_390px_minmax(0,1fr)_44px] items-center gap-x-10 py-7 transition-colors duration-300 hover:bg-[#f7f8fb]"
+        {/* サービスカード：スマホは横スワイプ、PC は2列の互い違い */}
+        <div className="mt-12 md:mt-20">
+          <p className="mb-4 flex items-center justify-between font-inter text-[12px] tracking-[0.2em] text-[#999] lg:hidden">
+            <span>
+              <span className="text-[#111]">{String(active + 1).padStart(2, '0')}</span> / {String(services.length).padStart(2, '0')}
+            </span>
+            <span className="font-sans tracking-[0.06em]">{t.swipe[lang]} →</span>
+          </p>
+          <ul
+            ref={listRef}
+            className="-mx-6 flex snap-x snap-mandatory scroll-px-6 gap-4 overflow-x-auto px-6 pb-2 [scrollbar-width:none] md:-mx-10 md:scroll-px-10 md:px-10 lg:mx-0 lg:grid lg:grid-cols-2 lg:gap-x-16 lg:gap-y-20 lg:overflow-visible lg:px-0 lg:pb-0 xl:gap-x-24 [&::-webkit-scrollbar]:hidden"
+          >
+            {services.map((s, i) => (
+              <li key={s.slug} className={`w-[90%] shrink-0 snap-start sm:w-[64%] md:w-[52%] lg:w-auto ${i % 2 === 1 ? 'lg:translate-y-24' : ''}`}>
+                <Reveal delay={(i % 2) * 0.1} className="h-full">
+                  <ServiceCard s={s} lang={lang} href={localize(`/services/${s.slug}`)} />
+                </Reveal>
+              </li>
+            ))}
+            {/* PC の6マス目：相談カード */}
+            <li className="hidden lg:block lg:translate-y-24">
+              <Reveal delay={0.1} className="h-full">
+                <div className="flex h-full flex-col justify-center border border-[#111] px-10 py-12">
+                  <p className="font-inter text-[12px] font-semibold uppercase tracking-[0.26em] text-brand">Contact</p>
+                  <p className="mt-4 text-[24px] font-bold leading-[1.6] tracking-[0.03em] text-[#111]">{t.cta.title[lang]}</p>
+                  <a
+                    href="#contact-form"
+                    onClick={contactClick}
+                    className="group mt-8 inline-flex w-fit items-center gap-4 text-[15px] font-bold tracking-[0.06em] text-[#111] transition-colors hover:text-brand"
                   >
-                    <div className="aspect-[3/2] overflow-hidden bg-[#f1f0ec]">
-                      <img
-                        src={`/images/redesign/${s.img}.jpg`}
-                        alt={s.alt[lang]}
-                        width={1400}
-                        height={933}
-                        loading="lazy"
-                        decoding="async"
-                        className="h-full w-full object-cover grayscale-[35%] transition duration-500 group-hover:scale-[1.05] group-hover:grayscale-0"
-                      />
-                    </div>
-
-                    <div>
-                      <p className="flex items-baseline gap-3">
-                        <span className="font-inter text-[13px] tracking-[0.12em] text-[#aaa]">{s.num}</span>
-                        <span className="whitespace-nowrap text-[22px] xl:text-[24px] font-medium leading-[1.4] tracking-[0.04em] text-[#111] transition-colors group-hover:text-brand">{s.title[lang]}</span>
-                      </p>
-                      <p className="mt-2 pl-[34px] text-[14px] leading-[1.8] tracking-[0.03em] text-[#666]">{s.catch[lang]}</p>
-                    </div>
-
-                    <div>
-                      <PhaseBar s={s} />
-                      <ul className="mt-4 grid gap-x-5 gap-y-1 xl:grid-cols-2">
-                        {s.items[lang].map((it) => (
-                          <li key={it} className="text-[13px] leading-[1.8] tracking-[0.02em] text-[#555]">— {it}</li>
-                        ))}
-                      </ul>
-                    </div>
-
-                    <span aria-hidden="true" className="flex h-11 w-11 items-center justify-center rounded-full border border-[#d6d6d2] text-[#333] transition-all duration-300 group-hover:border-brand group-hover:bg-brand group-hover:text-white">
-                      →
-                    </span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </Reveal>
+                    {t.cta.button[lang]}
+                    <Arrow />
+                  </a>
+                </div>
+              </Reveal>
+            </li>
+          </ul>
+          <div className="mt-5 flex justify-center gap-1.5 lg:hidden" aria-hidden="true">
+            {services.map((s, i) => (
+              <span key={s.slug} className={`h-[3px] rounded-full transition-all duration-300 ${i === active ? 'w-6 bg-brand' : 'w-3 bg-[#d9d9d5]'}`} />
+            ))}
+          </div>
         </div>
 
-        {/* 相談・よくあるご相談 */}
-        <Reveal className="mt-14 grid gap-10 md:mt-20 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-16">
-          <div>
+        {/* 相談・よくあるご相談（PC は右列を下げた分の余白を取る） */}
+        <Reveal className="mt-14 grid gap-10 md:mt-20 lg:mt-40 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-16">
+          <div className="lg:hidden">
             <p className="text-[20px] md:text-[24px] font-medium leading-[1.6] tracking-[0.04em] text-[#111]">{t.cta.title[lang]}</p>
             <a
               href="#contact-form"
-              onClick={() => trackCtaClick({ cta_id: 'services_contact', cta_text: t.cta.button[lang], page_path: window.location.pathname, placement: 'services' })}
-              className="group mt-6 inline-flex items-center gap-3 border-b border-[#111] pb-1.5 text-[15px] font-medium tracking-[0.06em] text-[#111] transition-colors hover:border-brand hover:text-brand"
+              onClick={contactClick}
+              className="group mt-6 inline-flex items-center gap-4 text-[15px] font-bold tracking-[0.06em] text-[#111] transition-colors hover:text-brand"
             >
               {t.cta.button[lang]}
-              <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">→</span>
+              <Arrow />
             </a>
           </div>
-          <div>
-            <p className="text-[13px] font-medium tracking-[0.06em] text-[#888]">{t.faq[lang]}</p>
-            <ul className="mt-4 divide-y divide-[#ecebe7] border-y border-[#ecebe7]">
+          <div className="lg:col-span-2 lg:mx-auto lg:w-full lg:max-w-[860px]">
+            <p className="text-[13px] font-medium tracking-[0.06em] text-[#888] lg:text-center">{t.faq[lang]}</p>
+            <ul className="mt-4 divide-y divide-[#ecebe7] border-y border-[#ecebe7] lg:grid lg:grid-cols-2 lg:gap-x-10 lg:divide-y-0">
               {faqs[lang].map((faq) => (
-                <li key={faq} className="py-3 text-[14.5px] md:text-[14px] leading-[1.8] tracking-[0.02em] text-[#333]">
+                <li key={faq} className="py-3 text-[14.5px] leading-[1.8] tracking-[0.02em] text-[#333] md:text-[14px] lg:border-b lg:border-[#ecebe7] lg:[&:nth-last-child(-n+2)]:border-b-0">
                   「{faq}」
                 </li>
               ))}
