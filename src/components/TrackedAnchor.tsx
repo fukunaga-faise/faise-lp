@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import type { ReactNode } from 'react'
-import { trackContactClick, trackCtaClick } from '@/lib/analytics'
+import { trackContactClick, trackCtaClick, trackLpEvent, type LpEvent } from '@/lib/analytics'
 
 type Props = {
   href: string
@@ -13,6 +13,8 @@ type Props = {
   placement?: string
   /** mailto / tel / 外部の連絡先は contact_click。それ以外は cta_click。 */
   event?: 'cta' | 'contact'
+  /** 英語LP の名前付きイベントも送る（cta_click と別名なので二重計測にならない） */
+  lpEvent?: LpEvent
 }
 
 function labelOf(ctaText: string | undefined, children: ReactNode) {
@@ -20,7 +22,7 @@ function labelOf(ctaText: string | undefined, children: ReactNode) {
   return typeof children === 'string' ? children : ''
 }
 
-export default function TrackedAnchor({ href, className, children, ctaId = 'cta', ctaText, placement = 'page', event = 'cta' }: Props) {
+export default function TrackedAnchor({ href, className, children, ctaId = 'cta', ctaText, placement = 'page', event = 'cta', lpEvent }: Props) {
   const onClick = () => {
     const page_path = window.location.pathname
     const text = labelOf(ctaText, children)
@@ -30,6 +32,7 @@ export default function TrackedAnchor({ href, className, children, ctaId = 'cta'
       return
     }
     trackCtaClick({ cta_id: ctaId, cta_text: text, page_path, placement })
+    if (lpEvent) trackLpEvent(lpEvent, { cta_id: ctaId, placement })
   }
 
   if (href.startsWith('/') && !href.startsWith('//')) {

@@ -5,11 +5,11 @@
 
 export const NINJA_NAME = 'LAUNCH NINJA by Faise'
 export const SCAN_ANCHOR = 'scan'
-export const CTA_LABEL = 'Contact us' // 主CTA：ページ下部の問い合わせフォーム（#scan）へ
-export const CTA_SHORT = 'Contact' // スマホのヘッダー用
+export const CTA_LABEL = 'Get My Free Assessment' // 主CTA（短縮版）：ページ下部の無料診断フォーム（#scan）へ
+export const CTA_SHORT = 'Free Assessment' // スマホのヘッダー用
 // TODO: 要記入 — 法人番号（13桁）。入れると信頼バーと会社情報・構造化データに表示される
 export const CORPORATE_NUMBER = ''
-export const CTA_NOTE = 'Free · We reply within 2 business days · NDA available'
+export const CTA_NOTE = 'Free · Reply within 2 business days · No commitment · NDA available'
 
 export const ninjaMeta = {
   title: 'Japan Marketing & Influencer Agency for Overseas Brands | LAUNCH NINJA',

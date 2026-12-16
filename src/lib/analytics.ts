@@ -54,6 +54,24 @@ function clip(v: string, max: number) {
   return v.replace(/\s+/g, ' ').trim().slice(0, max)
 }
 
+// 英語LP の名前付きイベント（hero_cta_click など）。個人情報は入れない（場所・ID・種類だけ）
+export type LpEvent =
+  | 'hero_cta_click'
+  | 'header_cta_click'
+  | 'assessment_sample_view'
+  | 'case_study_click'
+  | 'service_cta_click'
+  | 'contact_form_view'
+  | 'contact_form_start'
+  | 'contact_form_submit'
+  | 'contact_form_error'
+
+export function trackLpEvent(event: LpEvent, params: Record<string, string> = {}) {
+  const clean: Record<string, string> = { page_path: pagePath() }
+  for (const [k, v] of Object.entries(params)) clean[k] = clip(String(v), 100)
+  safeEvent(event, clean)
+}
+
 export function trackGenerateLead(params: LeadParams) {
   safeEvent('generate_lead', params)
 }

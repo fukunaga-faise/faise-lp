@@ -192,6 +192,16 @@ export async function POST(req: NextRequest) {
   const company = oneLine(body.company, 200)
   const website = oneLine(body.website, 500)
 
+  // スパム対策：人には見えないハニーポットが埋まっていたら、送ったふりをして何もしない
+  if (oneLine(body.hp_field, 200)) {
+    console.log('[contact] honeypot hit')
+    return NextResponse.json({ success: true })
+  }
+  // 英語LP の無料診断フォームは商品・会社の URL が必須
+  if (formName === 'japan_assessment' && !isWebUrl(website)) {
+    return NextResponse.json({ error: '必須項目を入力してください' }, { status: 400 })
+  }
+
   if (!name || !isEmail(email)) {
     return NextResponse.json({ error: '必須項目を入力してください' }, { status: 400 })
   }

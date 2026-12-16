@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import type { LpEvent } from '@/lib/analytics'
 import TrackedAnchor from '@/components/TrackedAnchor'
 import { ArrowRight } from 'lucide-react'
 import LaunchNinjaLogo from '@/components/LaunchNinjaLogo'
@@ -81,19 +82,36 @@ export function SectionHead({ en, label, title, light = false }: { en: string; l
 }
 
 // 主CTA：問い合わせフォームへ
-export function CtaButton({ light = false, className = '', placement = 'hero', ctaId = 'ninja_cta' }: { light?: boolean; className?: string; placement?: string; ctaId?: string }) {
+export function CtaButton({
+  light = false,
+  className = '',
+  placement = 'hero',
+  ctaId = 'ninja_cta',
+  label = CTA_LABEL,
+  href = CONTACT_HREF,
+  lpEvent,
+}: {
+  light?: boolean
+  className?: string
+  placement?: string
+  ctaId?: string
+  label?: string
+  href?: string
+  lpEvent?: LpEvent
+}) {
   return (
     <TrackedAnchor
-      href={CONTACT_HREF}
+      href={href}
       ctaId={ctaId}
-      ctaText={CTA_LABEL}
+      ctaText={label}
       placement={placement}
-      className={`ninja-shine group relative inline-flex items-center justify-center gap-3 overflow-hidden rounded-full px-7 py-4 text-[15px] font-bold tracking-[0.02em] transition-colors ${
+      lpEvent={lpEvent}
+      className={`ninja-shine group relative inline-flex min-h-[48px] items-center justify-center gap-3 overflow-hidden rounded-full px-7 py-4 text-center text-[15px] font-bold tracking-[0.02em] transition-colors ${
         light ? 'bg-white text-beni hover:bg-washi' : 'bg-beni text-white hover:bg-beni-deep'
       } ${className}`}
     >
-      {CTA_LABEL}
-      <ArrowRight size={17} strokeWidth={2} aria-hidden="true" className="transition-transform group-hover:translate-x-1" />
+      {label}
+      <ArrowRight size={17} strokeWidth={2} aria-hidden="true" className="shrink-0 transition-transform group-hover:translate-x-1" />
     </TrackedAnchor>
   )
 }

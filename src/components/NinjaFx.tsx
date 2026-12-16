@@ -96,32 +96,34 @@ export function CardRail({ children, label }: { children: ReactNode; label: stri
   )
 }
 
-// スマホ用の下部固定CTA。ヒーローを過ぎたら出し、フォーム（#scan）が見えている間は隠す
+// スマホ用の下部固定CTA。ヒーローを過ぎたら出し、フォーム（#scan）が見えている間と、入力欄にフォーカスがある間は隠す
 export function StickyCta({ href, label, external }: { href: string; label: string; external: boolean }) {
   const [show, setShow] = useState(false)
   useEffect(() => {
     const target = document.getElementById('scan')
-    let formVisible = false
-    const io = target
-      ? new IntersectionObserver(([e]) => {
-          formVisible = e.isIntersecting
-          update()
-        })
-      : null
-    if (target && io) io.observe(target)
+    const isField = (el: Element | null) => el instanceof HTMLElement && /^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName)
+    // 位置とフォーカスは毎回その場で調べる（IntersectionObserver が止まる環境でも確実に隠す）
     function update() {
-      setShow(window.scrollY > window.innerHeight * 0.9 && !formVisible)
+      const r = target?.getBoundingClientRect()
+      const formVisible = !!r && r.top < window.innerHeight && r.bottom > 0
+      const typing = isField(document.activeElement)
+      setShow(window.scrollY > window.innerHeight * 0.9 && !formVisible && !typing)
     }
+    const onFocusIn = () => update()
+    const onFocusOut = () => setTimeout(update, 0)
     window.addEventListener('scroll', update, { passive: true })
+    document.addEventListener('focusin', onFocusIn)
+    document.addEventListener('focusout', onFocusOut)
     update()
     return () => {
       window.removeEventListener('scroll', update)
-      io?.disconnect()
+      document.removeEventListener('focusin', onFocusIn)
+      document.removeEventListener('focusout', onFocusOut)
     }
   }, [])
   return (
     <div
-      className={`fixed inset-x-0 bottom-0 z-40 border-t-2 border-sumi bg-washi/95 px-4 py-3 backdrop-blur transition-transform duration-500 md:hidden ${show ? 'translate-y-0' : 'pointer-events-none translate-y-full'}`}
+      className={`fixed inset-x-0 bottom-0 z-40 border-t-2 border-sumi bg-washi/95 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur transition-transform duration-500 motion-reduce:transition-none md:hidden ${show ? 'translate-y-0' : 'pointer-events-none translate-y-full'}`}
       aria-hidden={!show}
     >
       <a
@@ -129,7 +131,7 @@ export function StickyCta({ href, label, external }: { href: string; label: stri
         tabIndex={show ? 0 : -1}
         onClick={() => trackCtaClick({ cta_id: 'ninja_sticky', cta_text: label, page_path: window.location.pathname, placement: 'sticky' })}
         {...(external ? { target: '_blank', rel: 'noopener' } : {})}
-        className="ninja-shine relative flex w-full items-center justify-center gap-2 overflow-hidden rounded-full border-2 border-sumi bg-beni py-3.5 text-[15px] font-bold text-white shadow-[3px_3px_0_#1D1B1A]"
+        className="relative flex min-h-[48px] w-full items-center justify-center gap-2 overflow-hidden rounded-full border-2 border-sumi bg-beni py-3.5 text-[15px] font-bold text-white shadow-[3px_3px_0_#1D1B1A]"
       >
         {label} →
       </a>

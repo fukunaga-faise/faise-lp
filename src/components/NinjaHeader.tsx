@@ -3,7 +3,7 @@
 import { useState } from 'react'
 import { ArrowRight } from 'lucide-react'
 import LaunchNinjaLogo from '@/components/LaunchNinjaLogo'
-import { trackCtaClick } from '@/lib/analytics'
+import { trackCtaClick, trackLpEvent } from '@/lib/analytics'
 
 // LAUNCH NINJA（英語LP）用の軽量ヘッダー。共通の Nav（framer-motion を使用）と同じ見た目・リンクを、
 // アニメーションライブラリなしで実装して、ページの JavaScript を減らす。
@@ -19,8 +19,9 @@ type Props = {
 
 export default function NinjaHeader({ home, links, ctaHref, ctaLabel, ctaShort = ctaLabel, altHref }: Props) {
   const [open, setOpen] = useState(false)
-  const trackNav = (text: string) => {
+  const trackNav = (text: string, placement = 'header') => {
     trackCtaClick({ cta_id: 'ninja_nav', cta_text: text, page_path: window.location.pathname, placement: 'nav' })
+    trackLpEvent('header_cta_click', { cta_id: 'ninja_nav', placement })
   }
   return (
     <>
@@ -80,7 +81,7 @@ export default function NinjaHeader({ home, links, ctaHref, ctaLabel, ctaShort =
             {l.label}
           </a>
         ))}
-        <a href={ctaHref} tabIndex={open ? 0 : -1} onClick={() => { trackNav(ctaLabel); setOpen(false) }} className="mt-4 inline-flex items-center gap-3 rounded-full bg-beni px-9 py-4 text-[13px] font-semibold text-white">
+        <a href={ctaHref} tabIndex={open ? 0 : -1} onClick={() => { trackNav(ctaLabel, 'header_menu'); setOpen(false) }} className="mt-4 inline-flex items-center gap-3 rounded-full bg-beni px-9 py-4 text-[13px] font-semibold text-white">
           {ctaLabel}
           <ArrowRight size={15} strokeWidth={1.5} aria-hidden="true" />
         </a>
