@@ -36,8 +36,13 @@ const t = {
   },
   swipe: { ja: '横にスワイプ', en: 'Swipe' },
   cta: {
-    title: { ja: 'どこから始めるか、一緒に考えます。', en: 'Not sure where to start? Let’s work it out together.' },
-    button: { ja: '相談する', en: 'Talk to us' },
+    label: { ja: 'ご相談', en: 'Contact' },
+    title: { ja: '何を頼むか、決まっていなくても大丈夫です。', en: 'You don’t need to know what to ask for yet.' },
+    body: {
+      ja: '目的やご予算、いま困っていることを伺い、5つのサービスから必要なものだけを組み合わせてご提案します。一つのサービスからでも始められます。',
+      en: 'Tell us your goal, budget and what isn’t working. We’ll suggest only the services you need — starting with just one is fine.',
+    },
+    button: { ja: 'まずは相談する', en: 'Talk to us' },
   },
   faq: { ja: 'このようなご相談をいただいています', en: 'Topics clients bring to us' },
   jl: {
@@ -51,11 +56,13 @@ const t = {
   },
 }
 
-function Arrow() {
+function Arrow({ light = false }: { light?: boolean }) {
   return (
     <span
       aria-hidden="true"
-      className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-navy text-white transition-all duration-300 group-hover:translate-x-1 group-hover:bg-brand md:h-12 md:w-12"
+      className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-full transition-all duration-300 group-hover:translate-x-1 md:h-12 md:w-12 ${
+        light ? 'bg-white text-brand-navy group-hover:bg-brand-sky group-hover:text-white' : 'bg-brand-navy text-white group-hover:bg-brand'
+      }`}
     >
       <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
         <path d="M6 3l5 5-5 5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
@@ -98,6 +105,37 @@ function ServiceCard({ s, lang, href }: { s: Service; lang: Lang; href: string }
         </div>
       </div>
     </Link>
+  )
+}
+
+// 相談カード：サービスカードと同じ「写真＋重ねたパネル」で、パネルだけ紺にして区別する。
+function ContactCard({ lang, onClick }: { lang: Lang; onClick: () => void }) {
+  return (
+    <a href="#contact-form" onClick={onClick} className="group relative block h-full pb-2">
+      <div className="relative mr-4 aspect-[16/10] overflow-hidden bg-[#eef1f6] md:mr-12">
+        <img
+          src="/images/redesign/svc-analytics.jpg"
+          alt={lang === 'ja' ? '打ち合わせ用の机に置かれたノートパソコンとノート' : 'A laptop and notebook on a meeting desk'}
+          width={1400}
+          height={933}
+          loading="lazy"
+          decoding="async"
+          className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
+        />
+      </div>
+      <div className="relative -mt-8 ml-4 bg-brand-navy px-5 pb-6 pt-6 text-white md:-mt-16 md:ml-12 md:px-8 md:pb-8 md:pt-8">
+        <span aria-hidden="true" className="absolute left-0 top-0 h-[3px] w-14 bg-gradient-to-r from-brand-sky to-brand" />
+        <p className="font-inter text-[12px] font-semibold uppercase tracking-[0.26em] text-brand-sky">Contact<span className="ml-3 font-sans tracking-[0.1em] text-white/60">{t.cta.label[lang]}</span></p>
+        <p className="mt-3 text-[17px] font-bold leading-[1.6] tracking-[0.03em] md:text-[21px]">{t.cta.title[lang]}</p>
+        <div className="mt-3 flex items-end gap-3 md:gap-4">
+          <p className="min-w-0 flex-1 text-[13px] leading-[1.9] tracking-[0.02em] text-white/75 md:text-[14px]">{t.cta.body[lang]}</p>
+          <Arrow light />
+        </div>
+        <p className="mt-4 text-[14px] font-bold tracking-[0.06em] underline decoration-white/30 underline-offset-[6px] transition-colors group-hover:decoration-brand-sky">
+          {t.cta.button[lang]}
+        </p>
+      </div>
+    </a>
   )
 }
 
@@ -160,18 +198,7 @@ export default function Services() {
             {/* PC の6マス目：相談カード */}
             <li className="hidden lg:block lg:translate-y-24">
               <Reveal delay={0.1} className="h-full">
-                <div className="flex h-full flex-col justify-center border border-[#111] px-10 py-12">
-                  <p className="font-inter text-[12px] font-semibold uppercase tracking-[0.26em] text-brand">Contact</p>
-                  <p className="mt-4 text-[24px] font-bold leading-[1.6] tracking-[0.03em] text-[#111]">{t.cta.title[lang]}</p>
-                  <a
-                    href="#contact-form"
-                    onClick={contactClick}
-                    className="group mt-8 inline-flex w-fit items-center gap-4 text-[15px] font-bold tracking-[0.06em] text-[#111] transition-colors hover:text-brand"
-                  >
-                    {t.cta.button[lang]}
-                    <Arrow />
-                  </a>
-                </div>
+                <ContactCard lang={lang} onClick={contactClick} />
               </Reveal>
             </li>
           </ul>
@@ -184,16 +211,8 @@ export default function Services() {
 
         {/* 相談・よくあるご相談（PC は右列を下げた分の余白を取る） */}
         <Reveal className="mt-14 grid gap-10 md:mt-20 lg:mt-40 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-16">
-          <div className="lg:hidden">
-            <p className="text-[20px] md:text-[24px] font-medium leading-[1.6] tracking-[0.04em] text-[#111]">{t.cta.title[lang]}</p>
-            <a
-              href="#contact-form"
-              onClick={contactClick}
-              className="group mt-6 inline-flex items-center gap-4 text-[15px] font-bold tracking-[0.06em] text-[#111] transition-colors hover:text-brand"
-            >
-              {t.cta.button[lang]}
-              <Arrow />
-            </a>
+          <div className="lg:hidden md:max-w-[560px]">
+            <ContactCard lang={lang} onClick={contactClick} />
           </div>
           <div className="lg:col-span-2 lg:mx-auto lg:w-full lg:max-w-[860px]">
             <p className="text-[13px] font-medium tracking-[0.06em] text-[#888] lg:text-center">{t.faq[lang]}</p>
