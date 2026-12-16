@@ -3019,7 +3019,7 @@ export const japanGuides: Guide[] = [
       {
         h2: '4. Customer support and trust',
         body: [
-          'Make it easy to contact you in Japanese and respond quickly and politely. Show your company information, returns policy and warranty clearly. Packaging and inserts in Japanese also signal that the brand takes Japanese customers seriously.',
+          'Make it easy to contact you in Japanese and respond quickly and politely. Show your company information, returns policy and warranty clearly. Packaging and inserts in Japanese also signal that the brand takes Japanese customers seriously. For a fuller checklist, see [Customer support in Japan for overseas brands](/en/launch-ninja/guide/customer-support-japan-overseas-brands).',
         ],
       },
       {
@@ -3322,6 +3322,103 @@ export const japanGuides: Guide[] = [
       { q: 'Do I need a legal entity in Japan to hire a country manager?', a: 'Employing someone in Japan generally requires a Japanese entity or an employer of record service. Confirm the exact set-up with a legal or HR specialist. An agency can start without any entity on your side.' },
       { q: 'Can a marketing agency act as my Japan lead?', a: 'Yes, for a time. A good agency can act as your day-to-day Japan contact with a written plan and regular reviews. Make sure you own the accounts and content, so a later in-house hire inherits a documented plan.' },
       { q: 'How does LAUNCH NINJA by Faise work with overseas brands?', a: 'We are a Tokyo-based marketing agency with a bilingual team. You can hire us for individual services, a package, or an Exclusive License for Japan. Start with the free Japan Scan at faise-inc.com/en/launch-ninja.' },
+    ],
+  },
+  {
+    slug: 'customer-support-japan-overseas-brands',
+    title: 'Customer Support in Japan for Overseas Brands: What to Set Up Before Launch',
+    h1: 'Customer support in Japan for overseas brands',
+    description:
+      'How should an overseas brand handle customer support in Japan? Why Japanese-language support matters, which channels to cover, what to prepare for returns and questions, and how to turn support messages into better listings and products.',
+    lead:
+      'To offer customer support in Japan, an overseas brand needs a Japanese-language contact point that answers in Japanese, a written policy for returns and warranty, and a routine for feeding questions back into product pages. Many brands treat support as something to add later, but in Japan it shapes reviews and repeat purchases from the first order. This guide from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas consumer brands, explains what to set up before you launch, which channels to cover, and how to use support messages to improve your listings. This is general guidance, not legal advice.',
+    summary: [
+      'Plan for Japanese-language support before launch: a named contact, a Japanese email or form, and clear answers for the questions shoppers ask most.',
+      'Decide in writing how returns, exchanges, defects and warranty work, and say so on the product page in Japanese.',
+      'Marketplace channels such as Amazon Japan and Rakuten have their own message systems and expectations, so check each one’s rules before you list.',
+      'Read support messages and reviews every week. The same question asked three times is a product page that needs fixing.',
+    ],
+    published: '2026-12-16',
+    updated: '2026-12-16',
+    cover: { type: 'typographic' },
+    sections: [
+      {
+        h2: '1. The short answer: answer in Japanese, set the policy first, and learn from every message',
+        body: [
+          'Customer support in Japan means answering shoppers in Japanese, in the channel where they bought, with a clear policy for returns, exchanges and defects. For an overseas brand without a Japanese team, the practical options are a bilingual partner, an agency that handles messages for you, or a distributor that takes the whole function. Whatever you choose, decide it before the first sale, not after the first complaint.',
+          'Support also connects directly to marketing. When people ask the same question again and again, it usually means the product page is missing something. When people write about the same defect, it shows up later in reviews. So treat support as an input to your listings and your product, not only as a cost.',
+        ],
+      },
+      {
+        h2: '2. What to prepare before launch',
+        body: ['A short checklist covers most of what a new brand needs:'],
+        ordered: true,
+        list: [
+          'A named owner for Japanese support, with a clear back-up for days off.',
+          'A Japanese contact route that suits your channel: marketplace messages, an email address or a form on your own store.',
+          'A written policy for returns, exchanges, defective items and warranty, in Japanese, shown on the product page.',
+          'Answers for the questions you expect first: how to use the product, what is in the box, compatibility, ingredients or materials, and delivery timing.',
+          'A reply-time target that your team can actually meet, and a way to track open questions.',
+          'A route from support to the people who can change the product page, packaging or product.',
+        ],
+      },
+      {
+        h2: '3. Which channels to cover',
+        table: {
+          caption: 'Where overseas brands usually meet Japanese customers',
+          head: ['Channel', 'How questions arrive', 'What to check first'],
+          rows: [
+            ['Amazon Japan', 'Through Amazon’s messaging and review system', 'Amazon’s current seller rules, and who answers messages in Japanese'],
+            ['Rakuten Ichiba', 'Through the shop’s own contact route and the marketplace’s tools', 'Rakuten’s current merchant requirements for contact and response'],
+            ['Your own online store', 'Email, a form or chat that you set up', 'Japanese contact page, return policy and delivery information'],
+            ['Social media', 'Comments and direct messages', 'Who watches them, and what you reply publicly vs privately'],
+            ['Retailers and distributors', 'Through the partner', 'Who handles customer questions, and how issues reach you'],
+          ],
+        },
+        body: [
+          'Marketplace rules change, so confirm the current requirements on each platform’s official seller pages before you rely on this table.',
+        ],
+      },
+      {
+        h2: '4. Returns, defects and warranty: say it plainly',
+        body: [
+          'Shoppers in Japan compare options carefully and read product pages closely before buying. A page that explains returns, defects and warranty in clear Japanese reduces hesitation and reduces repeat questions. State what can be returned, within what time, who pays for shipping, and how a defect is handled. Keep the wording the same on every channel.',
+          'For gadgets, add the practical details people look for: what is in the box, compatible devices and the support contact. If your product needs certification before sale, see our guide to [PSE and Giteki certification basics](/en/launch-ninja/guide/pse-giteki-japan).',
+        ],
+        callout: {
+          kind: 'caution',
+          title: 'Check the legal and platform details',
+          text: REG_NOTE,
+        },
+      },
+      {
+        h2: '5. Turn support messages into better listings',
+        body: [
+          'Every message tells you something. Keep a simple weekly log with three columns: the question, how many times it was asked, and what you changed. If the same question appears three times, add the answer to the product page, the images or the FAQ. If the same defect appears, raise it with your product team with examples.',
+          'Do the same with reviews, which are a public version of the same feedback. Our [guide to localizing your brand for Japan](/en/launch-ninja/guide/localize-brand-japan) covers the product-page side. For how a large gadget brand used reviews and in-house support to improve products, see [How Anker won in Japan](/en/launch-ninja/guide/anker-japan-success-case).',
+        ],
+      },
+      {
+        h2: '6. In-house, partner or distributor: who should answer?',
+        body: [
+          'There is no single right answer. A small team with a clear product can often answer in Japanese through a bilingual partner. A brand with high volume may need dedicated staff. In an exclusive distribution model, the distributor usually carries the function, so write down in the contract who answers customers, who handles returns and what happens to customer records and reviews if the agreement ends. Our [guide to exclusive license, marketing-only and distributor models](/en/launch-ninja/guide/exclusive-license-vs-marketing-only-japan) lists the contract questions to ask.',
+        ],
+      },
+      {
+        h2: '7. How LAUNCH NINJA by Faise fits',
+        body: [
+          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas brands. One bilingual team handles Japanese influencer marketing, website and social localization, PR and crowdfunding, performance marketing, and Amazon, Rakuten and online store operations. Import, certification, logistics and customer support are handled together with partners. You can hire us for just the services you need, as a package, or through an Exclusive License for Japan. In our network are more than 1,000 Japanese influencers with 9M+ combined followers, and we have supported 40+ product launches in Japan.',
+          'The free one-page Japan Scan shows what we would set up first for your product, including where support should sit. Start at the form below.',
+        ],
+        caseStudy: true,
+      },
+    ],
+    faq: [
+      { q: 'Do I need Japanese-language customer support to sell in Japan?', a: 'Yes, in practice. Shoppers expect answers in Japanese, and unanswered questions often turn into negative reviews. You can use a bilingual partner, an agency or a distributor, but someone must answer in Japanese in the channel where the customer bought.' },
+      { q: 'Can an agency handle customer support in Japan for my brand?', a: 'Some can. At LAUNCH NINJA by Faise, customer support is handled together with partners as part of a Japan launch. Confirm exactly who answers, how fast, and who owns customer records before you sign.' },
+      { q: 'What should a Japanese return policy include?', a: 'State what can be returned, within what period, who pays for shipping, and how defective items and warranty claims are handled, in clear Japanese on the product page. Confirm the legal and marketplace requirements for your product with a specialist.' },
+      { q: 'How do customer support and reviews affect sales in Japan?', a: 'Shoppers read product pages and reviews closely before buying. Fast, clear answers and fixes for repeated issues improve the page and the reviews that future buyers read.' },
+      { q: 'How do I start with LAUNCH NINJA by Faise?', a: 'Request the free one-page Japan Scan at faise-inc.com/en/launch-ninja. It shows what we would do first for your product, including customer support set-up.' },
     ],
   },
 ]
