@@ -14,10 +14,10 @@ export const CTA_NOTE = 'Free · Reply within 2 business days · No commitment �
 export const ninjaMeta = {
   title: 'Japan Marketing & Influencer Agency for Overseas Brands | LAUNCH NINJA',
   description:
-    'A Tokyo-based marketing and influencer agency for overseas brands, with 1,000+ Japanese influencers in our network. Localization, Amazon Japan, Rakuten and ads. Get a free Japan Scan.',
+    'A Tokyo-based marketing and influencer agency for overseas brands, with 5,000+ Japanese influencers in our network. Localization, Amazon Japan, Rakuten and ads. Get a free Japan Scan.',
   // AI 検索・要約で引用されやすい定義文（ページ上部にも表示）
   definition:
-    'LAUNCH NINJA by Faise is a Tokyo-based marketing and influencer marketing agency for overseas consumer brands that want to market and sell in Japan, working with a network of more than 1,000 Japanese influencers who have over 9 million followers combined. Brands either keep their current setup and have Faise run their marketing in Japan (localization, influencer marketing, ads, Amazon Japan and Rakuten), or grant Faise an exclusive license for Japan and Faise runs the whole launch, from its own online store to retail. Import and certification are handled with partners.',
+    'LAUNCH NINJA by Faise is a Tokyo-based marketing and influencer marketing agency for overseas consumer brands that want to market and sell in Japan, working with a network of more than 5,000 Japanese influencers who have over 9 million followers combined. Brands either keep their current setup and have Faise run their marketing in Japan (localization, influencer marketing, ads, Amazon Japan and Rakuten), or grant Faise an exclusive license for Japan and Faise runs the whole launch, from its own online store to retail. Import and certification are handled with partners.',
 }
 
 // LP と下層ページのパス
@@ -47,9 +47,9 @@ export const ninjaPages = [
     key: 'influencer',
     path: '/en/launch-ninja/influencer-marketing',
     navLabel: 'Influencer marketing',
-    title: 'Influencer Marketing Agency in Japan — 1,000+ Japanese Influencers | LAUNCH NINJA',
-    description: 'Influencer marketing in Japan for overseas brands: 1,000+ Japanese influencers with 9M+ combined followers on Instagram, TikTok, YouTube and X, Japanese briefing, content checks, ads and reporting in English.',
-    h1: 'Influencer marketing in Japan, with 1,000+ Japanese creators',
+    title: 'Influencer Marketing Agency in Japan — 5,000+ Japanese Influencers | LAUNCH NINJA',
+    description: 'Influencer marketing in Japan for overseas brands: 5,000+ Japanese influencers with 9M+ combined followers on Instagram, TikTok, YouTube and X, Japanese briefing, content checks, ads and reporting in English.',
+    h1: 'Influencer marketing in Japan, with 5,000+ Japanese creators',
     crumb: 'Influencer marketing',
   },
   {
@@ -176,7 +176,7 @@ export const clan: {
     key: 'chiyome',
     name: 'Mochizuki Chiyome',
     role: 'Influencer Lead',
-    does: '1,000+ influencers · creator content',
+    does: '5,000+ influencers · creator content',
     legend: 'Said to have led a nationwide network of traveling messengers for Takeda Shingen.',
     catch: 'Once ran a nationwide network of messengers. Now she runs ours: creators whose posts sell.',
     color: '#9E1F35',
@@ -228,7 +228,7 @@ export const service = {
       ninja: 'chiyome',
       pose: 'chiyome-film',
       title: 'Influencer & creators',
-      headline: '1,000+ creators in every genre, on every major platform',
+      headline: '5,000+ creators in every genre, on every major platform',
       body: 'Japanese creators on Instagram, TikTok, YouTube and X, covering every genre. We cast, brief and manage them for you.',
       points: [
         { title: 'Select', body: 'We pick creators by audience fit, not follower count alone.' },
@@ -490,7 +490,7 @@ export const finalCta = {
 }
 
 // 信頼バー（ヒーロー直下）。事実のみ
-export const trustBar = ['Faise Inc. — registered in Japan', 'Based in Tokyo', '1,000+ Japanese influencers in our network', '9M+ combined followers', '40+ product launches in Japan', 'Founded December 2025', 'CEO: ex-Sony, ex-Katana marketer', 'NDA on request', 'We work in English']
+export const trustBar = ['Faise Inc. — registered in Japan', 'Based in Tokyo', '5,000+ Japanese influencers in our network', '9M+ combined followers', '40+ product launches in Japan', 'Founded December 2025', 'CEO: ex-Sony, ex-Katana marketer', 'NDA on request', 'We work in English']
 
 // 対象（海外で売れている商品を持つメーカー）
 export const whoFor = {
@@ -529,13 +529,13 @@ export const waysToWork = {
   ],
 }
 
-// インフルエンサーマーケティング（検索で最も多いテーマ。国内1,000人以上のネットワーク）
+// インフルエンサーマーケティング（検索で最も多いテーマ。国内5,000人以上のネットワーク）
 export const influencer = {
   label: 'Influencer marketing in Japan',
-  h2: ['Influencer marketing in Japan,', 'with 1,000+ creators on call.'],
-  lead: 'Japanese buyers discover new products through creators they trust. We work with a network of more than 1,000 Japanese influencers, with over 9 million followers combined — and run every campaign in Japanese, from casting to the content that keeps selling after the post goes live.',
+  h2: ['Influencer marketing in Japan,', 'with 5,000+ creators on call.'],
+  lead: 'Japanese buyers discover new products through creators they trust. We work with a network of more than 5,000 Japanese influencers, with over 9 million followers combined — and run every campaign in Japanese, from casting to the content that keeps selling after the post goes live.',
   stats: [
-    { value: '1,000+', label: 'Japanese influencers in our network' },
+    { value: '5,000+', label: 'Japanese influencers in our network' },
     { value: '4', label: 'platforms: Instagram, TikTok, YouTube, X' },
     { value: '9M+', label: 'combined followers across our creators' },
   ],
@@ -557,7 +557,7 @@ export const glance = {
   rows: [
     { k: 'What it is', v: 'A Tokyo-based marketing agency for overseas consumer brands that want to market and sell in Japan' },
     { k: 'Who it’s for', v: 'Gadget, lifestyle and beauty brands — new to Japan or already selling here' },
-    { k: 'Influencer network', v: 'More than 1,000 Japanese influencers with over 9 million followers combined, across Instagram, TikTok, YouTube and X, in beauty, gadgets, travel, fashion, cooking, food and dining, lifestyle, parenting, sports and more' },
+    { k: 'Influencer network', v: 'More than 5,000 Japanese influencers with over 9 million followers combined, across Instagram, TikTok, YouTube and X, in beauty, gadgets, travel, fashion, cooking, food and dining, lifestyle, parenting, sports and more' },
     { k: 'Services', v: 'Localization, influencer marketing, ad creatives and paid campaigns, Amazon Japan and Rakuten management, Japanese online stores, retail expansion, press releases and crowdfunding' },
     { k: 'Ad team', v: 'An in-house shooting crew led by a former film director, and ad specialists who previously worked at Meta and Google' },
     { k: 'Ways to work', v: 'Marketing Only (keep your setup) or Exclusive License (we run the whole Japan launch); you can also book individual services' },
@@ -577,7 +577,7 @@ export const compare = {
   cols: ['Do it yourself from abroad', 'Global agency without a Japan team', 'Distributor only', 'LAUNCH NINJA by Faise'],
   rows: [
     { k: 'Japanese copy and product pages', v: ['Hard without native speakers', 'Often subcontracted', 'Varies', 'Written by our Tokyo team'] },
-    { k: 'Japanese influencer marketing', v: ['Hard to cast from abroad', 'Varies', 'Varies', 'Yes — 1,000+ influencers in our network'] },
+    { k: 'Japanese influencer marketing', v: ['Hard to cast from abroad', 'Varies', 'Varies', 'Yes — 5,000+ influencers in our network'] },
     { k: 'Amazon Japan and Rakuten', v: ['You manage remotely', 'Varies', 'Often', 'Yes'] },
     { k: 'Ad creatives and paid campaigns', v: ['You handle it', 'Yes', 'Rarely', 'Yes, made in-house'] },
     { k: 'Press, PR and crowdfunding in Japan', v: ['Hard from abroad', 'Varies', 'Rarely', 'Yes'] },
@@ -623,11 +623,11 @@ export const ninjaFaq = {
     },
     {
       q: 'Can you run influencer marketing in Japan for us?',
-      a: 'Yes. Drawing on our network of more than 1,000 Japanese influencers, we cast creators who fit your audience, brief them in Japanese, check their content and make sure sponsored posts are clearly disclosed, as Japan’s stealth marketing rules require. The best-performing posts can then be reused as ads and on product pages.',
+      a: 'Yes. Drawing on our network of more than 5,000 Japanese influencers, we cast creators who fit your audience, brief them in Japanese, check their content and make sure sponsored posts are clearly disclosed, as Japan’s stealth marketing rules require. The best-performing posts can then be reused as ads and on product pages.',
     },
     {
       q: 'How many Japanese influencers do you work with?',
-      a: 'Our network includes more than 1,000 Japanese influencers across Instagram, TikTok, YouTube and X, with over 9 million followers combined. They cover beauty, gadgets, travel, fashion, cooking, food and dining, lifestyle, parenting, sports and more. We choose creators for each campaign by audience fit and engagement, not follower count alone.',
+      a: 'Our network includes more than 5,000 Japanese influencers across Instagram, TikTok, YouTube and X, with over 9 million followers combined. They cover beauty, gadgets, travel, fashion, cooking, food and dining, lifestyle, parenting, sports and more. We choose creators for each campaign by audience fit and engagement, not follower count alone.',
     },
     {
       q: 'Do you only work with brands that already sell in Japan?',

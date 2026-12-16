@@ -33,7 +33,7 @@ export default function Page() {
     <SubPage
       page="influencer"
       ld={ld}
-      lead="LAUNCH NINJA by Faise is a Tokyo-based influencer marketing agency for overseas brands. We work with a network of more than 1,000 Japanese influencers on Instagram, TikTok, YouTube and X, brief them in Japanese, check every post and report results in English."
+      lead="LAUNCH NINJA by Faise is a Tokyo-based influencer marketing agency for overseas brands. We work with a network of more than 5,000 Japanese influencers on Instagram, TikTok, YouTube and X, brief them in Japanese, check every post and report results in English."
     >
       <InfluencerSection full />
       <FaqSection items={faqs} title="Influencer marketing in Japan: common questions" />

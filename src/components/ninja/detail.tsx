@@ -90,7 +90,7 @@ export function LinkCards({ items }: { items: { title: string; body?: string; hr
 
 // サービス別ページの一覧（インフルエンサーを含む6ページ）
 export const allServiceLinks = [
-  { title: 'Influencer marketing in Japan', body: '1,000+ Japanese creators on Instagram, TikTok, YouTube and X.', href: INFLUENCER_PATH },
+  { title: 'Influencer marketing in Japan', body: '5,000+ Japanese creators on Instagram, TikTok, YouTube and X.', href: INFLUENCER_PATH },
   ...serviceDetails.map((s) => ({ title: s.h1.split(':')[0], body: s.description.split('. ')[0] + '.', href: s.path })),
 ]
 

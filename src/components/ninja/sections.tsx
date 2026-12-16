@@ -265,7 +265,7 @@ export function CaseSection({ full, list = true }: { full: boolean; list?: boole
   )
 }
 
-// ---- インフルエンサーマーケティング（国内1,000人以上のネットワーク）
+// ---- インフルエンサーマーケティング（国内5,000人以上のネットワーク）
 function InfluencerTop() {
   return (
     <>

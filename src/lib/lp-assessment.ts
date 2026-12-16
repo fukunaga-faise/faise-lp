@@ -32,7 +32,7 @@ export const heroCopy = {
 
 // 既に公開している数字のみ（集計範囲の確認事項は最終報告に記載）
 export const keyNumbers = [
-  { value: '1,000+', label: 'Japanese influencers in our network' },
+  { value: '5,000+', label: 'Japanese influencers in our network' },
   { value: '9M+', label: 'combined followers' },
   { value: '40+', label: 'product launches supported in Japan' },
   { value: 'Tokyo', label: 'based team, working in English' },
@@ -106,8 +106,8 @@ export const whyUs = {
       body: 'Our CEO, Haruto Fukunaga, spent seven years of his childhood in the United States and built his marketing career at Sony and at Katana, a Japanese marketing firm. We work with you in English and do the work in Japanese.',
     },
     {
-      title: '1,000+ Japanese Influencers',
-      body: 'A network of more than 1,000 creators on Instagram, TikTok, YouTube and X, with 9M+ followers combined. We choose them by audience fit and engagement, not follower count alone, and brief every creator in Japanese.',
+      title: '5,000+ Japanese Influencers',
+      body: 'A network of more than 5,000 creators on Instagram, TikTok, YouTube and X, with 9M+ followers combined. We choose them by audience fit and engagement, not follower count alone, and brief every creator in Japanese.',
     },
     {
       title: 'In-House Creative & Advertising',
