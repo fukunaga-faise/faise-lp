@@ -25,6 +25,7 @@ const TITLES = [
   ['japan-ecommerce-market-entry', 'The best way to enter the Japan ecommerce market'],
   ['marketing-agency-vs-country-manager-japan', 'Marketing agency in Japan vs hiring a country manager'],
   ['customer-support-japan-overseas-brands', 'Customer support in Japan for overseas brands'],
+  ['find-influencers-in-japan-for-brands', 'How to find influencers in Japan for your brand'],
 ]
 
 function variant(slug) {

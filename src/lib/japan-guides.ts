@@ -2248,7 +2248,7 @@ export const japanGuides: Guide[] = [
         h2: 'Working with a Japanese influencer marketing agency',
         body: [
           'Without a Japanese team, most overseas brands work with an agency in Japan. A good agency brings its own creator network, briefs creators in Japanese, checks content against Japanese rules and reports results in English.',
-          'Ask how many creators they work with in your category, how they choose them, and how they measure sales, not just reach. For a broader view, see our guide on how to choose a marketing agency in Japan.',
+          'Ask how many creators they work with in your category, how they choose them, and how they measure sales, not just reach. For the step before that, see [how to find and vet influencers in Japan](/en/launch-ninja/guide/find-influencers-in-japan-for-brands). For a broader view, see our guide on how to choose a marketing agency in Japan.',
         ],
         checklist: {
           title: 'Before you brief creators or an agency',
@@ -3614,6 +3614,126 @@ export const japanGuides: Guide[] = [
       { q: 'What should a Japanese return policy include?', a: 'State what can be returned, within what period, who pays for shipping, and how defective items and warranty claims are handled, in clear Japanese on the product page. Confirm the legal and marketplace requirements for your product with a specialist.' },
       { q: 'How do customer support and reviews affect sales in Japan?', a: 'Shoppers read product pages and reviews closely before buying. Fast, clear answers and fixes for repeated issues improve the page and the reviews that future buyers read.' },
       { q: 'How do I start with LAUNCH NINJA by Faise?', a: 'Request the free one-page Japan Scan at faise-inc.com/en/launch-ninja. It shows what we would do first for your product, including customer support set-up.' },
+    ],
+  },
+  {
+    slug: 'find-influencers-in-japan-for-brands',
+    title: 'How to Find Influencers in Japan for Your Brand: Where to Look and How to Vet Them',
+    h1: 'How to find influencers in Japan for your brand',
+    description:
+      'How can an overseas brand find influencers in Japan? Where to look, how to check audience fit and trust, what to ask creators and agencies, and a short vetting checklist before you brief anyone.',
+    lead:
+      'To find influencers in Japan, an overseas brand has three practical routes: search the platforms yourself, work through a creator marketplace, or use an agency that already has a Japanese creator network. Whichever you pick, the real work is vetting: checking that a creator’s audience matches your customers, that followers trust their recommendations, and that posts will be labeled as ads. This guide from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas consumer brands, explains where to look, how to vet creators, and what to put in the brief. It does not give prices; for cost, see our influencer marketing guide.',
+    summary: [
+      'There are three routes: **search yourself, use a creator marketplace, or work with an agency that has a Japanese network.** The fewer Japanese-speaking people on your side, the more an agency helps.',
+      'Vet on **audience fit, trust and content style**, not follower count. Look at comments and saves, and at whether past product posts feel natural.',
+      'Match the platform to the product: Instagram for beauty and lifestyle, TikTok for products with a visible effect, YouTube for gadgets that need explaining, X for launches and fan communities.',
+      'Put the ad label, usage rights and claims limits in the brief. **The advertiser, not the creator, is the regulated party** under Japan’s stealth marketing rule.',
+    ],
+    published: '2026-12-17',
+    updated: '2026-12-17',
+    cover: { type: 'typographic' },
+    sections: [
+      {
+        h2: '1. The short answer: three ways to find Japanese influencers',
+        body: [
+          'You can find influencers in Japan by searching Instagram, TikTok, YouTube and X yourself, by using a creator marketplace or platform, or by hiring an agency that already works with Japanese creators. Searching yourself is cheap but slow, and hard without Japanese. Marketplaces give you a list but little vetting. An agency adds judgment, Japanese briefing and checks, at the cost of an extra layer.',
+        ],
+        table: {
+          caption: 'Three routes to Japanese creators',
+          head: ['Route', 'Good for', 'Watch out for'],
+          rows: [
+            ['Search the platforms yourself', 'A small test with a few creators, if someone on your team reads Japanese', 'Slow. Hard to judge audience quality and tone without Japanese'],
+            ['Creator marketplace or platform', 'Browsing many creators and comparing profiles', 'You still brief, check content and handle disclosure yourself'],
+            ['Agency with a Japanese network', 'Overseas brands with no Japanese team, or launches that need many creators', 'An added layer, so ask what is included and how creators are chosen'],
+          ],
+        },
+      },
+      {
+        h2: '2. Decide who you are looking for first',
+        body: [
+          'Write down three things before you open any platform: who buys the product in Japan, which platform they use to discover products, and what you want the post to do (early reviews, awareness or sales). The answers narrow a search of thousands of creators to a short list of types.',
+          'Genres matter more than size at this stage. Our network covers beauty, gadgets, travel, fashion, cooking, food, lifestyle, parenting and sports, and a creator who is strong in one genre is not automatically a fit for another.',
+        ],
+      },
+      {
+        h2: '3. Match the platform to the product',
+        body: ['The same creator can look very different across platforms. Choose by how your product is discovered:'],
+        table: {
+          caption: 'How platforms are typically used for products in Japan',
+          head: ['Platform', 'Typical use', 'Good for'],
+          rows: [
+            ['Instagram', 'Visual discovery, saving posts, short videos', 'Beauty, skincare, lifestyle goods'],
+            ['TikTok', 'Short videos that spread quickly', 'Products with a visible effect or a clear “wow” moment'],
+            ['YouTube', 'Longer reviews and explanations', 'Gadgets and products that need detailed explanation'],
+            ['X', 'Real-time conversation and word of mouth', 'Launches, gadgets, products with a fan community'],
+          ],
+        },
+      },
+      {
+        h2: '4. How to vet a Japanese influencer',
+        body: [
+          'Follower count is a weak signal. These checks tell you more, and you can do most of them by reading profiles for ten minutes:',
+        ],
+        ordered: true,
+        list: [
+          '**Audience fit:** do the age, interests and lifestyle of the audience match your customer?',
+          '**Trust:** do comments and saves show followers act on recommendations, or are they mostly emoji and generic praise?',
+          '**Content style:** does the creator explain products in detail, or only show them? In Japan, careful and honest reviews tend to work better than aggressive selling.',
+          '**Track record:** do past product posts look natural rather than scripted, and are earlier ads labeled as ads?',
+          '**Category conflicts:** has the creator promoted a direct competitor recently? Ask about exclusivity if it matters.',
+          '**Brand safety:** read recent posts and comments for anything that clashes with your brand.',
+        ],
+        callout: {
+          kind: 'tip',
+          title: 'Ask for views and saves, not only followers',
+          text: 'Ask the creator, or the agency, for average views and saves on recent product posts. Those numbers show what the audience actually does.',
+        },
+      },
+      {
+        h2: '5. What to put in the brief',
+        body: [
+          'A good brief is short, in Japanese, and leaves the creator room to speak in their own words. It should state the product points Japanese buyers care about, the required ad label and wording, which claims are not allowed (cosmetics and health products have their own limits), where and for how long the content may be reused as ads, and the delivery date. Our [influencer marketing guide](/en/launch-ninja/guide/influencer-marketing-japan) explains usage rights, pricing models and the stealth marketing rule in detail.',
+        ],
+        checklist: {
+          title: 'Before you brief anyone',
+          items: [
+            'Your goal: reviews, awareness or sales',
+            'Platform and format that fit the product',
+            'A short list of creators checked on audience fit, trust and style',
+            'The ad label wording and who checks posts after they go live',
+            'Usage rights: where and for how long content can be reused',
+            'How samples reach Japan and who tracks results',
+          ],
+        },
+        callout: {
+          kind: 'caution',
+          title: 'Disclosure is the advertiser’s responsibility',
+          text: 'Since October 2023, ads that hide the fact that they are ads violate Japan’s Act against Unjustifiable Premiums and Misleading Representations, and the advertiser is the regulated party. Gifted products can also count. ' + REG_NOTE,
+        },
+      },
+      {
+        h2: '6. What a large creator campaign looked like for us',
+        body: [
+          'For a portable power station brand, we cast 100+ creators who showed the product in everyday Japanese life, reaching 50M+ views. For [Cyspera by scientis](/en/launch-ninja/case-studies/cyspera), we sold more than 10,000 units within three months of launch. These are past results, not guarantees, and the right mix of creators depends on your product. After the posts, the best ones can be reused as ads and on product pages; see [Instagram marketing in Japan for overseas brands](/en/launch-ninja/guide/japanese-instagram-marketing-overseas-brands) for how creators, ads and your own account fit together.',
+        ],
+      },
+      {
+        h2: '7. How LAUNCH NINJA by Faise helps',
+        body: [
+          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas brands. Our network includes more than 5,000 Japanese influencers with 9M+ combined followers across Instagram, TikTok, YouTube and X, and we have supported 40+ product launches in Japan. We choose creators for audience fit, brief them in Japanese, check content and ad labels, and report to you in English. You can hire us for influencer marketing alone or as part of a full launch. See also [how to choose a marketing agency in Japan](/en/launch-ninja/guide/choose-marketing-agency-japan).',
+          'The free one-page Japan Scan shows which creator types and platforms we would test first for your product. Start at the form below.',
+        ],
+        caseStudy: true,
+      },
+    ],
+    faq: [
+      { q: 'How do I find influencers in Japan for my brand?', a: 'Search Instagram, TikTok, YouTube and X yourself, use a creator marketplace, or work with an agency that has a Japanese creator network. Then vet creators on audience fit, trust and content style before you brief them.' },
+      { q: 'How do I check whether a Japanese influencer is a good fit?', a: 'Check that the audience matches your customers, that comments and saves show followers act on recommendations, that past product posts look natural, and that earlier ads were labeled. Ask for average views and saves on recent product posts.' },
+      { q: 'Do I need to speak Japanese to work with Japanese influencers?', a: 'Not if you work with a partner in Japan who briefs creators in Japanese, checks content and reports in English. If you search yourself, someone should read Japanese to judge comments and tone.' },
+      { q: 'Which platform is best for influencer marketing in Japan?', a: 'It depends on the product. Instagram suits beauty and lifestyle, TikTok suits products with a visible effect, YouTube suits gadgets that need explanation, and X suits launches and fan communities.' },
+      { q: 'Do Japanese influencers have to label sponsored posts?', a: 'Yes. Since October 2023, hidden advertising violates Japan’s misleading-representations law, and the advertiser is the regulated party. Put the label wording in the brief and check posts after they go live.' },
+      { q: 'How do I start with LAUNCH NINJA by Faise?', a: 'Request the free one-page Japan Scan at faise-inc.com/en/launch-ninja. It shows which creator types and platforms we would test first for your product.' },
     ],
   },
 ]
