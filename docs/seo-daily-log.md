@@ -23,3 +23,9 @@
 - Internal link added from localize-brand-japan (section 4). OG PNG added via render-guide-covers.mjs (only the new PNG committed; re-rendering others changed them, so reverted). Added to public/llms.txt.
 - tsc/build passed; pushed to master (f924dc0); Vercel deployment READY (verified via Vercel connector).
 - Backlog: P1 next (e.g. influencer marketing examples / choosing creators in Japan, disclosure rules); check CTR of influencer guide (2–4 weeks); Type D for 'japanese tips for content creators'; distributor/importer guide; TikTok; budget thinking; crowdfunding (no platform names); consumer behavior; PR; Type B FAQPage entries for other English guides.
+
+## 2026-12-17 (JST) — P1, Type A: new guide (scheduled run)
+- Added /en/launch-ninja/guide/find-influencers-in-japan-for-brands ("How to find influencers in Japan for your brand"), P1. Three routes (DIY / marketplace / agency), platform fit, vetting checklist, brief contents, disclosure reminder, FAQ (6), CTA via caseStudy block. No prices, no creator or client names.
+- Internal link added from influencer-marketing-japan (agency section). OG PNG added (only the new one committed), added to render-guide-covers.mjs and public/llms.txt.
+- tsc/build passed; pushed to master (c12afb4); Vercel deployment READY (verified via Vercel connector).
+- Backlog: P2 next (distributor/importer guide, budget thinking); P1 follow-ups (influencer marketing examples, TikTok); check CTR of influencer guide (2–4 weeks); Type D for 'japanese tips for content creators'; crowdfunding (no platform names); consumer behavior; PR; Type B FAQPage entries for other English guides. Note: playbook still says 1,000+ creators; site now says 5,000+.
