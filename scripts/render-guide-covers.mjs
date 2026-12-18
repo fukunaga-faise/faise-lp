@@ -11,6 +11,7 @@ const outDir = join(root, 'public/images/guide/en')
 const TITLES = [
   ['launch-beauty-brand-japan', 'How to launch a beauty or skincare brand in Japan: a step-by-step guide for overseas brands'],
   ['anker-japan-success-case', 'How Anker won in Japan: lessons for overseas brands'],
+  ['cocalero-japan-success-case', 'How Cocalero won in Japan: lessons for overseas brands'],
   ['japanese-instagram-marketing-overseas-brands', 'Instagram marketing in Japan for overseas brands: accounts, localization, creators and ads'],
   ['yogibo-japan-success-case', 'How Yogibo won in Japan: lessons for overseas brands'],
   ['kleiner-feigling-japan-success-case', 'How Kleiner Feigling won in Japan: lessons for overseas brands'],
