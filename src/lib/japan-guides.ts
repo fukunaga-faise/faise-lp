@@ -1471,7 +1471,7 @@ export const japanGuides: Guide[] = [
       {
         h2: '2. Three common partner models for Japan',
         body: [
-          'Most offers an overseas consumer brand receives fall into one of three models, or a mix of them. Here is how they usually differ.',
+          'Most offers an overseas consumer brand receives fall into one of three models, or a mix of them. Here is how they usually differ. If you are still looking for a distributor, see [how to find a distributor or importer in Japan](/en/launch-ninja/guide/find-distributor-in-japan).',
         ],
         table: {
           caption: 'Three common Japan partner models compared (general tendencies; terms vary by agreement)',
@@ -3599,7 +3599,7 @@ export const japanGuides: Guide[] = [
           ],
         },
         body: [
-          'Most overseas consumer brands choose from these four, alone or in combination. We cover the marketplace routes in detail in How to sell on Amazon Japan as an overseas brand and How to sell on Rakuten Ichiba as an overseas brand.',
+          'Most overseas consumer brands choose from these four, alone or in combination. We cover the marketplace routes in detail in How to sell on Amazon Japan as an overseas brand and How to sell on Rakuten Ichiba as an overseas brand. If you would rather work through a local partner than sell directly, see [how to find a distributor or importer in Japan](/en/launch-ninja/guide/find-distributor-in-japan).',
         ],
       },
       {
@@ -3982,6 +3982,112 @@ export const japanGuides: Guide[] = [
       { q: 'Which platform is best for influencer marketing in Japan?', a: 'It depends on the product. Instagram suits beauty and lifestyle, TikTok suits products with a visible effect, YouTube suits gadgets that need explanation, and X suits launches and fan communities.' },
       { q: 'Do Japanese influencers have to label sponsored posts?', a: 'Yes. Since October 2023, hidden advertising violates Japan’s misleading-representations law, and the advertiser is the regulated party. Put the label wording in the brief and check posts after they go live.' },
       { q: 'How do I start with LAUNCH NINJA by Faise?', a: 'Request the free one-page Japan Scan at faise-inc.com/en/launch-ninja. It shows which creator types and platforms we would test first for your product.' },
+    ],
+  },
+  {
+    slug: 'find-distributor-in-japan',
+    title: 'How to Find a Distributor or Importer in Japan: What to Check Before You Sign',
+    h1: 'How to find a distributor or importer in Japan',
+    description:
+      'How can an overseas brand find a distributor or importer in Japan? Where to look, how distributors and importers differ, what to check before you sign (exclusivity, minimums, term, marketing duties) and when to build demand yourself first.',
+    lead:
+      'To find a distributor or importer in Japan, an overseas brand can approach Japanese trading companies and wholesalers directly, meet buyers at trade shows, ask for introductions through trade bodies and existing partners, or test demand first and let distributors come to you. The harder part is choosing well: a distributor buys and resells your product, an importer handles customs and compliance, and the two are often different companies. This guide from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas consumer brands, explains where to look, how the roles differ, what to check before signing and why demand creation should be settled before you give anyone exclusive rights. It does not give prices or legal advice.',
+    summary: [
+      'A **distributor** buys your product and resells it to retailers or consumers. An **importer** (importer of record) clears customs and takes responsibility for compliance. Sometimes one company does both, sometimes not. Ask which role each candidate will actually take.',
+      'Places to look: direct outreach to Japanese trading companies and wholesalers, trade shows, trade bodies and existing partners, and inbound interest after a crowdfunding or marketplace test.',
+      'Before you sign, pin down **exclusivity scope, term, minimum purchases, who owns marketing, and what happens to accounts, content and reviews when the deal ends.**',
+      'A distributor moves stock; it does not always create consumer demand. Decide who will do that before you grant exclusive rights.',
+    ],
+    published: '2026-12-18',
+    updated: '2026-12-18',
+    cover: { type: 'typographic' },
+    sections: [
+      {
+        h2: '1. The short answer: where overseas brands find Japanese distributors',
+        body: [
+          'Overseas brands usually find a Japanese distributor or importer through one of four routes. None is a shortcut, and most brands use more than one.',
+        ],
+        table: {
+          caption: 'Four ways to find a distributor or importer in Japan',
+          head: ['Route', 'Good for', 'Watch out for'],
+          rows: [
+            ['Direct outreach to trading companies and wholesalers', 'Brands with a clear category and a short, Japanese-language pitch', 'Many replies never come. A cold email in English is easy to ignore'],
+            ['Trade shows and buyer meetings', 'Meeting several buyers in one visit and seeing how they talk about your category', 'Interest at a booth is not a commitment. Follow up in writing'],
+            ['Introductions through trade bodies and existing partners', 'Trust. A warm introduction is read; a cold one often is not', 'Slow, and the introducer may know only part of the market'],
+            ['Test first, then let partners come to you', 'Brands with limited budgets, or unsure which channel fits', 'You must run the test yourself or with a marketing partner'],
+          ],
+        },
+      },
+      {
+        h2: '2. Distributor, importer, agent: know which role you are hiring',
+        body: [
+          'These words are used loosely, so write down the role in the contract rather than the label. A distributor buys stock from you and resells it, taking inventory and sales risk. An importer brings goods into Japan, handles customs and is responsible for the product meeting Japanese rules, such as labeling and, for electronics, certification (see [PSE and Giteki for gadgets](/en/launch-ninja/guide/pse-giteki-japan)). An agent sells on your behalf without buying the goods. A single company can be several of these, but each role carries different duties and risks.',
+          'Ask each candidate plainly: who is the importer of record, who holds the stock, who answers customers, and who is responsible if a product has to be recalled or returned. For after-sales, see [customer support in Japan for overseas brands](/en/launch-ninja/guide/customer-support-japan-overseas-brands).',
+        ],
+      },
+      {
+        h2: '3. Prepare before you reach out',
+        body: ['A short, Japanese-ready pack makes a cold approach far more likely to get an answer:'],
+        checklist: {
+          title: 'What to have ready',
+          items: [
+            'One page in Japanese: what the product is, who buys it and why it is different',
+            'Product specifications, certifications you hold and any you still need for Japan',
+            'Your sales so far in other markets, described honestly',
+            'Which channels you want (retail, ecommerce, specialty stores) and which you do not',
+            'The terms you can offer: exclusivity scope, territory and term',
+            'Who on your side can answer questions quickly',
+          ],
+        },
+      },
+      {
+        h2: '4. What to check before you sign',
+        body: ['Distribution agreements are where overseas brands most often give away more than they meant to. Check these points with a lawyer who knows Japanese contracts:'],
+        ordered: true,
+        list: [
+          '**Exclusivity scope:** which products, channels and territory are exclusive? Is your own website or Amazon store excluded?',
+          '**Term and renewal:** how long is the deal, and can you leave if targets are missed?',
+          '**Minimum purchases and targets:** what does the distributor commit to, and what happens if it does not deliver?',
+          '**Marketing duties:** who creates consumer demand, and who pays for it?',
+          '**Pricing control:** who sets the retail price and handles discounts?',
+          '**Assets and data:** who owns the Japanese product pages, social accounts, reviews and customer data when the agreement ends?',
+          '**Compliance and recalls:** who holds the licenses and is responsible for after-sales and recalls?',
+        ],
+        callout: {
+          kind: 'caution',
+          title: 'Exclusive rights are hard to take back',
+          text: 'Granting exclusivity before you have seen Japanese demand for the product can lock you in with a partner that is good at logistics but not at building a brand. ' + REG_NOTE,
+        },
+      },
+      {
+        h2: '5. A distributor moves stock; who creates the demand?',
+        body: [
+          'A distributor with strong retail relationships can get your product onto shelves, but shoppers still need a reason to pick it up. Japanese consumers often research a new brand through reviews, social posts and marketplace ratings before they buy, so a product with no Japanese content tends to sit. That is why many brands pair a distributor or importer with a separate marketing partner, or test demand first.',
+          'Our guide on [Japan partner models: license, marketing, or distributor](/en/launch-ninja/guide/exclusive-license-vs-marketing-only-japan) compares who sells and who creates demand in each model. For examples of how distributors and brands split the work, see [how Yogibo won in Japan](/en/launch-ninja/guide/yogibo-japan-success-case) and [how Cocalero won in Japan](/en/launch-ninja/guide/cocalero-japan-success-case), both built from public sources; Faise had no part in either.',
+        ],
+      },
+      {
+        h2: '6. When to test demand before choosing a distributor',
+        body: [
+          'If you are unsure the product will sell in Japan, a low-commitment test gives you evidence to negotiate with. A Japanese crowdfunding pre-sale, an Amazon Japan listing or Rakuten shop, and a small group of Japanese creators each show real Japanese interest. For an AI translation earbuds brand from mainland China, we ran a Japanese crowdfunding pre-sale that raised ¥32.4M (10,800% of goal, 630 backers). Results like this are past outcomes, not guarantees, but they show how a test can turn into leverage. See [how to choose the best way into the Japan ecommerce market](/en/launch-ninja/guide/japan-ecommerce-market-entry).',
+        ],
+      },
+      {
+        h2: '7. How LAUNCH NINJA by Faise helps',
+        body: [
+          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas brands, with 40+ product launches supported in Japan and a network of more than 5,000 Japanese influencers. We are not a trading company and do not buy your stock. We can run the marketing alongside your distributor, or, under our Exclusive License model, take on the launch for an agreed term; import, certification and logistics are handled with partners. We work in English and respond within 2 business days.',
+          'The free one-page Japan Scan outlines which route we would test first for your product and what to settle before you talk to distributors. Start at the form below.',
+        ],
+        caseStudy: true,
+      },
+    ],
+    faq: [
+      { q: 'How do I find a distributor in Japan?', a: 'Approach Japanese trading companies and wholesalers directly, meet buyers at trade shows, ask trade bodies and existing partners for introductions, or test demand first so that distributors come to you. Prepare a short Japanese one-pager before you reach out.' },
+      { q: 'What is the difference between a distributor and an importer in Japan?', a: 'A distributor buys your product and resells it. An importer clears customs and is responsible for compliance such as labeling and certification. One company can do both, so write the roles into the contract.' },
+      { q: 'Do I need an exclusive distributor in Japan?', a: 'Not always. Exclusivity can secure commitment, but it is hard to undo. Scope it by product, channel, territory and term, and consider testing demand before you grant it.' },
+      { q: 'What should a Japan distribution agreement cover?', a: 'Exclusivity scope, term and renewal, minimum purchases, marketing duties, pricing control, ownership of accounts, content and customer data, and responsibility for compliance and recalls. Have a lawyer who knows Japanese contracts review it.' },
+      { q: 'Will a distributor market my product in Japan?', a: 'Not necessarily. Many distributors focus on trade and logistics. Decide who will create consumer demand, whether you, the distributor or a marketing partner, before you sign.' },
+      { q: 'Does LAUNCH NINJA by Faise act as a distributor?', a: 'We do not buy and resell stock like a trading company. We run Japan marketing alongside your distributor, or take on the launch under an Exclusive License model. Request the free Japan Scan at faise-inc.com/en/launch-ninja.' },
     ],
   },
 ]
