@@ -97,6 +97,254 @@ const REG_NOTE =
 
 export const japanGuides: Guide[] = [
   {
+    slug: 'cocalero-japan-success-case',
+    title: 'How Cocalero Won in Japan: Lessons for Overseas Brands',
+    h1: 'How Cocalero won in Japan: lessons for overseas brands',
+    description:
+      'A case study of how Cocalero, an Ireland-based herbal liqueur brand by Intrepid Spirits, grew in Japan from Kansai bars in 2014 to nationwide retail and 20ml trial bottles, based on public sources. Five lessons for overseas brands on starting outside Tokyo, visual product rituals, channel sequencing, holding list price, and scaling distribution.',
+    lead:
+      'Walk into a late-night bar, music festival or liquor section in Japan, and Cocalero’s bright green bottle is hard to miss. Yet it did not enter Japan with a big Tokyo ad campaign or a discount price. This case study from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas brands, traces how Cocalero grew in Japan using only public information, and turns that path into five reusable lessons for your own Japan launch. Faise and LAUNCH NINJA have no relationship with Cocalero, Intrepid Spirits, Intrepid Spirits Japan, ID Shoji or Kokubu Group Corp., and were not involved in the brand’s growth in Japan.',
+    summary: [
+      'Cocalero began selling in Japan in **2014** through importer ID Shoji—starting in **around 50 bars in Osaka’s Shinsaibashi district** and deliberately skipping Tokyo in year one.',
+      'A distinctive two-tone serve (**“Cocabomb”** in an hourglass-shaped glass) drove organic Instagram sharing (**over 68,000 `#コカレロ` posts by August 2018**) before the brand pushed into Tokyo, music festivals, and nationwide retail.',
+      'The reusable idea: **prove demand in one focused scene first, protect your price when you move into mass retail, and add a low-friction trial size once the brand is known.**',
+    ],
+    summaryVariant: 'cards',
+    closing: {
+      title: 'Key takeaways',
+      items: [
+        'Geography — Start in a focused local scene (such as Kansai) where you can win densely before spending on Tokyo',
+        'Visual ritual — Design a serve, format or unboxing moment that people naturally photograph and share',
+        'Channel order — Build pull in specialty venues first, then take that proven velocity to national wholesalers and retail',
+        'Pricing — Hold your full retail price if repeat demand and shelf turnover support it; avoid early discounting',
+        'Trial format — Once the flagship product has awareness, add a small, lower-priced SKU to bring in first-time buyers',
+      ],
+    },
+    published: '2026-12-18',
+    updated: '2026-12-18',
+    cover: { type: 'typographic' },
+    thumbnail: {
+      src: '/images/guide/en/thumbs/cocalero-japan-success-case.jpg',
+      alt: 'Bright green liqueur being poured from a dark bottle into a clear stemmed glass in a sunlit lounge',
+      credit: 'Photo: Marcelo Verfe / Pexels',
+      sourceLabel: 'Pexels',
+      sourceUrl: 'https://www.pexels.com/photo/refreshing-green-cocktail-being-poured-29558708/',
+    },
+    sections: [
+      {
+        h2: '1. Cocalero in Japan at a glance',
+        body: [
+          '**Short answer: Cocalero grew in Japan by avoiding Tokyo in its first year, seeding small bars in Kansai with hands-on staff training, letting a photogenic serve drive organic Instagram posts, and only expanding to nationwide retail—at full list price—once demand was already pulling.**',
+          'Cocalero is a South American-inspired herbal liqueur blending 17 botanicals, including ginseng, juniper, Amazonian guarana, orange peel and ginger (Cocalero Classico is 29% ABV). It was created by Irish entrepreneur John Ralph, who established Intrepid Spirits in Ireland in 2013.',
+          'According to a 2021 Diamond Retail Media article, Cocalero began selling in Japan in 2014 through Osaka-based importer ID Shoji. Within a few years it became one of the most recognizable imported liqueurs in Japanese nightlife and later expanded into supermarkets, convenience stores and major national wholesale distribution through Kokubu Group Corp. (This article is a business and marketing case study; Japan’s legal drinking age is 20.)',
+        ],
+        facts: {
+          caption: 'Cocalero in Japan: key milestones (from public sources)',
+          items: [
+            { value: '2014', label: 'Japan sales begin via importer ID Shoji (after Kansai bar seeding)', source: 'Diamond Retail Media (April 2021, Japanese)', href: 'https://diamond-rm.net/promotion/80607/' },
+            { value: '~50 bars', label: 'Initial footprint in Shinsaibashi, Osaka before Tokyo expansion in 2015', source: 'Business Insider Japan (August 2018, Japanese)', href: 'https://www.businessinsider.jp/article/173468/' },
+            { value: '68,000+', label: 'Instagram posts under #コカレロ by August 2018', source: 'Business Insider Japan (August 2018, Japanese)', href: 'https://www.businessinsider.jp/article/173468/' },
+            { value: '170% growth', label: '2019 Japan sales vs. 2017 (per Intrepid Spirits data)', source: 'Diamond Retail Media (April 2021, Japanese)', href: 'https://diamond-rm.net/promotion/80607/' },
+            { value: '9:1 → 7:3', label: 'On-trade to off-trade ratio shift after entering home-use retail from 2020', source: 'Diamond Retail Media (April 2021, Japanese)', href: 'https://diamond-rm.net/promotion/80607/' },
+            { value: '20ml (¥250)', label: 'Trial-size mini bottles launched nationwide via Kokubu Group Corp. (Dec 2025, excl. tax)', source: 'PR TIMES / Intrepid Spirits Japan (March 2026, Japanese)', href: 'https://prtimes.jp/main/html/rd/p/000000012.000088080.html' },
+          ],
+        },
+        callout: {
+          kind: 'caution',
+          title: 'Reading the numbers',
+          items: [
+            '**Market ranking differs by source and metric:** Diamond Retail Media (April 2021, a tie-up article citing Intrepid Spirits) described Cocalero as **#2 in Japan’s imported liqueur market**. In a May 2024 Eat Creative interview, Intrepid Spirits CEO John Ralph stated Cocalero was Japan’s **#1 liqueur by value**, noting its price point indexes 2–3x higher than Jägermeister. Because these statements use different timeframes and bases, we attribute each directly rather than claiming a single fixed rank.',
+            '**Launch year wording:** Diamond Retail Media (2021) states sales began in **2014** through ID Shoji, and Business Insider Japan (2018) traces Kansai seeding before Tokyo expansion in **2015**. An April 2026 PR TIMES release refers to “since its 2021 Japan landing,” which likely reflects the 2021 nationwide retail push or local entity milestone. See the FAQ below for details.',
+          ],
+        },
+      },
+      {
+        h2: '2. Why Cocalero skipped Tokyo in its first year',
+        body: [
+          'Most overseas brands entering Japan assume they have to start in Tokyo. Tokyo has the biggest population and the largest media cluster, but it is also the most expensive and crowded market in which to buy attention from scratch.',
+          'Intrepid Spirits took the opposite approach. Working with ID Shoji director Kagehisa Doi—who first encountered Cocalero in Hong Kong around 2012—the brand concentrated on Kansai first. According to Business Insider Japan, Doi got roughly 50 bars in Osaka’s Shinsaibashi district to stock Cocalero, where young adult bar-goers picked it up quickly.',
+          'Instead of running broad ads, the team walked into small bars in Kyoto, Osaka and Kobe and trained bar staff on what the liqueur was and how to serve it. Because Doi also had DJ connections from his time in Hong Kong, Cocalero seeded local events and nightlife venues organically before Tokyo expansion was decided in 2015.',
+        ],
+        quote:
+          '“We didn’t go near Tokyo at all in the first year – we went to the smaller but prominent cities like Kyoto, Osaka and Kobe – taking the Cocalero brand into small bars and doing a lot of bar training.” — John Ralph, Founder & CEO, Intrepid Spirits (Eat Creative interview, May 2024)',
+        image: {
+          src: '/images/guide/en/cocalero-japan-success-case/bar-backbar-bottles.jpg',
+          alt: 'Rows of spirits and liqueur bottles illuminated on a dark wooden backbar shelf',
+          caption: 'Illustrative bar backbar scene (general spirits photo, not Cocalero). Starting densely in neighborhood bars let bartenders recommend the drink directly before national spending.',
+          width: 1600,
+          height: 1067,
+          creditText: 'Photo: Stefan Giesbert / Wikimedia Commons (CC BY-SA 4.0, resized)',
+          creditUrl: 'https://commons.wikimedia.org/wiki/File:Backbar_with_various_bottles.jpg',
+          licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+        },
+      },
+      {
+        h2: '3. Turning a serve into an organic Instagram engine',
+        body: [
+          'Getting bottles onto a backbar does not guarantee reorder velocity. What made Cocalero spread from Kansai bars into Tokyo clubs and music festivals was a visual serving ritual that customers wanted to photograph.',
+          'The brand promoted the **“Cocabomb”**, served in a distinctive hourglass-shaped bomb glass that separated Cocalero’s vivid green liquid from an energy drink or mixer in two clear layers. Business Insider Japan noted in August 2018 that Instagram already had **over 68,000 posts tagged `#コカレロ`**, and a large share of them featured the Cocabomb.',
+          'Rather than relying only on paid influencers, Cocalero paired that photogenic serve with cultural seeding: DJs, music producers, band music videos, a dedicated radio show, and sponsorships at large music events such as Ultra Japan. By the time Cocalero launched properly in Tokyo, John Ralph noted there was already pent-up demand waiting.',
+        ],
+        flow: {
+          caption: 'How Cocalero sequenced demand in Japan',
+          items: [
+            { title: 'Kansai bars', text: '~50 Shinsaibashi bars + staff training' },
+            { title: 'Visual ritual', text: 'Two-tone Cocabomb + 68k+ IG posts' },
+            { title: 'Music & Tokyo', text: 'DJs, videos, Ultra Japan, Tokyo clubs' },
+            { title: 'Mass retail', text: 'GMS, supermarkets & CVS at full price' },
+            { title: 'Trial SKUs', text: '20ml mini bottles (¥250) via Kokubu' },
+          ],
+        },
+        callout: {
+          kind: 'tip',
+          title: 'Why this matters for non-alcohol brands too',
+          text: 'You do not have to sell spirits to use a visual ritual. Whether it is a skincare texture, a gadget setup or a food pairing, giving Japanese early adopters one unmistakable, easy-to-photograph moment turns every customer into a content creator. See our [Instagram marketing in Japan guide](/en/launch-ninja/guide/japanese-instagram-marketing-overseas-brands) for how Japanese users search hashtags and Reels.',
+        },
+      },
+      {
+        h2: '4. Moving from nightlife to nationwide retail—without discounting',
+        body: [
+          'Many brands that succeed in bars or specialty venues stumble when they try to move into Japanese mass retail. Supermarkets and convenience stores demand steady shelf turnover, and buyers often push for promotional discounts.',
+          'According to Diamond Retail Media, Cocalero began a full push into home-use (off-trade) retail in 2020, shifting its sales mix from **90% on-trade / 10% off-trade** to **70% on-trade / 30% off-trade**. From April 2021, Gekiryu Online reported that Cocalero partnered with major wholesalers to expand beyond select liquor stores and e-commerce into GMS, supermarkets and convenience stores.',
+          'What stands out is its pricing discipline. At the time of the 2021 retail push, a 700ml bottle carried a retail price of **¥5,280 (tax included)**—roughly four times typical liqueurs (in April 2026 PR TIMES releases, the 700ml reference price is listed at ¥4,980 excluding tax). Japan Country Manager Yukio Hata told Gekiryu Online they would not discount and would maintain list price, explaining that repeat purchase rates and shelf turnover were already high. Instead of cutting price, the brand supported retail with exclusive promotional items such as bomb glasses.',
+        ],
+        table: {
+          caption: 'How Cocalero’s channels, partners and formats evolved in Japan (from public sources)',
+          head: ['Stage', 'Primary channels', 'Distribution / partner', 'Commercial focus'],
+          rows: [
+            ['2014–2015: Kansai seeding', 'Small bars in Osaka (Shinsaibashi), Kyoto, Kobe', 'ID Shoji (importer)', 'Hands-on bar training, DJ networks, building organic word of mouth before Tokyo'],
+            ['2015–2019: Culture & Tokyo', 'Tokyo clubs, karaoke bars, music festivals (e.g., Ultra Japan)', 'ID Shoji & local brand team', 'Cocabomb visual ritual, #コカレロ UGC (68k+ posts by 2018), 170% sales growth (2017→2019)'],
+            ['2020–2021: Off-trade push', 'Liquor stores, e-commerce → GMS, supermarkets, CVS', 'ID Shoji + major wholesalers', 'Shifted on-trade/off-trade ratio from 9:1 to 7:3 while holding full list price'],
+            ['2024–2026: Scale & trial SKUs', 'Nationwide on-trade & off-trade retail', 'Kokubu Group Corp. (Japanese import distributor)', '20ml mini bottles (¥250 excl. tax) for new-user trial, new flavors (Picante), seasonal limited labels'],
+          ],
+        },
+        image: {
+          src: '/images/guide/en/cocalero-japan-success-case/retail-spirits-shelf.jpg',
+          alt: 'A brightly lit retail store shelf packed with rows of liqueurs and spirits bottles with price tags',
+          caption: 'Illustrative retail liqueur shelf (general store photo, not Cocalero). Entering mass retail only after brand recognition is built helps defend full list price on a crowded shelf.',
+          width: 1600,
+          height: 1200,
+          creditText: 'Photo: © JD (de.wikipedia.org) / Wikimedia Commons (CC BY-SA 4.0, resized)',
+          creditUrl: 'https://commons.wikimedia.org/wiki/File:Spirituosenauswahl_im_Budnikowsky,_Sylt.JPG',
+          licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+        },
+      },
+      {
+        h2: '5. Scaling distribution and adding 20ml trial bottles',
+        body: [
+          'As a brand matures in Japan, the distributor that got you your first 50 accounts is not always the partner that maximizes national retail reach. In February 2024, **Kokubu Group Corp.**—one of Japan’s largest food and beverage wholesalers—announced it would begin carrying three Cocalero varieties as Intrepid Spirits Japan’s existing stock transitioned over. By April 2026, Intrepid Spirits Japan’s press releases list Kokubu Group Corp. as Cocalero’s Japanese import distributor.',
+          'Once a brand is priced at roughly ¥5,000 for a 700ml bottle, the biggest barrier for new retail shoppers is trial cost. In December 2025, Kokubu launched **20ml mini bottles** of three varieties (Classico, Vida and Picante) at a reference price of **¥250 (excluding tax)**.',
+          'In a March 2026 press release, Intrepid Spirits Japan reported that the 20ml mini-bottle lineup was performing well as an entry point for acquiring new customers—paired with flavor expansion (such as spicy Cocalero Picante) and seasonal limited-edition labels to keep the shelf fresh without ever discounting the core 700ml bottle. This mirrors a pattern we also saw in our [Kleiner Feigling Japan case study](/en/launch-ninja/guide/kleiner-feigling-japan-success-case), where small 20ml bottles lowered the friction of first trial.',
+        ],
+      },
+      {
+        h2: '6. Five lessons for overseas brands entering Japan',
+        body: [
+          'Cocalero operates in alcoholic beverages, which have their own licensing and distribution rules. Still, five strategic patterns from its Japan run apply directly to beauty, consumer goods, lifestyle and food-and-beverage brands.',
+        ],
+        lessons: {
+          caption: 'Five reusable lessons from Cocalero’s Japan launch',
+          items: [
+            {
+              title: '1. Win one dense scene before paying for Tokyo',
+              text: 'Concentrating on ~50 Osaka bars and Kansai cities built real velocity on a small budget, creating proof and pent-up demand before Tokyo.',
+            },
+            {
+              title: '2. Design a shareable consumption ritual',
+              text: 'The two-tone Cocabomb glass gave customers a visual reason to post on Instagram—turning product experience into organic reach.',
+            },
+            {
+              title: '3. Earn pull in specialty venues before pitching mass retail',
+              text: 'Japanese retail buyers move faster when shoppers already recognize the brand from bars, social media or online marketplaces.',
+            },
+            {
+              title: '4. Defend your list price with demand and value-adds',
+              text: 'Instead of cutting prices for supermarkets, Cocalero held its premium margin and used novelty glassware and limited labels to drive displays.',
+            },
+            {
+              title: '5. Solve trial friction with a smaller SKU, not a discount',
+              text: 'Adding a ¥250 20ml mini bottle let cautious Japanese shoppers try the brand cheaply while protecting the flagship 700ml bottle’s price.',
+            },
+          ],
+        },
+        checklist: {
+          title: 'Before you plan a scene-first Japan launch',
+          items: [
+            'Have you picked one narrow beachhead (a city, venue type, community or single marketplace) where you can achieve visible density first?',
+            'Does your product have a clear, repeatable visual moment that Japanese customers will naturally photograph for Instagram or TikTok?',
+            'Are you prepared to train or equip early Japanese partners (staff, creators or shops) directly rather than just shipping inventory?',
+            'Is your Japanese pricing structured to preserve margin when you eventually move from direct/specialty channels to national wholesalers?',
+            'If your flagship item is premium-priced, do you have a sample, mini size or starter set to lower first-trial risk without discounting?',
+          ],
+        },
+      },
+      {
+        h2: '7. How LAUNCH NINJA by Faise can help with a similar Japan launch',
+        body: [
+          'Cocalero built its early momentum through local Kansai partners, hands-on seeding and organic social media before scaling to national wholesalers. Most overseas brands want that same sequence—real Japanese pull before heavy fixed spend—but lack a bilingual team on the ground in Tokyo to execute it.',
+          '**LAUNCH NINJA by Faise** is the overseas-brand division of Faise Inc., led by founder Haruto Fukunaga (former Sony; former Katana marketing lead for Immersive Fort Tokyo). We help foreign beauty, fashion, lifestyle and gadget brands build demand in Japan through:',
+        ],
+        list: [
+          '**Market entry & channel sequencing:** Deciding whether to test first via Makuake, Amazon.co.jp, Rakuten, specialty retail or local seeding—and whether you need a [marketing partner or an exclusive distributor](/en/launch-ninja/guide/exclusive-license-vs-marketing-only-japan).',
+          '**Japanese Instagram & visual localization:** Building a localized Japanese Instagram presence and visual hooks designed for how Japanese consumers discover and share brands.',
+          '**Japanese influencer casting & campaigns:** Recruiting and managing Japanese creators who match your exact scene rather than buying generic reach.',
+          '**Full-funnel ads & marketplace growth:** Turning early organic buzz into measurable sales on Amazon Japan, Rakuten Ichiba, Makuake or your Japanese D2C store.',
+        ],
+        callout: {
+          kind: 'point',
+          title: 'Request a free Japan Scan',
+          text: 'Want an honest read on where your brand should start in Japan—and what channel order fits your price point? Submit your product on our [LAUNCH NINJA by Faise Japan Scan form](/en/launch-ninja#scan) or explore our [LAUNCH NINJA overview](/en/launch-ninja). You can also compare this case with how [Yogibo](/en/launch-ninja/guide/yogibo-japan-success-case) and [Anker](/en/launch-ninja/guide/anker-japan-success-case) sequenced their Japan launches.',
+        },
+      },
+      {
+        h2: '8. Sources',
+        body: [
+          'This case study is based on the following public sources, checked on December 18, 2026. Figures are quoted as each source states them. Non-English titles are summarized in English.',
+        ],
+        list: [
+          'Eat Creative, “Fearless Brand Building” — interview with Intrepid Spirits Founder & CEO John Ralph (May 22, 2024, English): https://eatcreative.jp/insights/fearless-brand-building',
+          'Business Insider Japan, why Cocalero became a new staple party liqueur and how “Instagrammable” shots drove its spread (August 20, 2018, Japanese): https://www.businessinsider.jp/article/173468/',
+          'Diamond Retail Media (Diamond Chain Store Online), Intrepid Spirits’ liqueur “Cocalero” focuses on general retail for nationwide expansion (April 15, 2021, Japanese, tie-up article): https://diamond-rm.net/promotion/80607/',
+          'Gekiryu Online, Intrepid Spirits & ID Shoji’s “Cocalero” enters home-use retail at full list price (April 1, 2021, Japanese): https://gekiryu-online.jp/2021/04/79261',
+          'Kokubu Group Corp., announcement of three imported “Cocalero” liqueurs (February 29, 2024, Japanese; checked via Internet Archive snapshot): https://www.kokubu.co.jp/news/2024/detail/0229150100.html',
+          'Kokubu Group Corp., announcement of 20ml mini bottles for three “Cocalero” varieties (December 18, 2025, Japanese; checked via Internet Archive snapshot): https://www.kokubu.co.jp/news/2025/detail/1218140000.html',
+          'PR TIMES / Intrepid Spirits Japan, full-scale Japan rollout of new flavor “Cocalero Picante” and 20ml mini-bottle performance (March 12, 2026, Japanese): https://prtimes.jp/main/html/rd/p/000000012.000088080.html',
+          'PR TIMES / Intrepid Spirits Japan, spring/summer limited-edition Oruro Carnival labels and Kokubu Group Corp. import distributor listing (April 13, 2026, Japanese): https://prtimes.jp/main/html/rd/p/000000013.000088080.html',
+          'Photo credits — Thumbnail: green cocktail being poured into a glass. Photo: Marcelo Verfe / Pexels (Pexels License, cropped and resized): https://www.pexels.com/photo/refreshing-green-cocktail-being-poured-29558708/',
+          'Photo credits — Bar backbar shelf. Photo: Stefan Giesbert / Wikimedia Commons, CC BY-SA 4.0 (resized; this adapted image is shared under the same license): https://commons.wikimedia.org/wiki/File:Backbar_with_various_bottles.jpg (license: https://creativecommons.org/licenses/by-sa/4.0/)',
+          'Photo credits — Retail spirits shelf. Photo: © JD (de.wikipedia.org) / Wikimedia Commons, CC BY-SA 4.0 (resized; this adapted image is shared under the same license): https://commons.wikimedia.org/wiki/File:Spirituosenauswahl_im_Budnikowsky,_Sylt.JPG (license: https://creativecommons.org/licenses/by-sa/4.0/)',
+        ],
+        callout: {
+          kind: 'point',
+          title: 'Disclaimer',
+          text: 'This article introduces a case based solely on public information. Faise and LAUNCH NINJA are not affiliated with Cocalero, Intrepid Spirits, Intrepid Spirits Japan, ID Shoji or Kokubu Group Corp., and were not involved in Cocalero’s growth in Japan. All product and brand names belong to their respective owners. In Japan, the legal drinking age is 20.',
+        },
+      },
+    ],
+    faq: [
+      {
+        q: 'Why did Cocalero succeed in Japan?',
+        a: 'Based on public sources, five factors stand out: starting densely in Kansai bars (including ~50 bars in Osaka’s Shinsaibashi) rather than Tokyo in year one, hands-on bar staff training, a highly photogenic two-tone serve (“Cocabomb”) that drove over 68,000 #コカレロ Instagram posts by August 2018, disciplined full-price expansion into supermarkets and convenience stores from 2020–2021, and later scaling distribution through Kokubu Group Corp. with ¥250 20ml trial bottles.',
+      },
+      {
+        q: 'When did Cocalero launch in Japan—2014 or 2021?',
+        a: 'A 2021 Diamond Retail Media article states Cocalero began selling in Japan in 2014 through importer ID Shoji, and Business Insider Japan (2018) traces its Kansai bar seeding prior to Tokyo expansion in 2015. An April 2026 PR TIMES release from Intrepid Spirits Japan mentions “since its 2021 Japan landing,” which likely refers to its 2021 nationwide off-trade retail rollout or local entity milestone.',
+      },
+      {
+        q: 'Who distributes Cocalero in Japan?',
+        a: 'In its early years through at least 2021, Japanese trade media reported Osaka-based ID Shoji as Cocalero’s import distributor. In February 2024, major food and beverage wholesaler Kokubu Group Corp. announced it would begin carrying three Cocalero varieties, and April 2026 press releases from Intrepid Spirits Japan list Kokubu Group Corp. as Cocalero’s Japanese import distributor.',
+      },
+      {
+        q: 'What can non-alcohol overseas brands learn from Cocalero’s Japan entry?',
+        a: 'Three tactics transfer directly across categories: build density in one focused local scene before paying for broad Tokyo awareness, design a visual usage ritual that encourages organic Japanese social sharing, and lower first-time buyer hesitation with a small trial SKU rather than discounting your core product.',
+      },
+      {
+        q: 'Was LAUNCH NINJA or Faise involved in Cocalero’s growth in Japan?',
+        a: 'No. Faise and LAUNCH NINJA have no relationship with Cocalero, Intrepid Spirits, Intrepid Spirits Japan, ID Shoji or Kokubu Group Corp. This article is an independent case study compiled from public sources to illustrate how overseas brands can sequence a Japan launch.',
+      },
+    ],
+  },
+  {
     slug: 'anker-japan-success-case',
     title: 'How Anker Won in Japan: Lessons for Overseas Brands',
     h1: 'How Anker won in Japan: lessons for overseas brands',
