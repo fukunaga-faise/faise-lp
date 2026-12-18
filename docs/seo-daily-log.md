@@ -29,3 +29,9 @@
 - Internal link added from influencer-marketing-japan (agency section). OG PNG added (only the new one committed), added to render-guide-covers.mjs and public/llms.txt.
 - tsc/build passed; pushed to master (c12afb4); Vercel deployment READY (verified via Vercel connector).
 - Backlog: P2 next (distributor/importer guide, budget thinking); P1 follow-ups (influencer marketing examples, TikTok); check CTR of influencer guide (2–4 weeks); Type D for 'japanese tips for content creators'; crowdfunding (no platform names); consumer behavior; PR; Type B FAQPage entries for other English guides. Note: playbook still says 1,000+ creators; site now says 5,000+.
+
+## 2026-12-18 (JST) — P2, Type A: new guide (scheduled run)
+- Added /en/launch-ninja/guide/find-distributor-in-japan ("How to find a distributor or importer in Japan"), P2. Four routes table, distributor vs importer vs agent, outreach pack checklist, 7 contract checks, demand-creation gap, test-first option, FAQ (6), CTA via caseStudy block. No prices, no client names beyond existing guide links.
+- Internal links added from exclusive-license-vs-marketing-only-japan and japan-ecommerce-market-entry. OG PNG added (only the new one committed), added to render-guide-covers.mjs and public/llms.txt.
+- tsc/build passed; pushed to master (b76a2e7); Vercel deployment READY (verified via Vercel connector).
+- Backlog: P3 next (best Japan market entry agencies / marketing agency for overseas brands comparison); P4 consumer behavior, PR; P2 budget thinking; P1 influencer examples, TikTok; check CTR of influencer guide (2–4 weeks); Type D for 'japanese tips for content creators'; Type B FAQPage entries for other guides. Note: playbook says 1,000+ creators; site says 5,000+ (update playbook).
