@@ -3402,20 +3402,21 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'localize-brand-japan',
-    title: 'How to Localize Your Brand for Japan',
-    h1: 'How to localize your brand for Japan',
+    title: 'How to Localize Your Brand for Japan: A Practical Guide | LAUNCH NINJA by Faise',
+    h1: 'How to localize your brand for Japan: a practical guide for overseas brands',
     description:
-      'A practical localization checklist for overseas brands entering Japan: Japanese copy and tone, product page details, pricing with consumption tax, sizes and units, payment and delivery expectations, customer support and visuals.',
+      'A practical guide to brand localization in Japan for overseas consumer brands: Japanese copy and tone, product page details, tax-inclusive pricing, Tokushoho disclosures, Japanese payment methods, stealth marketing rules, local visuals, packaging and a pre-launch checklist.',
     lead:
-      'Localization is where many overseas brands lose Japanese buyers without noticing. A page can be correctly translated and still feel foreign, incomplete or slightly off. This checklist covers what to adapt — beyond the words — so your brand feels made for Japan.',
+      'Many overseas brands enter Japan with a translated website, a strong home-market product and an ad budget — and still struggle to convert. In Japan, a page can be grammatically correct and still feel foreign, vague or hard to trust. This guide from LAUNCH NINJA by Faise, a Tokyo marketing agency that helps overseas consumer brands enter and grow in Japan, explains what to adapt beyond the words so your brand feels built for Japanese buyers.',
     summary: [
-      'Rewrite, don’t just translate: Japanese copy needs its own tone, rhythm and order of information.',
-      'Give more detail than you would in English — specifications, usage and what is in the box.',
-      'Show prices including consumption tax, use metric units and Japanese sizes, and offer familiar payment and delivery options.',
-      'Make support easy in Japanese, and check every claim against Japanese advertising rules.',
+      '**Rewrite instead of translating:** Japanese brand copy is calmer, more specific and ordered around practical proof rather than bold slogans.',
+      '**Build deeper product pages:** Japanese shoppers read from top to bottom and expect metric specs, clear usage steps, box contents, shipping fees in yen and an FAQ.',
+      '**Match local rules and checkout habits:** show tax-inclusive prices, publish Tokushoho seller disclosures, offer familiar payment options and label every paid creator post.',
+      '**Show the product in Japanese daily life:** local photography, Japanese creator reviews and reliable support do more for conversion than extra ad spend.',
     ],
+    summaryVariant: 'cards',
     published: '2026-12-05',
-    updated: '2026-12-14',
+    updated: '2026-12-19',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/localize-brand-japan.jpg',
@@ -3426,70 +3427,249 @@ export const japanGuides: Guide[] = [
       licenseLabel: 'CC BY-SA 4.0',
       licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
     },
+    closing: {
+      title: 'Key takeaways',
+      items: [
+        'Copy — Rewrite for Japanese tone and structure; cut unsupported superlatives',
+        'Product pages — Give metric specs, clear usage steps, box contents and exact yen shipping fees',
+        'Compliance — Show tax-inclusive prices, Tokushoho disclosures and clear PR labels on creator posts',
+        'Visuals and proof — Pair local lifestyle imagery with Japanese creator reviews before scaling ads',
+        'Sequence — Fix the landing page, checkout and Japanese support before increasing media spend',
+      ],
+    },
     sections: [
       {
-        h2: '1. Copy and tone',
+        h2: '1. Why direct translation underperforms in Japan',
         body: [
-          'Japanese brand copy is usually more polite, more specific and less boastful than English marketing copy. Superlatives and hard-sell phrases can sound untrustworthy. Lead with the problem the product solves and how it fits into daily life, then back it up with details.',
+          'When an overseas brand launches in Japan, the first instinct is often to translate the existing English storefront, keep the same product photography and run the same performance ads. That saves time in week one, but it creates quiet friction on every screen that follows.',
+          'Japanese consumers are generally careful, comparison-oriented buyers. Before ordering from an unfamiliar overseas brand, they check whether the Japanese reads naturally, whether the price already includes consumption tax, who handles returns in Japan and whether real Japanese users have posted about the product.',
+          'If any of those signals are missing, shoppers rarely complain — they simply leave the page. **Good localization removes that unspoken doubt** before a buyer has to ask. For the broader launch sequence around channel selection and partners, see [How to enter the Japanese market](/en/launch-ninja/guide/japan-market-entry).',
         ],
+        facts: {
+          caption: 'Three Japan baseline rules and market facts to plan around',
+          items: [
+            {
+              value: 'Tax-inclusive',
+              label: 'Consumer prices must display the total price including consumption tax (mandatory under the Consumption Tax Act)',
+              source: 'Ministry of Finance Japan',
+              href: 'https://www.mof.go.jp/tax_policy/summary/consumption/a_001.htm',
+            },
+            {
+              value: '58.0%',
+              label: 'Japan cashless payment ratio in 2025 (credit cards 82.7% of cashless, QR/code payments 10.2%)',
+              source: 'METI (March 2026)',
+              href: 'https://www.meti.go.jp/press/2025/03/20260331006/20260331006.html',
+            },
+            {
+              value: 'Oct 1, 2023',
+              label: 'Stealth marketing became a violation of the Act against Unjustifiable Premiums and Misleading Representations',
+              source: 'Consumer Affairs Agency',
+              href: 'https://www.caa.go.jp/notice/entry/034365/',
+            },
+          ],
+        },
+        table: {
+          caption: 'Direct translation vs. Japanese brand localization',
+          head: ['Area', 'Direct translation', 'Localized for Japan'],
+          rows: [
+            ['Copy and tone', 'English headline translated word for word, often loud or abstract', 'Rewritten by a native Japanese copywriter; polite, specific and calm'],
+            ['Product page', 'Short bullet list and lifestyle gallery', 'Detailed top-to-bottom explanation: specs in metric, usage, box contents and FAQ'],
+            ['Pricing and policies', 'Tax-exclusive price or vague shipping terms', 'Tax-inclusive yen pricing, exact shipping fees and full Tokushoho disclosures'],
+            ['Visuals and proof', 'Global studio shots with overseas models only', 'Japanese settings, texture/size context and Japanese creator reviews'],
+            ['Customer support', 'English email or slow machine-translated replies', 'Prompt, polite Japanese responses with clear return and warranty terms'],
+          ],
+        },
+      },
+      {
+        h2: '2. Copy, tone and brand voice in Japanese',
+        body: [
+          'English direct-to-consumer copy often leans on punchy superlatives — "the ultimate", "revolutionary", "the only one you will ever need". Translated directly into Japanese, those lines can sound exaggerated or untrustworthy, especially when the brand is new to Japan.',
+          'Natural Japanese brand copy usually follows a calmer rhythm. It starts with **the concrete everyday problem or occasion**, explains **how the product works in plain terms**, and then backs up the claim with specific details such as materials, origin, measurements or how to use it.',
+          'You do not have to erase your brand personality to sound natural in Japan. Decide what stays global — your core design identity, colour palette and product truth — and let a native Japanese copywriter express that voice in the right register of polite Japanese (desu/masu) for your category and audience.',
+        ],
+        quote: 'In Japan, restraint and specificity usually build more brand authority than bold claims.',
+        image: {
+          src: '/images/guide/en/localize-brand-japan-tokyo-context.jpg',
+          alt: 'Iced coffee glass on a cafe table in Tokyo with a person writing on a tablet in the background',
+          caption: 'Effective Japanese brand copy and visuals reflect real local routines rather than imported templates.',
+          width: 1600,
+          height: 1122,
+          creditText: 'Photo: Gu Ko / Pexels',
+          creditUrl: 'https://www.pexels.com/photo/iced-coffee-and-woman-writing-at-a-cafe-in-tokyo-31872083/',
+        },
         list: [
-          'Use natural, polite Japanese written by a native speaker, not machine translation.',
-          'Avoid claims you cannot support; Japan regulates misleading representations.',
-          'Keep the brand’s personality, but express it in a way that feels natural in Japanese.',
+          '**Write from a Japanese brief, not just an English string sheet:** give the writer your target Japanese buyer, price tier and competing local brands.',
+          '**Keep katakana terms readable:** overseas jargon transliterated into long katakana strings slows readers down; explain unfamiliar concepts in plain Japanese.',
+          '**Adapt your product name carefully:** check how your brand or SKU name sounds and reads in katakana, and verify trademark availability in Japan before printing packaging.',
+          '**Align copy across every touchpoint:** website, Amazon or Rakuten listing, Instagram bio, ad creatives and post-purchase emails should share the same terminology and tone.',
         ],
       },
       {
-        h2: '2. Product page details',
-        body: ['Japanese buyers often read product pages from top to bottom. Include:'],
-        list: [
-          'Full specifications, materials and dimensions in metric units.',
-          'How to use the product, with images or short videos.',
-          'What is in the box, care instructions and warranty terms.',
-          'An FAQ section that answers the questions Japanese buyers actually ask.',
-        ],
-        figure: { img: 'beauty', caption: 'For beauty products, texture, how to apply and the full ingredient list matter as much as the headline benefit.' },
-      },
-      {
-        h2: '3. Prices, sizes and payment',
-        list: [
-          'Show consumer prices including consumption tax.',
-          'Convert sizes to Japanese standards where they differ, and give measurements.',
-          'Offer payment methods Japanese shoppers expect, such as credit cards and popular local options.',
-          'State delivery times and costs clearly; fast, reliable delivery is the norm in Japan.',
-        ],
-        body: [],
-      },
-      {
-        h2: '4. Customer support and trust',
+        h2: '3. Advertising claims and Japan’s stealth marketing rule',
         body: [
-          'Make it easy to contact you in Japanese and respond quickly and politely. Show your company information, returns policy and warranty clearly. Packaging and inserts in Japanese also signal that the brand takes Japanese customers seriously. For a fuller checklist, see [Customer support in Japan for overseas brands](/en/launch-ninja/guide/customer-support-japan-overseas-brands).',
+          'Localization is not only a creative exercise — it is also a compliance check. Claims that are routine in the United States or Europe can breach Japanese law if translated as-is onto a Japanese landing page, ad or creator post.',
+          'Under Japan’s **Act against Unjustifiable Premiums and Misleading Representations** (Keihyo-ho), brands must not make claims that give consumers a significantly better impression of quality or price than reality without reasonable substantiation. Words like "No. 1", "best" or "clinically proven" require strict evidence.',
+          'Category-specific laws apply on top of that. Beauty, skincare and supplement brands must stay within the **Pharmaceutical and Medical Devices Act (PMD Act)** — see our [beauty and skincare launch guide](/en/launch-ninja/guide/launch-beauty-brand-japan) for the 56 permitted cosmetic claims. Electronics and connected gadgets also face **PSE and Giteki** rules, covered in [PSE and Giteki for gadgets sold in Japan](/en/launch-ninja/guide/pse-giteki-japan).',
         ],
+        callout: {
+          kind: 'caution',
+          title: 'Do not overlook Japan’s stealth marketing regulation',
+          text: 'Since October 1, 2023, the Consumer Affairs Agency treats undisclosed brand-sponsored posts ("stealth marketing") as a violation of the Act against Unjustifiable Premiums and Misleading Representations. Importantly, the legal responsibility sits with the brand, not the creator. Every gifted or paid Japanese influencer post needs a clear, visible disclosure such as PR or 広告 (advertising) that shoppers can immediately recognize.',
+        },
       },
       {
-        h2: '5. Visuals and examples',
+        h2: '4. Product pages Japanese shoppers actually trust',
         body: [
-          'Use images and videos that Japanese buyers can relate to — Japanese homes, routines and settings — and content from Japanese creators. Visuals made for another market can make a product feel imported rather than made for Japan.',
+          'One of the biggest structural differences between Western and Japanese e-commerce is information density. On a minimalist English D2C page, three short bullets and four studio photos may be enough. In Japan, shoppers routinely scroll the entire page and compare details before clicking buy.',
+          'This applies to your own Shopify or D2C storefront as well as marketplaces like Amazon Japan and Rakuten Ichiba. **Missing details are read as risk.** If a buyer cannot see the exact dimensions in centimetres, what is included in the box or how to care for the item, they will often search for another brand that states it clearly.',
         ],
+        table: {
+          caption: 'What Japanese buyers check on a product page',
+          head: ['Page element', 'What Japanese shoppers expect', 'Common overseas gap'],
+          rows: [
+            ['Specifications & units', 'Exact metric dimensions (cm/mm), weight (g/kg), volume (ml) and materials', 'Inches/ounces left unconverted, or only rough sizing'],
+            ['How to use', 'Step-by-step usage with photos, texture close-ups or short clips', 'Assuming the buyer already knows how to apply or assemble it'],
+            ['Size & fit', 'Japanese size equivalents plus garment or item measurements and model height in cm', 'US/EU S-M-L labels without cm charts'],
+            ['Box contents & care', 'Everything included in the package, power/voltage notes if relevant, and care instructions', 'Unclear whether cables, refills or adapters are included'],
+            ['FAQ & support', 'Plain answers on shipping time, returns, warranty and how to ask questions in Japanese', 'Generic global FAQ written for US shipping zones'],
+          ],
+        },
       },
       {
-        h2: '6. How LAUNCH NINJA by Faise localizes brands',
+        h2: '5. Pricing, tax, Tokushoho disclosures and payment habits',
         body: [
-          'Our Tokyo team rewrites brand stories and product pages for Japanese buyers, produces Japanese ad creatives and works with Japanese creators. For Cyspera by scientis, localization and positioning were the first step in a launch that sold more than 10,000 units within three months.',
+          'Checkout friction kills localized marketing. Even when your Japanese copy and Instagram ads work, shoppers will abandon the cart if pricing looks unfamiliar or mandatory legal disclosures are missing.',
+          'First, **show consumer prices including consumption tax**. Under Japan’s Consumption Tax Act, businesses displaying prices to general consumers must use total-price display (sogaku hyoji) — showing the tax-inclusive yen price clearly so buyers do not have to calculate tax at checkout.',
+          'Second, **offer payment methods Japanese shoppers actually use**. According to METI’s 2025 cashless payment ratio data (published March 2026), cashless payments reached **58.0%** of consumer spending in Japan, led by credit cards (**82.7%** of cashless volume) followed by QR/code payments (**10.2%**), e-money (**3.7%**) and debit cards (**3.4%**). On Japanese e-commerce, supporting major credit cards alongside familiar local options such as QR/wallet payments (for example PayPay) or convenience-store payment (konbini) reduces drop-off for first-time buyers.',
+          'Third, publish a clear **Tokushoho** page (Notation based on the Act on Specified Commercial Transactions). Japanese online shoppers look for this page in the footer to verify that a real business stands behind the store.',
+        ],
+        callout: {
+          kind: 'point',
+          title: 'Key items required on a Japanese e-commerce Tokushoho page',
+          items: [
+            '**Selling price:** shown including consumption tax.',
+            '**Shipping and extra fees:** stated as exact yen amounts (e.g. flat rate or by region), not vague wording like "actual cost".',
+            '**Payment methods and timing:** when the customer is charged.',
+            '**Delivery timing:** when orders ship and arrive.',
+            '**Return and cancellation terms:** clearly stated, including who pays return shipping; if returns are limited, that must be explicitly displayed.',
+            '**Seller identity:** legal business name, address, phone number and responsible manager name.',
+          ],
+        },
+      },
+      {
+        h2: '6. Packaging, delivery and Japanese customer support',
+        body: [
+          'In Japan, localization continues after the customer clicks order. Packaging condition, delivery reliability and post-purchase communication shape whether a first-time buyer leaves a positive review or never returns.',
+          'A Japanese-language outer label or insert card — explaining how to open, use and care for the product, plus where to reach support in Japanese — signals that your brand is committed to Japan rather than drop-shipping leftover overseas stock. For categories like cosmetics or electronics, Japanese labels are also a legal requirement before sale.',
+          'Just as important is how you handle questions and returns. Japanese shoppers expect prompt, polite, clear replies in natural Japanese and predictable domestic shipping. For a dedicated operational playbook, see [Customer support in Japan for overseas brands](/en/launch-ninja/guide/customer-support-japan-overseas-brands).',
+        ],
+        image: {
+          src: '/images/guide/en/localize-brand-japan-packaging.jpg',
+          alt: 'Open brown cardboard shipping box on a dark wooden table beside white tape and scissors',
+          caption: 'Neat packaging, Japanese usage inserts and predictable domestic delivery are part of brand trust in Japan.',
+          width: 1600,
+          height: 1067,
+          creditText: 'Photo: kaboompics / Pexels',
+          creditUrl: 'https://www.pexels.com/photo/cardboard-box-on-dark-wooden-table-near-tape-and-scissors-4498152/',
+        },
+      },
+      {
+        h2: '7. Visuals, Japanese Instagram and creator social proof',
+        body: [
+          'Even with spotless Japanese text, a site filled solely with overseas studio photography can feel distant. Japanese buyers want to see **how the product looks in a Japanese home, routine or outfit**, and how real Japanese users describe it in their own words.',
+          'You do not need to reshoot your entire global asset library before day one. Start by localizing the highest-impact visuals: your hero banner, key product-page usage shots, ad creatives with clean Japanese typography, and content created by Japanese influencers and early customers.',
+          'On social media, Japanese Instagram often acts as a brand’s search engine and trust check. Shoppers who see an ad frequently tap through to your Japanese Instagram profile to check recent posts, tagged creator content and reviews before buying. See our guides to [Instagram marketing in Japan for overseas brands](/en/launch-ninja/guide/japanese-instagram-marketing-overseas-brands) and [Influencer marketing in Japan](/en/launch-ninja/guide/influencer-marketing-japan) for how to build that layer.',
+        ],
+        flow: {
+          caption: 'How localized visuals and creator proof work together before you scale ads',
+          items: [
+            { title: 'Positioning & copy', text: 'Define the Japanese use case and rewrite core messaging' },
+            { title: 'Product page & rules', text: 'Specs in metric, tax-inclusive yen price, Tokushoho' },
+            { title: 'Local visuals & UGC', text: 'Japanese lifestyle shots, Instagram and creator reviews' },
+            { title: 'Paid acquisition', text: 'Scale ads using the angles and creatives that convert' },
+          ],
+        },
+      },
+      {
+        h2: '8. A practical 4-step localization sequence',
+        body: [
+          'Overseas teams often stall because they try to localize every SKU, brochure and channel at once — or skip localization entirely to launch faster. A staged sequence keeps upfront cost controlled while protecting conversion rate from day one.',
+        ],
+        steps: [
+          {
+            title: 'Step 1: Audit your hero SKUs and Japanese positioning',
+            text: 'Pick 1 to 3 flagship products for Japan first. Check pricing against local alternatives, verify category regulations (PMD Act, PSE/Giteki, food or alcohol rules) and define the single clearest Japanese use case.',
+          },
+          {
+            title: 'Step 2: Rewrite the landing page and fix checkout basics',
+            text: 'Have native Japanese specialists rewrite your brand story, product page and FAQ. Set tax-inclusive yen pricing, exact shipping rates, Tokushoho disclosures and local payment options.',
+          },
+          {
+            title: 'Step 3: Produce Japanese ad creatives and seed creator proof',
+            text: 'Create Japanese-context photos and short videos, launch a clean Japanese Instagram presence and work with Japanese creators (with clear PR disclosures) so shoppers find real local posts when they search your brand.',
+          },
+          {
+            title: 'Step 4: Test demand, listen to Japanese questions and refine',
+            text: 'Use early customer inquiries, creator comments and conversion data to expand your FAQ, sharpen ad angles and localize packaging inserts before scaling spend or pitching retail.',
+          },
+        ],
+        checklist: {
+          title: 'Pre-launch Japan localization checklist',
+          items: [
+            'Brand story, product pages and ads rewritten by native Japanese copywriters (not raw machine translation)',
+            'All claims reviewed against Japan’s misleading-representation rules and any category laws (PMD Act, PSE/Giteki)',
+            'Metric specifications, Japanese size charts, usage steps, box contents and FAQ included on every hero SKU page',
+            'Prices displayed in yen including consumption tax, with exact shipping fees stated clearly',
+            'Tokushoho seller disclosure page, returns policy and Japanese customer support channel live before ads start',
+            'Major credit cards plus familiar local payment options enabled at checkout',
+            'Japanese-context visuals, Japanese Instagram account and disclosed Japanese creator content ready for brand-name searches',
+          ],
+        },
+      },
+      {
+        h2: '9. How LAUNCH NINJA by Faise helps overseas brands localize for Japan',
+        body: [
+          '**[LAUNCH NINJA by Faise](/en/launch-ninja)** is the overseas-facing Japan launch practice of Faise Inc., a Tokyo marketing agency led by founder Haruto Fukunaga (former marketing lead for Immersive Fort Tokyo at Katana Inc., and ex-Sony).',
+          'Our Tokyo team handles full-funnel Japan localization and marketing for overseas consumer brands — from rewriting Japanese brand stories, websites and product pages to shooting Japanese ad creatives, running Japanese Instagram accounts, casting Japanese creators and supporting Amazon Japan, Rakuten Ichiba and Makuake launches.',
+          'For **Cyspera by scientis**, a Swiss skincare brand, Japanese localization and positioning were the foundation of a launch that sold **more than 10,000 units within three months** (see our [case studies](/en/launch-ninja/case-studies)). If you want a candid look at what your brand needs to localize before spending on Japanese ads, request a [free Japan Scan](/en/launch-ninja#scan).',
         ],
         caseStudy: true,
       },
       {
-        h2: '7. Sources',
-        body: ['Photo credit for the image at the top of this article.'],
+        h2: '10. Sources',
+        body: ['Official Japanese government references and photo credits used in this guide.'],
         list: [
-          'Photo: Culture Japon / Wikimedia Commons, CC BY-SA 4.0 (cropped and lightly colour-graded): https://commons.wikimedia.org/wiki/File:Furoshiki,_traditional_japanese_wrapping_technique_with_cloths_(1).jpg (license: https://creativecommons.org/licenses/by-sa/4.0)',
+          'Ministry of Finance Japan — FAQ on Total Price Display (Consumption Tax Act): https://www.mof.go.jp/tax_policy/summary/consumption/a_001.htm',
+          'Ministry of Economy, Trade and Industry (METI) — 2025 Ratio of Cashless Payment in Japan (published March 31, 2026): https://www.meti.go.jp/press/2025/03/20260331006/20260331006.html',
+          'Consumer Affairs Agency (CAA) — Stealth Marketing Regulation under the Act against Unjustifiable Premiums and Misleading Representations (effective October 1, 2023): https://www.caa.go.jp/notice/entry/034365/',
+          'Consumer Affairs Agency (CAA) — Act on Specified Commercial Transactions Guide, Mail-Order Advertising Disclosures: https://www.no-trouble.caa.go.jp/what/mailorder/advertising.html',
+          'Hero photo: Culture Japon / Wikimedia Commons, CC BY-SA 4.0 (cropped): https://commons.wikimedia.org/wiki/File:Furoshiki,_traditional_japanese_wrapping_technique_with_cloths_(1).jpg (license: https://creativecommons.org/licenses/by-sa/4.0)',
+          'Body photo 1: Gu Ko / Pexels (Pexels License): https://www.pexels.com/photo/iced-coffee-and-woman-writing-at-a-cafe-in-tokyo-31872083/',
+          'Body photo 2: kaboompics / Pexels (Pexels License): https://www.pexels.com/photo/cardboard-box-on-dark-wooden-table-near-tape-and-scissors-4498152/',
         ],
       },
     ],
     faq: [
-      { q: 'Is translation enough to sell in Japan?', a: 'Usually not. Japanese buyers expect natural Japanese, more product detail and a different tone. Copy should be rewritten for Japanese buyers by native speakers.' },
-      { q: 'Do prices in Japan have to include tax?', a: 'Consumer prices in Japan are generally shown including consumption tax.' },
-      { q: 'What should a Japanese product page include?', a: 'Natural Japanese copy, full specifications in metric units, how to use the product, what is in the box, warranty and support information, and an FAQ.' },
+      {
+        q: 'Is translating my English website enough to sell in Japan?',
+        a: 'Usually not. Japanese shoppers expect natural, polite Japanese rewritten for local tone, deeper product details in metric units, tax-inclusive yen prices, Tokushoho seller disclosures and local social proof such as Japanese creator reviews.',
+      },
+      {
+        q: 'Do consumer prices in Japan have to include consumption tax?',
+        a: 'Yes. Under Japan’s Consumption Tax Act, businesses showing prices to general consumers must display the total price including consumption tax (sogaku hyoji).',
+      },
+      {
+        q: 'What is a Tokushoho page, and do overseas e-commerce brands need one?',
+        a: 'Tokushoho refers to disclosures required under Japan’s Act on Specified Commercial Transactions for mail-order and e-commerce sales. It lists the seller’s name and contact details, tax-inclusive price, exact shipping fees, payment and delivery timing, and return conditions. Japanese shoppers routinely check it to judge whether a store is trustworthy.',
+      },
+      {
+        q: 'How does Japan’s stealth marketing rule affect overseas brands working with Japanese influencers?',
+        a: 'Since October 1, 2023, undisclosed brand-sponsored posts violate the Act against Unjustifiable Premiums and Misleading Representations, and the brand itself is held responsible. Every paid or gifted Japanese creator post must carry a clear, visible disclosure such as PR or 広告.',
+      },
+      {
+        q: 'Do I need to localize my entire product catalogue before launching in Japan?',
+        a: 'No. Most overseas brands get better results by localizing 1 to 3 flagship SKUs thoroughly — copy, product page, visuals, creator proof and Japanese support — testing conversion, and expanding the catalogue once demand is proven.',
+      },
     ],
   },
   {
