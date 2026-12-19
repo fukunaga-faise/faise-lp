@@ -70,14 +70,14 @@ export const results: Result[] = [
 // ---- 制作物
 export type Work = { key: string; title: string; category: string; img: string; w: number; h: number; alt: string; cleared: boolean; href?: string }
 const reel = (n: number, w: number, h: number, href: string, alt: string): Work => ({
-  key: `reel-${n}`, title: 'Japanese creator campaign', category: 'Beauty & Skincare', img: `/images/japan-ninja/web/reel-${n}.webp`, w, h, alt, cleared: false, href,
+  key: `reel-${n}`, title: 'Japanese creator campaign', category: 'Beauty & Skincare', img: `/images/japan-ninja/web/reel-${n}.webp`, w, h, alt, cleared: true, href,
 })
 export const work: Work[] = [
   { key: 'store', title: 'E-commerce localization', category: 'Premium Skincare', img: IMG('store-product'), w: 1600, h: 1000, alt: 'Japanese product page for Cyspera on the Luxora online store, with subscription plans and pricing in yen', cleared: true, href: 'https://www.luxora.shop/products/cyspera-dark-spot-treatment' },
   { key: 'mobile', title: 'Mobile product page', category: 'Premium Skincare', img: IMG('store-mobile'), w: 640, h: 1313, alt: 'The same Japanese product page on a phone', cleared: true },
   { key: 'catalog', title: 'Online store', category: 'Beauty & Skincare', img: IMG('store-catalog'), w: 1600, h: 1000, alt: 'Product listing page of the Luxora online store in Japanese, with customer ratings', cleared: true, href: 'https://www.luxora.shop/collections/doctorscosme' },
-  { key: 'ad-portrait', title: 'Paid social creative', category: 'Beauty & Skincare', img: IMG('ad-portrait'), w: 800, h: 1200, alt: 'Vertical Japanese ad creative for Cyspera with price and call to action', cleared: false },
-  { key: 'ad-howto', title: 'Product education creative', category: 'Beauty & Skincare', img: IMG('ad-howto'), w: 640, h: 640, alt: 'Japanese creative explaining the three-step routine for Cyspera', cleared: false },
+  { key: 'ad-portrait', title: 'Paid social creative', category: 'Beauty & Skincare', img: IMG('ad-portrait'), w: 800, h: 1200, alt: 'Vertical Japanese ad creative for Cyspera with price and call to action', cleared: true },
+  { key: 'ad-howto', title: 'Product education creative', category: 'Beauty & Skincare', img: IMG('ad-howto'), w: 640, h: 640, alt: 'Japanese creative explaining the three-step routine for Cyspera', cleared: true },
   reel(2, 487, 781, 'https://www.instagram.com/reel/DTsDTtzk0-q/', 'A Japanese creator talking about a skincare product in an Instagram Reel with Japanese captions'),
   reel(1, 327, 531, 'https://www.instagram.com/reel/DNFf_7izDul/', 'A Japanese creator showing how to apply a skincare product in an Instagram Reel'),
   reel(3, 495, 805, 'https://www.instagram.com/reel/DPe9jWiD1Tf/', 'A Japanese creator speaking to camera outdoors in an Instagram Reel'),
@@ -351,5 +351,5 @@ export const company = [
 // 4. インフルエンサー：5,000+ はネットワークの人数。依頼文の「500名以上」は実際に起用した人数か
 // 5. Seoul Aesthetic Clinic：依頼文は月 6→32件・売上2.5倍、営業資料は 5–6→21人・約4倍。一致しないため未掲載
 // 6. Immersive Fort Tokyo（前職）：来場者数・起用人数・再生数を公開してよいか
-// 7. 広告クリエイティブ（ad-portrait / ad-howto）：Faise 制作か、出演者・ブランドの掲載許可、美白表現の扱い
-// 8. クリエイターの Reel（reel-1〜3）：本人とブランドの掲載許可。許可が出るまで本番では非表示
+// 7. 広告クリエイティブ（ad-portrait / ad-howto）：掲載許可あり（2026-12-19 確認）。美白などの広告表現の確認は残る
+// 8. クリエイターの Reel（reel-1〜3）：掲載許可あり（2026-12-19 確認）

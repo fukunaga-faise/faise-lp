@@ -120,11 +120,11 @@ function ResultsSection() {
               <TrackedAnchor href={casePath(r.caseSlug)} ctaId={`result_${r.caseSlug}`} ctaText={r.title} placement="results" className="group grid items-baseline gap-x-8 gap-y-3 py-7 md:grid-cols-12 md:py-9">
                 <span className="t-num text-[clamp(64px,9.2vw,136px)] transition-colors group-hover:text-accent md:col-span-6">{r.value}</span>
                 <span className="md:col-span-4">
-                  <span className="t-h3 block">{r.title}</span>
+                  <span className="t-h3 block">{keepHyphens(r.title)}</span>
                   <span className="mt-1.5 block text-[16px] leading-[1.5] text-mute">{r.detail}</span>
                   {r.note && <span className="mt-1.5 block text-[14px] leading-[1.5] text-mute">{r.note}</span>}
                 </span>
-                <span className="text-[16px] font-medium underline decoration-ink/35 underline-offset-[6px] group-hover:text-accent md:col-span-2 md:text-right">Read the case</span>
+                <span className="whitespace-nowrap text-[16px] font-medium underline decoration-ink/35 underline-offset-[6px] group-hover:text-accent md:col-span-2 md:text-right">Read the case</span>
               </TrackedAnchor>
             </li>
           ))}

@@ -75,7 +75,7 @@ Based on an X article on AI-search site structure (a 3-page site rebuilt into ~2
 - Usable facts: 5,000+ Japanese influencers in the network; 9M+ combined followers; genres beauty, gadgets, travel, fashion, cooking, food, lifestyle, parenting, sports; 40+ product launches in Japan.
 - Prices are public now. Use only the ones in src/lib/faise-tokyo.ts, with "Media spend and creator fees are quoted separately." Never offer a revenue share.
 - Don't change designs, hero images, or the original copy and layout of existing pages. Add things, and improve meta, structured data, CTAs and internal links.
-- Keep SHOW_CREATOR_CONTENT = false in src/lib/japan-launch.ts and cleared: false in src/lib/faise-tokyo.ts until the user confirms permission. No influencer posts or images.
+- Keep SHOW_CREATOR_CONTENT = false in src/lib/japan-launch.ts. The creator posts and ad images in src/lib/faise-tokyo.ts were cleared for production by the user on 2026-12-19. Do not add any other influencer posts or images without permission, and never publish creator handles.
 - Don't change the body text of the Japanese /japan-launch page. Don't change the contact form's fields or how it sends.
 - Write natural native English and self-check before publishing.
 - After adding a guide, run `node scripts/render-guide-covers.mjs` (it makes only missing covers and reads the h1 from the data).
