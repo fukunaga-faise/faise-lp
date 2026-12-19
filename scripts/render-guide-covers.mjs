@@ -28,6 +28,7 @@ const TITLES = [
   ['customer-support-japan-overseas-brands', 'Customer support in Japan for overseas brands'],
   ['find-influencers-in-japan-for-brands', 'How to find influencers in Japan for your brand'],
   ['find-distributor-in-japan', 'How to find a distributor or importer in Japan'],
+  ['japan-market-entry-agency', 'How to choose the best Japan market entry agency'],
 ]
 
 function variant(slug) {

@@ -3128,7 +3128,7 @@ export const japanGuides: Guide[] = [
       {
         h2: 'Marketing agencies in Japan',
         body: [
-          'A search for marketing agencies in Japan, or for a marketing agency in Japan, is usually a search for a firm that can plan or run promotion for the Japanese market. This page is how an overseas brand chooses among those firms. It compares types of work. It is not a ranked list of agencies.',
+          'A search for marketing agencies in Japan, or for a marketing agency in Japan, is usually a search for a firm that can plan or run promotion for the Japanese market. This page is how an overseas brand chooses among those firms. It compares types of work. It is not a ranked list of agencies. If you are shortlisting firms that specialize in getting foreign brands started, see [how to choose a Japan market entry agency](/en/launch-ninja/guide/japan-market-entry-agency).',
           'LAUNCH NINJA is one Tokyo team for overseas brands. See [how the service works](/en/launch-ninja). Related guides: [Instagram marketing in Japan for overseas brands](/en/launch-ninja/guide/japanese-instagram-marketing-overseas-brands) and [how Yogibo won in Japan](/en/launch-ninja/guide/yogibo-japan-success-case).',
         ],
       },
@@ -4268,6 +4268,102 @@ export const japanGuides: Guide[] = [
       { q: 'What should a Japan distribution agreement cover?', a: 'Exclusivity scope, term and renewal, minimum purchases, marketing duties, pricing control, ownership of accounts, content and customer data, and responsibility for compliance and recalls. Have a lawyer who knows Japanese contracts review it.' },
       { q: 'Will a distributor market my product in Japan?', a: 'Not necessarily. Many distributors focus on trade and logistics. Decide who will create consumer demand, whether you, the distributor or a marketing partner, before you sign.' },
       { q: 'Does LAUNCH NINJA by Faise act as a distributor?', a: 'We do not buy and resell stock like a trading company. We run Japan marketing alongside your distributor, or take on the launch under an Exclusive License model. Request the free Japan Scan at faise-inc.com/en/launch-ninja.' },
+    ],
+  },
+  {
+    slug: 'japan-market-entry-agency',
+    title: 'Best Japan Market Entry Agency: How to Shortlist and Compare One (2026)',
+    h1: 'How to choose the best Japan market entry agency',
+    description:
+      'How can an overseas brand pick the best Japan market entry agency? A scorecard to shortlist firms, what a market entry agency should deliver in the first 30 and 90 days, and how it differs from a consultant or a trading company.',
+    lead:
+      'The best Japan market entry agency for an overseas brand is the one whose work matches your stage and product, can show how it has handled launches like yours, works in English, and agrees a written scope with a date to review results. No firm is best for every brand. This guide from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas consumer brands, gives you a scorecard to shortlist firms, tells you what a good agency should hand over in the first 30 and 90 days, and explains how an agency differs from a consultant or a trading company. It compares criteria, not named companies, and it does not give prices.',
+    summary: [
+      'A **Japan market entry agency** helps an overseas brand get its first sales in Japan: testing demand, localizing the offer, building Japanese content and starting channels. A consultant mostly advises, and a trading company buys and resells stock.',
+      'Shortlist on **six criteria**: stage fit, category experience, who does the work, English-language reporting, how fees and scope are written, and what happens to assets when you leave.',
+      'In the first **30 days** a good agency should give you a written view of fit, a channel plan and a test scope. By **90 days** you should have real Japanese data, not just a deck.',
+      'Ask for a small, time-boxed pilot before any long or exclusive contract.',
+    ],
+    published: '2026-12-19',
+    updated: '2026-12-19',
+    cover: { type: 'typographic' },
+    sections: [
+      {
+        h2: '1. What a Japan market entry agency does, and what it does not',
+        body: [
+          'A Japan market entry agency is a firm that helps a foreign brand start selling in Japan. In practice that means checking whether the product fits Japanese buyers, localizing the message, running a first test through creators, a marketplace or crowdfunding, and building the content and listings that follow. The agency usually does the marketing work; import, certification and logistics are handled with partners.',
+          'It differs from two neighbors. A consultant mainly advises: you receive analysis and a plan, and someone else runs it. A trading company or distributor buys your product and resells it; see [how to find a distributor or importer in Japan](/en/launch-ninja/guide/find-distributor-in-japan). Many brands use an agency for demand and a distributor for logistics, so decide which job you are hiring for first. Our broader comparison of partner types is in [Marketing agencies in Japan: how to choose](/en/launch-ninja/guide/choose-marketing-agency-japan).',
+        ],
+      },
+      {
+        h2: '2. A six-point scorecard for shortlisting',
+        body: [
+          'Score each firm from 1 to 5 on the points below, using the same questions for everyone. The numbers matter less than the written answers you collect.',
+        ],
+        table: {
+          caption: 'Scorecard for comparing Japan market entry agencies',
+          head: ['Criterion', 'What to ask', 'A good answer sounds like'],
+          rows: [
+            ['Stage fit', 'Do you work with brands that have no Japan sales yet?', 'Specific steps for a first test, not only scale-up campaigns'],
+            ['Category experience', 'Which product categories have you launched here?', 'Described outcomes by category, with no invented numbers'],
+            ['Who does the work', 'Which tasks are yours, which are subcontracted?', 'A clear split, with named roles and a Japanese-language team'],
+            ['English reporting', 'How will we hear from you, and how often?', 'Plain English updates on a fixed rhythm, and replies within days'],
+            ['Fees and scope', 'What is in the fee and what is billed separately?', 'Fee, media and creator costs on separate lines, with a review date'],
+            ['Assets and exit', 'Who owns accounts, content and data if we stop?', 'You own them. No lock-in without a written reason'],
+          ],
+        },
+      },
+      {
+        h2: '3. What the first 30 and 90 days should look like',
+        body: [
+          'A credentials deck tells you little. What you can compare is what each firm commits to deliver, and by when.',
+        ],
+        checklist: {
+          title: 'Reasonable deliverables from a market entry agency',
+          items: [
+            'Within 30 days: a written view of product fit for Japan, including regulatory points that need checking (for example PSE or Giteki for gadgets, or claims rules for cosmetics)',
+            'Within 30 days: a recommended first channel and a small, time-boxed test scope',
+            'Within 30 days: Japanese product copy or pages ready for review, not machine-translated text',
+            'Within 90 days: Japanese consumer data from the test, such as creator content results, marketplace listing performance or pre-sale interest',
+            'Within 90 days: a recommendation on what to scale, what to stop and what a distributor or partner would need to see',
+          ],
+        },
+      },
+      {
+        h2: '4. How the fee and the scope should be written',
+        body: [
+          'Agencies charge in a few shapes: one-time project fees, monthly retainers, fees per creative, or performance-based fees. Media and creator costs are often separate. Whatever the shape, insist on a written scope that says what is delivered, in what order, and when you will decide whether to continue. Be careful with any offer that bundles marketing with exclusive rights before the product has been tested; see [Japan partner models: license, marketing, or distributor](/en/launch-ninja/guide/exclusive-license-vs-marketing-only-japan).',
+          'If you are weighing an agency against a permanent hire, see [marketing agency in Japan vs hiring a country manager](/en/launch-ninja/guide/marketing-agency-vs-country-manager-japan).',
+        ],
+        callout: {
+          kind: 'caution',
+          title: 'Treat guaranteed sales as a warning',
+          text: 'No honest firm can guarantee sales in Japan before someone has reviewed the product, the price and the competition. ' + REG_NOTE,
+        },
+      },
+      {
+        h2: '5. Run a small pilot before a long contract',
+        body: [
+          'The cleanest test is a pilot: one product, one question to answer, a fixed length, a fee and a creator or media budget on separate lines, and no exclusivity. A pilot can answer, for example, whether Japanese creators in a given genre respond to the product, or whether a crowdfunding pre-sale draws interest. For an AI translation earbuds brand from mainland China, we ran a Japanese crowdfunding pre-sale that raised ¥32.4M (10,800% of goal, 630 backers). That is a past result, not a promise, but it shows what a well-scoped test can reveal.',
+          'To see how the first channel is chosen, read [the best way to enter the Japan ecommerce market](/en/launch-ninja/guide/japan-ecommerce-market-entry).',
+        ],
+      },
+      {
+        h2: '6. How LAUNCH NINJA by Faise fits, and where it does not',
+        body: [
+          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas consumer brands, with 40+ product launches supported in Japan and a network of more than 5,000 Japanese influencers across genres including beauty, gadgets, travel, fashion, cooking, food, lifestyle, parenting and sports. We work in English and respond within 2 business days. We are not a trading company and do not buy your stock, and we are not a legal or tax adviser.',
+          'The free one-page Japan Scan tells you which channel we would test first for your product and what a 30-day scope would include. Start at the form below.',
+        ],
+        caseStudy: true,
+      },
+    ],
+    faq: [
+      { q: 'What is a Japan market entry agency?', a: 'A firm that helps an overseas brand start selling in Japan by testing demand, localizing the offer, running creator, marketplace or crowdfunding tests and building Japanese content. A consultant advises, and a trading company buys and resells stock.' },
+      { q: 'How do I choose the best Japan market entry agency?', a: 'Score each firm on stage fit, category experience, who does the work, English reporting, how fees and scope are written, and who owns assets after you leave. Ask every firm the same questions and compare written answers.' },
+      { q: 'What should a market entry agency deliver in the first 90 days?', a: 'In 30 days, a written view of product fit, a recommended first channel and a test scope. By 90 days, real Japanese consumer data from the test and a recommendation on what to scale or stop.' },
+      { q: 'How do Japan market entry agencies charge?', a: 'Common shapes are a one-time project fee, a monthly retainer, a fee per creative or a performance-based fee. Media and creator costs are often separate. Ask for each on its own line.' },
+      { q: 'Is a market entry agency the same as a distributor?', a: 'No. A distributor buys your product and resells it. An agency works on demand and marketing, usually alongside a distributor or importer. Decide which job you need first.' },
+      { q: 'How do I start with LAUNCH NINJA by Faise?', a: 'Request the free one-page Japan Scan at faise-inc.com/en/launch-ninja. We reply within 2 business days and outline the first test we would run for your product.' },
     ],
   },
 ]
