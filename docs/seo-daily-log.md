@@ -35,3 +35,9 @@
 - Internal links added from exclusive-license-vs-marketing-only-japan and japan-ecommerce-market-entry. OG PNG added (only the new one committed), added to render-guide-covers.mjs and public/llms.txt.
 - tsc/build passed; pushed to master (b76a2e7); Vercel deployment READY (verified via Vercel connector).
 - Backlog: P3 next (best Japan market entry agencies / marketing agency for overseas brands comparison); P4 consumer behavior, PR; P2 budget thinking; P1 influencer examples, TikTok; check CTR of influencer guide (2–4 weeks); Type D for 'japanese tips for content creators'; Type B FAQPage entries for other guides. Note: playbook says 1,000+ creators; site says 5,000+ (update playbook).
+
+## 2026-12-19 (JST, Sat) — P3, Type A: new guide (scheduled run)
+- Added /en/launch-ninja/guide/japan-market-entry-agency ("How to choose the best Japan market entry agency"), P3. Agency vs consultant vs trading company, six-point scorecard table, 30/90-day deliverables checklist, fee/scope wording, pilot, FAQ (6), CTA via caseStudy block. No prices, no company names.
+- Internal link added from choose-marketing-agency-japan. OG PNG added (only the new one committed), render-guide-covers.mjs and public/llms.txt updated.
+- tsc/build passed; pushed to master (5632b4b); Vercel deployment READY (verified via Vercel connector).
+- Backlog: P4 next (consumer behavior, PR/press releases); P1 influencer examples, TikTok; P2 budget thinking; check CTR of influencer guide (2–4 weeks); Type D for 'japanese tips for content creators'; Type B FAQPage entries for other guides. Note: playbook says 1,000+ creators; site says 5,000+ (update playbook).
