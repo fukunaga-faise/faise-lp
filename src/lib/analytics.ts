@@ -54,17 +54,30 @@ function clip(v: string, max: number) {
   return v.replace(/\s+/g, ' ').trim().slice(0, max)
 }
 
-// 英語LP の名前付きイベント（hero_cta_click など）。個人情報は入れない（場所・ID・種類だけ）
+// 英語サイトの名前付きイベント（hero_book_call_click など）。個人情報は入れない（場所・ID・種類だけ）
+// クリック（*_click）と完了（booking_completed・contact_form_submit・video_review_submit・agency_partner_inquiry）を分けて数える。
+// 完了のイベントは、送信や予約が実際に成功したときだけ送る
 export type LpEvent =
-  | 'hero_cta_click'
-  | 'header_cta_click'
-  | 'assessment_sample_view'
-  | 'case_study_click'
-  | 'service_cta_click'
+  | 'hero_book_call_click'
+  | 'header_book_call_click'
+  | 'founder_book_call_click'
+  | 'final_book_call_click'
+  | 'pricing_cta_click'
+  | 'case_study_view'
+  | 'case_study_cta_click'
+  | 'video_review_request'
+  | 'video_review_submit'
+  | 'booking_started'
+  | 'booking_completed'
   | 'contact_form_view'
   | 'contact_form_start'
   | 'contact_form_submit'
   | 'contact_form_error'
+  | 'agency_partner_click'
+  | 'agency_partner_inquiry'
+  | 'showreel_play'
+  | 'founder_video_play'
+  | 'overview_pdf_submit'
 
 export function trackLpEvent(event: LpEvent, params: Record<string, string> = {}) {
   const clean: Record<string, string> = { page_path: pagePath() }

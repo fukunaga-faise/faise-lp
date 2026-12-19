@@ -1,81 +1,104 @@
+import Image from 'next/image'
 import { notFound } from 'next/navigation'
-import Link from 'next/link'
-import SubPage, { subPageMetadata } from '@/components/ninja/SubPage'
-import { Answer, Block, CaseIndex, CheckList, LinkCards, Stats, Steps } from '@/components/ninja/detail'
-import { caseDetail, caseDetails } from '@/lib/ninja-detail'
-import { SITE_URL, ORG_ID } from '@/lib/site'
+import CaseVisual from '@/components/tokyo/CaseVisual'
+import PageEvent from '@/components/tokyo/PageEvent'
+import SubPage, { Block, LinkRows, Stats, Steps, caseLinks, subPageMetadata } from '@/components/tokyo/SubPage'
+import { Button, TextLink, wrap } from '@/components/tokyo/ui'
+import { BOOK_HREF, CASES_PATH, CTA, caseBySlug, casePath, cases, workItem, type CaseStudy } from '@/lib/faise-tokyo'
+import type { PageMeta } from '@/lib/tokyo-pages'
+import { ORG_ID, SITE_URL } from '@/lib/site'
 
-// 事例別ページ（1事例1ページ）。業種・依頼内容・やったこと・数字。企業名・ブランド名・ロゴは出さない
-export function generateStaticParams() {
-  return caseDetails.map((d) => ({ slug: d.slug }))
-}
+// 事例別ページ。数字と施策は faise-tokyo.ts の事実だけ。途中の推移など、資料のない情報は書かない
+export const dynamicParams = false
+export const generateStaticParams = () => cases.map((c) => ({ slug: c.slug }))
+const meta = (c: CaseStudy): PageMeta => ({ path: casePath(c.slug), ...c.meta, h1: c.headline, crumb: c.name, parent: { name: 'Case studies', path: CASES_PATH } })
 
 export function generateMetadata({ params }: { params: { slug: string } }) {
-  const d = caseDetail(params.slug)
-  return d ? subPageMetadata(d) : {}
+  const c = caseBySlug(params.slug)
+  return c ? subPageMetadata(meta(c)) : {}
 }
 
 export default function Page({ params }: { params: { slug: string } }) {
-  const d = caseDetail(params.slug)
-  if (!d) notFound()
-  const { c } = d
-  const url = `${SITE_URL}${d.path}`
-  const ld = [
-    {
-      '@type': 'Article',
-      '@id': `${url}#article`,
-      headline: d.h1,
-      description: d.description,
-      url,
-      mainEntityOfPage: url,
-      inLanguage: 'en',
-      dateModified: '2026-12-15',
-      author: { '@id': ORG_ID },
-      publisher: { '@id': ORG_ID },
-      about: { '@type': 'Product', name: c.product, category: d.category },
-    },
-  ]
+  const c = caseBySlug(params.slug)
+  if (!c) notFound()
+  const url = `${SITE_URL}${casePath(c.slug)}`
+  const ld = [{ '@type': 'Article', '@id': `${url}#article`, headline: c.headline, description: c.meta.description, url, mainEntityOfPage: url, inLanguage: 'en', dateModified: '2026-12-19', author: { '@id': ORG_ID }, publisher: { '@id': ORG_ID } }]
+  const creative = c.workKeys.map(workItem).filter((w) => w !== undefined)
   return (
-    <SubPage page={d} ld={ld} lead={c.summary}>
-      <Answer>{d.description}</Answer>
-      <Block title="At a glance">
-        <dl className="grid gap-3 text-[15px] sm:grid-cols-3">
-          {[
-            { k: 'Product', v: c.product },
-            { k: 'Category', v: d.category },
-            { k: 'Brand from', v: c.origin.replace(/^Brand from /, '') },
-          ].map((r) => (
-            <div key={r.k} className="rounded-xl bg-washi p-4">
-              <dt className="text-[12px] font-bold uppercase tracking-[0.14em] text-[#666]">{r.k}</dt>
-              <dd className="mt-1 font-bold text-sumi">{r.v}</dd>
-            </div>
-          ))}
-        </dl>
-        <p className="mt-6 text-[16px] leading-[1.85] text-[#333]">
-          <span className="font-bold">The brief: </span>
-          {d.brief}
+    <SubPage
+      page={meta(c)}
+      ld={ld}
+      lead={c.summary}
+      heroExtra={
+        <p className="mt-6 text-[16px] text-mute">
+          {c.name}, {c.category}
+          {c.origin ? `. Brand from ${c.origin}` : ''}
         </p>
-        <p className="mt-3 text-[13.5px] leading-[1.7] text-[#666]">We keep client names confidential unless the brand has agreed to be named.</p>
-      </Block>
-      <Block title="What we did" tint>
-        <Steps items={c.work} />
-      </Block>
+      }
+    >
+      <PageEvent event="case_study_view" id={c.slug} />
+      {c.visual !== 'none' && (
+        <div className={`${wrap} pt-10 md:pt-16`}>
+          <CaseVisual visual={c.visual} className={c.visual === 'product' ? 'h-[420px] md:h-[560px]' : c.visual === 'goal' ? 'md:max-w-[760px]' : 'min-h-[380px] md:min-h-[520px]'} />
+        </div>
+      )}
       <Block title="Results">
         <Stats items={c.stats} />
+        {c.related && <p className="mt-8 max-w-[40em] text-[16px] text-mute">{c.related}</p>}
       </Block>
-      <Block title="Services used" tint>
-        <CheckList items={c.services} />
-        <div className="mt-6">
-          <LinkCards items={d.serviceLinks.map((l) => ({ title: l.label, href: l.href }))} />
+      <section className="bg-paper py-14 md:py-24">
+        <div className={`${wrap} grid gap-10 lg:grid-cols-3 lg:gap-12`}>
+          {[
+            { h: 'Business context', t: c.context },
+            { h: 'The challenge', t: c.challenge },
+            { h: 'Our strategy', t: c.strategy },
+          ].map((x) => (
+            <div key={x.h} className="border-t border-ink pt-5">
+              <h2 className="t-h3">{x.h}</h2>
+              <p className="mt-4 text-[18px] leading-[1.6] text-[#333]">{x.t}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+      <Block title="What we executed">
+        <Steps items={c.executed} />
+      </Block>
+      {creative.length > 0 && (
+        <section className="bg-paper py-14 md:py-24">
+          <div className={wrap}>
+            <h2 className="t-h2">From the work.</h2>
+            <ul className="mt-10 flex flex-col gap-5 sm:flex-row sm:flex-wrap sm:items-start">
+              {creative.map((w) => (
+                <li key={w.key} className={w.w > w.h ? 'w-full lg:w-[calc(66.6%-10px)]' : 'w-full max-w-[420px] sm:w-[calc(33.3%-14px)]'}>
+                  <Image src={w.img} alt={w.alt} width={w.w} height={w.h} sizes={w.w > w.h ? '(min-width: 1024px) 66vw, 100vw' : '(min-width: 640px) 33vw, 100vw'} className="h-auto w-full" />
+                  <p className="mt-3 text-[15px] text-mute">{w.title}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+      <Block title="Faise’s role">
+        <p className="t-lead max-w-[38em]">{c.role}</p>
+        {c.links?.map((l) => (
+          <TextLink key={l.href} href={l.href} id="case_external" placement="case" className="mt-5">
+            {l.label}
+          </TextLink>
+        ))}
+        <div className="mt-10">
+          <LinkRows items={c.services.map((s) => ({ title: s.label, body: 'How this service works', href: s.href }))} />
         </div>
       </Block>
-      <Block title="More Japan launch case studies">
-        <CaseIndex exclude={d.path} />
-        <p className="mt-6 text-[15px]">
-          <Link href="/en/launch-ninja/case-studies" className="font-bold text-beni underline underline-offset-4">
-            All case studies
-          </Link>
-        </p>
+      <section className="on-dark bg-accent py-16 text-white md:py-24">
+        <div className={`${wrap} flex flex-col items-start gap-8 md:flex-row md:items-end md:justify-between`}>
+          <h2 className="t-h2 max-w-[12em]">What could this look like for your brand?</h2>
+          <Button href={BOOK_HREF} id={`case_cta_${c.slug}`} placement="case" lpEvent="case_study_cta_click" tone="white">
+            {CTA.book}
+          </Button>
+        </div>
+      </section>
+      <Block title="More case studies">
+        <LinkRows items={caseLinks(c.slug)} />
       </Block>
     </SubPage>
   )

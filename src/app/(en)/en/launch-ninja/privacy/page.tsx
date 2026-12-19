@@ -1,18 +1,17 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { ChevronRight } from 'lucide-react'
 import TrackedAnchor from '@/components/TrackedAnchor'
-import { GuideNav } from '@/components/views/JapanGuideParts'
-import { NinjaFooter } from '@/components/ninja/ui'
-import { display, serif } from '@/lib/jl-fonts-en'
-import { JAPAN_LAUNCH_PATH_EN } from '@/lib/japan-launch'
-import { NINJA_NAME } from '@/lib/japan-ninja'
+import Header from '@/components/tokyo/Header'
+import { OG_IMAGE } from '@/components/tokyo/Home'
+import { Breadcrumb } from '@/components/tokyo/SubPage'
+import { Footer } from '@/components/tokyo/ui'
+import { BRAND, LP_PATH } from '@/lib/faise-tokyo'
 import { CONTACT_EMAIL, SITE_URL } from '@/lib/site'
 
 const PATH = '/en/launch-ninja/privacy'
-const title = 'Privacy policy | LAUNCH NINJA by Faise'
+const title = 'Privacy policy | Faise Tokyo'
 const description =
-  'How Faise Inc. handles personal information from inquiries, including the LAUNCH NINJA Japan Scan form: purpose of use, no sale of data, email delivery, Google Analytics 4 cookies, and how to request access or deletion.'
+  'How Faise Inc. handles personal information from inquiries, including the forms on Faise Tokyo: purpose of use, no sale of data, email delivery, Google Analytics 4 cookies, and how to request access or deletion.'
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -27,29 +26,25 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en_US',
     url: `${SITE_URL}${PATH}`,
-    siteName: 'Faise Inc.',
-    images: [{ url: '/og/launch-ninja.jpg', width: 1200, height: 630, alt: NINJA_NAME }],
+    siteName: BRAND,
+    images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: BRAND }],
   },
-  twitter: { card: 'summary_large_image', title, description, images: ['/og/launch-ninja.jpg'] },
+  twitter: { card: 'summary_large_image', title, description, images: [OG_IMAGE] },
 }
 
-const h2 = 'mt-12 border-l-[3px] border-beni pl-4 font-mincho text-[clamp(22px,3vw,28px)] font-bold leading-[1.4]'
-const p = 'mt-4 text-[15.5px] leading-[1.9] text-[#444]'
+const h2 = 'mt-12 text-[clamp(22px,3vw,28px)] font-semibold leading-[1.25] tracking-[-0.025em]'
+const p = 'mt-4 text-[17px] leading-[1.65] text-[#333]'
 
 export default function PrivacyPage() {
   return (
-    <main className={`${display.variable} ${serif.variable} bg-white text-sumi`}>
-      <GuideNav />
+    <main id="main" className="bg-white text-ink">
+      <Header />
       <article className="pt-28 pb-16 md:pt-36 md:pb-24">
         <div className="mx-auto w-full max-w-[760px] px-6 md:px-10">
-          <nav aria-label="breadcrumb" className="mb-8 flex flex-wrap items-center gap-2 text-[12.5px] tracking-[0.04em] text-[#777]">
-            <Link href={JAPAN_LAUNCH_PATH_EN} className="hover:text-beni">{NINJA_NAME}</Link>
-            <ChevronRight size={13} strokeWidth={1.5} aria-hidden="true" />
-            <span aria-current="page" className="text-[#111]">Privacy policy</span>
-          </nav>
-          <h1 className="font-mincho text-[clamp(32px,5vw,48px)] font-bold leading-[1.25]">Privacy policy</h1>
+          <Breadcrumb items={[{ name: BRAND, path: LP_PATH }, { name: 'Privacy policy', path: PATH }]} />
+          <h1 className="mt-7 text-[clamp(36px,5vw,60px)] font-semibold leading-[1.05] tracking-[-0.04em]">Privacy policy</h1>
           <p className={p}>
-            Faise Inc. (株式会社Faise) handles personal information from inquiries on this website, including the Japan Scan form on LAUNCH NINJA, as follows.
+            Faise Inc. (株式会社Faise) handles personal information from inquiries on this website, including the forms on Faise Tokyo, as follows.
           </p>
 
           <h2 className={h2}>Who we are</h2>
@@ -57,20 +52,20 @@ export default function PrivacyPage() {
             Faise Inc.<br />
             CEO: Haruto Fukunaga<br />
             4-18-25 Oi, Shinagawa-ku, Tokyo 140-0014, Japan<br />
-            Contact: <TrackedAnchor href={`mailto:${CONTACT_EMAIL}`} event="contact" ctaText={CONTACT_EMAIL} className="underline underline-offset-4 hover:text-beni">{CONTACT_EMAIL}</TrackedAnchor>
+            Contact: <TrackedAnchor href={`mailto:${CONTACT_EMAIL}`} event="contact" ctaText={CONTACT_EMAIL} className="underline underline-offset-4 hover:text-accent">{CONTACT_EMAIL}</TrackedAnchor>
           </p>
 
           <h2 className={h2}>What we collect</h2>
           <p className={p}>When you send a form, we receive the fields you fill in. That can include:</p>
-          <ul className="mt-4 list-disc space-y-2 pl-6 text-[15.5px] leading-[1.85] text-[#333]">
+          <ul className="mt-4 list-disc space-y-2 pl-6 text-[17px] leading-[1.6] text-[#333]">
             <li>Name, company or brand, email address, phone number, and your message</li>
-            <li>On the Japan Scan form: website, product category, product or store URL, current markets, target launch timing, and message</li>
-            <li>The page you sent the form from, and the referring page when the browser provides it</li>
+            <li>On the Faise Tokyo forms: your website or product URL, whether you already sell in Japan, your estimated monthly budget, and your main challenge</li>
+            <li>The page you sent the form from, the referring page when the browser provides it, and the campaign tags in the link you arrived from</li>
           </ul>
 
           <h2 className={h2}>Why we use it</h2>
-          <ul className="mt-4 list-disc space-y-2 pl-6 text-[15.5px] leading-[1.85] text-[#333]">
-            <li>To reply to your inquiry and, for LAUNCH NINJA, to prepare the Japan Scan</li>
+          <ul className="mt-4 list-disc space-y-2 pl-6 text-[17px] leading-[1.6] text-[#333]">
+            <li>To reply to your inquiry, arrange a call, or prepare the video review or overview you asked for</li>
             <li>To contact you about a project you asked us to discuss</li>
             <li>To understand inquiries well enough to improve how we respond</li>
           </ul>
@@ -91,7 +86,7 @@ export default function PrivacyPage() {
             This site uses Google Analytics 4 (GA4) to understand which pages are visited. GA4 uses cookies. You can block cookies in your browser. The contact form still works if you do. Google handles analytics data under its own privacy policy.
           </p>
           <p className={p}>
-            <a href="https://policies.google.com/privacy" className="underline underline-offset-4 hover:text-beni" rel="noopener noreferrer">Google Privacy Policy</a>
+            <a href="https://policies.google.com/privacy" className="underline underline-offset-4 hover:text-accent" rel="noopener noreferrer">Google Privacy Policy</a>
           </p>
 
           <h2 className={h2}>How long we keep it</h2>
@@ -107,17 +102,17 @@ export default function PrivacyPage() {
           <h2 className={h2}>Contact</h2>
           <p className={p}>
             Faise Inc.<br />
-            Email: <TrackedAnchor href={`mailto:${CONTACT_EMAIL}`} event="contact" ctaText={CONTACT_EMAIL} className="underline underline-offset-4 hover:text-beni">{CONTACT_EMAIL}</TrackedAnchor>
+            Email: <TrackedAnchor href={`mailto:${CONTACT_EMAIL}`} event="contact" ctaText={CONTACT_EMAIL} className="underline underline-offset-4 hover:text-accent">{CONTACT_EMAIL}</TrackedAnchor>
           </p>
           <p className={p}>
-            Japanese version: <Link href="/privacy" className="underline underline-offset-4 hover:text-beni">個人情報保護方針</Link>.
-            Company overview: <Link href="/company" className="underline underline-offset-4 hover:text-beni">株式会社Faise</Link>.
-            About this service: <Link href="/en/launch-ninja/about" className="underline underline-offset-4 hover:text-beni">About LAUNCH NINJA</Link>.
+            Japanese version: <Link href="/privacy" className="underline underline-offset-4 hover:text-accent">個人情報保護方針</Link>.
+            Company overview: <Link href="/company" className="underline underline-offset-4 hover:text-accent">株式会社Faise</Link>.
+            About this service: <Link href="/en/launch-ninja/about" className="underline underline-offset-4 hover:text-accent">About Faise Tokyo</Link>.
           </p>
-          <p className="mt-10 text-[13px] tracking-[0.04em] text-[#777]">Effective 6 December 2026</p>
+          <p className="mt-10 text-[13px] tracking-[0.04em] text-[#777]">Effective 19 December 2026</p>
         </div>
       </article>
-      <NinjaFooter />
+      <Footer />
     </main>
   )
 }

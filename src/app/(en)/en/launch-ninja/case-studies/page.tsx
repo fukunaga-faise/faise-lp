@@ -1,40 +1,38 @@
-import SubPage, { subPageMetadata } from '@/components/ninja/SubPage'
-import { AnonCaseCard, CaseSection, GuidesList } from '@/components/ninja/sections'
-import { SectionHead, container } from '@/components/ninja/ui'
-import { moreCases, ninjaPage, trackRecord } from '@/lib/japan-ninja'
+import CaseVisual from '@/components/tokyo/CaseVisual'
+import SubPage, { subPageMetadata } from '@/components/tokyo/SubPage'
+import { TextLink, keepHyphens, wrap } from '@/components/tokyo/ui'
+import { casePath, cases } from '@/lib/faise-tokyo'
+import { pages } from '@/lib/tokyo-pages'
 import { SITE_URL } from '@/lib/site'
 
-// 事例一覧：Cyspera（実名・許可済み）＋匿名の事例。企業名・ロゴは出さない
-export const metadata = subPageMetadata('cases')
+// 事例一覧。許可のないブランド名は出さず、商品の種類と国だけを書く
+export const metadata = subPageMetadata(pages.cases)
 
 export default function Page() {
-  const url = `${SITE_URL}${ninjaPage('cases').path}`
-  const ld = [
-    {
-      '@type': 'ItemList',
-      '@id': `${url}#cases`,
-      name: 'Japan launch case studies',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: ninjaPage('case').h1, url: `${SITE_URL}${ninjaPage('case').path}` },
-        ...moreCases.map((c, i) => ({ '@type': 'ListItem', position: i + 2, name: c.title, url: `${url}/${c.key}` })),
-      ],
-    },
-  ]
+  const url = `${SITE_URL}${pages.cases.path}`
+  const ld = [{ '@type': 'ItemList', '@id': `${url}#cases`, name: pages.cases.h1, itemListElement: cases.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.headline, url: `${SITE_URL}${casePath(c.slug)}` })) }]
   return (
-    <SubPage page="cases" ld={ld} lead={trackRecord.lead}>
-      <CaseSection full={false} list={false} />
-      <section className="bg-white py-20 md:py-28">
-        <div className={container}>
-          <SectionHead en="Cases" label="More Japan launches" title={['Gadgets and lifestyle products,', 'launched in Japan.']} />
-          <div className="mt-12 grid gap-6 lg:grid-cols-3">
-            {moreCases.map((c, i) => (
-              <AnonCaseCard key={c.key} c={c} n={i + 2} detailed />
-            ))}
-          </div>
+    <SubPage page={pages.cases} pageType="CollectionPage" ld={ld} lead="We have supported more than 40 product launches in Japan. These are the results we can share. Some clients ask us to keep their names confidential, so we describe the product instead.">
+      <section className="bg-white py-14 md:py-24">
+        <div className={`${wrap} space-y-16 md:space-y-24`}>
+          {cases.map((c) => (
+            <article key={c.slug} className="grid gap-8 lg:grid-cols-12 lg:gap-12">
+              {c.visual !== 'none' && <CaseVisual visual={c.visual} className={`lg:col-span-6 ${c.visual === 'product' ? 'h-[420px] lg:h-[560px]' : 'min-h-[380px] lg:min-h-[560px]'}`} />}
+              <div className={c.visual === 'none' ? 'border-t border-ink pt-8 lg:col-span-12' : 'lg:col-span-6 lg:self-center'}>
+                <p className="text-[15px] text-mute">
+                  {c.name}, {c.category}
+                  {c.origin ? `. Brand from ${c.origin}` : ''}
+                </p>
+                <h2 className="mt-3 max-w-[16em] text-[clamp(28px,3.2vw,46px)] font-semibold leading-[1.08] tracking-[-0.037em]">{keepHyphens(c.headline)}</h2>
+                <p className="mt-5 max-w-[36em] text-[17px] leading-[1.6] text-mute">{c.summary}</p>
+                {c.related && <p className="mt-4 max-w-[36em] text-[15px] leading-[1.55] text-mute">{c.related}</p>}
+                <TextLink href={casePath(c.slug)} id={`case_${c.slug}`} placement="cases_index" className="mt-6">
+                  Read the case study
+                </TextLink>
+              </div>
+            </article>
+          ))}
         </div>
-      </section>
-      <section className="bg-white pb-20">
-        <GuidesList limit={4} />
       </section>
     </SubPage>
   )

@@ -1,0 +1,168 @@
+import type { Metadata } from 'next'
+import Link from 'next/link'
+import type { ReactNode } from 'react'
+import { BRAND, LP_PATH, casePath, cases } from '@/lib/faise-tokyo'
+import type { PageMeta } from '@/lib/tokyo-pages'
+import { ORG_ID, SITE_URL } from '@/lib/site'
+import { FinalCta, OG_IMAGE } from './Home'
+import Header from './Header'
+import { Footer, keepHyphens, wrap } from './ui'
+
+// Faise Tokyo の下層ページ共通の枠：ヘッダー・パンくず・見出し・問い合わせ・フッター・構造化データと、本文の部品
+export function subPageMetadata(p: PageMeta): Metadata {
+  return {
+    title: { absolute: p.title },
+    description: p.description,
+    alternates: { canonical: p.path },
+    openGraph: { title: p.title, description: p.description, type: 'website', locale: 'en_US', url: `${SITE_URL}${p.path}`, siteName: BRAND, images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: BRAND }] },
+    twitter: { card: 'summary_large_image', title: p.title, description: p.description, images: [OG_IMAGE] },
+  }
+}
+
+export const faqLd = (url: string, items: { q: string; a: string }[]) => ({
+  '@type': 'FAQPage',
+  '@id': `${url}#faq`,
+  mainEntity: items.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+})
+
+export function Breadcrumb({ items }: { items: { name: string; path: string }[] }) {
+  return (
+    <nav aria-label="Breadcrumb">
+      <ol className="flex flex-wrap gap-x-2 text-[14px] text-mute">
+        {items.map((c, i) => (
+          <li key={c.path} className="flex gap-2">
+            {i > 0 && <span aria-hidden="true">/</span>}
+            {i < items.length - 1 ? (
+              <Link href={c.path} className="hover:text-ink hover:underline">
+                {c.name}
+              </Link>
+            ) : (
+              <span aria-current="page" className="text-ink">
+                {c.name}
+              </span>
+            )}
+          </li>
+        ))}
+      </ol>
+    </nav>
+  )
+}
+
+export default function SubPage({ page: p, lead, ld = [], pageType = 'WebPage', cta = true, heroExtra, children }: { page: PageMeta; lead?: string; ld?: Record<string, unknown>[]; pageType?: string; cta?: boolean; heroExtra?: ReactNode; children: ReactNode }) {
+  const url = `${SITE_URL}${p.path}`
+  const crumbs = [{ name: BRAND, path: LP_PATH }, ...(p.parent ? [p.parent] : []), { name: p.crumb, path: p.path }]
+  const graph = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      { '@type': pageType, '@id': `${url}#webpage`, url, name: p.title, description: p.description, inLanguage: 'en', isPartOf: { '@id': `${SITE_URL}/#website` }, about: { '@id': `${SITE_URL}${LP_PATH}#service` }, publisher: { '@id': ORG_ID }, breadcrumb: { '@id': `${url}#breadcrumb` } },
+      { '@type': 'BreadcrumbList', '@id': `${url}#breadcrumb`, itemListElement: [{ name: 'Faise Inc.', path: '' }, ...crumbs].map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: `${SITE_URL}${c.path}` })) },
+      ...ld,
+    ],
+  }
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(graph) }} />
+      <Header />
+      <main id="main" className="bg-white text-ink">
+        <header className="bg-paper pb-14 pt-[96px] md:pb-24 md:pt-[136px] print:py-12">
+          <div className={wrap}>
+            <Breadcrumb items={crumbs} />
+            <h1 className="mt-7 max-w-[17em] text-balance text-[clamp(36px,5.2vw,76px)] font-semibold leading-[1.04] tracking-[-0.042em]">{keepHyphens(p.h1)}</h1>
+            {lead && <p className="t-lead mt-7 max-w-[42em] text-[#3D3D3D]">{lead}</p>}
+            {heroExtra}
+          </div>
+        </header>
+        {children}
+        {cta && (
+          <div className="print:hidden">
+            <FinalCta />
+          </div>
+        )}
+      </main>
+      <Footer />
+    </>
+  )
+}
+
+// 左に見出し、右に本文の1段
+export function Block({ id, title, children, tint = false }: { id?: string; title: string; children: ReactNode; tint?: boolean }) {
+  return (
+    <section id={id} className={`py-14 md:py-24 print:break-inside-avoid print:py-9 ${tint ? 'bg-paper' : 'bg-white'}`}>
+      <div className={`${wrap} grid gap-7 lg:grid-cols-12`}>
+        <h2 className="text-balance text-[clamp(26px,2.8vw,40px)] font-semibold leading-[1.1] tracking-[-0.035em] lg:col-span-4">{title}</h2>
+        <div className="text-[17px] leading-[1.65] text-[#333] lg:col-span-8">{children}</div>
+      </div>
+    </section>
+  )
+}
+
+export function Lines({ items, two = false }: { items: string[]; two?: boolean }) {
+  return (
+    <ul className={`border-t border-ink text-[18px] ${two ? 'sm:grid sm:grid-cols-2 sm:gap-x-8' : ''}`}>
+      {items.map((t) => (
+        <li key={t} className="border-b border-line py-4 leading-[1.45] text-ink">
+          {t}
+        </li>
+      ))}
+    </ul>
+  )
+}
+
+export function Steps({ items }: { items: { title: string; body: string }[] }) {
+  return (
+    <ol className="border-t border-ink">
+      {items.map((s) => (
+        <li key={s.title} className="grid gap-1 border-b border-line py-5 sm:grid-cols-[1fr_1.7fr] sm:gap-8">
+          <h3 className="text-[19px] font-semibold leading-[1.35] tracking-[-0.018em] text-ink">{s.title}</h3>
+          <p className="text-[16px] leading-[1.6] text-mute">{s.body}</p>
+        </li>
+      ))}
+    </ol>
+  )
+}
+
+export function Stats({ items }: { items: { value: string; label: string }[] }) {
+  return (
+    <dl className={`grid gap-x-8 gap-y-10 ${items.length === 3 ? 'grid-cols-2 sm:grid-cols-[auto_auto_auto] sm:justify-between' : 'grid-cols-2'}`}>
+      {items.map((s) => (
+        <div key={s.label} className="flex flex-col-reverse justify-end">
+          <dt className="mt-3 max-w-[15em] text-[16px] leading-[1.4] text-mute">{s.label}</dt>
+          <dd className="t-num text-[clamp(40px,4.6vw,68px)] text-ink">{s.value}</dd>
+        </div>
+      ))}
+    </dl>
+  )
+}
+
+export function LinkRows({ items }: { items: { title: string; body?: string; href: string }[] }) {
+  return (
+    <ul className="border-t border-ink">
+      {items.map((l) => (
+        <li key={l.href + l.title} className="border-b border-line">
+          <Link href={l.href} className="group grid gap-1 py-5 sm:grid-cols-[1fr_1.4fr_24px] sm:gap-8">
+            <span className="text-[19px] font-semibold leading-[1.35] tracking-[-0.018em] text-ink group-hover:text-accent">{l.title}</span>
+            <span className="text-[16px] leading-[1.55] text-mute">{l.body}</span>
+            <span aria-hidden="true" className="hidden text-[20px] text-ink group-hover:text-accent sm:block">
+              →
+            </span>
+          </Link>
+        </li>
+      ))}
+    </ul>
+  )
+}
+
+export function Facts({ items }: { items: { k: string; v: string }[] }) {
+  return (
+    <dl className="border-t border-ink">
+      {items.map((c) => (
+        <div key={c.k} className="grid gap-1 border-b border-line py-4 sm:grid-cols-[180px_1fr]">
+          <dt className="text-mute">{c.k}</dt>
+          <dd className="text-ink">{c.v}</dd>
+        </div>
+      ))}
+    </dl>
+  )
+}
+
+export const caseLinks = (exclude?: string) => cases.filter((c) => c.slug !== exclude).map((c) => ({ title: c.name, body: c.headline, href: casePath(c.slug) }))

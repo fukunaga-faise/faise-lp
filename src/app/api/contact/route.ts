@@ -81,25 +81,35 @@ function resolveFrom() {
   return { from: configured, autoReply }
 }
 
-function autoReply(opts: { name: string; isEnglish: boolean; isJapanLaunch: boolean }) {
-  const { name, isEnglish, isJapanLaunch } = opts
-  if (isEnglish && isJapanLaunch) {
-    return {
-      subject: 'We received your message — LAUNCH NINJA by Faise',
-      text: `Hello ${name},
-
-Thank you for contacting LAUNCH NINJA by Faise.
-We will review what you sent and reply within 2 business days with a free one-page Japan Scan.
-
-You can reply to this email if you would like to add anything.
+// 英語サイト（Faise Tokyo）の自動返信。フォームごとに「次に何が届くか」だけを変える
+const TOKYO_NEXT: Record<string, { subject: string; next: string }> = {
+  growth_call: { subject: 'We received your call request', next: 'Thank you for requesting a call with Haruto.\nWe will reply within 2 business days with times for your 15-minute call.' },
+  video_review: { subject: 'We received your product', next: 'Thank you for requesting a Japan video review.\nWe will look at your product and reply within 2 business days.' },
+  agency_partner: { subject: 'We received your message', next: 'Thank you for your interest in working with Faise Tokyo as an agency partner.\nHaruto will reply within 2 business days.' },
+}
+TOKYO_NEXT.article_scan = TOKYO_NEXT.video_review
+const TOKYO_SIGN = `You can reply to this email if you would like to add anything.
 Privacy policy: ${SITE_URL}/en/launch-ninja/privacy
 
-LAUNCH NINJA by Faise
+Faise Tokyo
 Faise Inc.
 4-18-25 Oi, Shinagawa-ku, Tokyo
-${SITE_URL}/en/launch-ninja`,
-    }
-  }
+${SITE_URL}/en/launch-ninja`
+
+function tokyoReply(name: string, formName: string) {
+  const t = TOKYO_NEXT[formName] ?? { subject: 'We received your message', next: 'Thank you for contacting Faise Tokyo.\nWe will reply within 2 business days.' }
+  return { subject: `${t.subject} | Faise Tokyo`, text: `Hello ${name},\n\n${t.next}\n\n${TOKYO_SIGN}` }
+}
+
+// 通知メールの件名に使う種別名
+const TOKYO_FORMS: Record<string, string> = {
+  growth_call: '15分通話の申し込み',
+  video_review: '無料の動画レビュー依頼',
+  agency_partner: '代理店パートナーの問い合わせ',
+}
+
+function autoReply(opts: { name: string; isEnglish: boolean; isJapanLaunch: boolean }) {
+  const { name, isEnglish, isJapanLaunch } = opts
   if (isEnglish) {
     return {
       subject: 'We received your message — Faise Inc.',
@@ -151,22 +161,16 @@ ${SITE_URL}`,
 // 資料請求の自動返信（PDF のリンク付き）
 function overviewReply(name: string) {
   return {
-    subject: 'Your LAUNCH NINJA overview (PDF) — Faise Inc.',
+    subject: 'Your Faise Tokyo overview (PDF)',
     text: `Hello ${name},
 
-Thank you for your interest in LAUNCH NINJA by Faise.
-Here is the 3-minute overview you requested:
-${SITE_URL}/downloads/launch-ninja-overview.pdf
+Here is the 3-minute overview of Faise Tokyo you requested:
+${SITE_URL}/downloads/faise-tokyo-overview.pdf
 
-If you'd like to talk about your product, just reply to this email. We can also send you a free one-page Japan Scan within 2 business days:
-${SITE_URL}/en/launch-ninja#scan
+If you would like to talk about your growth in Japan, request a 15-minute call with Haruto:
+${SITE_URL}/en/launch-ninja#book
 
-Privacy policy: ${SITE_URL}/en/launch-ninja/privacy
-
-LAUNCH NINJA by Faise
-Faise Inc.
-4-18-25 Oi, Shinagawa-ku, Tokyo
-${SITE_URL}/en/launch-ninja`,
+${TOKYO_SIGN}`,
   }
 }
 
@@ -188,6 +192,7 @@ export async function POST(req: NextRequest) {
   const articleSlug = oneLine(body.article_slug, 80)
   const isArticleScan = formName === 'article_scan'
   const isOverviewPdf = formName === 'overview_pdf'
+  const tokyoForm = TOKYO_FORMS[formName] ? formName : '' // 英語サイト（Faise Tokyo）のフォーム
   const isJapanLaunch = body.inquiryType === 'japan-launch'
   const company = oneLine(body.company, 200)
   const website = oneLine(body.website, 500)
@@ -197,8 +202,8 @@ export async function POST(req: NextRequest) {
     console.log('[contact] honeypot hit')
     return NextResponse.json({ success: true })
   }
-  // 英語LP の無料診断フォームは商品・会社の URL が必須
-  if (formName === 'japan_assessment' && !isWebUrl(website)) {
+  // 英語サイトのフォームは、会社・商品の URL が必須。通話の申し込みは販売状況も必須
+  if (tokyoForm && (!isWebUrl(website) || (tokyoForm === 'growth_call' && !oneLine(body.selling, 80)))) {
     return NextResponse.json({ error: '必須項目を入力してください' }, { status: 400 })
   }
 
@@ -207,6 +212,8 @@ export async function POST(req: NextRequest) {
   }
   if (isOverviewPdf) {
     // 資料請求は名前とメールだけ
+  } else if (tokyoForm) {
+    // 上で確認済み
   } else if (isArticleScan) {
     if (!isWebUrl(website)) return NextResponse.json({ error: '必須項目を入力してください' }, { status: 400 })
   } else if (!message && !isJapanLaunch) {
@@ -217,10 +224,12 @@ export async function POST(req: NextRequest) {
   const pageUrl = fromPage.startsWith('/') ? `${SITE_URL}${fromPage.split('?')[0]}` : fromPage
   const source = sourceLines(body, fromPage, pageUrl)
   const subject = (
-    isOverviewPdf
-      ? `【資料請求・英語】${company || name} 様が LAUNCH NINJA の3分資料（PDF）を請求`
+    tokyoForm
+      ? `【Faise Tokyo・英語】${TOKYO_FORMS[tokyoForm]}：${name} 様（${new URL(website).hostname}）`
+      : isOverviewPdf
+      ? `【資料請求・英語】${company || name} 様が Faise Tokyo の3分資料（PDF）を請求`
       : isArticleScan
-      ? `【Japan Scan・記事】${name} 様より（${articleSlug || fromPage}）`
+      ? `【動画レビュー・記事】${name} 様より（${articleSlug || fromPage}）`
       : isJapanLaunch
         ? `【Japan Launch${isEnglish ? '・英語' : ''}】${company || name} 様より Japan Fit Check のお申し込み`
         : `【無料相談${isClinic ? '・美容クリニック' : ''}${isEnglish ? '・英語' : ''}】${company || name} 様よりお問い合わせ`
@@ -228,9 +237,25 @@ export async function POST(req: NextRequest) {
     .replace(/[\r\n]+/g, ' ')
     .slice(0, 180)
 
-  const adminText = isOverviewPdf
+  const adminText = tokyoForm
     ? [
-        '問い合わせ種別: 資料請求（LAUNCH NINJA 3分資料・PDF）',
+        `問い合わせ種別: ${TOKYO_FORMS[tokyoForm]}（英語サイト Faise Tokyo）`,
+        `フォーム: ${tokyoForm}`,
+        ...source,
+        '',
+        `お名前: ${name}`,
+        `メールアドレス: ${email}`,
+        `${tokyoForm === 'video_review' ? '商品URL' : 'Webサイト'}: ${website}`,
+        ...(tokyoForm === 'growth_call'
+          ? [`日本での販売状況: ${orBlank(body.selling, 80)}`, `日本マーケティング予算（月・広告費と外注費を含む総額）: ${orBlank(body.budget, 80)}`]
+          : []),
+        '',
+        tokyoForm === 'agency_partner' ? 'クライアントが日本で必要としていること:' : '課題:',
+        block(body.challenge),
+      ].join('\n')
+    : isOverviewPdf
+    ? [
+        '問い合わせ種別: 資料請求（Faise Tokyo 3分資料・PDF）',
         'フォーム: overview_pdf',
         '※ 相談の前段階の見込み客です。2営業日以内に、こちらから一度ご連絡ください。',
         ...source,
@@ -241,7 +266,7 @@ export async function POST(req: NextRequest) {
       ].join('\n')
     : isArticleScan
     ? [
-        '問い合わせ種別: Japan Scan（英語ガイド記事）',
+        '問い合わせ種別: 無料の動画レビュー依頼（英語ガイド記事）',
         'フォーム: article_scan',
         `記事スラッグ: ${articleSlug || '不明'}`,
         ...source,
@@ -251,7 +276,7 @@ export async function POST(req: NextRequest) {
         `ブランド・商品URL: ${website}`,
         '',
         'メッセージ:',
-        block(message),
+        block(body.challenge || message),
       ].join('\n')
     : isJapanLaunch
     ? [
@@ -307,7 +332,7 @@ export async function POST(req: NextRequest) {
 
   // 自動返信の失敗は、オーナーへの通知も画面上の成功も壊さない。
   if (sendAutoReply) {
-    const reply = isOverviewPdf ? overviewReply(name) : autoReply({ name, isEnglish: isEnglish || isArticleScan, isJapanLaunch: isJapanLaunch || isArticleScan })
+    const reply = isOverviewPdf ? overviewReply(name) : tokyoForm || isArticleScan || (isEnglish && isJapanLaunch) ? tokyoReply(name, formName) : autoReply({ name, isEnglish, isJapanLaunch })
     try {
       const result = await resend.emails.send({
         from,

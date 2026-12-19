@@ -5,8 +5,8 @@ import { MARKETING_GUIDE_BASE, marketingGuides } from '@/lib/marketing-guides'
 import { services } from '@/lib/services'
 import { cases } from '@/lib/cases'
 import { GUIDE_BASE, japanGuides } from '@/lib/japan-guides'
-import { ninjaPages } from '@/lib/japan-ninja'
-import { caseDetails, serviceDetails } from '@/lib/ninja-detail'
+import { casePath, cases as tokyoCases } from '@/lib/faise-tokyo'
+import { pages as tokyoPages, serviceDetails } from '@/lib/tokyo-pages'
 
 type Entry = MetadataRoute.Sitemap[number]
 
@@ -49,10 +49,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...japanLaunch(now),
     ...services.flatMap((s) => page(`/services/${s.slug}`, 0.7, now)),
     ...cases.filter((c) => c.slug !== 'beauty-clinic').flatMap((c) => page(`/works/${c.slug}`, 0.7, now)),
-    // LAUNCH NINJA の下層ページ（About・インフルエンサー・事例・FAQ）
-    ...ninjaPages.map((p) => ({ url: `${SITE_URL}${p.path}`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.7 })),
+    // Faise Tokyo（英語サイト）の下層ページと代理店向けページ
+    ...Object.values(tokyoPages).map((p) => ({ url: `${SITE_URL}${p.path}`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.7 })),
     // サービス別・事例別のページ（1テーマ1ページ）
-    ...[...serviceDetails, ...caseDetails].map((p) => ({ url: `${SITE_URL}${p.path}`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.7 })),
+    ...[...serviceDetails.map((s) => s.path), ...tokyoCases.map((c) => casePath(c.slug))].map((path) => ({ url: `${SITE_URL}${path}`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.7 })),
     // 英語のガイド記事（Japan Launch LP の配下）
     { url: `${SITE_URL}${GUIDE_BASE}`, lastModified: latestGuideDate(japanGuides), changeFrequency: 'weekly', priority: 0.6 },
     ...japanGuides.map((g) => ({

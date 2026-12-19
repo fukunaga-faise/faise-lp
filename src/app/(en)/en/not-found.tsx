@@ -1,7 +1,6 @@
-import NotFoundView, { notFoundMetadata } from '@/components/views/NotFoundView'
+import type { Metadata } from 'next'
+import NotFound from '@/components/tokyo/NotFound'
 
-export const metadata = notFoundMetadata('en')
+export const metadata: Metadata = { title: { absolute: 'Page not found | Faise Tokyo' }, robots: { index: false, follow: true } }
 
-export default function NotFound() {
-  return <NotFoundView lang="en" />
-}
+export default NotFound

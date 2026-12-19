@@ -71,7 +71,7 @@ export default function GuideStickyCta({ label, ctaId, mode, href = '#article-sc
     }
   }
 
-  const buttonClass = `min-w-0 flex-1 rounded-full py-3.5 text-center text-[14px] font-bold text-white ${tone === 'ninja' ? 'bg-beni' : 'bg-brand'}`
+  const buttonClass = `min-w-0 flex-1 py-3.5 text-center text-white ${tone === 'ninja' ? 'bg-accent text-[16px] font-medium' : 'rounded-full bg-brand text-[14px] font-bold'}`
 
   return (
     <div

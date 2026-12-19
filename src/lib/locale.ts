@@ -2,7 +2,7 @@
 
 export type Lang = 'ja' | 'en'
 
-// 英語の入口（日本語サイトの「EN」ボタンの行き先）。英語サイトは海外ブランド向けの Japan Launch LP だけ。
+// 英語の入口（日本語サイトの「EN」ボタンの行き先）。英語サイトは海外ブランド向けの Faise Tokyo だけ。
 export const ENGLISH_ENTRY = '/en/launch-ninja'
 
 // 言語は URL で決まる（日本語: /…、英語: /en/…）。検索エンジンが両方を別ページとして読めるようにするため、

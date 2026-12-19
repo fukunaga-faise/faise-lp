@@ -119,7 +119,7 @@ body {
     border-top: 1px solid #eeeae4;
   }
   .guide-table tbody tr > :first-child { border-top: 0; background: #f7f8fb; }
-  .guide-table-ninja tbody tr > :first-child { background: #f8f1ef; }
+  .guide-table-ninja tbody tr > :first-child { background: #f8f8f6; }
   .guide-table tbody th::before,
   .guide-table tbody td::before {
     content: attr(data-label);
@@ -129,7 +129,7 @@ body {
     color: #14185c;
   }
   .guide-table-ninja tbody th::before,
-  .guide-table-ninja tbody td::before { color: #7A302D; }
+  .guide-table-ninja tbody td::before { color: #2046F5; }
   .guide-table tbody th[data-label=""]::before,
   .guide-table tbody td[data-label=""]::before { content: none; }
   .guide-table tbody th[data-label=""],
@@ -137,37 +137,27 @@ body {
 }
 
 /* 英語サイト：Noto Sans JP を読み込まないので、本文フォントの変数を Inter に向ける（RootShell の fontClassName） */
-.font-en { --font-noto: var(--font-inter); }
-
-/* LAUNCH NINJA（英語LP）の動き。ScrollFx が、読み込み時に画面外にある [data-fx] へ .fx-wait を付け、見えたら .is-in を付ける。
-   JS が動かない・動きを減らす設定のときは何も隠さない */
-@media (prefers-reduced-motion: no-preference) {
-  .fx-wait { opacity: 0; transform: translate3d(0, 32px, 0); transition: opacity .8s cubic-bezier(.2,.7,.2,1), transform .8s cubic-bezier(.2,.7,.2,1); transition-delay: var(--fx-d, 0ms); }
-  .fx-wait[data-fx="left"] { transform: translate3d(-40px, 0, 0); }
-  .fx-wait[data-fx="right"] { transform: translate3d(40px, 0, 0); }
-  .fx-wait[data-fx="pop"] { transform: scale(.9) translate3d(0, 18px, 0); }
-  .fx-wait.is-in { opacity: 1; transform: none; }
-  /* 1文字ずつタイプする見出し */
-  .fx-wait[data-fx="type"] { opacity: 1; transform: none; }
-  .fx-wait[data-fx="type"] .fx-ch { opacity: 0; }
-  .fx-wait[data-fx="type"].is-in .fx-ch { animation: ninjaChar .01s linear forwards; animation-delay: calc(var(--i) * 75ms); }
-  .ninja-marquee { animation: ninjaMarquee 26s linear infinite; }
-  .ninja-bob { animation: ninjaBob 4.5s ease-in-out infinite; }
-  .ninja-caret { animation: ninjaCaret 1s steps(1) infinite; }
-  .ninja-shine::after { content: ''; position: absolute; inset: 0; width: 40%; background: linear-gradient(90deg, transparent, rgba(255,255,255,.35), transparent); transform: translate3d(-120%,0,0) skewX(-18deg); animation: faiseShine 3.6s ease-in-out infinite; animation-delay: 1.2s; pointer-events: none; }
-  .ninja-spin { animation: ninjaSpin 12s linear infinite; }
+.font-en {
+  --font-noto: var(--font-inter);
+  /* Faise Tokyo：書体は Inter だけ。旧 LAUNCH NINJA の色名（beni など）は青と黒に読み替える */
+  --font-mincho: var(--font-inter);
+  --font-display: var(--font-inter);
+  --c-beni: 32 70 245;
+  --c-beni-deep: 22 54 201;
+  --c-shu: 32 70 245;
+  --c-washi: 243 243 240;
+  --c-sumi: 17 17 17;
 }
-@keyframes ninjaChar { to { opacity: 1; } }
-@keyframes ninjaMarquee { from { transform: translate3d(0,0,0); } to { transform: translate3d(-50%,0,0); } }
-@keyframes ninjaBob { 0%,100% { transform: translate3d(0,0,0); } 50% { transform: translate3d(0,-7px,0); } }
-@keyframes ninjaCaret { 50% { opacity: 0; } }
-@keyframes ninjaSpin { to { transform: rotate(360deg); } }
-@keyframes ninjaStamp { 0% { transform: scale(2.2) rotate(-8deg); opacity: 0; } 70% { transform: scale(.92) rotate(-8deg); opacity: 1; } 100% { transform: scale(1) rotate(-8deg); } }
-@media (prefers-reduced-motion: no-preference) {
-  .ninja-stamp { animation: ninjaStamp .35s ease-out; }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .ninja-float { animation: ninjaFloat 9s ease-in-out infinite; }
-}
-@keyframes ninjaFloat { 0%,100% { transform: translate3d(0,0,0) rotate(0deg); } 50% { transform: translate3d(0,-14px,0) rotate(-3deg); } }
+.font-en body { color: #111; }
+.font-en .bg-seigaiha, .font-en .bg-seigaiha-light { background-image: none; }
+.font-en :focus-visible { outline: 2px solid #2046F5; outline-offset: 3px; }
+.font-en .on-dark :focus-visible, .font-en .on-dark:focus-visible { outline-color: #fff; }
+.font-en section[id], .font-en [data-anchor] { scroll-margin-top: 16px; }
+/* 選択欄の矢印 */
+.tokyo-select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' fill='none' stroke='%23111' stroke-width='1.6'%3E%3Cpath d='m1 1 6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 16px center; }
+/* 見出し：大きい文字ほど字間を詰める */
+.t-display { font-size: clamp(2.5rem, 5.9vw, 5.625rem); line-height: 1; letter-spacing: -0.045em; font-weight: 600; text-wrap: balance; }
+.t-h2 { font-size: clamp(2rem, 4.1vw, 3.75rem); line-height: 1.05; letter-spacing: -0.038em; font-weight: 600; text-wrap: balance; }
+.t-h3 { font-size: clamp(1.375rem, 2vw, 1.75rem); line-height: 1.2; letter-spacing: -0.022em; font-weight: 600; }
+.t-lead { font-size: clamp(1.0625rem, 1.35vw, 1.25rem); line-height: 1.55; letter-spacing: -0.008em; }
+.t-num { letter-spacing: -0.055em; line-height: 0.9; font-weight: 600; font-feature-settings: 'tnum' 0; }

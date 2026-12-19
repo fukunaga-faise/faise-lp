@@ -18,10 +18,17 @@ const config: Config = {
           tint: '#F2F7FD',
         },
         // Japan Launch LP の和のトーン（えんじ・朱・和紙・墨）
-        beni: { DEFAULT: '#7A302D', deep: '#4E1D1B' },
-        shu: '#D2492B',
-        washi: '#EEECE7',
-        sumi: '#1D1B1A',
+        // 英語サイト（html.font-en）では globals.css の CSS 変数で Faise Tokyo の配色に置き換わる
+        beni: { DEFAULT: 'rgb(var(--c-beni, 122 48 45) / <alpha-value>)', deep: 'rgb(var(--c-beni-deep, 78 29 27) / <alpha-value>)' },
+        shu: 'rgb(var(--c-shu, 210 73 43) / <alpha-value>)',
+        washi: 'rgb(var(--c-washi, 238 236 231) / <alpha-value>)',
+        sumi: 'rgb(var(--c-sumi, 29 27 26) / <alpha-value>)',
+        // Faise Tokyo（英語サイト）
+        paper: '#F8F8F6',
+        ink: '#111111',
+        mute: '#666666',
+        line: '#DEDED9',
+        accent: { DEFAULT: '#2046F5', deep: '#1636C9' },
         blue: {
           500: '#3b82f6',
           600: '#2563eb',

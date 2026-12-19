@@ -1,8 +1,8 @@
-import JapanNinjaView, { japanNinjaMetadata } from '@/components/views/JapanNinjaView'
+import Home, { homeMetadata } from '@/components/tokyo/Home'
 
-// 英語LP は LAUNCH NINJA by Faise（忍者コンセプト）（日本語版 /japan-launch は JapanLaunchView のまま）
-export const metadata = japanNinjaMetadata()
+// Faise Tokyo の英語トップ。URL は検索評価を引き継ぐため /en/launch-ninja のまま使う
+export const metadata = homeMetadata()
 
 export default function Page() {
-  return <JapanNinjaView />
+  return <Home />
 }

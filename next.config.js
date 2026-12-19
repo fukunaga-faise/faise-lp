@@ -31,7 +31,7 @@ const nextConfig = {
     ]
   },
   async redirects() {
-    // 英語サイトは LAUNCH NINJA の LP（/en/launch-ninja）だけ。旧 URL（/en/japan-launch 以下）は新しい URL へ 301 で恒久転送する。
+    // 英語サイトは Faise Tokyo（/en/launch-ninja 以下）だけ。旧 URL（/en/japan-launch 以下）は新しい URL へ 301 で恒久転送する。
     // permanent: true は 308 になる。Search Console が旧ガイド URL を正規のまま残しているため、ここでは 301 を明示する。
     // /en/japan-launch/guide/* は :path* に含まれる。末尾スラッシュは middleware が先に 301 する。
     // 以前の英訳ページ（/en、/en/clinic、/en/services/…、/en/works/…）も LP へ 301 する。
@@ -41,6 +41,9 @@ const nextConfig = {
       statusCode: 301,
     }))
     const renamed = [
+      // 独占販売のサービスは終了（2026-12）
+      { source: '/en/launch-ninja/services/exclusive-distribution-japan', destination: '/en/launch-ninja/services', statusCode: 301 },
+      { source: '/en/japan-launch/services/exclusive-distribution-japan', destination: '/en/launch-ninja/services', statusCode: 301 },
       { source: '/en/japan-launch', destination: '/en/launch-ninja', statusCode: 301 },
       { source: '/en/japan-launch/:path*', destination: '/en/launch-ninja/:path*', statusCode: 301 },
     ]
@@ -49,7 +52,7 @@ const nextConfig = {
     // 問い合わせ URL の推測アクセス：日本語はトップのフォーム、英語は LP の問い合わせフォームへ
     const contact = contactPaths.flatMap((source) => [
       { source, destination: '/#contact-form', permanent: true },
-      { source: `/en${source}`, destination: '/en/launch-ninja#scan', permanent: true },
+      { source: `/en${source}`, destination: '/en/launch-ninja#book', permanent: true },
     ])
     return [...retired, ...renamed, ...englishRetired, ...contact]
   },

@@ -1,16 +1,13 @@
 import { notFound } from 'next/navigation'
-import Link from 'next/link'
-import SubPage, { subPageMetadata } from '@/components/ninja/SubPage'
-import FaqList from '@/components/FaqList'
-import { Answer, Block, CheckList, LinkCards, ServiceIndex, Steps } from '@/components/ninja/detail'
-import { serviceDetail, serviceDetails } from '@/lib/ninja-detail'
-import { SITE_URL, ORG_ID } from '@/lib/site'
+import SubPage, { Block, LinkRows, Lines, Steps, faqLd, subPageMetadata } from '@/components/tokyo/SubPage'
+import { FaqRows, TextLink } from '@/components/tokyo/ui'
+import { INFLUENCER_PATH, PRICING_HREF } from '@/lib/faise-tokyo'
+import { serviceDetail, serviceDetails, serviceLinks } from '@/lib/tokyo-pages'
+import { ORG_ID, SITE_URL } from '@/lib/site'
 
 // サービス別ページ（1サービス1ページ）。検索される言葉を h1 に入れ、冒頭で結論を言う
-export function generateStaticParams() {
-  return serviceDetails.map((s) => ({ slug: s.slug }))
-}
-
+export const dynamicParams = false
+export const generateStaticParams = () => serviceDetails.map((s) => ({ slug: s.slug }))
 export function generateMetadata({ params }: { params: { slug: string } }) {
   const s = serviceDetail(params.slug)
   return s ? subPageMetadata(s) : {}
@@ -20,63 +17,40 @@ export default function Page({ params }: { params: { slug: string } }) {
   const s = serviceDetail(params.slug)
   if (!s) notFound()
   const url = `${SITE_URL}${s.path}`
-  const related = s.related.map((slug) => serviceDetail(slug)!).map((r) => ({ title: r.h1.split(':')[0], body: r.description.split('. ')[0] + '.', href: r.path }))
   const ld = [
-    {
-      '@type': 'Service',
-      '@id': `${url}#service`,
-      name: `${s.name} — LAUNCH NINJA by Faise`,
-      serviceType: s.name,
-      description: s.answer,
-      url,
-      provider: { '@id': ORG_ID },
-      areaServed: { '@type': 'Country', name: 'Japan' },
-      audience: { '@type': 'BusinessAudience', name: 'Overseas consumer brands selling in Japan' },
-      availableLanguage: ['English', 'Japanese'],
-    },
-    {
-      '@type': 'FAQPage',
-      '@id': `${url}#faq`,
-      mainEntity: s.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
-    },
+    { '@type': 'Service', '@id': `${url}#service`, name: `${s.name} by Faise Tokyo`, serviceType: s.name, description: s.answer, url, provider: { '@id': ORG_ID }, areaServed: { '@type': 'Country', name: 'Japan' }, availableLanguage: ['English', 'Japanese'] },
+    faqLd(url, s.faq),
   ]
   return (
-    <SubPage page={s} ld={ld} lead={s.description}>
-      <Answer>{s.answer}</Answer>
+    <SubPage page={s} ld={ld} lead={s.answer}>
       <Block title="Who it’s for">
-        <CheckList items={s.forWho} />
+        <Lines items={s.forWho} />
       </Block>
-      <Block title="How it works" tint>
+      <Block title="How we work" tint>
         <Steps items={s.steps} />
       </Block>
       <Block title="What’s included">
-        <CheckList items={s.includes} />
-        {s.proof && (
-          <p className="mt-6 rounded-xl bg-washi p-5 text-[15px] leading-[1.7]">
-            <span className="font-bold">Result: </span>
-            {s.proof.text}.{' '}
-            <Link href={s.proof.href} className="font-bold text-beni underline underline-offset-4 hover:text-beni-deep">
-              Read the case study
-            </Link>
-          </p>
-        )}
+        <Lines items={s.includes} two />
       </Block>
-      <Block title="How it’s priced" tint>
-        <p className="text-[16px] leading-[1.85] text-[#333]">{s.fee}</p>
-        <p className="mt-3 text-[15px] leading-[1.8] text-[#555]">
-          We quote each project after the free Japan Scan, and your proposal lists every cost line before you sign. You can pick only this service or bundle it with others.{' '}
-          <Link href="/en/launch-ninja/services" className="font-bold text-beni underline underline-offset-4">
-            How our pricing works
-          </Link>
-        </p>
+      <Block title="Pricing" tint>
+        <p className="t-lead max-w-[38em]">{s.fee}</p>
+        <TextLink href={PRICING_HREF} id="svc_pricing" placement="service" className="mt-4">
+          See all engagements
+        </TextLink>
       </Block>
-      <Block title="Questions about this service">
-        <FaqList items={s.faq} divider="divide-[#e6e1da] border-[#e6e1da]" qClass="text-shu" />
+      {s.proof && (
+        <Block title="A result from this work">
+          <TextLink href={s.proof.href} id="svc_proof" placement="service" className="!text-[clamp(22px,2.4vw,34px)] !font-semibold leading-[1.2] tracking-[-0.03em]">
+            {s.proof.text}
+          </TextLink>
+        </Block>
+      )}
+      <Block title="Common questions" tint={!!s.proof}>
+        <FaqRows items={s.faq} />
       </Block>
-      <Block title="Often combined with" tint>
-        <LinkCards items={related} />
+      <Block title="Related services" tint={!s.proof}>
+        <LinkRows items={serviceLinks.filter((l) => l.href === INFLUENCER_PATH || s.related.some((r) => l.href.endsWith(`/${r}`)))} />
       </Block>
-      <ServiceIndex title="All LAUNCH NINJA services" exclude={s.path} />
     </SubPage>
   )
 }

@@ -1,45 +1,63 @@
-import SubPage, { subPageMetadata } from '@/components/ninja/SubPage'
-import { FaqSection, GuidesList, InfluencerSection } from '@/components/ninja/sections'
-import { influencer, ninjaFaq, ninjaPage } from '@/lib/japan-ninja'
-import { SITE_URL, ORG_ID } from '@/lib/site'
+import Image from 'next/image'
+import SubPage, { Block, LinkRows, Lines, Stats, Steps, faqLd, subPageMetadata } from '@/components/tokyo/SubPage'
+import { FaqRows, wrap } from '@/components/tokyo/ui'
+import { GUIDES_PATH, casePath, visibleWork } from '@/lib/faise-tokyo'
+import { influencer, influencerFaq, pages } from '@/lib/tokyo-pages'
+import { ORG_ID, SITE_URL } from '@/lib/site'
 
 // インフルエンサーマーケティング（検索で最も多いテーマ）の詳細ページ
-export const metadata = subPageMetadata('influencer')
-
-const faqs = ninjaFaq.items.filter((f) => /influencer/i.test(f.q))
+export const metadata = subPageMetadata(pages.influencer)
 
 export default function Page() {
-  const url = `${SITE_URL}${ninjaPage('influencer').path}`
+  const url = `${SITE_URL}${pages.influencer.path}`
+  const reels = visibleWork.filter((w) => w.key.startsWith('reel-'))
   const ld = [
-    {
-      '@type': 'Service',
-      '@id': `${url}#service`,
-      name: 'Influencer marketing in Japan — LAUNCH NINJA by Faise',
-      serviceType: ['Influencer marketing agency in Japan', 'Influencer casting', 'Creator content for ads'],
-      description: influencer.lead,
-      url,
-      provider: { '@id': ORG_ID },
-      areaServed: { '@type': 'Country', name: 'Japan' },
-      audience: { '@type': 'BusinessAudience', name: 'Overseas consumer brands that want to reach Japanese buyers' },
-      availableLanguage: ['English', 'Japanese'],
-    },
-    {
-      '@type': 'FAQPage',
-      '@id': `${url}#faq`,
-      mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
-    },
+    { '@type': 'Service', '@id': `${url}#service`, name: 'Influencer marketing in Japan by Faise Tokyo', serviceType: ['Influencer marketing agency in Japan', 'Influencer casting', 'Creator content for ads'], description: influencer.answer, url, provider: { '@id': ORG_ID }, areaServed: { '@type': 'Country', name: 'Japan' }, availableLanguage: ['English', 'Japanese'] },
+    faqLd(url, influencerFaq),
   ]
   return (
-    <SubPage
-      page="influencer"
-      ld={ld}
-      lead="LAUNCH NINJA by Faise is a Tokyo-based influencer marketing agency for overseas brands. We work with a network of more than 5,000 Japanese influencers on Instagram, TikTok, YouTube and X, brief them in Japanese, check every post and report results in English."
-    >
-      <InfluencerSection full />
-      <FaqSection items={faqs} title="Influencer marketing in Japan: common questions" />
-      <section className="bg-white pb-20">
-        <GuidesList limit={4} />
-      </section>
+    <SubPage page={pages.influencer} ld={ld} lead={influencer.answer}>
+      <Block title="Our creator network">
+        <Stats items={influencer.stats} />
+        <p className="mt-9 text-mute">{influencer.categories}</p>
+      </Block>
+      {reels.length > 0 && (
+        <section className="bg-paper py-14 md:py-24">
+          <div className={wrap}>
+            <h2 className="t-h2">Recent creator content.</h2>
+            <ul className="mt-10 grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-5">
+              {reels.map((w) => (
+                <li key={w.key} className="last:hidden md:last:block">
+                  <a href={w.href} target="_blank" rel="noopener" className="block">
+                    <Image src={w.img} alt={w.alt} width={w.w} height={w.h} sizes="(min-width: 768px) 33vw, 50vw" className="aspect-[9/14] w-full object-cover" />
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+      <Block title="How we run a campaign">
+        <Steps items={influencer.steps} />
+      </Block>
+      <Block title="Campaign types" tint>
+        <Lines items={influencer.types} />
+      </Block>
+      <Block title="Pricing">
+        <p className="t-lead max-w-[38em]">{influencer.fee}</p>
+      </Block>
+      <Block title="Results and guides" tint>
+        <LinkRows
+          items={[
+            { title: 'Portable power station', body: '100+ creators, 50M+ views and 28% lower CPA.', href: casePath('power-station') },
+            { title: 'Cyspera by scientis', body: '10,000+ skincare units sold within three months.', href: casePath('cyspera') },
+            { title: 'Influencer marketing in Japan: the guide', body: 'How it works and what to check before you start.', href: `${GUIDES_PATH}/influencer-marketing-japan` },
+          ]}
+        />
+      </Block>
+      <Block title="Common questions">
+        <FaqRows items={influencerFaq} />
+      </Block>
     </SubPage>
   )
 }

@@ -13,7 +13,7 @@ function accent(tone: GuideTone) {
     ? {
         text: 'text-beni',
         bg: 'bg-beni',
-        soft: 'bg-[#F8F1EF]',
+        soft: 'bg-paper',
         line: 'bg-beni/35',
         ring: 'ring-beni/25',
         border: 'border-beni',
@@ -55,9 +55,8 @@ export function SectionHeading({
 }) {
   if (tone === 'ninja') {
     return (
-      <h2 id={id} className="flex scroll-mt-28 items-start gap-3 font-mincho text-[clamp(22px,2.8vw,30px)] font-bold leading-[1.45] text-sumi md:gap-4">
-        <span className="mt-[0.15em] font-inter text-[13px] font-semibold tracking-[0.14em] text-beni">{pad(n)}</span>
-        <span className="border-l-[3px] border-beni pl-3 md:pl-4">{children}</span>
+      <h2 id={id} className="scroll-mt-28 text-balance text-[clamp(26px,3vw,36px)] font-semibold leading-[1.15] tracking-[-0.033em] text-ink">
+        {children}
       </h2>
     )
   }
@@ -555,16 +554,16 @@ export function ArticleCta({
   ctaId?: string
 }) {
   const dark = tone === 'ninja'
-  const btn = `rounded-full bg-white px-6 py-3 text-[14px] font-medium transition-opacity hover:opacity-90 ${dark ? 'text-beni' : 'text-brand-navy'}`
+  const btn = `${dark ? '' : 'rounded-full'} bg-white px-6 py-3 text-[14px] font-medium transition-opacity hover:opacity-90 ${dark ? 'text-beni' : 'text-brand-navy'}`
   return (
-    <aside className={`mt-12 overflow-hidden rounded-md px-6 py-7 text-white md:px-8 ${dark ? 'bg-beni bg-seigaiha-light' : 'bg-gradient-to-br from-brand-navy to-brand'}`}>
-      <p className="font-inter text-[11px] font-medium tracking-[0.28em] text-white/75">{kicker}</p>
+    <aside className={`mt-12 overflow-hidden px-6 py-7 text-white md:px-8 ${dark ? 'bg-accent py-9' : 'rounded-md bg-gradient-to-br from-brand-navy to-brand'}`}>
+      {kicker && <p className="font-inter text-[11px] font-medium tracking-[0.28em] text-white/75">{kicker}</p>}
       <p className="mt-2 text-[19px] font-medium leading-[1.55] md:text-[21px]">{title}</p>
       <p className="mt-3 text-[14.5px] leading-[1.85] text-white/88">{body}</p>
       <div className="mt-6 flex flex-wrap gap-3">
         <TrackedAnchor href={primary.href} ctaId={`${ctaId}_contact`} ctaText={primary.label} placement={placement} className={btn}>{primary.label}</TrackedAnchor>
         {secondary && (
-          <TrackedAnchor href={secondary.href} ctaId={`${ctaId}_service`} ctaText={secondary.label} placement={placement} className="rounded-full border border-white/60 px-6 py-3 text-[14px] font-medium text-white hover:bg-white/10">{secondary.label}</TrackedAnchor>
+          <TrackedAnchor href={secondary.href} ctaId={`${ctaId}_service`} ctaText={secondary.label} placement={placement} className={`${dark ? '' : 'rounded-full'} border border-white/60 px-6 py-3 text-[14px] font-medium text-white hover:bg-white/10`}>{secondary.label}</TrackedAnchor>
         )}
       </div>
     </aside>
@@ -604,7 +603,7 @@ export function RelatedCards({
       <ul className="mt-4 grid gap-5 sm:grid-cols-2">
         {items.map((o) => (
           <li key={o.href}>
-            <Link href={o.href} className="group block h-full overflow-hidden rounded-md border border-[#e6e4df] bg-white transition-shadow hover:shadow-[0_14px_30px_-20px_rgba(20,24,40,0.45)]">
+            <Link href={o.href} className={`group block h-full overflow-hidden ${tone === 'ninja' ? '' : 'rounded-md border border-[#e6e4df] bg-white transition-shadow hover:shadow-[0_14px_30px_-20px_rgba(20,24,40,0.45)]'}`}>
               <div className="overflow-hidden">{o.cover}</div>
               <div className="p-4">
                 {o.category && <p className={cat}>{o.category}</p>}

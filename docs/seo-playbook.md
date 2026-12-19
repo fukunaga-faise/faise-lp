@@ -1,9 +1,13 @@
-# SEO/AIO playbook — LAUNCH NINJA (English pages)
+# SEO/AIO playbook — Faise Tokyo (English pages)
+
+**Brand change (2026-12-19): the service is now called Faise Tokyo.** Never write "LAUNCH NINJA", "Japan Scan", "Exclusive License" (as our offer) or "Marketing Only" (as our offer) in new text. URLs under /en/launch-ninja stay the same.
+- Positioning: Japan growth partner for global consumer brands. The brand keeps the product, inventory and sales channels; we run the marketing. We don't buy stock or act as a distributor.
+- Copy, numbers, prices and cases live in src/lib/faise-tokyo.ts and src/lib/tokyo-pages.ts. Use them exactly.
 
 Read this before every daily run. It holds the method, the rules and the targets. docs/seo-daily-log.md holds what has been done.
 
 ## Goal
-At least one inquiry from an overseas brand every two days, through the form at /en/launch-ninja#scan.
+At least one inquiry from an overseas brand every two days, through a booked call or the forms at /en/launch-ninja#book and #video-review.
 
 ## Method (adopted 2026-12-14; based on Google's official guidance)
 1. **Answer the questions of people who don't know Faise yet.** Searches containing "Faise" are already won. Growth comes from non-brand questions such as "influencer marketing in japan", "how to enter the japan ecommerce market" and "marketing agencies japan".
@@ -13,8 +17,8 @@ At least one inquiry from an overseas brand every two days, through the form at 
    - P3 Choosing a marketing agency / partner in Japan (agency vs country manager, what to ask, how fees work)
    - P4 Localization & Japanese consumers (consumer behavior, PR, customer support, product-category launch guides)
 3. **Put the exact search phrase in the title and h1.** The first sentence of the body, and of each FAQ answer, gives the answer directly. Use h2 sections.
-4. **Add something other sites don't have.** Use Faise's own published experience: Cyspera, the anonymized cases, 1,000+ creators, 9M+ combined followers, the genres. Never invent anything.
-5. **Every article ends by pointing to the next step**: the Japan Scan form (/en/launch-ninja#scan) or /en/launch-ninja/services.
+4. **Add something other sites don't have.** Use Faise's own published experience: Luxora, Cyspera, the anonymized cases, 5,000+ creators, 9M+ combined followers, the genres. Never invent anything.
+5. **Every article ends by pointing to the next step**: the free 2-minute Japan video review (/en/launch-ninja#video-review), a 15-minute call (/en/launch-ninja#book) or /en/launch-ninja/services.
 6. **No thin mass content.** One genuinely useful page beats several thin ones (Google's scaled-content-abuse policy).
 7. **Be transparent about who, how and why.** The guide footer says AI-assisted, checked against official sources and our own work, written for overseas brands.
 8. **Monthly CTR review.** When a page has many impressions and a low CTR, rewrite the title and description to match the queries it actually gets. Look at those queries in Search Console, filtered by page.
@@ -44,18 +48,19 @@ At least one inquiry from an overseas brand every two days, through the form at 
 Based on an X article on AI-search site structure (a 3-page site rebuilt into ~20 pages; the case was a company helping overseas brands enter Japan, as we do).
 - Services, one page each:
   - /en/launch-ninja/influencer-marketing
-  - /en/launch-ninja/services/{japanese-localization, japan-pr-crowdfunding, japan-ads-management, amazon-japan-rakuten, exclusive-distribution-japan}
-  - Data lives in src/lib/ninja-detail.ts.
+  - /en/launch-ninja/services/{japanese-localization, japan-pr-crowdfunding, japan-ads-management, amazon-japan-rakuten}
+  - Data lives in src/lib/tokyo-pages.ts. exclusive-distribution-japan was retired and redirects (301) to /services.
 - Cases, one page each:
-  - /en/launch-ninja/case-studies/{cyspera, translation-earbuds, power-station, ergonomic-chair}
+  - /en/launch-ninja/case-studies/{luxora, cyspera, translation-earbuds, power-station, ergonomic-chair}
   - Add a new case only when the user provides the facts.
 - People and trust pages:
   - /en/launch-ninja/founder, for searches like "Haruto Fukunaga" and "Faise CEO".
-  - /en/launch-ninja/reviews, for searches like "Faise reviews" and "LAUNCH NINJA legit". It holds verifiable facts only, with no ratings or testimonials.
+  - /en/launch-ninja/reviews, for searches like "Faise reviews". It holds verifiable facts only, with no ratings or testimonials.
 - Two entry points:
-  - Japan Scan (contact).
-  - 3-minute overview: /en/launch-ninja/overview, plus the PDF at public/downloads/launch-ninja-overview.pdf.
-  - The PDF is built from docs/overview-pdf/launch-ninja-overview.html with headless Chrome; the command is in the file header.
+  - 15-minute call or free video review (contact).
+  - Agencies: /en/agency-partners (custom quotes, no price table).
+  - 3-minute overview: /en/launch-ninja/overview, plus the PDF at public/downloads/faise-tokyo-overview.pdf.
+  - The PDF is a print of the /en/launch-ninja/overview page (Chrome, A4, backgrounds on). Print it again when that page changes.
   - Overview requests arrive as form_name=overview_pdf; follow up on each one personally.
 - Backlog from the article:
   - Comparison pages such as "best Japan market entry agencies" and "Japan marketing agency for overseas brands" (P3).
@@ -65,12 +70,13 @@ Based on an X article on AI-search site structure (a 3-page site rebuilt into ~2
 - Only facts already published on the site. Never invent numbers, case studies, logos or testimonials.
 - No client company names, product brand names, logos or creator handles.
   - Platform names like Makuake count too; write "a Japanese crowdfunding platform".
-  - Only Cyspera (scientis) may be named.
+  - Only Cyspera (scientis) and Luxora may be named.
   - The anonymized cases already on the site (category, country, what Faise did, results) may be reused exactly as published.
-- Usable facts: 1,000+ Japanese influencers in the network; 9M+ combined followers; genres beauty, gadgets, travel, fashion, cooking, food, lifestyle, parenting, sports; 40+ product launches in Japan.
-- Never publish prices. Fee models (one-time, monthly, per creative, performance) are fine.
+- Usable facts: 5,000+ Japanese influencers in the network; 9M+ combined followers; genres beauty, gadgets, travel, fashion, cooking, food, lifestyle, parenting, sports; 40+ product launches in Japan.
+- Prices are public now. Use only the ones in src/lib/faise-tokyo.ts, with "Media spend and creator fees are quoted separately." Never offer a revenue share.
 - Don't change designs, hero images, or the original copy and layout of existing pages. Add things, and improve meta, structured data, CTAs and internal links.
-- Keep SHOW_CREATOR_CONTENT = false in src/lib/japan-launch.ts. No influencer posts or images.
+- Keep SHOW_CREATOR_CONTENT = false in src/lib/japan-launch.ts and cleared: false in src/lib/faise-tokyo.ts until the user confirms permission. No influencer posts or images.
 - Don't change the body text of the Japanese /japan-launch page. Don't change the contact form's fields or how it sends.
 - Write natural native English and self-check before publishing.
+- After adding a guide, run `node scripts/render-guide-covers.mjs` (it makes only missing covers and reads the h1 from the data).
 - No new dependencies. Never print secrets. Never post to or register on external sites.

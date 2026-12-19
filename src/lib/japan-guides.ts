@@ -1,7 +1,7 @@
 // /en/launch-ninja/guide 配下の英語ガイド記事（海外ブランド向けの日本進出ノウハウ）。ページ表示と構造化データで共通利用する。
-// ※Faise について書くのは LAUNCH NINJA の LP（japan-ninja.ts）に載っている事実だけ：東京のマーケティング会社、協業の形2つ
-//   （Exclusive License／Marketing Only）、Cyspera（scientis）を発売3か月で1万個超（ローカライズ・自社EC・広告・インフルエンサー・配送）、
-//   輸入・認証はパートナーと連携、Japan Scan 無料。
+// ※Faise について書くのは Faise Tokyo の LP（faise-tokyo.ts）に載っている事実だけ：東京のマーケティング会社
+//   （商品・在庫・販売チャネルはブランドが持ち、Faise Tokyo がマーケティングを担う。独占ライセンス・卸は提供しない）、
+//   Cyspera（scientis）を発売3か月で1万個超、料金は faise-tokyo.ts の plans と同じ（$4,000〜／$6,000〜／$10,000〜）。
 // ※市場規模などの数字は出典なしでは書かない。法規制は一般的な解説にとどめ、最終確認は専門家・公式資料を促す。
 
 import { hero, images } from './japan-launch'
@@ -103,7 +103,7 @@ export const japanGuides: Guide[] = [
     description:
       'A case study of how Cocalero, an Ireland-based herbal liqueur brand by Intrepid Spirits, grew in Japan from Kansai bars in 2014 to nationwide retail and 20ml trial bottles, based on public sources. Five lessons for overseas brands on starting outside Tokyo, visual product rituals, channel sequencing, holding list price, and scaling distribution.',
     lead:
-      'Walk into a late-night bar, music festival or liquor section in Japan, and Cocalero’s bright green bottle is hard to miss. Yet it did not enter Japan with a big Tokyo ad campaign or a discount price. This case study from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas brands, traces how Cocalero grew in Japan using only public information, and turns that path into five reusable lessons for your own Japan launch. Faise and LAUNCH NINJA have no relationship with Cocalero, Intrepid Spirits, Intrepid Spirits Japan, ID Shoji or Kokubu Group Corp., and were not involved in the brand’s growth in Japan.',
+      'Walk into a late-night bar, music festival or liquor section in Japan, and Cocalero’s bright green bottle is hard to miss. Yet it did not enter Japan with a big Tokyo ad campaign or a discount price. This case study from Faise Tokyo, a Tokyo-based marketing agency for overseas brands, traces how Cocalero grew in Japan using only public information, and turns that path into five reusable lessons for your own Japan launch. Faise and Faise Tokyo have no relationship with Cocalero, Intrepid Spirits, Intrepid Spirits Japan, ID Shoji or Kokubu Group Corp., and were not involved in the brand’s growth in Japan.',
     summary: [
       'Cocalero began selling in Japan in **2014** through importer ID Shoji—starting in **around 50 bars in Osaka’s Shinsaibashi district** and deliberately skipping Tokyo in year one.',
       'A distinctive two-tone serve (**“Cocabomb”** in an hourglass-shaped glass) drove organic Instagram sharing (**over 68,000 `#コカレロ` posts by August 2018**) before the brand pushed into Tokyo, music festivals, and nationwide retail.',
@@ -279,10 +279,10 @@ export const japanGuides: Guide[] = [
         },
       },
       {
-        h2: '7. How LAUNCH NINJA by Faise can help with a similar Japan launch',
+        h2: '7. How Faise Tokyo can help with a similar Japan launch',
         body: [
           'Cocalero built its early momentum through local Kansai partners, hands-on seeding and organic social media before scaling to national wholesalers. Most overseas brands want that same sequence—real Japanese pull before heavy fixed spend—but lack a bilingual team on the ground in Tokyo to execute it.',
-          '**LAUNCH NINJA by Faise** is the overseas-brand division of Faise Inc., led by founder Haruto Fukunaga (former Sony; former Katana marketing lead for Immersive Fort Tokyo). We help foreign beauty, fashion, lifestyle and gadget brands build demand in Japan through:',
+          '**Faise Tokyo** is the overseas-brand division of Faise Inc., led by founder Haruto Fukunaga (former Sony; former Katana marketing lead for Immersive Fort Tokyo). We help foreign beauty, fashion, lifestyle and gadget brands build demand in Japan through:',
         ],
         list: [
           '**Market entry & channel sequencing:** Deciding whether to test first via Makuake, Amazon.co.jp, Rakuten, specialty retail or local seeding—and whether you need a [marketing partner or an exclusive distributor](/en/launch-ninja/guide/exclusive-license-vs-marketing-only-japan).',
@@ -292,8 +292,8 @@ export const japanGuides: Guide[] = [
         ],
         callout: {
           kind: 'point',
-          title: 'Request a free Japan Scan',
-          text: 'Want an honest read on where your brand should start in Japan—and what channel order fits your price point? Submit your product on our [LAUNCH NINJA by Faise Japan Scan form](/en/launch-ninja#scan) or explore our [LAUNCH NINJA overview](/en/launch-ninja). You can also compare this case with how [Yogibo](/en/launch-ninja/guide/yogibo-japan-success-case) and [Anker](/en/launch-ninja/guide/anker-japan-success-case) sequenced their Japan launches.',
+          title: 'Request a free Japan video review',
+          text: 'Want to know how your product page reads to a Japanese shopper? Request our [free 2-minute Japan video review](/en/launch-ninja#video-review) or see [how Faise Tokyo works](/en/launch-ninja). You can also compare this case with how [Yogibo](/en/launch-ninja/guide/yogibo-japan-success-case) and [Anker](/en/launch-ninja/guide/anker-japan-success-case) sequenced their Japan launches.',
         },
       },
       {
@@ -317,7 +317,7 @@ export const japanGuides: Guide[] = [
         callout: {
           kind: 'point',
           title: 'Disclaimer',
-          text: 'This article introduces a case based solely on public information. Faise and LAUNCH NINJA are not affiliated with Cocalero, Intrepid Spirits, Intrepid Spirits Japan, ID Shoji or Kokubu Group Corp., and were not involved in Cocalero’s growth in Japan. All product and brand names belong to their respective owners. In Japan, the legal drinking age is 20.',
+          text: 'This article introduces a case based solely on public information. Faise and Faise Tokyo are not affiliated with Cocalero, Intrepid Spirits, Intrepid Spirits Japan, ID Shoji or Kokubu Group Corp., and were not involved in Cocalero’s growth in Japan. All product and brand names belong to their respective owners. In Japan, the legal drinking age is 20.',
         },
       },
     ],
@@ -339,8 +339,8 @@ export const japanGuides: Guide[] = [
         a: 'Three tactics transfer directly across categories: build density in one focused local scene before paying for broad Tokyo awareness, design a visual usage ritual that encourages organic Japanese social sharing, and lower first-time buyer hesitation with a small trial SKU rather than discounting your core product.',
       },
       {
-        q: 'Was LAUNCH NINJA or Faise involved in Cocalero’s growth in Japan?',
-        a: 'No. Faise and LAUNCH NINJA have no relationship with Cocalero, Intrepid Spirits, Intrepid Spirits Japan, ID Shoji or Kokubu Group Corp. This article is an independent case study compiled from public sources to illustrate how overseas brands can sequence a Japan launch.',
+        q: 'Was Faise Tokyo or Faise involved in Cocalero’s growth in Japan?',
+        a: 'No. Faise and Faise Tokyo have no relationship with Cocalero, Intrepid Spirits, Intrepid Spirits Japan, ID Shoji or Kokubu Group Corp. This article is an independent case study compiled from public sources to illustrate how overseas brands can sequence a Japan launch.',
       },
     ],
   },
@@ -351,7 +351,7 @@ export const japanGuides: Guide[] = [
     description:
       'A case study of how Anker, the charging and gadget brand, grew in Japan from its first Amazon.co.jp listing in 2012 and the founding of Anker Japan in January 2013, based on public sources: Nikkei xTrend, Japanese trade media, the company’s website and its Hong Kong listing document. Five lessons for overseas brands on channel focus, Japanese reviews, in-house customer support, testing small and adding stores later.',
     lead:
-      'Search Amazon Japan for a power bank or a charger, and Anker is likely to be among the results. It is not a luxury brand, yet many Japanese shoppers ask for it by name. This case study from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas brands, traces how Anker grew in Japan using only public information, and turns the story into five lessons you can apply to your own Japan launch. Faise and LAUNCH NINJA have no relationship with Anker, Anker Innovations or Anker Japan and were not involved in the brand’s growth in Japan.',
+      'Search Amazon Japan for a power bank or a charger, and Anker is likely to be among the results. It is not a luxury brand, yet many Japanese shoppers ask for it by name. This case study from Faise Tokyo, a Tokyo-based marketing agency for overseas brands, traces how Anker grew in Japan using only public information, and turns the story into five lessons you can apply to your own Japan launch. Faise and Faise Tokyo have no relationship with Anker, Anker Innovations or Anker Japan and were not involved in the brand’s growth in Japan.',
     summary: [
       'Anker started selling on **Amazon.co.jp in May 2012** and set up **Anker Japan in January 2013**. Nikkei xTrend reports its Japan sales grew from about **¥0.9 billion in 2013 to over ¥21 billion in 2020**.',
       'Five features stand out: **Amazon first**, **Japanese reviews used to fix products**, **in-house customer support**, **small test batches**, and **stores added only after the brand was known online**.',
@@ -595,12 +595,12 @@ export const japanGuides: Guide[] = [
         },
       },
       {
-        h2: '10. How LAUNCH NINJA by Faise can help a similar launch',
+        h2: '10. How Faise Tokyo can help a similar launch',
         body: [
-          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas consumer brands in gadgets, lifestyle and beauty. We were not part of Anker’s story, but three of its themes are our daily work: choosing where to launch first, building Japanese reviews and word of mouth, and turning Japanese feedback into better messaging.',
-          'We offer two ways of working. With Marketing Only, you keep your current setup and we run your marketing in Japan: localization, influencer marketing, ads, and [Amazon Japan and Rakuten](/en/launch-ninja/services/amazon-japan-rakuten). With an Exclusive License, you grant us the license for Japan and we run the whole launch, from our own online store to retail. Import and certification are handled with partners.',
+          'Faise Tokyo is a Tokyo-based marketing agency for overseas consumer brands in gadgets, lifestyle and beauty. We were not part of Anker’s story, but three of its themes are our daily work: choosing where to launch first, building Japanese reviews and word of mouth, and turning Japanese feedback into better messaging.',
+          'We run your marketing in Japan, and you keep the product, inventory and sales channels. That covers localization, Japanese creators, ads, and [Amazon Japan and Rakuten](/en/launch-ninja/services/amazon-japan-rakuten). If you need help with logistics, import or certification, we can discuss external partners.',
           'Our network includes more than 5,000 Japanese influencers with over 9 million followers combined. For a portable power station brand, we cast 100+ creators who showed the product in everyday Japanese life, reaching 50M+ views. For [Cyspera by scientis](/en/launch-ninja/case-studies/cyspera), we sold more than 10,000 units within three months of launch. Those are past results, not guarantees. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and from Katana, where he led marketing for the Immersive Fort Tokyo theme park.',
-          'If you are planning a Japan launch, start with a free Japan Scan through the [form on the LAUNCH NINJA page](/en/launch-ninja#scan). Tell us about your product, and we will give you an honest view of your likely buyers, channels and whether Japan is right for you. You can also read our other case studies on [Yogibo](/en/launch-ninja/guide/yogibo-japan-success-case) and [Kleiner Feigling](/en/launch-ninja/guide/kleiner-feigling-japan-success-case).',
+          'If you are planning a Japan launch, request a [free 2-minute Japan video review](/en/launch-ninja#video-review). Send us a product page, and we will tell you how it reads to a Japanese shopper and what we would change first. You can also read our other case studies on [Yogibo](/en/launch-ninja/guide/yogibo-japan-success-case) and [Kleiner Feigling](/en/launch-ninja/guide/kleiner-feigling-japan-success-case).',
         ],
       },
       {
@@ -626,7 +626,7 @@ export const japanGuides: Guide[] = [
         callout: {
           kind: 'point',
           title: 'Disclaimer',
-          text: 'This article introduces a case based on public information. Faise and LAUNCH NINJA are not affiliated with Anker, Anker Innovations, Anker Japan or Anker Store. Product and brand names belong to their respective owners. Where we say a source “describes” or “suggests” something, or draw a lesson, the text includes interpretation by that source or by us.',
+          text: 'This article introduces a case based on public information. Faise and Faise Tokyo are not affiliated with Anker, Anker Innovations, Anker Japan or Anker Store. Product and brand names belong to their respective owners. Where we say a source “describes” or “suggests” something, or draw a lesson, the text includes interpretation by that source or by us.',
         },
       },
     ],
@@ -636,7 +636,7 @@ export const japanGuides: Guide[] = [
       { q: 'How big is Anker in Japan?', a: 'Nikkei xTrend reported that Anker’s Japan sales grew from about ¥0.9 billion in 2013 to over ¥21 billion in 2020. Anker Innovations’ 2026 listing document says Japan was 13.0% of group revenue in 2025, with 48 of its 49 own stores in Japan. Check the latest official disclosures for current figures.' },
       { q: 'Is Anker a Japanese company?', a: 'No. Anker was founded in China in 2011, and the listed group company is Anker Innovations. Its business in Japan is run by Anker Japan Co., Ltd., founded in January 2013.' },
       { q: 'What can overseas brands learn from Anker’s success in Japan?', a: 'Pick one channel to win first, treat Japanese reviews and support requests as product feedback with set fix times, launch small and scale what sells, and add physical retail once people already search for you. Whether each step fits depends on your product.' },
-      { q: 'Was LAUNCH NINJA or Faise involved in Anker’s growth in Japan?', a: 'No. Faise and LAUNCH NINJA have no relationship with Anker, Anker Innovations or Anker Japan. This article is a case study based on public information, and it ends with how LAUNCH NINJA by Faise can support a similar launch for other overseas brands.' },
+      { q: 'Was Faise Tokyo or Faise involved in Anker’s growth in Japan?', a: 'No. Faise and Faise Tokyo have no relationship with Anker, Anker Innovations or Anker Japan. This article is a case study based on public information, and it ends with how Faise Tokyo can support a similar launch for other overseas brands.' },
     ],
   },
   {
@@ -646,7 +646,7 @@ export const japanGuides: Guide[] = [
     description:
       'How overseas brands can market on Instagram in Japan: whether to open a separate Japanese account, how to localize captions and visuals, how creators, UGC and partnership ads fit together, Japan’s stealth marketing rule for sponsored posts, a 90-day plan, what to measure and a checklist. Usage figures from Japan’s Ministry of Internal Affairs and Communications.',
     lead:
-      'Your global Instagram account looks great, and some Japanese followers already like your posts. But will people in Japan find you, understand you and buy? This guide from LAUNCH NINJA by Faise, a Tokyo-based marketing agency that runs Japanese Instagram accounts and creator campaigns in-house, explains how to market on Instagram in Japan as an overseas brand: when to open a Japanese account, how to localize it, how creators and ads fit in, and which disclosure rule applies.',
+      'Your global Instagram account looks great, and some Japanese followers already like your posts. But will people in Japan find you, understand you and buy? This guide from Faise Tokyo, a Tokyo-based marketing agency that runs Japanese Instagram accounts and creator campaigns in-house, explains how to market on Instagram in Japan as an overseas brand: when to open a Japanese account, how to localize it, how creators and ads fit in, and which disclosure rule applies.',
     summary: [
       '**Instagram is a mainstream channel in Japan:** 54.8% of people aged 13–79 use it, and 82.6% of people in their 20s, according to a 2025 government survey.',
       '**Open a separate Japanese account** once Japan is a priority market. Write it in native Japanese, for Japanese questions, not as a translated copy.',
@@ -845,16 +845,16 @@ export const japanGuides: Guide[] = [
         },
       },
       {
-        h2: '9. How LAUNCH NINJA by Faise can help',
+        h2: '9. How Faise Tokyo can help',
         body: [
-          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas brands. **We run Japanese Instagram accounts in-house**, including the Japanese account of a Korean aesthetic clinic aimed at Japanese patients, and we work with a network of more than 5,000 Japanese influencers across Instagram, TikTok, YouTube and X.',
+          'Faise Tokyo is a Tokyo-based marketing agency for overseas brands. **We run Japanese Instagram accounts in-house**, including the Japanese account of a Korean aesthetic clinic aimed at Japanese patients, and we work with a network of more than 5,000 Japanese influencers across Instagram, TikTok, YouTube and X.',
           'Our in-house crew, led by a former film director, shoots ad creatives, and specialists who used to work at Meta and Google run the campaigns. We also manage Amazon Japan and Rakuten listings and support crowdfunding launches on Makuake. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and from Katana, where he led marketing for the Immersive Fort Tokyo theme park.',
           'For Cyspera, a skincare brand from the Swiss company scientis, we led the Japan launch, including localization, a Japanese online store, ads and influencer marketing, and sold more than 10,000 units within three months of launch. That is one launch, not a result we guarantee.',
-          'We work in two ways: an Exclusive License, where we run the launch as one team, or Marketing Only, where you keep your current channels and we handle localization, social media, ads and influencers. Social media management is priced as a monthly fee based on posting volume. To start, request a free one-page Japan Scan through the [Japan Scan form](/en/launch-ninja#scan), and we will reply within 2 business days.',
+          'We run your marketing in Japan, and you keep the product, inventory and sales channels. Social media management can be part of a monthly retainer, together with creators, ads and localization. Ongoing work is a monthly retainer, from $6,000 for our Japan Growth Team. A 30-day [Japan Growth Sprint](/en/launch-ninja#pricing) starts from $4,000. Media spend and creator fees are quoted separately. To start, request a [free 2-minute Japan video review](/en/launch-ninja#video-review): send us a product page, and we will reply within 2 business days.',
         ],
         table: {
-          caption: 'Who does what on a Japanese Instagram launch with LAUNCH NINJA by Faise',
-          head: ['Task', 'Your team', 'LAUNCH NINJA by Faise'],
+          caption: 'Who does what on a Japanese Instagram launch with Faise Tokyo',
+          head: ['Task', 'Your team', 'Faise Tokyo'],
           rows: [
             ['Brand guidelines, product facts and approvals', 'Provide and approve', 'Adapt for Japan'],
             ['Japanese account: captions, posting and replies', 'Review', 'Plan, write and run'],
@@ -892,7 +892,7 @@ export const japanGuides: Guide[] = [
       { q: 'How many people use Instagram in Japan?', a: 'In a government survey from December 2025, 54.8% of people aged 13 to 79 said they use Instagram, and 82.6% of people in their 20s. The survey was run by Japan’s Ministry of Internal Affairs and Communications with 1,800 respondents.' },
       { q: 'Can we just translate our English captions into Japanese?', a: 'Translation is a start, but Japanese buyers respond better to captions written in Japanese for their questions: how to use the product, size, ingredients or materials, price in yen and where to buy in Japan. Visuals made for Japanese use scenes also help.' },
       { q: 'Do sponsored Instagram posts need to be labeled in Japan?', a: 'Yes. Since October 1, 2023, ads that hide the fact that they are ads violate Japan’s Act against Unjustifiable Premiums and Misleading Representations, and the advertiser is the regulated party. Use clear wording such as “広告” or “PR”, and Instagram’s paid partnership label, including for gifted products.' },
-      { q: 'Can LAUNCH NINJA by Faise run our Japanese Instagram account?', a: 'Yes. We run Japanese Instagram accounts in-house, cast Japanese creators from a network of more than 5,000 influencers, and run ads. Social media management is a monthly fee based on posting volume. Start with a free one-page Japan Scan through the form on the LAUNCH NINJA page.' },
+      { q: 'Can Faise Tokyo run our Japanese Instagram account?', a: 'Yes. We run Japanese Instagram accounts in-house, cast Japanese creators from a network of more than 5,000 influencers, and run ads. Social media management can be part of a monthly retainer. To start, request a free 2-minute Japan video review or a 15-minute call with Haruto on the Faise Tokyo page. We reply within 2 business days.' },
     ],
   },
   {
@@ -902,7 +902,7 @@ export const japanGuides: Guide[] = [
     description:
       'A case study of how Yogibo, the US bean bag furniture brand, grew in Japan after its Japanese distributor signed on in November 2014, based on public sources: press releases, a published financial statement, Nikkei and other media. Four lessons for overseas brands on the partner model, stores plus e-commerce, the order of distribution and awareness, and describing the product in Japanese life.',
     lead:
-      'In Japan, Yogibo is often called “the sofa that makes you useless” (人をダメにするソファ), because once you sink into it, you do not want to get up. The bean bag brand from the United States grew so much in Japan that, in 2021, its Japanese distributor bought the American company behind the brand. This case study from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas brands, traces how Yogibo grew in Japan using only public information: press releases from the Japanese company, a published financial statement, and coverage by Nikkei and Japanese marketing media. We then turn the story into four lessons that overseas brands can apply to their own Japan launch. Faise and LAUNCH NINJA have no relationship with Yogibo, Yogibo LLC or Yogibo Inc. (formerly Web Shark) and were not involved in the brand’s growth in Japan.',
+      'In Japan, Yogibo is often called “the sofa that makes you useless” (人をダメにするソファ), because once you sink into it, you do not want to get up. The bean bag brand from the United States grew so much in Japan that, in 2021, its Japanese distributor bought the American company behind the brand. This case study from Faise Tokyo, a Tokyo-based marketing agency for overseas brands, traces how Yogibo grew in Japan using only public information: press releases from the Japanese company, a published financial statement, and coverage by Nikkei and Japanese marketing media. We then turn the story into four lessons that overseas brands can apply to their own Japan launch. Faise and Faise Tokyo have no relationship with Yogibo, Yogibo LLC or Yogibo Inc. (formerly Web Shark) and were not involved in the brand’s growth in Japan.',
     summary: [
       'Yogibo is a US bean bag furniture brand that changes shape to work as a sofa, chair or bed. Its Japanese distributor, then called Web Shark (now Yogibo Inc.), signed an **exclusive distribution agreement for Japan in November 2014**. In the year to July 2021 the company reported sales of **¥16.8 billion, up 76.8%**, and it ran **86 stores** in Japan as of December 2021.',
       'In December 2021 the Japanese distributor **acquired 100% of Yogibo LLC**, the US company behind the brand. Nikkei xTrend reported that Japan was the brand’s largest market by sales, at about 60% of the global total.',
@@ -1109,12 +1109,12 @@ export const japanGuides: Guide[] = [
         },
       },
       {
-        h2: '9. How LAUNCH NINJA by Faise can help a similar launch',
+        h2: '9. How Faise Tokyo can help a similar launch',
         body: [
-          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas consumer brands in gadgets, lifestyle and beauty and skincare. Three parts of the Yogibo story overlap with what we do: putting a product into Japanese words and daily-life occasions, planning how people will experience and buy it, and building awareness through Japanese creators, social media and ads.',
-          'We offer two ways of working. With an Exclusive License, you license your brand to us for Japan for an agreed, renewable term, and we run the launch as one team, from import (with our partners) to our own online store, Amazon and Rakuten, ads, influencers and retail. With Marketing Only, you keep your current distributor, marketplace listings or online store, and we handle localization, ad creatives and campaigns, and influencer marketing in Japan. We can also support Japanese crowdfunding such as Makuake.',
+          'Faise Tokyo is a Tokyo-based marketing agency for overseas consumer brands in gadgets, lifestyle and beauty and skincare. Three parts of the Yogibo story overlap with what we do: putting a product into Japanese words and daily-life occasions, planning how people will experience and buy it, and building awareness through Japanese creators, social media and ads.',
+          'We run your marketing in Japan, and you keep the product, inventory and sales channels. You keep your current distributor, marketplace listings or online store, and we handle localization, ad creatives and campaigns, and creators in Japan. We can also support Japanese crowdfunding such as Makuake.',
           'Our team works with you in English and does the work in Japanese, with a network of more than 5,000 Japanese influencers across Instagram, TikTok, YouTube and X. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and from Katana, a Japanese marketing firm, where he led marketing for the newly opened Immersive Fort Tokyo theme park. For Cyspera by scientis, we sold more than 10,000 units within three months of launch, handling localization, the Japanese online store, ad creatives and campaigns, influencer marketing and fulfillment. That is one launch, not a result we guarantee.',
-          'If you are planning a Japan launch, start with a free one-page Japan Scan: tell us about your product through the [Japan Scan form](/en/launch-ninja#scan) on the [LAUNCH NINJA page](/en/launch-ninja), and we will reply within 2 business days with your likely buyers, price range, key selling points and best channels, and an honest view on whether Japan is right for you. You can also read our other case study, [how Kleiner Feigling won in Japan](/en/launch-ninja/guide/kleiner-feigling-japan-success-case).',
+          'If you are planning a Japan launch, request a [free 2-minute Japan video review](/en/launch-ninja#video-review): send us a product page, and we will reply within 2 business days with how it reads to a Japanese shopper and what we would change first. You can also read our other case study, [how Kleiner Feigling won in Japan](/en/launch-ninja/guide/kleiner-feigling-japan-success-case).',
         ],
       },
       {
@@ -1141,7 +1141,7 @@ export const japanGuides: Guide[] = [
         callout: {
           kind: 'point',
           title: 'Disclaimer',
-          text: 'This article introduces a case based on public information. Faise and LAUNCH NINJA are not affiliated with Yogibo, Yogibo LLC or Yogibo Inc. Product and brand names belong to their respective owners. Where we say a source “analyzes” or “suggests” something, the text includes interpretation by that source or by us.',
+          text: 'This article introduces a case based on public information. Faise and Faise Tokyo are not affiliated with Yogibo, Yogibo LLC or Yogibo Inc. Product and brand names belong to their respective owners. Where we say a source “analyzes” or “suggests” something, the text includes interpretation by that source or by us.',
         },
       },
     ],
@@ -1151,7 +1151,7 @@ export const japanGuides: Guide[] = [
       { q: 'How big is Yogibo in Japan?', a: 'The company’s published financial statement shows sales of ¥16.8 billion in the year to July 2021, up 76.8%, and Nikkei xTrend reported ¥21.2 billion for the year to July 2022. The company had 86 stores in Japan as of December 2021. Check the latest official disclosures for current figures.' },
       { q: 'Did a Japanese company buy Yogibo?', a: 'Yes. Web Shark, Yogibo’s distributor in Japan, announced that it acquired 100% of Yogibo LLC in the United States, with the transfer completed on December 30, 2021. Web Shark changed its name to Yogibo Inc. in August 2022.' },
       { q: 'What can overseas brands learn from Yogibo’s success in Japan?', a: 'Decide early where Japanese consumers will first experience your product and where they will buy it, and grow awareness spending in step with distribution. Also choose a Japanese partner who will build the brand, and agree clear long-term terms with them.' },
-      { q: 'Was LAUNCH NINJA or Faise involved in Yogibo’s growth in Japan?', a: 'No. Faise and LAUNCH NINJA have no relationship with Yogibo, Yogibo LLC or Yogibo Inc. This article is a case study based on public information, and it ends with how LAUNCH NINJA by Faise can support a similar launch for other overseas brands.' },
+      { q: 'Was Faise Tokyo or Faise involved in Yogibo’s growth in Japan?', a: 'No. Faise and Faise Tokyo have no relationship with Yogibo, Yogibo LLC or Yogibo Inc. This article is a case study based on public information, and it ends with how Faise Tokyo can support a similar launch for other overseas brands.' },
     ],
   },
   {
@@ -1161,7 +1161,7 @@ export const japanGuides: Guide[] = [
     description:
       'A case study of how Kleiner Feigling, the German shot liqueur in a 20 ml mini bottle, grew in Japan after arriving in 2017, based on public sources: the brand’s Japanese site, press releases from its Japanese agent c-Traum, GENDA’s disclosures and media coverage. Five lessons for overseas brands on product choice, the partner model, channel order, occasion language and collaborations.',
     lead:
-      'Walk into a bar, a karaoke room or a convenience store in Japan and you may see a row of small, colorful bottles. They are Kleiner Feigling (クライナー ファイグリング), a German shot liqueur usually called “Kleiner”, which arrived in Japan in 2017. This case study from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas brands, traces how Kleiner grew in Japan using only public information: the brand’s Japanese website, press releases from c-Traum, the company that sells it in Japan, disclosures by GENDA, and media coverage. We then turn that story into lessons on product selection, the partner model, channel order, occasion language and collaborations that overseas brands can apply to their own Japan launch. Faise and LAUNCH NINJA have no relationship with Kleiner Feigling, c-Traum or GENDA and were not involved in the brand’s launch in Japan.',
+      'Walk into a bar, a karaoke room or a convenience store in Japan and you may see a row of small, colorful bottles. They are Kleiner Feigling (クライナー ファイグリング), a German shot liqueur usually called “Kleiner”, which arrived in Japan in 2017. This case study from Faise Tokyo, a Tokyo-based marketing agency for overseas brands, traces how Kleiner grew in Japan using only public information: the brand’s Japanese website, press releases from c-Traum, the company that sells it in Japan, disclosures by GENDA, and media coverage. We then turn that story into lessons on product selection, the partner model, channel order, occasion language and collaborations that overseas brands can apply to their own Japan launch. Faise and Faise Tokyo have no relationship with Kleiner Feigling, c-Traum or GENDA and were not involved in the brand’s launch in Japan.',
     summary: [
       'Kleiner Feigling is a German liqueur sold in **20 ml mini bottles**. According to its Japanese website and GENDA’s 2024 announcement, it came to Japan in **2017**. Toyo Keizai Online reported that it began to be served as a shot in clubs and bars and gradually raised its profile. c-Traum handles import, wholesale and domestic sales as the brand’s official agent in Japan.',
       'Five features stand out in the public record: a **colorful, photo-friendly bottle** with a choice of flavors; a Japanese partner that describes itself as the **official agent** responsible for both distribution and branding; a spread from the places where people drink it, such as **clubs and bars**, to retail stores and **convenience stores**; Japanese occasion language such as the **“0.5th stop”** and **“1.5th stop”**; and **collaborations with anime and manga**, plus a commercial featuring influencers.',
@@ -1392,12 +1392,12 @@ export const japanGuides: Guide[] = [
         },
       },
       {
-        h2: '10. How LAUNCH NINJA by Faise can help a similar launch',
+        h2: '10. How Faise Tokyo can help a similar launch',
         body: [
-          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas consumer brands in gadgets, lifestyle and beauty and skincare. Three parts of the Kleiner story overlap with what we do: finding the Japanese words and occasions for a product, building awareness where people first experience it, and creating points of contact through Japanese creators and social media.',
-          'We offer two ways of working. With an Exclusive License, you license your brand to us for Japan for an agreed, renewable term, and we run the launch as one team, from import (with our partners) to our own online store, Amazon and Rakuten, ads, influencers and retail. With Marketing Only, you keep your current distributor, marketplace listings or online store, and we handle localization, ad creatives and campaigns, and influencer marketing in Japan.',
+          'Faise Tokyo is a Tokyo-based marketing agency for overseas consumer brands in gadgets, lifestyle and beauty and skincare. Three parts of the Kleiner story overlap with what we do: finding the Japanese words and occasions for a product, building awareness where people first experience it, and creating points of contact through Japanese creators and social media.',
+          'We run your marketing in Japan, and you keep the product, inventory and sales channels. You keep your current distributor, marketplace listings or online store, and we handle localization, ad creatives and campaigns, and creators in Japan.',
           'Our team works with you in English and does the work in Japanese, with a network of more than 5,000 Japanese influencers across Instagram, TikTok, YouTube and X. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and Katana, a Japanese marketing firm. For Cyspera by scientis, we sold more than 10,000 units within three months of launch, handling localization, the Japanese online store, ad creatives and campaigns, influencer marketing and fulfillment. That is one launch, not a result we guarantee.',
-          'If you are planning a Japan launch, start with a free one-page Japan Scan: tell us about your product through the Japan Scan form on the LAUNCH NINJA page, and we will reply within 2 business days with your likely buyers, price range, key selling points and best channels, and an honest view on whether Japan is right for you.',
+          'If you are planning a Japan launch, request a [free 2-minute Japan video review](/en/launch-ninja#video-review): send us a product page, and we will reply within 2 business days with how it reads to a Japanese shopper and what we would change first.',
         ],
       },
       {
@@ -1423,7 +1423,7 @@ export const japanGuides: Guide[] = [
         callout: {
           kind: 'point',
           title: 'Disclaimer',
-          text: 'This article introduces a case based on public information. Faise and LAUNCH NINJA are not affiliated with Kleiner Feigling, c-Traum or GENDA. Product and brand names belong to their respective owners. In Japan, alcohol is for people aged 20 and over.',
+          text: 'This article introduces a case based on public information. Faise and Faise Tokyo are not affiliated with Kleiner Feigling, c-Traum or GENDA. Product and brand names belong to their respective owners. In Japan, alcohol is for people aged 20 and over.',
         },
       },
     ],
@@ -1432,7 +1432,7 @@ export const japanGuides: Guide[] = [
       { q: 'Which company sells Kleiner Feigling in Japan?', a: 'c-Traum (株式会社シトラム). Its press releases describe it as the official agent for Kleiner Feigling, handling import, wholesale and domestic sales. In June 2024, GENDA announced that it would make c-Traum a subsidiary.' },
       { q: 'Why did Kleiner Feigling grow in Japan?', a: 'From public sources, several features stand out: colorful mini bottles and a choice of flavors, a Japanese official agent that handles both distribution and branding, a spread from clubs and bars to retail and convenience stores, occasion language such as the “0.5th stop” and “1.5th stop”, and collaborations with anime and manga plus a commercial featuring influencers. This is an interpretation of public information, not a published strategy.' },
       { q: 'What can overseas brands learn from Kleiner Feigling’s success in Japan?', a: 'Decide first in which Japanese occasion, for whom and how your product will be enjoyed, and expand in order from the places where that occasion happens. Also check whether your Japan partner will handle branding as well as distribution, and whether you can put the Japanese use occasion into a short phrase.' },
-      { q: 'Was LAUNCH NINJA or Faise involved in bringing Kleiner Feigling to Japan?', a: 'No. Faise and LAUNCH NINJA have no relationship with Kleiner Feigling, c-Traum or GENDA. This article is a case study based on public information, and it ends with how LAUNCH NINJA by Faise can support a similar launch for other overseas brands.' },
+      { q: 'Was Faise Tokyo or Faise involved in bringing Kleiner Feigling to Japan?', a: 'No. Faise and Faise Tokyo have no relationship with Kleiner Feigling, c-Traum or GENDA. This article is a case study based on public information, and it ends with how Faise Tokyo can support a similar launch for other overseas brands.' },
     ],
   },
   {
@@ -1442,7 +1442,7 @@ export const japanGuides: Guide[] = [
     description:
       'How overseas consumer brands can compare three common Japan partner models — a wholesale-purchase distributor, an exclusive license partner that also runs marketing, and a marketing-only agency — by who sells, who creates demand, how the partner is paid, and what to put in the agreement.',
     lead:
-      'Most overseas brands do not enter Japan alone. Sooner or later, a Japanese distributor asks for exclusive rights, or an agency offers to run your marketing. The hard part is that these offers are not the same kind of deal. This guide from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas brands, compares three common partner models — a wholesale-purchase distributor, an exclusive license partner that also runs marketing, and a marketing-only agency — and sets out the questions to settle before you sign. It is a general comparison of models, not of specific companies, and every agreement is different, so review the final terms with a qualified adviser.',
+      'Most overseas brands do not enter Japan alone. Sooner or later, a Japanese distributor asks for exclusive rights, or an agency offers to run your marketing. The hard part is that these offers are not the same kind of deal. This guide from Faise Tokyo, a Tokyo-based marketing agency for overseas brands, compares three common partner models — a wholesale-purchase distributor, an exclusive license partner that also runs marketing, and a marketing-only agency — and sets out the questions to settle before you sign. It is a general comparison of models, not of specific companies, and every agreement is different, so review the final terms with a qualified adviser.',
     summary: [
       'The partner model decides two things: who sells your product in Japan, and who is responsible for creating demand among Japanese consumers. Compare offers on those two questions before comparing fees.',
       'A wholesale-purchase distributor buys your product and resells it through its own channels. That can bring reach with little operational work on your side, but distribution partners are often focused on trade and logistics rather than consumer-facing marketing.',
@@ -1450,7 +1450,7 @@ export const japanGuides: Guide[] = [
       'Exclusivity can secure commitment, but scope it carefully: products, channels, territory, term and renewal, what happens if agreed targets are missed, and what happens to accounts, content and reviews when the agreement ends.',
     ],
     published: '2026-12-09',
-    updated: '2026-12-14',
+    updated: '2026-12-19',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/exclusive-license-vs-marketing-only-japan.jpg',
@@ -1566,24 +1566,24 @@ export const japanGuides: Guide[] = [
         },
       },
       {
-        h2: '10. How LAUNCH NINJA by Faise offers these models',
+        h2: '10. Where Faise Tokyo fits',
         body: [
-          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas consumer brands in gadgets, lifestyle and beauty. We offer two of the models above.',
-          'With an Exclusive License, you license your brand to us for Japan for an agreed, renewable term, and we become your single partner there. We take on the entire Japan launch as one team: import (with our partners), e-commerce, Amazon and Rakuten, ads, influencers and retail. The term, territory and channels are set out in a distribution agreement before anything ships, and if you already sell in Japan, exclusivity can be limited to specific channels. We agree on a wholesale price for each SKU, based on the Japanese retail price range we set together, and payment timing and method are written into the contract. If a first order is needed, the quantity is based on the Japan Scan and the launch plan, not a fixed number.',
-          'With Marketing Only, you keep your current distributor, Amazon listings or online store, and we handle localization, ad creatives and campaigns, and influencer marketing in Japan. Existing sellers often choose this model. If you already sell on Amazon Japan or have a distributor, we review your current channels first and agree on pricing rules in writing to protect your existing partners. You can also book individual services, such as influencer casting or website localization.',
-          'In both models, every cost line — what you pay, what Faise pays and what goes to partners — is listed in the proposal before you sign. We work with you in English and do the work in Japanese, with a network of more than 5,000 Japanese influencers across Instagram, TikTok, YouTube and X. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and Katana, a Japanese marketing firm. For Cyspera by scientis, we sold more than 10,000 units within three months of launch, handling localization, the Japanese online store, ad creatives and campaigns, influencer marketing and fulfillment.',
-          'If you are weighing partner models, start with a free one-page Japan Scan: tell us about your product and we will reply within 2 business days with your likely buyers, price range, key selling points and best channels, and an honest view on whether Japan is right for you.',
+          'Faise Tokyo is a Tokyo-based marketing team for overseas consumer brands in beauty and consumer tech. Of the models above, we work as the marketing-only partner. We do not act as a distributor, hold inventory or take an exclusive license.',
+          'You keep your current distributor, Amazon listings or online store, and we handle localization, creators, ad creatives and campaigns, and e-commerce improvement in Japan. If you already sell here, we review your current channels first and agree who approves what, so the work fits around your existing partners.',
+          'Ongoing work is a monthly retainer, from $6,000 for our Japan Growth Team. A 30-day [Japan Growth Sprint](/en/launch-ninja#pricing) starts from $4,000. Media spend and creator fees are quoted separately. We confirm the final scope in a written proposal before you sign.',
+          'We work with you in English and do the work in Japanese, with a network of more than 5,000 Japanese influencers across Instagram, TikTok, YouTube and X. Our founder, Haruto Fukunaga, brings marketing experience from Sony and Katana, a Japanese marketing firm. For Cyspera by scientis, we sold more than 10,000 units within three months of launch, handling localization, the Japanese online store, ad creatives and campaigns, creators and fulfillment for that launch.',
+          'If you are weighing partner models, request a [free 2-minute Japan video review](/en/launch-ninja#video-review): send us a product page, and we will reply within 2 business days with how it reads to a Japanese shopper and what we would change first.',
         ],
         caseStudy: true,
       },
     ],
     faq: [
       { q: 'What is the difference between an exclusive license partner and a distributor in Japan?', a: 'A wholesale-purchase distributor buys your product and resells it through its own channels, and is often focused on trade and logistics. An exclusive license partner that also runs marketing takes on both sales channels and consumer-facing marketing for Japan for an agreed term. What each partner covers depends on the agreement, so confirm the scope in writing.' },
-      { q: 'What does Marketing Only mean?', a: 'Marketing Only means you keep your current sales setup — your distributor, Amazon Japan listings or online store — and the agency runs marketing in Japan: localization, ad creatives and campaigns, and influencer marketing. It often suits brands that already sell in Japan but want stronger demand.' },
+      { q: 'What does marketing-only mean?', a: 'It means you keep your current sales setup (your distributor, Amazon Japan listings or online store), and the agency runs marketing in Japan: localization, ad creatives and campaigns, and creators. It often suits brands that already sell in Japan but want stronger demand.' },
       { q: 'Should we give a Japanese partner exclusive rights?', a: 'Exclusivity can help secure a committed partner for a new entry, but it concentrates your Japan business in one company. Consider limiting it by channel, product or period, linking renewal to agreed measures, and having the agreement reviewed by a qualified legal adviser.' },
       { q: 'Can we keep our distributor and still use a marketing agency in Japan?', a: 'Yes. In a marketing-only arrangement, your distributor continues to sell and the agency runs marketing alongside it. Agree early who updates product pages, who handles customer questions from campaigns and how results are shared.' },
       { q: 'Do we need a Japanese company to work with a Japan partner?', a: 'Not to start. A partner in Japan can act as the importer, and overseas companies can work with distributors or agencies from abroad. Whether an entity makes sense later depends on your volume and plans.' },
-      { q: 'How do we start with LAUNCH NINJA by Faise?', a: 'Send a message through the contact form on the LAUNCH NINJA page. We reply within 2 business days with a free one-page Japan Scan, and then propose either an Exclusive License or Marketing Only, with every cost line listed before you sign.' },
+      { q: 'How do we start with Faise Tokyo?', a: 'To start, request a free 2-minute Japan video review or a 15-minute call with Haruto on the Faise Tokyo page. We reply within 2 business days.' },
     ],
   },
   {
@@ -1593,7 +1593,7 @@ export const japanGuides: Guide[] = [
     description:
       'What it really costs an overseas brand to enter Japan: the cost lines in a market entry budget, which fees and taxes are published (Amazon Japan, Rakuten, import consumption tax, incorporation), what a Japanese subsidiary adds according to JETRO, and how the partnership model you choose changes who pays for what.',
     lead:
-      'Before anything else, overseas founders and managers usually ask us one question: how much does it cost to enter the Japanese market? There is no single number, because entering Japan can mean anything from listing on Amazon Japan from abroad to opening a Tokyo subsidiary with staff. This guide from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas brands, breaks the budget into the cost lines that actually decide it, shows which ones are published and easy to check and which ones scale with your ambition, and explains how the partnership model you choose changes who pays for what. Figures quoted here come from the official sources named in each section, as of December 2026. Fees, taxes and exchange rates change, so check the current pages before you build your budget.',
+      'Before anything else, overseas founders and managers usually ask us one question: how much does it cost to enter the Japanese market? There is no single number, because entering Japan can mean anything from listing on Amazon Japan from abroad to opening a Tokyo subsidiary with staff. This guide from Faise Tokyo, a Tokyo-based marketing agency for overseas brands, breaks the budget into the cost lines that actually decide it, shows which ones are published and easy to check and which ones scale with your ambition, and explains how the partnership model you choose changes who pays for what. Figures quoted here come from the official sources named in each section, as of December 2026. Fees, taxes and exchange rates change, so check the current pages before you build your budget.',
     summary: [
       'There is no standard price for entering Japan. The budget depends mostly on three choices: whether you set up a Japanese company, which sales channels you use, and how much you invest in demand generation — Japanese content, creators and ads.',
       'Some costs are published and easy to check. Amazon Japan’s Professional selling plan is ¥4,900 a month excluding tax plus referral fees, which Amazon says are mostly between 5% and 15.4% depending on the category. Imports into Japan pay consumption tax (10%, or 8% for food) plus any customs duty for the product.',
@@ -1694,7 +1694,7 @@ export const japanGuides: Guide[] = [
         body: [
           'The same launch can be financed in very different ways depending on who you work with. A general comparison:',
           'Whatever the model, ask for a written proposal that lists every cost line, the term, the channels covered and how either side can review or end the agreement. For how to compare partners, see How to choose a marketing agency in Japan.',
-          'At LAUNCH NINJA by Faise we offer two models. With Marketing Only, you keep your current setup — your distributor, Amazon listings or online store — and we run localization, ad creatives and campaigns and influencer marketing in Japan. With an Exclusive License, you license your brand to us for Japan for an agreed, renewable term and we run the whole launch, from import (with our partners) to our own online store, Amazon and Rakuten, ads, influencers and retail. Under an Exclusive License we agree a wholesale price for each SKU, based on the Japanese retail price range we set together, and if a first order is needed, its quantity is based on the Japan Scan and the launch plan, not a fixed number. In both models, every cost line — what you pay, what Faise pays and what goes to partners — is listed in the proposal before you sign.',
+          'At Faise Tokyo, you keep your current setup (your distributor, Amazon listings or online store), and we run localization, creators, ad creatives and campaigns in Japan. Ongoing work is a monthly retainer, from $6,000 for our Japan Growth Team. A 30-day [Japan Growth Sprint](/en/launch-ninja#pricing) starts from $4,000. Media spend and creator fees are quoted separately. We confirm the final scope in a written proposal before you sign.',
         ],
         table: {
           caption: 'Common partner models and how costs are usually split',
@@ -1714,7 +1714,7 @@ export const japanGuides: Guide[] = [
         ],
         ordered: true,
         list: [
-          'Validate. Check fit, price range and competitors before committing. Our free one-page Japan Scan covers your target buyer, price range, key selling points and best channels, with an honest view on whether Japan is right for you.',
+          'Validate. Check fit, price range and competitors before committing. A 30-day Japan Growth Sprint covers this step: market and competitor review, localized creative concepts and small-scale campaign testing, from $4,000.',
           'Clear the blockers. Confirm certification, labeling and trademark needs, and how stock will reach Japanese customers.',
           'Open one channel well. Start with one marketplace or a Japanese online store, with pages written for Japanese buyers, rather than several channels done halfway.',
           'Run a demand pilot. A first group of Japanese creators and a measured ad budget, tracked to clicks and sales, shows what Japanese buyers respond to.',
@@ -1737,10 +1737,10 @@ export const japanGuides: Guide[] = [
         },
       },
       {
-        h2: '9. How LAUNCH NINJA by Faise can help',
+        h2: '9. How Faise Tokyo can help',
         body: [
-          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas consumer brands. We work with you in English and run the work in Japanese: localization, influencer marketing with a network of more than 5,000 Japanese creators across Instagram, TikTok, YouTube and X, ad creatives and paid campaigns, Amazon Japan and Rakuten management, Japanese online stores and retail expansion. Import and certification, including PSE and Giteki, are handled with partners, and no Japanese entity is needed to start.',
-          'Our CEO, Haruto Fukunaga, brings marketing experience from Sony and Katana, a Japanese marketing firm. For Cyspera by scientis, we sold more than 10,000 units within three months of launch, handling localization, the Japanese online store, ad creatives and campaigns, influencer marketing and fulfillment. If you are building a Japan budget, start with a free Japan Scan: tell us about your product and we will reply within 2 business days.',
+          'Faise Tokyo is a Tokyo-based marketing agency for overseas consumer brands. We work with you in English and run the work in Japanese: localization, influencer marketing with a network of more than 5,000 Japanese creators across Instagram, TikTok, YouTube and X, ad creatives and paid campaigns, Amazon Japan and Rakuten management, Japanese online stores and retail expansion. If you need help with import or certification, we can discuss external partners.',
+          'Our CEO, Haruto Fukunaga, brings marketing experience from Sony and Katana, a Japanese marketing firm. For Cyspera by scientis, we sold more than 10,000 units within three months of launch, handling localization, the Japanese online store, ad creatives and campaigns, influencer marketing and fulfillment. If you are building a Japan budget, request a [free 2-minute Japan video review](/en/launch-ninja#video-review): send us a product page, and we will reply within 2 business days with how it reads to a Japanese shopper and what we would change first.',
         ],
         caseStudy: true,
       },
@@ -1750,7 +1750,7 @@ export const japanGuides: Guide[] = [
       { q: 'Do we need a Japanese company to sell in Japan?', a: 'Not to start. Overseas companies can sell on Japanese marketplaces from abroad — Rakuten describes a direct route without a Japanese entity for eligible countries — and a Japanese partner can handle import, certification and sales. A subsidiary makes sense once volume justifies fixed costs.' },
       { q: 'What does it cost to set up a company in Japan?', a: 'JETRO’s model for a two-person base puts company establishment and related filings at about US$6,200 for a subsidiary and about US$4,500 for a branch, before capital, office, hiring, visas and housing. The registration and license tax alone has a minimum of ¥150,000 for a kabushiki kaisha and ¥60,000 for a godo kaisha.' },
       { q: 'How much does a marketing agency in Japan cost?', a: 'It depends on the agency type, the channels and the scope. Agencies charge retainers, project fees, a share of ad spend, performance fees or a mix, and some partners take an exclusive license and earn from product sales instead. Ask for a proposal that lists every cost line before you sign.' },
-      { q: 'How much does LAUNCH NINJA by Faise charge?', a: 'It depends on the model — Marketing Only or Exclusive License — and the channels and scope. Every cost line is listed in our proposal before you sign, and the first step, a one-page Japan Scan, is free.' },
+      { q: 'How much does Faise Tokyo charge?', a: 'Our Japan Growth Team retainer starts at $6,000 per month with an initial 3-month engagement. A 30-day Japan Growth Sprint starts at $4,000, and the Japan Growth Lead engagement starts at $10,000 per month. Media spend, creator fees, product samples, shipping and substantial production costs are quoted separately.' },
     ],
   },
   {
@@ -1760,7 +1760,7 @@ export const japanGuides: Guide[] = [
     description:
       'Can a foreign company sell on Rakuten Ichiba? What Rakuten officially requires of overseas merchants (direct contract or service partner, Japanese-language operations, logistics, compliance), how fees and onboarding work, how to bring buyers to your shop, and how Rakuten fits with Amazon Japan and Makuake.',
     lead:
-      'Rakuten Ichiba is one of the main places Japanese consumers shop online, and many overseas brands ask whether they can open a store there without a Japanese company. The short answer, according to Rakuten itself, is yes: there is a direct route for companies in eligible countries and a route through a Rakuten service partner for everyone else. What decides whether a shop actually sells is the work around it — Japanese-language operations, logistics, compliance and the traffic you bring in. This guide from LAUNCH NINJA by Faise walks through those points. Rakuten’s conditions here follow its official pages for overseas merchants, "How to open a shop on Rakuten" and "Frequently Asked Questions" on marketplace.rakuten.net, as of December 2026. Rakuten’s rules and fees can change, so always check its current pages.',
+      'Rakuten Ichiba is one of the main places Japanese consumers shop online, and many overseas brands ask whether they can open a store there without a Japanese company. The short answer, according to Rakuten itself, is yes: there is a direct route for companies in eligible countries and a route through a Rakuten service partner for everyone else. What decides whether a shop actually sells is the work around it — Japanese-language operations, logistics, compliance and the traffic you bring in. This guide from Faise Tokyo walks through those points. Rakuten’s conditions here follow its official pages for overseas merchants, "How to open a shop on Rakuten" and "Frequently Asked Questions" on marketplace.rakuten.net, as of December 2026. Rakuten’s rules and fees can change, so always check its current pages.',
     summary: [
       'Overseas companies can open a Rakuten Ichiba shop. Rakuten describes two routes: a direct contract (the Basic Shop Open Plan) for companies in a list of eligible countries and regions, or an outsourcing contract with a Rakuten service partner who contracts with Rakuten on your behalf.',
       'Rakuten says a Japanese entity is not required for the direct route, but highly proficient Japanese is required for store setup, customer support, page maintenance, order and return management and marketing campaigns. Its merchant system, RMS, is provided only in Japanese.',
@@ -1880,10 +1880,10 @@ export const japanGuides: Guide[] = [
         ],
       },
       {
-        h2: '9. How LAUNCH NINJA by Faise can help',
+        h2: '9. How Faise Tokyo can help',
         body: [
-          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas brands. We offer two models: with an Exclusive License, you license your brand to us for Japan and we run the whole launch — our own online store, Amazon and Rakuten, ads, influencers and retail; with Marketing Only, you keep your current sales setup and we run your marketing in Japan — localization, influencers, content and ads. Import, certification, logistics and Japanese customer support are handled with specialist partners.',
-          'For a Rakuten shop, that means Japanese product pages, Amazon and Rakuten management, ad creatives and paid campaigns, and Japanese creators from our network of more than 5,000 influencers who bring buyers to the shop. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and Katana, a Japanese marketing firm. For Cyspera by scientis, we sold more than 10,000 units within three months of launch. Get a free Japan Scan and we will look at how Rakuten could fit your launch.',
+          'Faise Tokyo is a Tokyo-based marketing team for overseas brands. We run your marketing in Japan, and you keep the product, inventory and sales channels. We handle localization, creators, content and ads, including Amazon Japan and Rakuten. If you need help with logistics, import or certification, we can discuss external partners.',
+          'For a Rakuten shop, that means Japanese product pages, Amazon and Rakuten management, ad creatives and paid campaigns, and Japanese creators from our network of more than 5,000 influencers who bring buyers to the shop. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and Katana, a Japanese marketing firm. For Cyspera by scientis, we sold more than 10,000 units within three months of launch. Request a [15-minute call](/en/launch-ninja#book) and we will discuss how Rakuten could fit your plan.',
         ],
         caseStudy: true,
       },
@@ -2012,9 +2012,9 @@ export const japanGuides: Guide[] = [
         ],
       },
       {
-        h2: '8. How LAUNCH NINJA by Faise can help',
+        h2: '8. How Faise Tokyo can help',
         body: [
-          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas brands. We offer two models: with an Exclusive License, you license your brand to us for Japan and we run the whole launch; with Marketing Only, you keep your current sales setup and we run your marketing in Japan — localization, creators, content and ads. Import, certification, logistics and Japanese customer support are handled with specialist partners. If you are weighing a crowdfunding launch against Amazon or Rakuten, we can help you think through the order and the Japanese marketing around it. For Cyspera by scientis, we sold more than 10,000 units within three months of launch. Contact us for a free Japan Scan.',
+          'Faise Tokyo is a Tokyo-based marketing team for overseas brands. We run your marketing in Japan, and you keep the product, inventory and sales channels. We handle localization, creators, content and ads. If you need help with logistics, import or certification, we can discuss external partners. If you are weighing a crowdfunding launch against Amazon or Rakuten, we can help you think through the order and the Japanese marketing around it. One crowdfunding pre-sale we supported raised ¥32.4M; see the [case study](/en/launch-ninja/case-studies/translation-earbuds).',
         ],
         caseStudy: true,
       },
@@ -2032,15 +2032,15 @@ export const japanGuides: Guide[] = [
     title: 'How to Enter the Japanese Market, Step by Step',
     h1: 'How to enter the Japanese market, step by step',
     description:
-      'A step-by-step guide to Japan market entry for overseas consumer brands from LAUNCH NINJA by Faise: checking product fit, regulations and certification, how to be present in Japan without your own entity, choosing a partner model, localization, the first sales channel, building trust with Japanese creators, budgeting and choosing who helps you.',
+      'A step-by-step guide to Japan market entry for overseas consumer brands from Faise Tokyo: checking product fit, regulations and certification, how to be present in Japan without your own entity, choosing a partner model, localization, the first sales channel, building trust with Japanese creators, budgeting and choosing who helps you.',
     lead:
-      'Many overseas brands never planned to sell in Japan — and then find Japanese customers ordering from abroad, or a distributor asking about rights. Entering the Japanese market does not require opening an office on day one, but it does require getting a few decisions right, in the right order. This hub guide from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas consumer brands, walks through the eight steps we see matter most for brands in beauty, lifestyle and gadgets, and links to our detailed guides for each step.',
+      'Many overseas brands never planned to sell in Japan — and then find Japanese customers ordering from abroad, or a distributor asking about rights. Entering the Japanese market does not require opening an office on day one, but it does require getting a few decisions right, in the right order. This hub guide from Faise Tokyo, a Tokyo-based marketing agency for overseas consumer brands, walks through the eight steps we see matter most for brands in beauty, lifestyle and gadgets, and links to our detailed guides for each step.',
     summary: [
       'Enter Japan in this order: check product fit, confirm the rules for your category, decide how you will be present in Japan, choose a partner model, localize, pick a first sales channel, build trust with Japanese creators and reviews, then scale with a budget you can measure.',
       'You do not need your own Japanese company to start. Many brands begin with a partner in Japan that acts as importer and seller; an own branch or subsidiary can come later, once volume justifies it.',
       'Check regulations before you produce or ship anything for Japan. Cosmetics, electrical products and wireless devices each have their own requirements, and certification is the step most likely to delay a launch.',
       'Localize the story, not just the words, and build awareness and reviews with Japanese creators before scaling on Amazon Japan, Rakuten, your own online store and, later, retail.',
-      'When choosing help, compare partners on who sells and who creates demand in Japan, then on cost. LAUNCH NINJA by Faise offers a free one-page Japan Scan to check fit before you commit budget.',
+      'When choosing help, compare partners on who sells and who creates demand in Japan, then on cost. Faise Tokyo offers a free 2-minute Japan video review of your product page before you commit budget.',
     ],
     published: '2026-11-12',
     updated: '2026-12-14',
@@ -2252,13 +2252,13 @@ export const japanGuides: Guide[] = [
         },
       },
       {
-        h2: '12. How LAUNCH NINJA by Faise helps brands enter Japan',
+        h2: '12. How Faise Tokyo helps brands enter Japan',
         body: [
-          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas consumer brands in gadgets, lifestyle and beauty. We work with you in English and do the work in Japanese.',
-          'We offer two models. With an Exclusive License, you license your brand to us for Japan and we run the whole launch as one team: import (with our partners), e-commerce, Amazon and Rakuten, ads, influencers and retail. With Marketing Only, you keep your current sales setup and we handle localization, ad creatives and campaigns, and influencer marketing in Japan, with a network of more than 5,000 Japanese influencers across Instagram, TikTok, YouTube and X. Import, certification, logistics and Japanese customer support are handled with specialist partners.',
+          'Faise Tokyo is a Tokyo-based marketing agency for overseas consumer brands in gadgets, lifestyle and beauty. We work with you in English and do the work in Japanese.',
+          'We run your marketing in Japan, and you keep the product, inventory and sales channels. We handle localization, ad creatives and campaigns, and creators, with a network of more than 5,000 Japanese influencers across Instagram, TikTok, YouTube and X. If you need help with logistics, import or certification, we can discuss external partners.',
           'Our CEO, Haruto Fukunaga, brings marketing experience from Sony and from Katana, a Japanese marketing firm, where he led marketing for the Immersive Fort Tokyo theme park.',
           'For Cyspera, a skincare brand from the Swiss company scientis, we sold more than 10,000 units within three months of launch, handling localization and positioning, the Japanese online store, ad creatives and paid campaigns, influencer marketing and fulfillment.',
-          'If you are considering Japan, start with a free one-page Japan Scan: tell us about your product and we will reply within 2 business days with your likely buyers, price range, key selling points and best channels, and an honest view on whether Japan is right for you.',
+          'If you are considering Japan, request a [free 2-minute Japan video review](/en/launch-ninja#video-review): send us a product page, and we will reply within 2 business days with how it reads to a Japanese shopper and what we would change first.',
         ],
         caseStudy: true,
       },
@@ -2269,7 +2269,7 @@ export const japanGuides: Guide[] = [
       { q: 'How long does it take to enter the Japanese market?', a: 'It depends on the product, whether certification is needed and which sales channel you start with. Products that need certification or regulatory steps take longer than those that can be sold as they are.' },
       { q: 'Which sales channel should we start with in Japan?', a: 'Start where your buyers already shop. Amazon Japan suits products people search for by type, Rakuten Ichiba offers its own shop pages and promotions, your own online store gives the most control, and Makuake crowdfunding can test demand before a wider launch.' },
       { q: 'Which products do well in Japan?', a: 'There is no single answer, but products with clear quality, careful design and a story that makes sense to Japanese consumers tend to do well. Beauty and skincare, lifestyle goods and gadgets are common categories for overseas brands.' },
-      { q: 'How do we start with LAUNCH NINJA by Faise?', a: 'Send a message through the Japan Scan form on the LAUNCH NINJA page. We reply within 2 business days with a free one-page Japan Scan, and then propose either an Exclusive License or Marketing Only, with every cost line listed before you sign.' },
+      { q: 'How do we start with Faise Tokyo?', a: 'To start, request a free 2-minute Japan video review or a 15-minute call with Haruto on the Faise Tokyo page. We reply within 2 business days.' },
     ],
   },
   {
@@ -2279,7 +2279,7 @@ export const japanGuides: Guide[] = [
     description:
       'How influencer marketing in Japan works for overseas brands: what creators charge and why, which platforms to use, how to pick creators, and Japan’s ad-disclosure rule. For brands hiring creators.',
     lead:
-      'If you ask “how much do Japanese influencers charge?”, you will find tables with very different numbers. That is because there is no standard price list: the fee depends on who the creator is, what you ask them to make and where the content will be used. This guide from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas brands, explains what drives cost, which ranges third parties have published (with sources), what is usually billed separately, and how to budget a first campaign. It also covers platforms, creator selection and Japan’s ad-disclosure rule.',
+      'If you ask “how much do Japanese influencers charge?”, you will find tables with very different numbers. That is because there is no standard price list: the fee depends on who the creator is, what you ask them to make and where the content will be used. This guide from Faise Tokyo, a Tokyo-based marketing agency for overseas brands, explains what drives cost, which ranges third parties have published (with sources), what is usually billed separately, and how to budget a first campaign. It also covers platforms, creator selection and Japan’s ad-disclosure rule.',
     summary: [
       '**There is no fixed price list.** Published per-post ranges for the same follower tier differ by several times between sources, so treat them as rough references, not quotes.',
       'Five things move the price: **creator size and engagement, platform and format, number of posts, usage rights, and who sits between you and the creator** (talent agency, casting agency, campaign agency).',
@@ -2313,7 +2313,7 @@ export const japanGuides: Guide[] = [
         h2: 'What influencer marketing in Japan means for a brand',
         body: [
           'Influencer marketing in Japan means a company pays, or gifts a product to, Japanese creators so they introduce it to people in Japan. This page is for the brand making that decision: what it costs, how the fee is set, and which lines are billed separately. It does not explain how a person becomes a creator.',
-          'That work is what [LAUNCH NINJA](/en/launch-ninja) does for overseas brands. Instagram has its own steps in [Instagram marketing in Japan for overseas brands](/en/launch-ninja/guide/japanese-instagram-marketing-overseas-brands). A product that became widely known after entering Japan is covered in [how Yogibo won in Japan](/en/launch-ninja/guide/yogibo-japan-success-case).',
+          'That work is what [Faise Tokyo](/en/launch-ninja) does for overseas brands. Instagram has its own steps in [Instagram marketing in Japan for overseas brands](/en/launch-ninja/guide/japanese-instagram-marketing-overseas-brands). A product that became widely known after entering Japan is covered in [how Yogibo won in Japan](/en/launch-ninja/guide/yogibo-japan-success-case).',
         ],
       },
       {
@@ -2412,7 +2412,7 @@ export const japanGuides: Guide[] = [
           height: 1068,
         },
         facts: {
-          caption: 'Add-on ranges published by third parties (not LAUNCH NINJA prices)',
+          caption: 'Add-on ranges published by third parties (not Faise Tokyo prices)',
           items: [
             { value: '+30–100%', label: 'Usage rights for paid ads, on top of the base fee', source: 'Hashi Media', href: 'https://hashimedia.com/influencer-marketing-in-japan-2026/' },
             { value: '+20–50%', label: 'Category exclusivity, depending on duration', source: 'Hashi Media', href: 'https://hashimedia.com/influencer-marketing-in-japan-2026/' },
@@ -2534,18 +2534,18 @@ export const japanGuides: Guide[] = [
         figure: { img: 'tokyo', caption: 'Creator content can keep working long after the post: on product pages, marketplaces and in conversations with retailers.' },
       },
       {
-        h2: 'How LAUNCH NINJA by Faise runs influencer marketing in Japan',
+        h2: 'How Faise Tokyo runs influencer marketing in Japan',
         body: [
-          'LAUNCH NINJA by Faise is a Tokyo-based marketing and influencer agency with a network of more than 5,000 Japanese influencers across Instagram, TikTok, YouTube and X. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and from Katana, where he led marketing for the Immersive Fort Tokyo theme park.',
+          'Faise Tokyo is a Tokyo-based marketing and influencer agency with a network of more than 5,000 Japanese influencers across Instagram, TikTok, YouTube and X. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and from Katana, where he led marketing for the Immersive Fort Tokyo theme park.',
           'For Cyspera, a skincare brand from the Swiss company scientis, we cast Japanese influencers and managed their content alongside the Japanese online store and paid ads, and sold more than 10,000 units within three months of launch. That is one launch, not a result we guarantee.',
-          'We work in two ways: an Exclusive License, where we run the launch as one team, or Marketing Only, where you keep your current channels and we handle localization, ads and influencer marketing. See also our guides on the total cost of entering Japan, marketing in Japan, Makuake and Rakuten.',
-          'If you are planning influencer marketing in Japan, start with a free one-page Japan Scan: tell us about your product through the Japan Scan form on the LAUNCH NINJA page, and we will reply within 2 business days.',
+          'We run your marketing in Japan, and you keep the product, inventory and sales channels. We handle creators together with localization and ads. Ongoing work is a monthly retainer, from $6,000 for our Japan Growth Team. A 30-day [Japan Growth Sprint](/en/launch-ninja#pricing) starts from $4,000. Media spend and creator fees are quoted separately. See also our guides on the total cost of entering Japan, marketing in Japan, Makuake and Rakuten.',
+          'If you are planning influencer marketing in Japan, request a [free 2-minute Japan video review](/en/launch-ninja#video-review): send us a product page, and we will reply within 2 business days with how it reads to a Japanese shopper and what we would change first.',
         ],
       },
       {
         h2: 'Sources',
         body: [
-          'Price figures in this guide are quoted from the third-party sources below, as of December 12, 2026. They are published estimates, not LAUNCH NINJA prices, and they change over time.',
+          'Price figures in this guide are quoted from the third-party sources below, as of December 12, 2026. They are published estimates, not Faise Tokyo prices, and they change over time.',
         ],
         list: [
           'Consumer Affairs Agency (Japan), Stealth marketing is a violation of the Act against Unjustifiable Premiums and Misleading Representations from October 1, 2023 (Japanese): https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing',
@@ -2574,17 +2574,17 @@ export const japanGuides: Guide[] = [
       { q: 'Is gifting enough, or do we need to pay creators?', a: 'Small creators sometimes accept product-only deals, but more creators now ask for defined fees. Either way, a post based on provided products can still count as an ad and should be labeled.' },
       { q: 'Do Japanese influencers need to disclose sponsored posts?', a: 'Yes. Since October 2023, ads that hide the fact that they are ads violate Japan’s misleading-representations law. The advertiser is the regulated party, so label posts clearly with wording such as “PR” or “広告” and keep claims accurate.' },
       { q: 'Should we work with large or small influencers in Japan?', a: 'It depends on the goal. Large creators reach many people quickly, while smaller creators with a close audience can drive trust and detailed reviews. Many launches combine both.' },
-      { q: 'Can we run influencer marketing in Japan without a Japanese team?', a: 'Yes, by working with a partner in Japan who handles creator selection, Japanese briefing, content checks and reporting. LAUNCH NINJA by Faise works with a network of more than 5,000 Japanese influencers across Instagram, TikTok, YouTube and X.' },
+      { q: 'Can we run influencer marketing in Japan without a Japanese team?', a: 'Yes, by working with a partner in Japan who handles creator selection, Japanese briefing, content checks and reporting. Faise Tokyo works with a network of more than 5,000 Japanese influencers across Instagram, TikTok, YouTube and X.' },
     ],
   },
   {
     slug: 'launch-beauty-brand-japan',
-    title: 'How to Launch a Beauty or Skincare Brand in Japan | LAUNCH NINJA by Faise',
+    title: 'How to Launch a Beauty or Skincare Brand in Japan | Faise Tokyo',
     h1: 'How to launch a beauty or skincare brand in Japan: a step-by-step guide for overseas brands',
     description:
       'A step-by-step guide for overseas beauty and skincare brands entering Japan: who must hold the cosmetics license under the PMD Act, Japanese labels, the 56 permitted cosmetic claims, the stealth marketing rule, reviews and creators, which channels to start with, a launch sequence, a checklist and the Cyspera case.',
     lead:
-      'Your skincare line sells well at home, and Japanese shoppers already ask when it is coming. But in Japan, a cosmetic cannot simply be shipped and listed: someone in Japan must take legal responsibility for it, and every claim is limited. This guide from LAUNCH NINJA by Faise, a Tokyo marketing agency that led the Japan launch of the Swiss skincare brand Cyspera, walks you through the rules, the buyers, the channels and the order to do things in.',
+      'Your skincare line sells well at home, and Japanese shoppers already ask when it is coming. But in Japan, a cosmetic cannot simply be shipped and listed: someone in Japan must take legal responsibility for it, and every claim is limited. This guide from Faise Tokyo, a Tokyo marketing agency that led the Japan launch of the Swiss skincare brand Cyspera, walks you through the rules, the buyers, the channels and the order to do things in.',
     summary: [
       '**Two tracks run together:** a licensed company in Japan takes responsibility for your cosmetics, while marketing builds reviews and creator proof.',
       '**Claims are limited:** cosmetics may use only a defined list of 56 effect claims, in ads, product pages and creator posts alike.',
@@ -2795,8 +2795,8 @@ export const japanGuides: Guide[] = [
         facts: {
           caption: 'Cyspera in Japan, at a glance',
           items: [
-            { value: '10,000+', label: 'units sold within three months of launch', source: 'LAUNCH NINJA case study', href: '/en/launch-ninja/case-studies/cyspera' },
-            { value: '5', label: 'areas Faise handled: localization, online store, ads, influencers and fulfillment', source: 'LAUNCH NINJA case study', href: '/en/launch-ninja/case-studies/cyspera' },
+            { value: '10,000+', label: 'units sold within three months of launch', source: 'Faise Tokyo case study', href: '/en/launch-ninja/case-studies/cyspera' },
+            { value: '5', label: 'areas Faise handled: localization, online store, ads, influencers and fulfillment', source: 'Faise Tokyo case study', href: '/en/launch-ninja/case-studies/cyspera' },
           ],
         },
         caseStudy: true,
@@ -2813,18 +2813,18 @@ export const japanGuides: Guide[] = [
         },
       },
       {
-        h2: '9. How LAUNCH NINJA by Faise can help',
+        h2: '9. How Faise Tokyo can help',
         body: [
-          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas consumer brands. **Much of our work is with beauty, skincare and fashion brands**, and we have supported more than 40 product launches in Japan.',
+          'Faise Tokyo is a Tokyo-based marketing agency for overseas consumer brands. **Much of our work is with beauty, skincare and fashion brands**, and we have supported more than 40 product launches in Japan.',
           'We work with a network of more than 5,000 Japanese influencers, run Japanese Instagram accounts in-house, shoot ad creatives with our own crew and build Japanese online stores. We also manage Amazon Japan and Rakuten listings and support crowdfunding launches on Makuake. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and from Katana, where he led marketing for the Immersive Fort Tokyo theme park, and spent seven years of his childhood in the United States.',
-          'We work in two ways: an **Exclusive License**, where we take on the whole Japan launch as one team, including import with our partners; or **Marketing Only**, where you keep your current setup and we handle localization, ad creatives and campaigns, and influencer marketing. We are a marketing agency, not a law firm, so regulatory decisions should be confirmed with a specialist. To start, request a free one-page Japan Scan through the [Japan Scan form](/en/launch-ninja#scan), and we will reply within 2 business days. You can also read more on the [LAUNCH NINJA page](/en/launch-ninja).',
+          'We run your marketing in Japan, and you keep the product, inventory and sales channels. We handle localization, creators, ad creatives and campaigns. If you need help with logistics, import or certification, we can discuss external partners. We are a marketing team, not a law firm, so regulatory decisions should be confirmed with a specialist. To start, request a [free 2-minute Japan video review](/en/launch-ninja#video-review): send us a product page, and we will reply within 2 business days. You can also read more on the [Faise Tokyo page](/en/launch-ninja).',
         ],
         table: {
-          caption: 'Who does what on a beauty launch with LAUNCH NINJA by Faise',
-          head: ['Task', 'Your team', 'LAUNCH NINJA by Faise'],
+          caption: 'Who does what on a beauty launch with Faise Tokyo',
+          head: ['Task', 'Your team', 'Faise Tokyo'],
           rows: [
             ['Formula data, claims you use globally, approvals', 'Provide and approve', 'Adapt messages for Japan'],
-            ['License holder, notifications and labels', 'Decide with the license holder and specialists', 'Coordinate (in an Exclusive License, import with our partners)'],
+            ['License holder, notifications and labels', 'Decide with the license holder and specialists', 'Plan the marketing around it; we can discuss external partners'],
             ['Japanese product pages and online store', 'Review', 'Localize, build and run'],
             ['Creator casting, Japanese briefs and ad labeling', 'Approve the shortlist', 'Select, brief, check and report'],
             ['Ad creatives and paid campaigns', 'Set budget', 'Shoot, run and improve'],
@@ -2840,7 +2840,7 @@ export const japanGuides: Guide[] = [
           'JETRO, Import procedures for cosmetics: Japan (trade and investment Q&A, last updated August 2025, Japanese): https://www.jetro.go.jp/world/qa/04M-010768.html',
           'Ministry of Health, Labour and Welfare (MHLW), Revision of the scope of cosmetic efficacy claims (Notice 0721-1, July 21, 2011, Japanese): https://www.mhlw.go.jp/web/t_doc?dataId=00tb7518&dataType=1',
           'Consumer Affairs Agency (Japan), Stealth marketing is a violation of the Act against Unjustifiable Premiums and Misleading Representations from October 1, 2023 (Japanese): https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing',
-          'LAUNCH NINJA by Faise, Case study: Cyspera sold 10,000+ units in Japan in three months: https://www.faise-inc.com/en/launch-ninja/case-studies/cyspera',
+          'Faise Tokyo, Case study: Cyspera sold 10,000+ units in Japan in three months: https://www.faise-inc.com/en/launch-ninja/case-studies/cyspera',
           'Photo credits — Thumbnail: Polina (@polina-kovaleva) / Pexels (Pexels License): https://www.pexels.com/photo/photo-of-containers-8101520/',
           'Photo credits — Photo: Hanna Pad / Pexels (Pexels License): https://www.pexels.com/photo/close-up-shot-of-cosmetic-products-8533222/',
           'Photo credits — Photo: Thirdman / Pexels (Pexels License, cropped): https://www.pexels.com/photo/smearing-arm-with-cream-in-natural-light-7219899/',
@@ -2858,7 +2858,7 @@ export const japanGuides: Guide[] = [
       { q: 'What can we claim in ads for skincare in Japan?', a: 'Cosmetics can only use effect claims from a list set by the Ministry of Health, Labour and Welfare, which has 56 items. Stronger effect claims may require the product to be approved as a quasi-drug. The same limits apply to product pages and influencer posts, so have claims checked by a specialist.' },
       { q: 'Which channel should a beauty brand start with in Japan?', a: 'Most overseas beauty brands start online, with their own Japanese store, Amazon Japan, Rakuten or Qoo10, to test demand and collect reviews. Retail usually comes once there is a sales record in Japan.' },
       { q: 'Do influencer posts for cosmetics need to be labeled as ads in Japan?', a: 'Yes. Since October 1, 2023, ads that hide the fact that they are ads violate Japan’s Act against Unjustifiable Premiums and Misleading Representations, and the advertiser is the regulated party. Label sponsored and gifted posts clearly, for example with “広告” or “PR”.' },
-      { q: 'Can LAUNCH NINJA by Faise help launch our skincare brand in Japan?', a: 'Yes. We led the Japan launch of Cyspera by scientis, which sold more than 10,000 units within three months of launch, and we handle localization, Japanese online stores, creators, ads and marketplaces. Regulatory decisions should be confirmed with a specialist. Start with a free one-page Japan Scan through the form on the LAUNCH NINJA page.' },
+      { q: 'Can Faise Tokyo help launch our skincare brand in Japan?', a: 'Yes. We led the Japan launch of Cyspera by scientis, which sold more than 10,000 units within three months of launch, and we handle localization, Japanese online stores, creators, ads and marketplaces. Regulatory decisions should be confirmed with a specialist. To start, request a free 2-minute Japan video review or a 15-minute call with Haruto on the Faise Tokyo page. We reply within 2 business days.' },
     ],
   },
   {
@@ -2868,7 +2868,7 @@ export const japanGuides: Guide[] = [
     description:
       'Marketing in Japan for overseas brands: what buyers expect, which channels to use, how to localize, and a 90-day plan.',
     lead:
-      'Marketing in Japan for foreign brands is rarely a translation project. Buyers read specifications, ingredients and reviews, and they notice a page carried over from English. Channels look familiar — Instagram, X, YouTube, TikTok, Amazon, Rakuten — but the order is not: make the product legible in Japanese, earn some proof, then spend. This hub from LAUNCH NINJA by Faise is a Japan marketing strategy you can run, including how to market a product in Japan over 90 days. Where a step has its own page, we name that guide.',
+      'Marketing in Japan for foreign brands is rarely a translation project. Buyers read specifications, ingredients and reviews, and they notice a page carried over from English. Channels look familiar — Instagram, X, YouTube, TikTok, Amazon, Rakuten — but the order is not: make the product legible in Japanese, earn some proof, then spend. This hub from Faise Tokyo is a Japan marketing strategy you can run, including how to market a product in Japan over 90 days. Where a step has its own page, we name that guide.',
     summary: [
       'A Japan marketing strategy starts with the buyer, not the channel. Detailed Japanese product information, genuine reviews and careful presentation usually decide whether a foreign brand gets a second look.',
       'Use social platforms for discovery and a store for the sale. Instagram, X, YouTube and TikTok are where many people first see a product. Amazon Japan, Rakuten Ichiba, your own store, and sometimes Makuake or retail, are where they buy.',
@@ -2891,7 +2891,7 @@ export const japanGuides: Guide[] = [
         h2: 'Marketing in Japan, in short',
         body: [
           'Marketing in Japan, for an overseas brand, means making the product understandable to Japanese buyers, then using the channels they already use to discover it and to buy it. This page is that channel map and a 90-day order of work. It is not a media rate card.',
-          'The team that runs this is [LAUNCH NINJA](/en/launch-ninja). Closer reads: [Instagram marketing in Japan for overseas brands](/en/launch-ninja/guide/japanese-instagram-marketing-overseas-brands) and [how Yogibo won in Japan](/en/launch-ninja/guide/yogibo-japan-success-case).',
+          'The team that runs this is [Faise Tokyo](/en/launch-ninja). Closer reads: [Instagram marketing in Japan for overseas brands](/en/launch-ninja/guide/japanese-instagram-marketing-overseas-brands) and [how Yogibo won in Japan](/en/launch-ninja/guide/yogibo-japan-success-case).',
         ],
       },
       {
@@ -2900,7 +2900,7 @@ export const japanGuides: Guide[] = [
           'Founders often ask how to market a product in Japan as if the answer were a channel list. Buyers research first, so a home-market campaign can look thin beside a page that explains the product in full. Detail, early reviews and reliable Japanese support decide whether a new brand gets a chance.',
           'If you have not decided to enter at all, start with How to enter the Japanese market: a step-by-step guide for overseas consumer brands. This page covers the marketing.',
         ],
-        quote: 'LAUNCH NINJA by Faise works from a simple principle: choose the channel after the Japanese story is clear, not before.',
+        quote: 'Faise Tokyo works from a simple principle: choose the channel after the Japanese story is clear, not before.',
         callout: {
           kind: 'point',
           title: 'Point',
@@ -2958,7 +2958,7 @@ export const japanGuides: Guide[] = [
       {
         h2: '4. Influencers and PR',
         body: [
-          'Choose creators by audience fit, not follower count. Honest reviews beat hard selling. LAUNCH NINJA by Faise works with more than 5,000 Japanese influencers on Instagram, TikTok, YouTube and X: brief in Japanese, check the ad label and the claim, and reuse the best posts with permission. See Influencer marketing in Japan: platforms, examples, costs and how to start.',
+          'Choose creators by audience fit, not follower count. Honest reviews beat hard selling. Faise Tokyo works with more than 5,000 Japanese influencers on Instagram, TikTok, YouTube and X: brief in Japanese, check the ad label and the claim, and reuse the best posts with permission. See Influencer marketing in Japan: platforms, examples, costs and how to start.',
           'PR finds an angle Japanese media might cover, then a teaser, a launch note and later milestones. It is not a pile of translated releases. Use it with creator proof, not instead of a product page.',
         ],
       },
@@ -3080,11 +3080,11 @@ export const japanGuides: Guide[] = [
         ],
       },
       {
-        h2: '11. How LAUNCH NINJA by Faise runs marketing in Japan',
+        h2: '11. How Faise Tokyo runs marketing in Japan',
         body: [
-          'LAUNCH NINJA by Faise is a Tokyo agency for overseas brands in gadgets, lifestyle and beauty. We work in English and do the work in Japanese. Book one service, bundle the work, or pick a model. Marketing Only keeps your current seller. We run localization, creatives, campaigns and influencers. An Exclusive License means we run the launch with partners — import, our store, Amazon, Rakuten, ads, influencers and retail — without you opening an entity. PSE, Giteki, logistics and Japanese support stay with those partners.',
+          'Faise Tokyo is a Tokyo team for overseas brands in beauty and consumer tech. We work in English and do the work in Japanese. We run your marketing in Japan, and you keep the product, inventory and sales channels. We run localization, creatives, campaigns and creators. If you need help with logistics, import or certification, we can discuss external partners.',
           'One team covers more than 5,000 creators, localization from research rather than a translation file, press and a crowdfunding pre-sale when it fits, and ads shot by an in-house crew led by a former film director, and run by people who previously worked at Meta and Google. We have supported more than 40 launches in Japan.',
-          'For Cyspera, from scientis in Switzerland, we sold more than 10,000 units within three months: localization, the Japanese store, ads, influencers and fulfillment. That is one record, not a template. If Japan is a poor fit, we say so before you spend. Start with the free Japan Scan on the LAUNCH NINJA page. We reply within 2 business days, and every cost line is listed before you sign. How to choose a marketing agency in Japan is the companion page.',
+          'For Cyspera, from scientis in Switzerland, we sold more than 10,000 units within three months: localization, the Japanese store, ads, influencers and fulfillment. That is one record, not a template. If Japan is a poor fit, we say so before you spend. To start, request a free 2-minute Japan video review or a 15-minute call with Haruto on the Faise Tokyo page. We reply within 2 business days. How to choose a marketing agency in Japan is the companion page.',
         ],
         caseStudy: true,
       },
@@ -3096,7 +3096,7 @@ export const japanGuides: Guide[] = [
       { q: 'What is Japan’s stealth-marketing rule for influencers?', a: 'Since October 2023, advertising that hides the fact it is an ad is treated as misleading under the Act against Unjustifiable Premiums and Misleading Representations. Label paid or gifted posts as ads, and keep the claims accurate.' },
       { q: 'What can we say about a cosmetic in Japanese marketing?', a: 'Claims are limited under the Pharmaceutical and Medical Device Act, including on influencer posts. Stronger effect claims may require quasi-drug approval. Confirm wording with a specialist. This is general information, not legal advice.' },
       { q: 'How should we budget marketing in Japan?', a: 'There is no single figure here. Separate localization, creator fees, creatives, media, PR and marketplace costs, and get every line in writing before you sign. See How much does it cost to enter the Japanese market?' },
-      { q: 'How do we start with LAUNCH NINJA by Faise?', a: 'Use the Japan Scan form on the LAUNCH NINJA page. We reply within 2 business days with a free one-page scan, then propose a service, Marketing Only or an Exclusive License, with every cost line listed before you sign.' },
+      { q: 'How do we start with Faise Tokyo?', a: 'To start, request a free 2-minute Japan video review or a 15-minute call with Haruto on the Faise Tokyo page. We reply within 2 business days.' },
     ],
   },
   {
@@ -3106,7 +3106,7 @@ export const japanGuides: Guide[] = [
     description:
       'How to choose marketing agencies in Japan, and what to ask a marketing agency in Japan before you sign a long contract.',
     lead:
-      'Choosing a marketing agency in Japan decides the Japanese you publish, the creators you are tied to, and who is responsible for demand. A firm that knows buyers and marketplaces, and can work in English, shortens the learning. The wrong type of firm spends the budget on tactics that do not fit. This guide from LAUNCH NINJA by Faise sorts the partners you will meet, how they charge, and how to run a small pilot. It compares types, not named companies.',
+      'Choosing a marketing agency in Japan decides the Japanese you publish, the creators you are tied to, and who is responsible for demand. A firm that knows buyers and marketplaces, and can work in English, shortens the learning. The wrong type of firm spends the budget on tactics that do not fit. This guide from Faise Tokyo sorts the partners you will meet, how they charge, and how to run a small pilot. It compares types, not named companies.',
     summary: [
       'Decide the job first. A brand with no Japan sales needs a different partner from a brand that already sells here and needs stronger demand.',
       'Large ad agencies, digital agencies, influencer agencies, PR firms, market-entry consultancies and specialist boutiques are good at different slices of the work. Hire for the slice you actually need.',
@@ -3129,7 +3129,7 @@ export const japanGuides: Guide[] = [
         h2: 'Marketing agencies in Japan',
         body: [
           'A search for marketing agencies in Japan, or for a marketing agency in Japan, is usually a search for a firm that can plan or run promotion for the Japanese market. This page is how an overseas brand chooses among those firms. It compares types of work. It is not a ranked list of agencies. If you are shortlisting firms that specialize in getting foreign brands started, see [how to choose a Japan market entry agency](/en/launch-ninja/guide/japan-market-entry-agency).',
-          'LAUNCH NINJA is one Tokyo team for overseas brands. See [how the service works](/en/launch-ninja). Related guides: [Instagram marketing in Japan for overseas brands](/en/launch-ninja/guide/japanese-instagram-marketing-overseas-brands) and [how Yogibo won in Japan](/en/launch-ninja/guide/yogibo-japan-success-case).',
+          'Faise Tokyo is one Tokyo team for overseas brands. See [how the service works](/en/launch-ninja). Related guides: [Instagram marketing in Japan for overseas brands](/en/launch-ninja/guide/japanese-instagram-marketing-overseas-brands) and [how Yogibo won in Japan](/en/launch-ninja/guide/yogibo-japan-success-case).',
         ],
       },
       {
@@ -3139,13 +3139,13 @@ export const japanGuides: Guide[] = [
           'If you have never sold here, you need positioning, localization, a first channel and, often, partners for import and certification. If you already sell — your store, Amazon Japan, Rakuten or a distributor — you usually need stronger demand. Mixing the two briefs produces a proposal that fits neither.',
           'A Japan market entry agency is a third brief: fit, rules, presence and the partner model. That is not the same as running creators and pages every week. How to enter the Japanese market: a step-by-step guide for overseas consumer brands is the entry map. This page is about who does the marketing.',
         ],
-        quote: 'LAUNCH NINJA by Faise uses one test, including ourselves: can they describe the Japanese work for this product before they talk about a fee?',
+        quote: 'Faise Tokyo uses one test, including ourselves: can they describe the Japanese work for this product before they talk about a fee?',
       },
       {
         h2: '2. Six types of partner, and what each is good for',
         body: [
           'Labels overlap, and many firms sell more than one service. Use the table for the center of gravity, then ask what is actually staffed. These are general tendencies, not a comment on any named company.',
-          'Paid ads only amplify a page and a store that already exist. The order of that work is in Marketing in Japan for overseas brands. A boutique such as LAUNCH NINJA by Faise is one English-speaking team for localization, creators, ads, marketplaces and PR, and the wrong shape for national media or import-only distribution. Import and certification sit with our partners. See Influencer marketing in Japan: platforms, examples, costs and how to start, and Launching on Makuake as an overseas brand: using Japanese crowdfunding to test the market.',
+          'Paid ads only amplify a page and a store that already exist. The order of that work is in Marketing in Japan for overseas brands. A boutique such as Faise Tokyo is one English-speaking team for localization, creators, ads, marketplaces and PR, and the wrong shape for national media or import-only distribution. For import and certification, we can discuss external partners. See Influencer marketing in Japan: platforms, examples, costs and how to start, and Launching on Makuake as an overseas brand: using Japanese crowdfunding to test the market.',
         ],
         table: {
           caption: 'Agency types in Japan: what they are often good for, and where they are often thin (general tendencies)',
@@ -3156,7 +3156,7 @@ export const japanGuides: Guide[] = [
             ['Influencer agency', 'Casting, briefs and creator campaigns that build awareness and content', 'Owning the product page, the store and the rest of the launch, unless the contract says so'],
             ['PR firm', 'A launch story, press releases and media conversations', 'Ongoing sales after the announcement week'],
             ['Market-entry consultancy', 'Sequencing rules, presence and partner models for a first entry', 'Week-to-week consumer marketing, unless that work is explicitly included'],
-            ['Specialist boutique (such as LAUNCH NINJA)', 'One team for localization, creators, ads, marketplaces and PR, in English', 'A mass-media campaign, or import-only distribution with no consumer marketing'],
+            ['Specialist boutique (such as Faise Tokyo)', 'One team for localization, creators, ads, marketplaces and PR, in English', 'A mass-media campaign, or import-only distribution with no consumer marketing'],
           ],
         },
         image: {
@@ -3303,12 +3303,12 @@ export const japanGuides: Guide[] = [
         },
       },
       {
-        h2: '9. Where LAUNCH NINJA by Faise fits — and where it does not',
+        h2: '9. Where Faise Tokyo fits — and where it does not',
         body: [
-          'LAUNCH NINJA by Faise is the boutique row, not all six. We are a Tokyo agency for overseas brands in gadgets, lifestyle and beauty. We work in English and do the work in Japanese. We are not a large advertising group, and not a wholesaler who leaves consumer marketing to you.',
-          'With Marketing Only you keep your seller, and we run localization, creatives, campaigns and influencers — more than 5,000 Japanese creators on Instagram, TikTok, YouTube and X. With an Exclusive License you license the brand for an agreed term and we run the launch with partners: import, our store, Amazon, Rakuten, ads, influencers and retail. A single service is often the right pilot. If you already sell in Japan, we agree pricing rules in writing first.',
-          'Outside an exclusive license, creator fees pass through at cost plus a management fee. Localization is one-time. Social is monthly. Creatives are per piece. Ad management is a performance fee, and ad spend is separate. Press, PR and crowdfunding are quoted alone or in one monthly package. We quote after the free Japan Scan, with every line listed before you sign. Import, PSE, Giteki, logistics and Japanese support stay with partners.',
-          'For Cyspera, from the Swiss company scientis, we sold more than 10,000 units within three months: localization, the Japanese store, ads, influencers and fulfillment. That is one launch, not a result we guarantee. We have supported more than 40 product launches in Japan. Faise Inc. was founded in December 2025 in Tokyo. CEO Haruto Fukunaga previously worked in marketing at Sony and at Katana. Use the Japan Scan form on the LAUNCH NINJA page. We reply within 2 business days.',
+          'Faise Tokyo is the boutique row, not all six. We are a Tokyo agency for overseas brands in gadgets, lifestyle and beauty. We work in English and do the work in Japanese. We are not a large advertising group, and not a wholesaler who leaves consumer marketing to you.',
+          'You keep your seller, inventory and channels, and we run localization, creatives, campaigns and creators, with more than 5,000 Japanese creators on Instagram, TikTok, YouTube and X. A 30-day sprint is one way to pilot the work. If you already sell in Japan, we agree with you at the start who approves pricing and messaging.',
+          'Ongoing work is a monthly retainer, from $6,000 for our Japan Growth Team. A 30-day [Japan Growth Sprint](/en/launch-ninja#pricing) starts from $4,000. Media spend and creator fees are quoted separately. Product samples, shipping and substantial production costs are separate too. We confirm the final scope in a written proposal before you sign. If you need help with logistics, import or certification, we can discuss external partners.',
+          'For Cyspera, from the Swiss company scientis, we sold more than 10,000 units within three months: localization, the Japanese store, ads, influencers and fulfillment. That is one launch, not a result we guarantee. We have supported more than 40 product launches in Japan. Faise Inc. was founded in December 2025 in Tokyo. CEO Haruto Fukunaga previously worked in marketing at Sony and at Katana. To start, request a free 2-minute Japan video review or a 15-minute call with Haruto on the Faise Tokyo page. We reply within 2 business days.',
         ],
         caseStudy: true,
       },
@@ -3320,7 +3320,7 @@ export const japanGuides: Guide[] = [
       { q: 'How do marketing agencies in Japan charge?', a: 'Common shapes are a monthly retainer, a one-time project fee and a performance-based fee. Media and creator costs are often separate. Exclusive distribution is not a fee: the partner sells in Japan. This guide does not publish rates.' },
       { q: 'What is the difference between exclusive distribution and marketing-only?', a: 'Exclusive distribution means a partner sells in Japan for an agreed term, often with marketing included. Marketing-only leaves your current seller in place and invoices for demand. Compare who sells before you compare numbers.' },
       { q: 'Can we pilot a Japan marketing agency before a long contract?', a: 'Yes. One product, one question, fee and media and creator costs on separate lines, a date to decide, and no exclusivity inside the pilot. Stopping should be a normal outcome.' },
-      { q: 'How do we start a conversation with LAUNCH NINJA by Faise?', a: 'Use the Japan Scan form on the LAUNCH NINJA page. We reply within 2 business days. If there is a fit, we propose a pilot, Marketing Only or an Exclusive License, with every cost line listed before you sign.' },
+      { q: 'How do we start a conversation with Faise Tokyo?', a: 'To start, request a free 2-minute Japan video review or a 15-minute call with Haruto on the Faise Tokyo page. We reply within 2 business days.' },
     ],
   },
   {
@@ -3387,9 +3387,9 @@ export const japanGuides: Guide[] = [
         ],
       },
       {
-        h2: '6. How LAUNCH NINJA by Faise helps',
+        h2: '6. How Faise Tokyo helps',
         body: [
-          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas brands. We write Japanese listings, run Amazon and Rakuten, produce ad creatives, run paid campaigns and cast Japanese creators, with import and certification handled together with partners. For Cyspera by scientis, we sold more than 10,000 units within three months of launch.',
+          'Faise Tokyo is a Tokyo-based marketing agency for overseas brands. We write Japanese listings, run Amazon and Rakuten, produce ad creatives, run paid campaigns and cast Japanese creators. You keep the product, inventory and sales channels. For Cyspera by scientis, we sold more than 10,000 units within three months of launch.',
         ],
         caseStudy: true,
       },
@@ -3402,12 +3402,12 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'localize-brand-japan',
-    title: 'How to Localize Your Brand for Japan: A Practical Guide | LAUNCH NINJA by Faise',
+    title: 'How to Localize Your Brand for Japan: A Practical Guide | Faise Tokyo',
     h1: 'How to localize your brand for Japan: a practical guide for overseas brands',
     description:
       'A practical guide to brand localization in Japan for overseas consumer brands: Japanese copy and tone, product page details, tax-inclusive pricing, Tokushoho disclosures, Japanese payment methods, stealth marketing rules, local visuals, packaging and a pre-launch checklist.',
     lead:
-      'Many overseas brands enter Japan with a translated website, a strong home-market product and an ad budget — and still struggle to convert. In Japan, a page can be grammatically correct and still feel foreign, vague or hard to trust. This guide from LAUNCH NINJA by Faise, a Tokyo marketing agency that helps overseas consumer brands enter and grow in Japan, explains what to adapt beyond the words so your brand feels built for Japanese buyers.',
+      'Many overseas brands enter Japan with a translated website, a strong home-market product and an ad budget — and still struggle to convert. In Japan, a page can be grammatically correct and still feel foreign, vague or hard to trust. This guide from Faise Tokyo, a Tokyo marketing agency that helps overseas consumer brands enter and grow in Japan, explains what to adapt beyond the words so your brand feels built for Japanese buyers.',
     summary: [
       '**Rewrite instead of translating:** Japanese brand copy is calmer, more specific and ordered around practical proof rather than bold slogans.',
       '**Build deeper product pages:** Japanese shoppers read from top to bottom and expect metric specs, clear usage steps, box contents, shipping fees in yen and an FAQ.',
@@ -3627,11 +3627,11 @@ export const japanGuides: Guide[] = [
         },
       },
       {
-        h2: '9. How LAUNCH NINJA by Faise helps overseas brands localize for Japan',
+        h2: '9. How Faise Tokyo helps overseas brands localize for Japan',
         body: [
-          '**[LAUNCH NINJA by Faise](/en/launch-ninja)** is the overseas-facing Japan launch practice of Faise Inc., a Tokyo marketing agency led by founder Haruto Fukunaga (former marketing lead for Immersive Fort Tokyo at Katana Inc., and ex-Sony).',
+          '**[Faise Tokyo](/en/launch-ninja)** is the overseas-facing Japan launch practice of Faise Inc., a Tokyo marketing agency led by founder Haruto Fukunaga (former marketing lead for Immersive Fort Tokyo at Katana Inc., and ex-Sony).',
           'Our Tokyo team handles full-funnel Japan localization and marketing for overseas consumer brands — from rewriting Japanese brand stories, websites and product pages to shooting Japanese ad creatives, running Japanese Instagram accounts, casting Japanese creators and supporting Amazon Japan, Rakuten Ichiba and Makuake launches.',
-          'For **Cyspera by scientis**, a Swiss skincare brand, Japanese localization and positioning were the foundation of a launch that sold **more than 10,000 units within three months** (see our [case studies](/en/launch-ninja/case-studies)). If you want a candid look at what your brand needs to localize before spending on Japanese ads, request a [free Japan Scan](/en/launch-ninja#scan).',
+          'For **Cyspera by scientis**, a Swiss skincare brand, Japanese localization and positioning were the foundation of a launch that sold **more than 10,000 units within three months** (see our [case studies](/en/launch-ninja/case-studies)). If you want a candid look at what your brand needs to localize before spending on Japanese ads, request a [free 2-minute Japan video review](/en/launch-ninja#video-review).',
         ],
         caseStudy: true,
       },
@@ -3728,9 +3728,9 @@ export const japanGuides: Guide[] = [
         body: [REG_NOTE],
       },
       {
-        h2: '5. How LAUNCH NINJA by Faise helps gadget brands',
+        h2: '5. How Faise Tokyo helps gadget brands',
         body: [
-          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas brands. For gadget and hardware brands, we coordinate PSE, Giteki and import with specialist partners, prepare Japanese labels and manuals, and run the marketing — Japanese product pages, creators, ads, Amazon Japan and Rakuten.',
+          'Faise Tokyo is a Tokyo-based marketing agency for overseas brands. For gadget and hardware brands, we coordinate PSE, Giteki and import with specialist partners, prepare Japanese labels and manuals, and run the marketing — Japanese product pages, creators, ads, Amazon Japan and Rakuten.',
         ],
       },
     ],
@@ -3747,7 +3747,7 @@ export const japanGuides: Guide[] = [
     description:
       'The best way for an overseas brand to enter the Japan ecommerce market: the main routes (your own Japanese store, Amazon Japan, Rakuten, a crowdfunding launch), how to choose one, what to prepare first (import, certification, Japanese content, support) and why demand creation matters more than the storefront.',
     lead:
-      'Overseas brands often ask us for the best way to enter the Japan ecommerce market. The honest answer is that there is no single best channel. The best way is the one that matches your product, your readiness on the import and certification side, and who will run it every day in Japanese. This guide from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas consumer brands, compares the main routes, shows how to choose, and explains what to prepare before any store goes live.',
+      'Overseas brands often ask us for the best way to enter the Japan ecommerce market. The honest answer is that there is no single best channel. The best way is the one that matches your product, your readiness on the import and certification side, and who will run it every day in Japanese. This guide from Faise Tokyo, a Tokyo-based marketing agency for overseas consumer brands, compares the main routes, shows how to choose, and explains what to prepare before any store goes live.',
     summary: [
       'The best way to enter Japanese ecommerce is to start with one or two channels you can run well, in natural Japanese, rather than listing everywhere at once.',
       'The four main routes are your own Japanese online store, Amazon Japan, Rakuten Ichiba and a crowdfunding launch in Japan. They can be combined, usually in stages.',
@@ -3827,10 +3827,10 @@ export const japanGuides: Guide[] = [
         ],
       },
       {
-        h2: '7. How LAUNCH NINJA by Faise helps',
+        h2: '7. How Faise Tokyo helps',
         body: [
-          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas brands. One bilingual team handles Japanese influencer marketing, website and social localization, PR and crowdfunding, performance marketing, and Amazon, Rakuten and online store operations. Import, certification, logistics and customer support are handled together with partners. You can hire us for the services you need, as a package, or through an Exclusive License for Japan. In our network are more than 5,000 Japanese influencers with 9M+ combined followers, and we have supported 40+ product launches in Japan.',
-          'For Cyspera by scientis, we led the Japan launch, covering localization, our own online store, ads, influencers and delivery, and sold more than 10,000 units within three months of launch. If you are not sure which channel fits, the free one-page Japan Scan is a good place to start.',
+          'Faise Tokyo is a Tokyo-based marketing team for overseas brands. One bilingual team handles Japanese creators, localization, PR and crowdfunding, paid media, and Amazon, Rakuten and online store marketing. We run your marketing in Japan, and you keep the product, inventory and sales channels. If you need help with logistics, import or certification, we can discuss external partners. In our network are more than 5,000 Japanese influencers with 9M+ combined followers, and we have supported 40+ product launches in Japan.',
+          'For Cyspera by scientis, we led the Japan launch, covering localization, the Japanese online store, ads, influencers and delivery, and sold more than 10,000 units within three months of launch. If you are not sure which channel fits, a [15-minute call](/en/launch-ninja#book) is a good place to start.',
         ],
         caseStudy: true,
       },
@@ -3840,7 +3840,7 @@ export const japanGuides: Guide[] = [
       { q: 'Do we need a Japanese company to sell online in Japan?', a: 'Not to start. Many overseas brands begin with a Japanese partner that acts as importer and seller, or ship to Japanese customers from abroad. Each marketplace has its own conditions for overseas sellers, so check them before you apply.' },
       { q: 'Should an overseas brand start with Amazon Japan or Rakuten?', a: 'It depends on the product and your team. Amazon suits products people find by searching and that have clear specifications. Rakuten suits brands that want their own shop and campaigns and can operate in Japanese. Many brands start with one marketplace plus their own store.' },
       { q: 'How do we get our first sales on a Japanese ecommerce channel?', a: 'Bring buyers to the page. Content from Japanese creators, genuine early reviews and ads that reuse the best creator posts are the usual combination. A store on its own rarely produces sales.' },
-      { q: 'Can LAUNCH NINJA by Faise run our Japan ecommerce launch?', a: 'Yes. We are a Tokyo-based marketing agency that runs Japanese listings, Amazon, Rakuten and online store operations, influencer marketing and ads, with import and certification handled together with partners. Start with the free Japan Scan at faise-inc.com/en/launch-ninja.' },
+      { q: 'Can Faise Tokyo run our Japan ecommerce launch?', a: 'Yes. We are a Tokyo-based marketing agency that runs Japanese listings, Amazon, Rakuten and online store operations, creators and ads. You keep the store accounts and the inventory. To start, request a free 2-minute Japan video review or a 15-minute call with Haruto on the Faise Tokyo page. We reply within 2 business days.' },
     ],
   },
   {
@@ -3850,7 +3850,7 @@ export const japanGuides: Guide[] = [
     description:
       'Should an overseas brand hire a marketing agency in Japan or a Japan country manager? What each one does, how they differ on cost structure, speed and risk, and when a staged approach (agency first, hire later) makes sense.',
     lead:
-      'Overseas brands entering Japan often ask whether to hire a marketing agency in Japan or a country manager. The short answer: an agency is usually the faster, lower-commitment way to learn what works, and a country manager makes sense once there is enough Japan business to manage. This guide from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas consumer brands, compares the two on scope, cost structure, speed and risk, and shows how to combine them. We are an agency, so we say plainly where hiring is the better choice.',
+      'Overseas brands entering Japan often ask whether to hire a marketing agency in Japan or a country manager. The short answer: an agency is usually the faster, lower-commitment way to learn what works, and a country manager makes sense once there is enough Japan business to manage. This guide from Faise Tokyo, a Tokyo-based marketing agency for overseas consumer brands, compares the two on scope, cost structure, speed and risk, and shows how to combine them. We are an agency, so we say plainly where hiring is the better choice.',
     summary: [
       'A marketing agency in Japan gives you a team with existing creator relationships and local know-how from day one. A country manager gives you one dedicated person who learns your brand deeply but has to build everything around them.',
       'Agencies are paid per project, per month, per creative or on performance. A country manager is a fixed, long-term commitment that also needs a legal entity or an employer of record, and a budget for the work they direct.',
@@ -3931,10 +3931,10 @@ export const japanGuides: Guide[] = [
         ],
       },
       {
-        h2: '7. How LAUNCH NINJA by Faise fits',
+        h2: '7. How Faise Tokyo fits',
         body: [
-          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas brands. One bilingual team handles Japanese influencer marketing, website and social localization, PR and crowdfunding, performance marketing, and Amazon, Rakuten and online store operations. Import, certification, logistics and customer support are handled together with partners. You can hire us for just the services you need, as a package, or through an Exclusive License for Japan. In our network are more than 5,000 Japanese influencers with 9M+ combined followers, and we have supported 40+ product launches in Japan.',
-          'For Cyspera by scientis, we led the Japan launch, covering localization, our own online store, ads, influencers and delivery, and sold more than 10,000 units within three months of launch. If you are weighing an agency against a hire, the free one-page Japan Scan shows what we would do first. For how to compare agencies, see [Marketing agencies in Japan: how to choose](/en/launch-ninja/guide/choose-marketing-agency-japan).',
+          'Faise Tokyo is a Tokyo-based marketing team for overseas brands. One bilingual team handles Japanese creators, localization, PR and crowdfunding, paid media, and Amazon, Rakuten and online store marketing. We run your marketing in Japan, and you keep the product, inventory and sales channels. If you need help with logistics, import or certification, we can discuss external partners. In our network are more than 5,000 Japanese influencers with 9M+ combined followers, and we have supported 40+ product launches in Japan.',
+          'For Cyspera by scientis, we led the Japan launch, covering localization, the Japanese online store, ads, influencers and delivery, and sold more than 10,000 units within three months of launch. If you are weighing an agency against a hire, ask us on a [15-minute call](/en/launch-ninja#book) what we would do in your first 90 days. For how to compare agencies, see [Marketing agencies in Japan: how to choose](/en/launch-ninja/guide/choose-marketing-agency-japan).',
         ],
         caseStudy: true,
       },
@@ -3944,7 +3944,7 @@ export const japanGuides: Guide[] = [
       { q: 'What is the difference between a marketing agency and a country manager in Japan?', a: 'A country manager is one person who owns your Japan business, including partners, channels, budget and results. A marketing agency is a team that carries out defined marketing work such as influencer campaigns, Japanese content, PR and ads. One decides and coordinates, the other executes.' },
       { q: 'Do I need a legal entity in Japan to hire a country manager?', a: 'Employing someone in Japan generally requires a Japanese entity or an employer of record service. Confirm the exact set-up with a legal or HR specialist. An agency can start without any entity on your side.' },
       { q: 'Can a marketing agency act as my Japan lead?', a: 'Yes, for a time. A good agency can act as your day-to-day Japan contact with a written plan and regular reviews. Make sure you own the accounts and content, so a later in-house hire inherits a documented plan.' },
-      { q: 'How does LAUNCH NINJA by Faise work with overseas brands?', a: 'We are a Tokyo-based marketing agency with a bilingual team. You can hire us for individual services, a package, or an Exclusive License for Japan. Start with the free Japan Scan at faise-inc.com/en/launch-ninja.' },
+      { q: 'How does Faise Tokyo work with overseas brands?', a: 'You keep the product, inventory and sales channels, and our Tokyo team runs the marketing. Retainers start at $6,000 per month, and a 30-day Japan Growth Sprint starts at $4,000. We work in English.' },
     ],
   },
   {
@@ -3954,7 +3954,7 @@ export const japanGuides: Guide[] = [
     description:
       'How should an overseas brand handle customer support in Japan? Why Japanese-language support matters, which channels to cover, what to prepare for returns and questions, and how to turn support messages into better listings and products.',
     lead:
-      'To offer customer support in Japan, an overseas brand needs a Japanese-language contact point that answers in Japanese, a written policy for returns and warranty, and a routine for feeding questions back into product pages. Many brands treat support as something to add later, but in Japan it shapes reviews and repeat purchases from the first order. This guide from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas consumer brands, explains what to set up before you launch, which channels to cover, and how to use support messages to improve your listings. This is general guidance, not legal advice.',
+      'To offer customer support in Japan, an overseas brand needs a Japanese-language contact point that answers in Japanese, a written policy for returns and warranty, and a routine for feeding questions back into product pages. Many brands treat support as something to add later, but in Japan it shapes reviews and repeat purchases from the first order. This guide from Faise Tokyo, a Tokyo-based marketing agency for overseas consumer brands, explains what to set up before you launch, which channels to cover, and how to use support messages to improve your listings. This is general guidance, not legal advice.',
     summary: [
       'Plan for Japanese-language support before launch: a named contact, a Japanese email or form, and clear answers for the questions shoppers ask most.',
       'Decide in writing how returns, exchanges, defects and warranty work, and say so on the product page in Japanese.',
@@ -4028,20 +4028,20 @@ export const japanGuides: Guide[] = [
         ],
       },
       {
-        h2: '7. How LAUNCH NINJA by Faise fits',
+        h2: '7. How Faise Tokyo fits',
         body: [
-          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas brands. One bilingual team handles Japanese influencer marketing, website and social localization, PR and crowdfunding, performance marketing, and Amazon, Rakuten and online store operations. Import, certification, logistics and customer support are handled together with partners. You can hire us for just the services you need, as a package, or through an Exclusive License for Japan. In our network are more than 5,000 Japanese influencers with 9M+ combined followers, and we have supported 40+ product launches in Japan.',
-          'The free one-page Japan Scan shows what we would set up first for your product, including where support should sit. Start at the form below.',
+          'Faise Tokyo is a Tokyo-based marketing team for overseas brands. One bilingual team handles Japanese creators, localization, PR and crowdfunding, paid media, and Amazon, Rakuten and online store marketing. We run your marketing in Japan, and you keep the product, inventory and sales channels. If you need help with logistics, import or certification, we can discuss external partners. In our network are more than 5,000 Japanese influencers with 9M+ combined followers, and we have supported 40+ product launches in Japan.',
+          'Want a second opinion on your Japan setup? Send us your product with the form below, and we will reply within 2 business days.',
         ],
         caseStudy: true,
       },
     ],
     faq: [
       { q: 'Do I need Japanese-language customer support to sell in Japan?', a: 'Yes, in practice. Shoppers expect answers in Japanese, and unanswered questions often turn into negative reviews. You can use a bilingual partner, an agency or a distributor, but someone must answer in Japanese in the channel where the customer bought.' },
-      { q: 'Can an agency handle customer support in Japan for my brand?', a: 'Some can. At LAUNCH NINJA by Faise, customer support is handled together with partners as part of a Japan launch. Confirm exactly who answers, how fast, and who owns customer records before you sign.' },
+      { q: 'Can an agency handle customer support in Japan for my brand?', a: 'Some can. At Faise Tokyo, customer support stays with your team, and we can discuss external partners if you need one. Confirm exactly who answers, how fast, and who owns customer records before you sign.' },
       { q: 'What should a Japanese return policy include?', a: 'State what can be returned, within what period, who pays for shipping, and how defective items and warranty claims are handled, in clear Japanese on the product page. Confirm the legal and marketplace requirements for your product with a specialist.' },
       { q: 'How do customer support and reviews affect sales in Japan?', a: 'Shoppers read product pages and reviews closely before buying. Fast, clear answers and fixes for repeated issues improve the page and the reviews that future buyers read.' },
-      { q: 'How do I start with LAUNCH NINJA by Faise?', a: 'Request the free one-page Japan Scan at faise-inc.com/en/launch-ninja. It shows what we would do first for your product, including customer support set-up.' },
+      { q: 'How do I start with Faise Tokyo?', a: 'To start, request a free 2-minute Japan video review or a 15-minute call with Haruto on the Faise Tokyo page. We reply within 2 business days.' },
     ],
   },
   {
@@ -4051,7 +4051,7 @@ export const japanGuides: Guide[] = [
     description:
       'How can an overseas brand find influencers in Japan? Where to look, how to check audience fit and trust, what to ask creators and agencies, and a short vetting checklist before you brief anyone.',
     lead:
-      'To find influencers in Japan, an overseas brand has three practical routes: search the platforms yourself, work through a creator marketplace, or use an agency that already has a Japanese creator network. Whichever you pick, the real work is vetting: checking that a creator’s audience matches your customers, that followers trust their recommendations, and that posts will be labeled as ads. This guide from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas consumer brands, explains where to look, how to vet creators, and what to put in the brief. It does not give prices; for cost, see our influencer marketing guide.',
+      'To find influencers in Japan, an overseas brand has three practical routes: search the platforms yourself, work through a creator marketplace, or use an agency that already has a Japanese creator network. Whichever you pick, the real work is vetting: checking that a creator’s audience matches your customers, that followers trust their recommendations, and that posts will be labeled as ads. This guide from Faise Tokyo, a Tokyo-based marketing agency for overseas consumer brands, explains where to look, how to vet creators, and what to put in the brief. It does not give prices; for cost, see our influencer marketing guide.',
     summary: [
       'There are three routes: **search yourself, use a creator marketplace, or work with an agency that has a Japanese network.** The fewer Japanese-speaking people on your side, the more an agency helps.',
       'Vet on **audience fit, trust and content style**, not follower count. Look at comments and saves, and at whether past product posts feel natural.',
@@ -4147,10 +4147,10 @@ export const japanGuides: Guide[] = [
         ],
       },
       {
-        h2: '7. How LAUNCH NINJA by Faise helps',
+        h2: '7. How Faise Tokyo helps',
         body: [
-          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas brands. Our network includes more than 5,000 Japanese influencers with 9M+ combined followers across Instagram, TikTok, YouTube and X, and we have supported 40+ product launches in Japan. We choose creators for audience fit, brief them in Japanese, check content and ad labels, and report to you in English. You can hire us for influencer marketing alone or as part of a full launch. See also [how to choose a marketing agency in Japan](/en/launch-ninja/guide/choose-marketing-agency-japan).',
-          'The free one-page Japan Scan shows which creator types and platforms we would test first for your product. Start at the form below.',
+          'Faise Tokyo is a Tokyo-based marketing agency for overseas brands. Our network includes more than 5,000 Japanese influencers with 9M+ combined followers across Instagram, TikTok, YouTube and X, and we have supported 40+ product launches in Japan. We choose creators for audience fit, brief them in Japanese, check content and ad labels, and report to you in English. You can hire us for influencer marketing alone or as part of a full launch. See also [how to choose a marketing agency in Japan](/en/launch-ninja/guide/choose-marketing-agency-japan).',
+          'Want to know how your product reads to a Japanese audience? Send it to us with the form below for a free 2-minute video review.',
         ],
         caseStudy: true,
       },
@@ -4161,7 +4161,7 @@ export const japanGuides: Guide[] = [
       { q: 'Do I need to speak Japanese to work with Japanese influencers?', a: 'Not if you work with a partner in Japan who briefs creators in Japanese, checks content and reports in English. If you search yourself, someone should read Japanese to judge comments and tone.' },
       { q: 'Which platform is best for influencer marketing in Japan?', a: 'It depends on the product. Instagram suits beauty and lifestyle, TikTok suits products with a visible effect, YouTube suits gadgets that need explanation, and X suits launches and fan communities.' },
       { q: 'Do Japanese influencers have to label sponsored posts?', a: 'Yes. Since October 2023, hidden advertising violates Japan’s misleading-representations law, and the advertiser is the regulated party. Put the label wording in the brief and check posts after they go live.' },
-      { q: 'How do I start with LAUNCH NINJA by Faise?', a: 'Request the free one-page Japan Scan at faise-inc.com/en/launch-ninja. It shows which creator types and platforms we would test first for your product.' },
+      { q: 'How do I start with Faise Tokyo?', a: 'To start, request a free 2-minute Japan video review or a 15-minute call with Haruto on the Faise Tokyo page. We reply within 2 business days.' },
     ],
   },
   {
@@ -4171,7 +4171,7 @@ export const japanGuides: Guide[] = [
     description:
       'How can an overseas brand find a distributor or importer in Japan? Where to look, how distributors and importers differ, what to check before you sign (exclusivity, minimums, term, marketing duties) and when to build demand yourself first.',
     lead:
-      'To find a distributor or importer in Japan, an overseas brand can approach Japanese trading companies and wholesalers directly, meet buyers at trade shows, ask for introductions through trade bodies and existing partners, or test demand first and let distributors come to you. The harder part is choosing well: a distributor buys and resells your product, an importer handles customs and compliance, and the two are often different companies. This guide from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas consumer brands, explains where to look, how the roles differ, what to check before signing and why demand creation should be settled before you give anyone exclusive rights. It does not give prices or legal advice.',
+      'To find a distributor or importer in Japan, an overseas brand can approach Japanese trading companies and wholesalers directly, meet buyers at trade shows, ask for introductions through trade bodies and existing partners, or test demand first and let distributors come to you. The harder part is choosing well: a distributor buys and resells your product, an importer handles customs and compliance, and the two are often different companies. This guide from Faise Tokyo, a Tokyo-based marketing agency for overseas consumer brands, explains where to look, how the roles differ, what to check before signing and why demand creation should be settled before you give anyone exclusive rights. It does not give prices or legal advice.',
     summary: [
       'A **distributor** buys your product and resells it to retailers or consumers. An **importer** (importer of record) clears customs and takes responsibility for compliance. Sometimes one company does both, sometimes not. Ask which role each candidate will actually take.',
       'Places to look: direct outreach to Japanese trading companies and wholesalers, trade shows, trade bodies and existing partners, and inbound interest after a crowdfunding or marketplace test.',
@@ -4253,10 +4253,10 @@ export const japanGuides: Guide[] = [
         ],
       },
       {
-        h2: '7. How LAUNCH NINJA by Faise helps',
+        h2: '7. How Faise Tokyo helps',
         body: [
-          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas brands, with 40+ product launches supported in Japan and a network of more than 5,000 Japanese influencers. We are not a trading company and do not buy your stock. We can run the marketing alongside your distributor, or, under our Exclusive License model, take on the launch for an agreed term; import, certification and logistics are handled with partners. We work in English and respond within 2 business days.',
-          'The free one-page Japan Scan outlines which route we would test first for your product and what to settle before you talk to distributors. Start at the form below.',
+          'Faise Tokyo is a Tokyo-based marketing team for overseas brands, with 40+ product launches supported in Japan and a network of more than 5,000 Japanese influencers. We are not a trading company and do not buy your stock. We run the marketing alongside your distributor. If you need help with logistics, import or certification, we can discuss external partners. We work in English and respond within 2 business days.',
+          'Before you talk to distributors, see how your product page reads to a Japanese shopper. Send it to us with the form below for a free 2-minute video review.',
         ],
         caseStudy: true,
       },
@@ -4267,7 +4267,7 @@ export const japanGuides: Guide[] = [
       { q: 'Do I need an exclusive distributor in Japan?', a: 'Not always. Exclusivity can secure commitment, but it is hard to undo. Scope it by product, channel, territory and term, and consider testing demand before you grant it.' },
       { q: 'What should a Japan distribution agreement cover?', a: 'Exclusivity scope, term and renewal, minimum purchases, marketing duties, pricing control, ownership of accounts, content and customer data, and responsibility for compliance and recalls. Have a lawyer who knows Japanese contracts review it.' },
       { q: 'Will a distributor market my product in Japan?', a: 'Not necessarily. Many distributors focus on trade and logistics. Decide who will create consumer demand, whether you, the distributor or a marketing partner, before you sign.' },
-      { q: 'Does LAUNCH NINJA by Faise act as a distributor?', a: 'We do not buy and resell stock like a trading company. We run Japan marketing alongside your distributor, or take on the launch under an Exclusive License model. Request the free Japan Scan at faise-inc.com/en/launch-ninja.' },
+      { q: 'Does Faise Tokyo act as a distributor?', a: 'No. We do not buy, hold or resell stock. We run Japan marketing alongside your distributor, and you keep the product and the sales channels.' },
     ],
   },
   {
@@ -4277,7 +4277,7 @@ export const japanGuides: Guide[] = [
     description:
       'How can an overseas brand pick the best Japan market entry agency? A scorecard to shortlist firms, what a market entry agency should deliver in the first 30 and 90 days, and how it differs from a consultant or a trading company.',
     lead:
-      'The best Japan market entry agency for an overseas brand is the one whose work matches your stage and product, can show how it has handled launches like yours, works in English, and agrees a written scope with a date to review results. No firm is best for every brand. This guide from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas consumer brands, gives you a scorecard to shortlist firms, tells you what a good agency should hand over in the first 30 and 90 days, and explains how an agency differs from a consultant or a trading company. It compares criteria, not named companies, and it does not give prices.',
+      'The best Japan market entry agency for an overseas brand is the one whose work matches your stage and product, can show how it has handled launches like yours, works in English, and agrees a written scope with a date to review results. No firm is best for every brand. This guide from Faise Tokyo, a Tokyo-based marketing agency for overseas consumer brands, gives you a scorecard to shortlist firms, tells you what a good agency should hand over in the first 30 and 90 days, and explains how an agency differs from a consultant or a trading company. It compares criteria, not named companies, and it does not give prices.',
     summary: [
       'A **Japan market entry agency** helps an overseas brand get its first sales in Japan: testing demand, localizing the offer, building Japanese content and starting channels. A consultant mostly advises, and a trading company buys and resells stock.',
       'Shortlist on **six criteria**: stage fit, category experience, who does the work, English-language reporting, how fees and scope are written, and what happens to assets when you leave.',
@@ -4349,10 +4349,10 @@ export const japanGuides: Guide[] = [
         ],
       },
       {
-        h2: '6. How LAUNCH NINJA by Faise fits, and where it does not',
+        h2: '6. How Faise Tokyo fits, and where it does not',
         body: [
-          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas consumer brands, with 40+ product launches supported in Japan and a network of more than 5,000 Japanese influencers across genres including beauty, gadgets, travel, fashion, cooking, food, lifestyle, parenting and sports. We work in English and respond within 2 business days. We are not a trading company and do not buy your stock, and we are not a legal or tax adviser.',
-          'The free one-page Japan Scan tells you which channel we would test first for your product and what a 30-day scope would include. Start at the form below.',
+          'Faise Tokyo is a Tokyo-based marketing agency for overseas consumer brands, with 40+ product launches supported in Japan and a network of more than 5,000 Japanese influencers across genres including beauty, gadgets, travel, fashion, cooking, food, lifestyle, parenting and sports. We work in English and respond within 2 business days. We are not a trading company and do not buy your stock, and we are not a legal or tax adviser.',
+          'To compare us with other agencies, send your product with the form below. We will reply with a free 2-minute video review of how it reads in Japan.',
         ],
         caseStudy: true,
       },
@@ -4363,7 +4363,7 @@ export const japanGuides: Guide[] = [
       { q: 'What should a market entry agency deliver in the first 90 days?', a: 'In 30 days, a written view of product fit, a recommended first channel and a test scope. By 90 days, real Japanese consumer data from the test and a recommendation on what to scale or stop.' },
       { q: 'How do Japan market entry agencies charge?', a: 'Common shapes are a one-time project fee, a monthly retainer, a fee per creative or a performance-based fee. Media and creator costs are often separate. Ask for each on its own line.' },
       { q: 'Is a market entry agency the same as a distributor?', a: 'No. A distributor buys your product and resells it. An agency works on demand and marketing, usually alongside a distributor or importer. Decide which job you need first.' },
-      { q: 'How do I start with LAUNCH NINJA by Faise?', a: 'Request the free one-page Japan Scan at faise-inc.com/en/launch-ninja. We reply within 2 business days and outline the first test we would run for your product.' },
+      { q: 'How do I start with Faise Tokyo?', a: 'To start, request a free 2-minute Japan video review or a 15-minute call with Haruto on the Faise Tokyo page. We reply within 2 business days.' },
     ],
   },
 ]
