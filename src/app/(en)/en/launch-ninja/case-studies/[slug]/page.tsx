@@ -39,7 +39,7 @@ export default function Page({ params }: { params: { slug: string } }) {
       <PageEvent event="case_study_view" id={c.slug} />
       {c.visual !== 'none' && (
         <div className={`${wrap} pt-10 md:pt-16`}>
-          <CaseVisual visual={c.visual} className={c.visual === 'product' ? 'h-[420px] md:h-[560px]' : c.visual === 'goal' ? 'md:max-w-[760px]' : 'min-h-[380px] md:min-h-[520px]'} />
+          <CaseVisual visual={c.visual} className={c.visual === 'product' ? 'aspect-square md:aspect-[4/3]' : 'aspect-[4/3] md:aspect-[16/9]'} />
         </div>
       )}
       <Block title="Results">
@@ -53,9 +53,9 @@ export default function Page({ params }: { params: { slug: string } }) {
             { h: 'The challenge', t: c.challenge },
             { h: 'Our strategy', t: c.strategy },
           ].map((x) => (
-            <div key={x.h} className="border-t border-ink pt-5">
+            <div key={x.h} className="border-t-2 border-ink pt-5">
               <h2 className="t-h3">{x.h}</h2>
-              <p className="mt-4 text-[18px] leading-[1.6] text-[#333]">{x.t}</p>
+              <p className="mt-4 text-[18px] leading-[1.6] text-[#2B2B2A]">{x.t}</p>
             </div>
           ))}
         </div>

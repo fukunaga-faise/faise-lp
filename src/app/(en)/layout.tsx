@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next'
 import RootShell from '@/components/RootShell'
+import { fontsEn } from '@/lib/fonts-en'
 import { SITE_URL } from '@/lib/site'
 
 export const viewport: Viewport = {
@@ -30,5 +31,5 @@ export const metadata: Metadata = {
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  return <RootShell lang="en" fontClassName="font-en">{children}</RootShell>
+  return <RootShell lang="en" fontClassName={`font-en ${fontsEn}`}>{children}</RootShell>
 }

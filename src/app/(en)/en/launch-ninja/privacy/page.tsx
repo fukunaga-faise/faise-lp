@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   twitter: { card: 'summary_large_image', title, description, images: [OG_IMAGE] },
 }
 
-const h2 = 'mt-12 text-[clamp(22px,3vw,28px)] font-semibold leading-[1.25] tracking-[-0.025em]'
+const h2 = 'mt-12 text-[clamp(22px,3vw,28px)] font-head leading-[1.25]'
 const p = 'mt-4 text-[17px] leading-[1.65] text-[#333]'
 
 export default function PrivacyPage() {
@@ -42,7 +42,7 @@ export default function PrivacyPage() {
       <article className="pt-28 pb-16 md:pt-36 md:pb-24">
         <div className="mx-auto w-full max-w-[760px] px-6 md:px-10">
           <Breadcrumb items={[{ name: BRAND, path: LP_PATH }, { name: 'Privacy policy', path: PATH }]} />
-          <h1 className="mt-7 text-[clamp(36px,5vw,60px)] font-semibold leading-[1.05] tracking-[-0.04em]">Privacy policy</h1>
+          <h1 className="mt-7 text-[clamp(36px,5vw,60px)] font-head leading-[1.05]">Privacy policy</h1>
           <p className={p}>
             Faise Inc. (株式会社Faise) handles personal information from inquiries on this website, including the forms on Faise Tokyo, as follows.
           </p>

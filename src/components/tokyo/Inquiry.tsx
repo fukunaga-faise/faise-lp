@@ -39,7 +39,7 @@ function Booking() {
     window.addEventListener('message', onMessage)
     return () => window.removeEventListener('message', onMessage)
   }, [src])
-  const cls = 'inline-flex min-h-[56px] w-full items-center justify-center bg-accent px-8 text-[16px] font-medium text-white transition-colors hover:bg-accent-deep sm:w-auto'
+  const cls = 'inline-flex min-h-[56px] w-full items-center justify-center bg-accent px-8 text-[17px] font-semibold tracking-[-0.02em] text-white transition-colors hover:bg-accent-deep sm:w-auto'
   if (src) return <iframe src={src} title="Choose a time for your 15-minute call with Haruto" className="h-[720px] w-full border border-line bg-white" />
   return (
     <div className="mb-10 border-b border-line pb-10">

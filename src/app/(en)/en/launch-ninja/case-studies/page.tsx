@@ -17,13 +17,13 @@ export default function Page() {
         <div className={`${wrap} space-y-16 md:space-y-24`}>
           {cases.map((c) => (
             <article key={c.slug} className="grid gap-8 lg:grid-cols-12 lg:gap-12">
-              {c.visual !== 'none' && <CaseVisual visual={c.visual} className={`lg:col-span-6 ${c.visual === 'product' ? 'h-[420px] lg:h-[560px]' : 'min-h-[380px] lg:min-h-[560px]'}`} />}
-              <div className={c.visual === 'none' ? 'border-t border-ink pt-8 lg:col-span-12' : 'lg:col-span-6 lg:self-center'}>
+              {c.visual !== 'none' && <CaseVisual visual={c.visual} className={`lg:col-span-7 ${c.visual === 'product' ? 'aspect-square lg:aspect-[5/4]' : 'aspect-[4/3] lg:aspect-[3/2]'}`} sizes="(min-width: 1024px) 58vw, 100vw" />}
+              <div className={c.visual === 'none' ? 'border-t-2 border-ink pt-8 lg:col-span-12' : 'lg:col-span-5 lg:self-end'}>
                 <p className="text-[15px] text-mute">
                   {c.name}, {c.category}
                   {c.origin ? `. Brand from ${c.origin}` : ''}
                 </p>
-                <h2 className="mt-3 max-w-[16em] text-[clamp(28px,3.2vw,46px)] font-semibold leading-[1.08] tracking-[-0.037em]">{keepHyphens(c.headline)}</h2>
+                <h2 className="mt-3 max-w-[16em] text-[clamp(32px,3.7vw,58px)] font-head leading-[0.98]">{keepHyphens(c.headline)}</h2>
                 <p className="mt-5 max-w-[36em] text-[17px] leading-[1.6] text-mute">{c.summary}</p>
                 {c.related && <p className="mt-4 max-w-[36em] text-[15px] leading-[1.55] text-mute">{c.related}</p>}
                 <TextLink href={casePath(c.slug)} id={`case_${c.slug}`} placement="cases_index" className="mt-6">

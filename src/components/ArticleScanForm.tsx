@@ -4,7 +4,7 @@ import LeadForm, { articleForm } from '@/components/tokyo/LeadForm'
 export default function ArticleScanForm({ slug }: { slug: string }) {
   return (
     <section id="article-scan" aria-labelledby="article-scan-title" className="mt-14 scroll-mt-24 bg-paper px-5 py-9 md:px-10 md:py-12">
-      <h2 id="article-scan-title" className="text-[clamp(26px,3vw,36px)] font-semibold leading-[1.12] tracking-[-0.035em]">
+      <h2 id="article-scan-title" className="text-[clamp(26px,3vw,36px)] font-head leading-[1.12]">
         Get a free 2-minute Japan video review
       </h2>
       <p className="mb-8 mt-4 text-[17px] leading-[1.6] text-mute">Send us a product page. We’ll show you how it reads to a Japanese shopper and what we would change first.</p>

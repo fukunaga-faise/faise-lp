@@ -170,7 +170,7 @@ export default function LeadForm({ def, extra = {}, labelledBy }: { def: FormDef
         <p className="t-h3">{def.thanks.title}</p>
         <p className="mt-3 max-w-[32em] text-[17px] leading-[1.6] text-mute">{def.thanks.body}</p>
         {def.thanks.link && (
-          <a href={def.thanks.link.href} target="_blank" rel="noopener" data-cta={`${def.id}_download`} className="mt-7 inline-flex min-h-[56px] items-center bg-accent px-7 text-[16px] font-medium text-white hover:bg-accent-deep">
+          <a href={def.thanks.link.href} target="_blank" rel="noopener" data-cta={`${def.id}_download`} className="mt-7 inline-flex min-h-[56px] items-center bg-accent px-7 text-[17px] font-semibold tracking-[-0.02em] text-white hover:bg-accent-deep">
             {def.thanks.link.label}
           </a>
         )}
@@ -240,7 +240,7 @@ export default function LeadForm({ def, extra = {}, labelledBy }: { def: FormDef
         </p>
       )}
       <div className="sm:col-span-2">
-        <button type="submit" disabled={status === 'loading'} aria-busy={status === 'loading'} className="inline-flex min-h-[56px] w-full items-center justify-center bg-accent px-8 text-[16px] font-medium text-white transition-colors hover:bg-accent-deep disabled:cursor-wait disabled:opacity-70 sm:w-auto">
+        <button type="submit" disabled={status === 'loading'} aria-busy={status === 'loading'} className="inline-flex min-h-[56px] w-full items-center justify-center bg-accent px-8 text-[17px] font-semibold tracking-[-0.02em] text-white transition-colors hover:bg-accent-deep disabled:cursor-wait disabled:opacity-70 sm:w-auto">
           {status === 'loading' ? 'Sending…' : def.submit}
         </button>
         <p className="mt-4 text-[14px] leading-[1.6] text-mute">

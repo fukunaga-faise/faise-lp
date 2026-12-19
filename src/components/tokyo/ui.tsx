@@ -4,11 +4,10 @@ import TrackedAnchor from '@/components/TrackedAnchor'
 import type { LpEvent } from '@/lib/analytics'
 import { AGENCY_PATH, BOOK_HREF, BRAND_LINE, CASES_PATH, GUIDES_PATH, LP_PATH, PRICING_HREF, SERVICES_PATH } from '@/lib/faise-tokyo'
 import { COMPANY_LINKEDIN_URL, CONTACT_EMAIL, FOUNDER_LINKEDIN_URL, copyrightYear } from '@/lib/site'
-import Logo from './Logo'
 
 // Faise Tokyo（英語サイト）共通の小さな部品。サーバーコンポーネント
-export const wrap = 'mx-auto w-full max-w-[1400px] px-5 md:px-10'
-export const pad = 'py-16 md:py-32'
+export const wrap = 'mx-auto w-full max-w-[1480px] px-5 md:px-10'
+export const pad = 'py-20 md:py-36'
 
 // 「e-commerce」「founder-led」のような語が、見出しの中でハイフンの位置で改行されないようにする
 export function keepHyphens(text: string) {
@@ -24,17 +23,28 @@ const tones: Record<Tone, string> = {
   'outline-light': 'border border-white/60 text-white hover:bg-white hover:text-ink',
 }
 
-export function Button({ href = BOOK_HREF, children, tone = 'accent', id, placement, lpEvent, className = '' }: { href?: string; children: string; tone?: Tone; id: string; placement: string; lpEvent?: LpEvent; className?: string }) {
+export function Button({ href = BOOK_HREF, children, tone = 'accent', id, placement, lpEvent, arrow = false, className = '' }: { href?: string; children: string; tone?: Tone; arrow?: boolean; id: string; placement: string; lpEvent?: LpEvent; className?: string }) {
   return (
-    <TrackedAnchor href={href} ctaId={id} ctaText={children} placement={placement} lpEvent={lpEvent} className={`inline-flex min-h-[56px] items-center justify-center px-7 py-4 text-center text-[16px] font-medium leading-snug transition-colors ${tones[tone]} ${className}`}>
+    <TrackedAnchor href={href} ctaId={id} ctaText={children} placement={placement} lpEvent={lpEvent} className={`inline-flex min-h-[56px] items-center justify-center gap-2 px-7 py-4 text-center text-[17px] font-semibold leading-snug tracking-[-0.02em] transition-colors ${tones[tone]} ${className}`}>
       {children}
+      {arrow && <span aria-hidden="true">↗</span>}
     </TrackedAnchor>
+  )
+}
+
+// 見出しの最後に日本語をひとこと添える（飾りなので読み上げない）
+export function Head({ children, jp, light = false, className = '' }: { children: ReactNode; jp?: string; light?: boolean; className?: string }) {
+  return (
+    <h2 className={`t-h2 ${className}`}>
+      {children}
+      {jp && <span aria-hidden="true" lang="ja" className={`ml-[0.9em] inline-block font-jp text-[15px] leading-none tracking-normal md:text-[20px] ${light ? 'text-white' : 'text-accent'}`}>{jp}</span>}
+    </h2>
   )
 }
 
 export function TextLink({ href, children, light = false, id = 'text_link', placement = 'page', lpEvent, className = '' }: { href: string; children: string; light?: boolean; id?: string; placement?: string; lpEvent?: LpEvent; className?: string }) {
   return (
-    <TrackedAnchor href={href} ctaId={id} ctaText={children} placement={placement} lpEvent={lpEvent} className={`group inline-flex min-h-[44px] items-center gap-2 text-[16px] font-medium underline decoration-1 underline-offset-[6px] transition-colors ${light ? 'text-white decoration-white/50 hover:decoration-white' : 'text-ink decoration-ink/35 hover:text-accent hover:decoration-accent'} ${className}`}>
+    <TrackedAnchor href={href} ctaId={id} ctaText={children} placement={placement} lpEvent={lpEvent} className={`group inline-flex min-h-[44px] items-center gap-2 text-[16px] font-medium underline decoration-1 underline-offset-[6px] transition-colors ${light ? 'text-white decoration-white/50 hover:decoration-white' : 'text-ink decoration-ink/35 hover:text-accent-deep hover:decoration-accent'} ${className}`}>
       {children}
       <span aria-hidden="true" className="transition-transform group-hover:translate-x-1 motion-reduce:transform-none">
         {href.startsWith('http') ? '↗' : '→'}
@@ -68,8 +78,8 @@ export function Footer() {
       <div className={wrap}>
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
-            <Logo light />
-            <p className="mt-5 max-w-[20em] text-[17px] leading-[1.5] text-white/75">{BRAND_LINE}</p>
+            <p aria-hidden="true" className="t-num text-[clamp(64px,8vw,120px)]">Faise<br />Tokyo</p>
+            <p className="mt-7 max-w-[20em] text-[17px] leading-[1.5] text-white/75">{BRAND_LINE}</p>
           </div>
           {groups.map((g) => (
             <nav key={g.h} aria-label={g.h} className="lg:col-span-2 lg:last:col-span-3">
@@ -85,7 +95,7 @@ export function Footer() {
           ))}
         </div>
         <div className="mt-16 flex flex-col gap-3 border-t border-white/20 pt-6 text-[14px] text-white/65 md:flex-row md:justify-between">
-          <p>Faise Tokyo is a brand of Faise Inc. (株式会社Faise), 4-18-25 Oi, Shinagawa-ku, Tokyo 140-0014, Japan</p>
+          <p>Faise Tokyo is a brand of Faise Inc. (株式会社Faise), 4-18-25 Oi, Shinagawa-ku, Tokyo 140-0014, Japan. Black-and-white photos are illustrative.</p>
           <p className="flex gap-6">
             <Link href={`${LP_PATH}/privacy`} className="hover:text-white">Privacy</Link>
             <span>© {copyrightYear()} Faise Inc.</span>
@@ -96,12 +106,12 @@ export function Footer() {
   )
 }
 
-export function FaqRows({ items }: { items: { q: string; a: string }[] }) {
+export function FaqRows({ items, bare = false }: { items: { q: string; a: string }[]; bare?: boolean }) {
   return (
-    <div className="border-t border-ink/80">
+    <div className={bare ? '' : 'border-t border-line'}>
       {items.map((f) => (
         <details key={f.q} className="group border-b border-line">
-          <summary className="flex cursor-pointer list-none items-start justify-between gap-6 py-5 text-[18px] font-medium leading-[1.4] tracking-[-0.012em] hover:text-accent [&::-webkit-details-marker]:hidden">
+          <summary className="flex cursor-pointer list-none items-start justify-between gap-6 py-4 text-[17px] font-medium leading-[1.4] tracking-[-0.012em] hover:text-accent-deep [&::-webkit-details-marker]:hidden">
             {f.q}
             <span aria-hidden="true" className="relative mt-1.5 h-4 w-4 shrink-0">
               <span className="absolute left-0 top-[7px] h-[1.5px] w-4 bg-current" />

@@ -104,7 +104,7 @@ function CoverThumb({ g }: { g: Guide }) {
     return (
       <TypographicCover variant={coverVariant(g.slug)}>
         <p className="text-[15px] font-medium">{BRAND}</p>
-        <p className="text-[22px] font-semibold leading-[1.18] tracking-[-0.028em]">{g.h1}</p>
+        <p className="text-[22px] font-head leading-[1.18] !tracking-[-0.02em]">{g.h1}</p>
       </TypographicCover>
     )
   }
@@ -187,15 +187,15 @@ export default function JapanGuidePage({ params }: { params: { slug: string } })
             <GuideBreadcrumb current={g.h1} />
 
             {g.thumbnail || ogImage ? (
-              <h1 className="text-balance text-[clamp(32px,4.4vw,54px)] font-semibold leading-[1.08] tracking-[-0.04em]">{g.h1}</h1>
+              <h1 className="text-balance text-[clamp(32px,4.4vw,54px)] font-head leading-[1.08]">{g.h1}</h1>
             ) : typed ? (
               <TypographicCover variant={coverVariant(g.slug)} className="mt-6">
                 <p className="text-[15px] font-medium">{BRAND}</p>
-                <h1 className="text-balance text-[clamp(28px,3.8vw,44px)] font-semibold leading-[1.1] tracking-[-0.035em]">{g.h1}</h1>
+                <h1 className="text-balance text-[clamp(28px,3.8vw,44px)] font-head leading-[1.1]">{g.h1}</h1>
               </TypographicCover>
             ) : (
               <>
-                <h1 className="text-balance text-[clamp(32px,4.4vw,54px)] font-semibold leading-[1.08] tracking-[-0.04em]">{g.h1}</h1>
+                <h1 className="text-balance text-[clamp(32px,4.4vw,54px)] font-head leading-[1.08]">{g.h1}</h1>
                 {typeof g.cover === 'string' && <GuideFigure img={g.cover} priority />}
               </>
             )}

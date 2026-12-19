@@ -8,6 +8,8 @@ const config: Config = {
         sans: ['var(--font-noto)', 'var(--font-inter)', 'sans-serif'],
         inter: ['var(--font-inter)', 'sans-serif'],
         display: ['var(--font-display)', 'Impact', 'sans-serif'],
+        head: ['var(--font-head)', 'Helvetica Neue', 'Arial', 'sans-serif'],
+        jp: ['var(--font-jp)', 'Hiragino Sans', 'Yu Gothic', 'sans-serif'],
         mincho: ['var(--font-mincho)', 'var(--font-noto)', 'serif'],
       },
       colors: {
@@ -24,11 +26,12 @@ const config: Config = {
         washi: 'rgb(var(--c-washi, 238 236 231) / <alpha-value>)',
         sumi: 'rgb(var(--c-sumi, 29 27 26) / <alpha-value>)',
         // Faise Tokyo（英語サイト）
-        paper: '#F8F8F6',
-        ink: '#111111',
-        mute: '#666666',
-        line: '#DEDED9',
-        accent: { DEFAULT: '#2046F5', deep: '#1636C9' },
+        paper: '#FBFBFA',
+        ink: '#0A0A0A',
+        sand: '#EBEBE8',
+        mute: '#5A5A58',
+        line: '#D6D6D2',
+        accent: { DEFAULT: '#E8000B', deep: '#C20009' },
         blue: {
           500: '#3b82f6',
           600: '#2563eb',

@@ -2,7 +2,7 @@ import type { ReactNode } from 'react'
 
 // 英語ガイド用、文字だけの表紙。タイトルは呼び出し側の見出し（h1 / h2）として載せる。
 // variant はスラッグから決める背景色の違いだけで、記事にない文言は足さない。
-const TONES = ['bg-paper text-ink', 'bg-ink text-white', 'bg-paper text-ink', 'bg-accent text-white']
+const TONES = ['bg-sand text-ink', 'bg-ink text-white', 'bg-sand text-ink', 'bg-accent text-white']
 
 export function coverVariant(slug: string) {
   let n = 0

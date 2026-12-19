@@ -4,6 +4,8 @@ import type { ReactNode } from 'react'
 import { BRAND, LP_PATH, casePath, cases } from '@/lib/faise-tokyo'
 import type { PageMeta } from '@/lib/tokyo-pages'
 import { ORG_ID, SITE_URL } from '@/lib/site'
+import { photos, type Photo } from '@/lib/tokyo-photos'
+import { PhotoFill } from './CaseVisual'
 import { FinalCta, OG_IMAGE } from './Home'
 import Header from './Header'
 import { Footer, keepHyphens, wrap } from './ui'
@@ -48,9 +50,24 @@ export function Breadcrumb({ items }: { items: { name: string; path: string }[] 
   )
 }
 
+// 下層ページの見出しに添える写真（イメージ）。事例は本文ですぐ実物を見せるので付けない
+const heroPhoto: Record<string, Photo> = {
+  [`${LP_PATH}/about`]: photos.desk,
+  [`${LP_PATH}/faq`]: photos.shop,
+  [`${LP_PATH}/reviews`]: photos.city,
+  [`${LP_PATH}/services`]: photos.set,
+  [`${LP_PATH}/influencer-marketing`]: photos.creator,
+  [`${LP_PATH}/services/japanese-localization`]: photos.shop,
+  [`${LP_PATH}/services/japan-ads-management`]: photos.crew,
+  [`${LP_PATH}/services/japan-pr-crowdfunding`]: photos.gadget,
+  [`${LP_PATH}/services/amazon-japan-rakuten`]: photos.power,
+  '/en/agency-partners': photos.city,
+}
+
 export default function SubPage({ page: p, lead, ld = [], pageType = 'WebPage', cta = true, heroExtra, children }: { page: PageMeta; lead?: string; ld?: Record<string, unknown>[]; pageType?: string; cta?: boolean; heroExtra?: ReactNode; children: ReactNode }) {
   const url = `${SITE_URL}${p.path}`
   const crumbs = [{ name: BRAND, path: LP_PATH }, ...(p.parent ? [p.parent] : []), { name: p.crumb, path: p.path }]
+  const photo = heroPhoto[p.path]
   const graph = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -64,12 +81,17 @@ export default function SubPage({ page: p, lead, ld = [], pageType = 'WebPage', 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(graph) }} />
       <Header />
       <main id="main" className="bg-white text-ink">
-        <header className="bg-paper pb-14 pt-[96px] md:pb-24 md:pt-[136px] print:py-12">
+        <header className={`bg-paper pt-[96px] md:pt-[128px] print:py-12 ${photo ? '' : 'pb-14 md:pb-20'}`}>
           <div className={wrap}>
             <Breadcrumb items={crumbs} />
-            <h1 className="mt-7 max-w-[17em] text-balance text-[clamp(36px,5.2vw,76px)] font-semibold leading-[1.04] tracking-[-0.042em]">{keepHyphens(p.h1)}</h1>
+            <h1 className="mt-7 max-w-[13em] text-balance text-[clamp(42px,6.6vw,104px)] font-head leading-[0.96]">{keepHyphens(p.h1)}</h1>
             {lead && <p className="t-lead mt-7 max-w-[42em] text-[#3D3D3D]">{lead}</p>}
             {heroExtra}
+            {photo && (
+              <div className="relative mt-10 h-[240px] overflow-hidden sm:h-[380px] md:mt-14 lg:h-[520px] print:hidden">
+                <PhotoFill p={photo} priority sizes="(min-width: 1480px) 1400px, 100vw" />
+              </div>
+            )}
           </div>
         </header>
         {children}
@@ -89,8 +111,8 @@ export function Block({ id, title, children, tint = false }: { id?: string; titl
   return (
     <section id={id} className={`py-14 md:py-24 print:break-inside-avoid print:py-9 ${tint ? 'bg-paper' : 'bg-white'}`}>
       <div className={`${wrap} grid gap-7 lg:grid-cols-12`}>
-        <h2 className="text-balance text-[clamp(26px,2.8vw,40px)] font-semibold leading-[1.1] tracking-[-0.035em] lg:col-span-4">{title}</h2>
-        <div className="text-[17px] leading-[1.65] text-[#333] lg:col-span-8">{children}</div>
+        <h2 className="text-balance text-[clamp(28px,3.1vw,46px)] font-head leading-[1.02] lg:col-span-4">{title}</h2>
+        <div className="text-[17px] leading-[1.65] text-[#2B2B2A] lg:col-span-8">{children}</div>
       </div>
     </section>
   )
@@ -98,7 +120,7 @@ export function Block({ id, title, children, tint = false }: { id?: string; titl
 
 export function Lines({ items, two = false }: { items: string[]; two?: boolean }) {
   return (
-    <ul className={`border-t border-ink text-[18px] ${two ? 'sm:grid sm:grid-cols-2 sm:gap-x-8' : ''}`}>
+    <ul className={`border-t-2 border-ink text-[18px] ${two ? 'sm:grid sm:grid-cols-2 sm:gap-x-8' : ''}`}>
       {items.map((t) => (
         <li key={t} className="border-b border-line py-4 leading-[1.45] text-ink">
           {t}
@@ -110,10 +132,10 @@ export function Lines({ items, two = false }: { items: string[]; two?: boolean }
 
 export function Steps({ items }: { items: { title: string; body: string }[] }) {
   return (
-    <ol className="border-t border-ink">
+    <ol className="border-t-2 border-ink">
       {items.map((s) => (
         <li key={s.title} className="grid gap-1 border-b border-line py-5 sm:grid-cols-[1fr_1.7fr] sm:gap-8">
-          <h3 className="text-[19px] font-semibold leading-[1.35] tracking-[-0.018em] text-ink">{s.title}</h3>
+          <h3 className="text-[19px] font-head leading-[1.35] !tracking-[-0.02em] text-ink">{s.title}</h3>
           <p className="text-[16px] leading-[1.6] text-mute">{s.body}</p>
         </li>
       ))}
@@ -136,13 +158,13 @@ export function Stats({ items }: { items: { value: string; label: string }[] }) 
 
 export function LinkRows({ items }: { items: { title: string; body?: string; href: string }[] }) {
   return (
-    <ul className="border-t border-ink">
+    <ul className="border-t-2 border-ink">
       {items.map((l) => (
         <li key={l.href + l.title} className="border-b border-line">
           <Link href={l.href} className="group grid gap-1 py-5 sm:grid-cols-[1fr_1.4fr_24px] sm:gap-8">
-            <span className="text-[19px] font-semibold leading-[1.35] tracking-[-0.018em] text-ink group-hover:text-accent">{l.title}</span>
+            <span className="text-[19px] font-head leading-[1.35] !tracking-[-0.02em] text-ink group-hover:text-accent-deep">{l.title}</span>
             <span className="text-[16px] leading-[1.55] text-mute">{l.body}</span>
-            <span aria-hidden="true" className="hidden text-[20px] text-ink group-hover:text-accent sm:block">
+            <span aria-hidden="true" className="hidden text-[20px] text-ink group-hover:text-accent-deep sm:block">
               →
             </span>
           </Link>
@@ -154,7 +176,7 @@ export function LinkRows({ items }: { items: { title: string; body?: string; hre
 
 export function Facts({ items }: { items: { k: string; v: string }[] }) {
   return (
-    <dl className="border-t border-ink">
+    <dl className="border-t-2 border-ink">
       {items.map((c) => (
         <div key={c.k} className="grid gap-1 border-b border-line py-4 sm:grid-cols-[180px_1fr]">
           <dt className="text-mute">{c.k}</dt>

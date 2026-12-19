@@ -19,7 +19,8 @@ export const PRICING_HREF = `${LP_PATH}#pricing`
 
 export const CTA = {
   book: 'Book a 15-minute call with Haruto',
-  bookShort: 'Book a Call',
+  bookShort: 'Book a call',
+  bookHero: 'Book a 15-min call',
   results: 'Explore our results',
   video: 'Request a free 2-minute Japan video review',
 }
@@ -48,8 +49,8 @@ export const nav = [
 
 export const hero = {
   eyebrow: 'Tokyo-based · Founder-led · English-speaking',
-  h1: ['Grow your sales in Japan.', 'Without building a local team.'],
-  sub: 'We help global beauty and consumer tech brands grow in Japan through local creators, paid media, and e-commerce optimization. Our Tokyo team works directly with you in English, from strategy to execution.',
+  h1: ['Grow your brand', 'in Japan.'],
+  sub: 'Your Tokyo-based growth team for creators, paid media and e-commerce.',
   trust: 'Founded by a former Sony and Katana marketer.',
 }
 

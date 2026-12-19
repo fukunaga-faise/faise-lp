@@ -23,7 +23,7 @@ export function GuideBreadcrumb({ current }: { current?: string }) {
 export function FitCheckBox() {
   return (
     <div className="mt-20 bg-accent px-6 py-10 text-white md:px-12 md:py-14">
-      <h2 className="text-[clamp(26px,3vw,40px)] font-semibold leading-[1.1] tracking-[-0.035em]">How does your product read in Japan?</h2>
+      <h2 className="text-[clamp(26px,3vw,40px)] font-head leading-[1.1]">How does your product read in Japan?</h2>
       <p className="mt-4 max-w-[38em] text-[17px] leading-[1.6] text-white/90">Send us a product page. We’ll reply within 2 business days with a free 2-minute video review from our Tokyo team.</p>
       <div className="mt-7 flex flex-wrap gap-x-8 gap-y-3 text-[16px] font-medium">
         <Link href={VIDEO_HREF} className="underline underline-offset-[6px]">Get a free video review →</Link>
@@ -53,7 +53,7 @@ export function CaseStudyBlock() {
       <Image src="/images/japan-ninja/web/case-cyspera.webp" alt="Cyspera Intensive Pigment Corrector by scientis" width={302} height={800} className="h-auto w-[64px] shrink-0 self-center md:w-[76px]" />
       <div>
         <p className="text-[15px] text-mute">Case study: Cyspera by scientis, Switzerland</p>
-        <p className="mt-2 text-[22px] font-semibold leading-[1.25] tracking-[-0.025em]">10,000+ skincare units sold within three months of launch in Japan</p>
+        <p className="mt-2 text-[22px] font-head leading-[1.25] !tracking-[-0.02em]">10,000+ skincare units sold within three months of launch in Japan</p>
         <p className="mt-2 text-[16px] leading-[1.6] text-mute">Localization, the Japanese online store, ad creatives and campaigns, creators and fulfillment.</p>
         <Link href={casePath('cyspera')} className="mt-3 inline-block text-[16px] font-medium text-accent underline underline-offset-4">Read the case study</Link>
       </div>

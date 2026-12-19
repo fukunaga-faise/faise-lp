@@ -12,10 +12,10 @@ const src = readFileSync(join(root, 'src/lib/japan-guides.ts'), 'utf8')
 const GUIDES = [...src.matchAll(/^ {4}slug: '([^']+)',[\s\S]*?^ {4}h1:\s*'([^']+)'/gm)].map((m) => [m[1], m[2]])
 
 const TONES = [
-  ['#F8F8F6', '#111111', '#2046F5'],
-  ['#111111', '#FFFFFF', '#FFFFFF'],
-  ['#F8F8F6', '#111111', '#2046F5'],
-  ['#2046F5', '#FFFFFF', '#FFFFFF'],
+  ['#EBEBE8', '#0A0A0A', '#E8000B'],
+  ['#0A0A0A', '#FFFFFF', '#E8000B'],
+  ['#EBEBE8', '#0A0A0A', '#E8000B'],
+  ['#E8000B', '#FFFFFF', '#FFFFFF'],
 ]
 function variant(slug) {
   let n = 0
@@ -43,8 +43,8 @@ function svg(slug, title) {
   const size = lines.length > 3 ? 58 : 70
   const gap = Math.round(size * 1.1)
   const y0 = 566 - (lines.length - 1) * gap
-  const text = lines.map((l, i) => `<text x="72" y="${y0 + i * gap}" font-family="${FONT}" font-size="${size}" font-weight="600" letter-spacing="${-size * 0.035}" fill="${fg}">${esc(l)}</text>`).join('')
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><rect width="1200" height="630" fill="${bg}"/><rect x="72" y="68" width="18" height="18" fill="${mark}"/><text x="106" y="86" font-family="${FONT}" font-size="24" font-weight="600" fill="${fg}">FAISE TOKYO</text>${text}</svg>`
+  const text = lines.map((l, i) => `<text x="72" y="${y0 + i * gap}" font-family="${FONT}" font-size="${size}" font-weight="800" letter-spacing="${-size * 0.04}" fill="${fg}">${esc(l)}</text>`).join('')
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><rect width="1200" height="630" fill="${bg}"/><circle cx="82" cy="77" r="12" fill="${mark}"/><text x="108" y="86" font-family="${FONT}" font-size="25" font-weight="900" letter-spacing="-0.4" fill="${fg}">FAISE TOKYO</text>${text}</svg>`
 }
 
 mkdirSync(outDir, { recursive: true })
