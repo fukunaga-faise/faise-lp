@@ -52,16 +52,16 @@ export function Breadcrumb({ items }: { items: { name: string; path: string }[] 
 
 // 下層ページの見出しに添える写真（イメージ）。事例は本文ですぐ実物を見せるので付けない
 const heroPhoto: Record<string, Photo> = {
-  [`${LP_PATH}/about`]: photos.desk,
+  [`${LP_PATH}/about`]: photos.city,
   [`${LP_PATH}/faq`]: photos.shop,
-  [`${LP_PATH}/reviews`]: photos.city,
+  [`${LP_PATH}/reviews`]: photos.tower,
   [`${LP_PATH}/services`]: photos.set,
   [`${LP_PATH}/influencer-marketing`]: photos.creator,
   [`${LP_PATH}/services/japanese-localization`]: photos.shop,
   [`${LP_PATH}/services/japan-ads-management`]: photos.crew,
   [`${LP_PATH}/services/japan-pr-crowdfunding`]: photos.gadget,
   [`${LP_PATH}/services/amazon-japan-rakuten`]: photos.power,
-  '/en/agency-partners': photos.city,
+  '/en/agency-partners': photos.tower,
 }
 
 export default function SubPage({ page: p, lead, ld = [], pageType = 'WebPage', cta = true, heroExtra, children }: { page: PageMeta; lead?: string; ld?: Record<string, unknown>[]; pageType?: string; cta?: boolean; heroExtra?: ReactNode; children: ReactNode }) {

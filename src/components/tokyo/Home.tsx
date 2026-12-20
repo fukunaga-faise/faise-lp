@@ -81,8 +81,8 @@ function HeroSection() {
             </div>
           </div>
           {/* 円と人物は同じ枠に置き、比率で位置を決める（枠の下端で切れる） */}
-          <div className="relative -mx-5 mt-2 aspect-[860/691] overflow-hidden md:mx-auto md:max-w-[720px] lg:absolute lg:bottom-0 lg:right-0 lg:mt-0 lg:h-[96%] lg:max-w-none">
-            <span aria-hidden="true" className="absolute left-[0.8%] top-[0.4%] aspect-square w-[92.9%] rounded-full bg-accent" />
+          <div className="relative -mx-5 mt-2 aspect-[830/700] overflow-hidden md:mx-auto md:max-w-[720px] lg:absolute lg:bottom-0 lg:right-0 lg:mt-0 lg:h-[96%] lg:max-w-none">
+            <span aria-hidden="true" className="absolute left-0 top-0 aspect-square w-[83.6%] rounded-full bg-accent" />
             <Image src={photos.figure.src} alt={photos.figure.alt} fill priority sizes="(min-width: 1024px) 60vw, 100vw" className="object-cover object-bottom" />
           </div>
         </div>
@@ -410,7 +410,7 @@ function AgencySection() {
     <section id="agencies" className="relative bg-ink text-white on-dark">
       <div className="absolute inset-0 overflow-hidden">
         <PhotoFill p={photos.city} sizes="100vw" decorative />
-        <div className="absolute inset-0 bg-ink/70" />
+        <div className="absolute inset-0 bg-ink/80" />
       </div>
       <div className={`${wrap} relative py-24 md:py-40`}>
         <h2 className="t-h2 max-w-[12em]">{agency.h2}</h2>
@@ -455,8 +455,9 @@ export function FinalCta() {
       <span id="video-review" data-anchor aria-hidden="true" />
       <div className="absolute inset-x-0 top-0 h-[560px] overflow-hidden lg:h-full">
         {/* PC ではタワーが見出しとフォームの間に見えるよう、写真を左へずらす */}
-        <div className="absolute inset-0 lg:-left-[20%] lg:right-auto lg:w-[125%]"><PhotoFill p={photos.tower} sizes="125vw" /></div>
+        <div className="absolute inset-0 lg:-left-[55%] lg:right-auto lg:w-[125%] lg:[mask-image:linear-gradient(to_right,black_78%,transparent_98%)]"><PhotoFill p={photos.tower} sizes="125vw" /></div>
         <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-ink via-ink/10 to-ink/30 lg:via-transparent" />
+        <div aria-hidden="true" className="absolute inset-y-0 left-0 hidden w-[46%] bg-gradient-to-r from-ink/85 via-ink/60 to-transparent lg:block" />
       </div>
       <div className={`${wrap} relative grid gap-12 py-20 md:py-28 lg:grid-cols-[1fr_minmax(0,600px)] lg:gap-16`}>
         <div className="flex flex-col lg:min-h-[640px]">

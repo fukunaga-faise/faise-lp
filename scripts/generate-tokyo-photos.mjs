@@ -26,12 +26,15 @@ const images = [
 const out = path.resolve(import.meta.dirname, '..', 'public', 'images', 'tokyo', 'photo')
 await mkdir(out, { recursive: true })
 const only = process.argv.slice(2)
+const t0 = Date.now()
 await Promise.all(images.filter(([n]) => !only.length || only.includes(n)).map(async ([name, size, prompt, background]) => {
   try {
-    const res = await fetch('https://api.openai.com/v1/images/generations', { method: 'POST', headers: { Authorization: `Bearer ${KEY}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ model: process.env.IMAGE_MODEL || (background ? 'gpt-image-1.5' : 'gpt-image-2'), prompt: background ? prompt : prompt + BW, size, quality: 'high', ...(background ? { background, output_format: 'png' } : {}) }) })
-    if (!res.ok) throw new Error(`${res.status} ${(await res.json()).error?.code ?? ''}`)
+    const res = await fetch('https://api.openai.com/v1/images/generations', { method: 'POST', headers: { Authorization: `Bearer ${KEY}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ model: process.env.IMAGE_MODEL || 'gpt-image-2.6-sunburst', prompt: background ? prompt : prompt + BW, size, quality: 'high', ...(background ? { background, output_format: 'png' } : {}) }) })
+    if (!res.ok) throw new Error(`${res.status} ${(await res.json()).error?.message ?? ''}`)
     const raw = Buffer.from((await res.json()).data[0].b64_json, 'base64')
-    await sharp(raw).webp({ quality: 84 }).toFile(path.join(out, `${name}.webp`))
-    console.log(name, 'ok')
-  } catch (e) { console.log(name, 'failed', e.message) }
+    // Hero の人物は、赤い円と同じ 830:700 の枠に下ぞろえで置く（Home.tsx の HeroSection と対）
+    const figure = async () => sharp({ create: { width: 1660, height: 1400, channels: 4, background: { r: 0, g: 0, b: 0, alpha: 0 } } }).composite([{ input: await sharp(raw).resize(1800, 1200).extract({ left: 120, top: 0, width: 1660, height: 1200 }).png().toBuffer(), left: 0, top: 200 }])
+    await (background ? await figure() : sharp(raw)).webp({ quality: 84 }).toFile(path.join(out, `${name}.webp`))
+    console.log(name, 'ok', `${Math.round((Date.now() - t0) / 1000)}s`)
+  } catch (e) { console.log(name, 'failed', e.message, e.cause?.code ?? '', `${Math.round((Date.now() - t0) / 1000)}s`) }
 }))
