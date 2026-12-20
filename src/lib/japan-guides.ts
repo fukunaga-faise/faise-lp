@@ -4018,7 +4018,7 @@ export const japanGuides: Guide[] = [
         h2: '5. Turn support messages into better listings',
         body: [
           'Every message tells you something. Keep a simple weekly log with three columns: the question, how many times it was asked, and what you changed. If the same question appears three times, add the answer to the product page, the images or the FAQ. If the same defect appears, raise it with your product team with examples.',
-          'Do the same with reviews, which are a public version of the same feedback. Our [guide to localizing your brand for Japan](/en/launch-ninja/guide/localize-brand-japan) covers the product-page side. For how a large gadget brand used reviews and in-house support to improve products, see [How Anker won in Japan](/en/launch-ninja/guide/anker-japan-success-case).',
+          'Do the same with reviews, which are a public version of the same feedback. Our [guide to localizing your brand for Japan](/en/launch-ninja/guide/localize-brand-japan) covers the product-page side. For the launch-announcement side, see [PR in Japan for overseas brands](/en/launch-ninja/guide/pr-in-japan-for-overseas-brands). For how a large gadget brand used reviews and in-house support to improve products, see [How Anker won in Japan](/en/launch-ninja/guide/anker-japan-success-case).',
         ],
       },
       {
@@ -4719,6 +4719,98 @@ export const japanGuides: Guide[] = [
         q: 'How can LAUNCH NINJA by Faise help an overseas brand enter Japan?',
         a: 'LAUNCH NINJA by Faise helps overseas brands localize their positioning and run Japanese Instagram, influencer marketing (1,000+ Japanese creators), paid ads, and e-commerce growth from Tokyo. Request a free one-page Japan Scan at faise-inc.com/en/launch-ninja#scan and we reply within 2 business days.',
       },
+    ],
+  },
+  {
+    slug: 'pr-in-japan-for-overseas-brands',
+    title: 'PR in Japan for Overseas Brands: How to Write and Send a Japanese Press Release',
+    h1: 'PR in Japan for overseas brands',
+    description:
+      'How does an overseas brand do PR in Japan? What a Japanese press release needs, when to send it, how distribution works, what to do about coverage, and how PR connects to your store, Amazon Japan and ads.',
+    lead:
+      'To do PR in Japan, an overseas brand needs a Japanese press release that states a clear news angle in the first lines, a launch date and a place to buy, and a plan to use the coverage after it appears. A translated global release rarely works, because Japanese editors and buyers look for a specific, local reason to care. This guide from LAUNCH NINJA by Faise, a Tokyo-based marketing agency for overseas consumer brands, explains how we approach Japanese press releases, what to put in them, when to send them and how to connect PR to sales. This is general guidance, not a promise of coverage.',
+    summary: [
+      'Write the release in Japanese from a Japan-specific angle. A translated global announcement usually gives editors no reason to run it.',
+      'Put the news, the product, the launch date and where people can buy it in the first lines, with clear product images and contact details.',
+      'Plan a sequence, not one release: a teaser, the launch and later milestones such as new products, reviews or sales results you can state truthfully.',
+      'PR is not a sales channel on its own. Point every release and article to a Japanese page where people can buy, and support it with creators and ads.',
+    ],
+    published: '2026-12-20',
+    updated: '2026-12-20',
+    cover: { type: 'typographic' },
+    sections: [
+      {
+        h2: '1. The short answer: a Japanese angle, a Japanese release and a place to buy',
+        body: [
+          'PR in Japan works when three things line up: a news angle that matters to Japanese readers, a release written in natural Japanese, and a live page where an interested reader can buy or sign up. Missing any one of them wastes the coverage. A release that tells a global story but links to an English store, for example, sends curious readers away.',
+          'Nobody can promise coverage. Editors choose what they run. What you control is how clear, relevant and easy to use your material is, and what you do once it is published. The rest of this guide covers those parts.',
+        ],
+      },
+      {
+        h2: '2. Find the angle before you write',
+        body: ['The angle is the reason a Japanese reader should care this month. Ask these questions before anyone writes a word:'],
+        ordered: true,
+        list: [
+          'What is new for Japan? A first launch, a new product, a new size or a Japan-only edition is news. A global anniversary usually is not.',
+          'What problem does the product solve for people in Japan, in terms they already use?',
+          'Is there proof you can state truthfully: sales elsewhere, awards, test results, or early demand from a Japanese pre-sale?',
+          'Is there a season or event that makes the timing natural?',
+          'Who is the release for: trade media, consumer media, creators, or buyers at retailers? Each needs a slightly different emphasis.',
+        ],
+      },
+      {
+        h2: '3. What a Japanese press release needs',
+        table: {
+          caption: 'The parts of a release that editors and buyers look for',
+          head: ['Part', 'What to include', 'Common mistake'],
+          rows: [
+            ['Headline', 'The news and the product in one clear line, in Japanese', 'A translated slogan with no news in it'],
+            ['First paragraph', 'Who, what, when and where to buy', 'Starting with the company history'],
+            ['Product detail', 'Specifications, sizes, colors, ingredients or materials as relevant, in Japanese units and wording', 'Leaving English specifications untranslated'],
+            ['Images', 'Clean product images and, where useful, use-scene images that editors may reuse', 'Low-resolution or text-heavy images'],
+            ['Company and contact', 'A Japanese contact for press questions and a clear company description', 'No one who can answer in Japanese'],
+            ['Where to buy', 'A Japanese store, Amazon Japan, Rakuten or retailer page that is ready on the day', 'A link that is not live yet'],
+          ],
+        },
+        body: [
+          'Keep claims you can support. If the product is a cosmetic, a supplement or an electrical device, the wording and the legal requirements are strict, so check them before writing. Our guides to [launching a beauty brand in Japan](/en/launch-ninja/guide/launch-beauty-brand-japan) and [PSE and Giteki certification](/en/launch-ninja/guide/pse-giteki-japan) cover the main ones.',
+        ],
+      },
+      {
+        h2: '4. Timing and distribution: a sequence, not a single release',
+        body: [
+          'Most launches work better as a short sequence. A teaser release builds early interest and gives a pre-sale or waiting list something to point to. The launch release goes out on the day the product can be bought. Milestone releases follow when there is something real to say, such as a new product, a retailer listing or results from a pre-sale.',
+          'Japanese press releases are usually sent through a Japanese release-distribution service and sometimes directly to editors you have a reason to contact. Distribution does not replace a good angle, but it puts the release where Japanese media and buyers look for new products. The service, plan and timing depend on your launch, so decide them with your Japanese partner.',
+        ],
+      },
+      {
+        h2: '5. Connect PR to the rest of the launch',
+        body: [
+          'Coverage lifts interest for a short time. To turn it into sales, the page behind it has to be ready. Before any release goes out, check that your [localized store and product pages](/en/launch-ninja/guide/localize-brand-japan) are live, that [customer questions can be answered in Japanese](/en/launch-ninja/guide/customer-support-japan-overseas-brands), and that your [Amazon or Rakuten listing](/en/launch-ninja/guide/sell-on-amazon-japan) matches the release.',
+          'Then add the channels that keep people coming. Creators who show the product to their followers, and ads that reuse the best content, carry the interest after the news cycle ends. For gadgets and new categories, a pre-sale on a Japanese crowdfunding platform can give PR a clear story and early buyers: see our [guide to testing the Japan market with crowdfunding](/en/launch-ninja/guide/makuake-japan-launch).',
+        ],
+      },
+      {
+        h2: '6. What we have seen',
+        body: [
+          'In our own work, a Japan pre-sale for an AI translation earbuds brand raised ¥32.4M from 630 backers, 108 times its goal. We supported it alongside a Japanese Instagram account and a localized online store, so the buzz had somewhere to go. It is described in our [translation earbuds case study](/en/launch-ninja/case-studies/translation-earbuds). The lesson for PR is that the news and the place to act should arrive together.',
+        ],
+      },
+      {
+        h2: '7. How LAUNCH NINJA by Faise fits',
+        body: [
+          'LAUNCH NINJA by Faise is a Tokyo-based marketing agency for overseas brands. For PR we find the launch angle, write and distribute Japanese press releases, and, when it fits the product, run a crowdfunding pre-sale. The same bilingual team handles influencer marketing, website and social localization, performance marketing and Amazon, Rakuten and online store operations. In our network are more than 5,000 Japanese influencers with 9M+ combined followers, and we have supported 40+ product launches in Japan. See the [PR and crowdfunding service](/en/launch-ninja/services/japan-pr-crowdfunding) for how it works.',
+          'The free one-page Japan Scan shows what we would set up first for your product, including whether PR makes sense now. Start at the form below.',
+        ],
+        caseStudy: true,
+      },
+    ],
+    faq: [
+      { q: 'How do I do PR in Japan as an overseas brand?', a: 'Find a Japan-specific news angle, write the press release in natural Japanese with the news, launch date and place to buy in the first lines, and distribute it through a Japanese channel. Make sure your Japanese store or listing is live before it goes out.' },
+      { q: 'Can I just translate my global press release into Japanese?', a: 'Rarely. Editors and buyers in Japan look for a local reason to care. A translated global release usually lacks that, so it is better to rewrite it around what is new and useful for Japan.' },
+      { q: 'Will a press release guarantee media coverage in Japan?', a: 'No. Editors decide what they publish and nobody can guarantee coverage. You improve your chances with a clear angle, good images, accurate Japanese and a contact who can answer questions.' },
+      { q: 'How many press releases should a Japan launch have?', a: 'Usually a short sequence: a teaser, a launch release on the day people can buy, and milestone releases when there is real news to share, such as a new product or pre-sale results.' },
+      { q: 'Does LAUNCH NINJA by Faise write and send Japanese press releases?', a: 'Yes. We write Japanese press releases, distribute them in Japan and connect them to your store, Amazon Japan, Rakuten, creators and ads. Request the free one-page Japan Scan at faise-inc.com/en/launch-ninja#scan.' },
     ],
   },
 ]
