@@ -4366,6 +4366,361 @@ export const japanGuides: Guide[] = [
       { q: 'How do I start with LAUNCH NINJA by Faise?', a: 'Request the free one-page Japan Scan at faise-inc.com/en/launch-ninja. We reply within 2 business days and outline the first test we would run for your product.' },
     ],
   },
+  // ───────────────────────────────────────────────────────────────
+  {
+    slug: 'blue-bottle-coffee-japan-success-case',
+    title: 'How Blue Bottle Coffee Won in Japan: Lessons for Overseas Brands — LAUNCH NINJA by Faise',
+    h1: 'How Blue Bottle Coffee Won in Japan: Lessons for Overseas Brands',
+    description:
+      'How Oakland-founded Blue Bottle Coffee grew in Japan from its first overseas cafe in Kiyosumi-Shirakawa (2015) to its 10th anniversary. Five reusable Japan market entry lessons from public press releases and leadership interviews, analyzed by LAUNCH NINJA by Faise.',
+    lead:
+      'On February 6, 2015, nearly 100 people lined up in a quiet Tokyo warehouse district called Kiyosumi-Shirakawa—not Shibuya or Ginza—for a cup of pour-over coffee from an Oakland roaster. In this case study from LAUNCH NINJA by Faise, we trace how Blue Bottle Coffee turned a single overseas flagship into a lasting Japanese brand, and distill five practical lessons you can apply to your own Japan launch. (Note: Faise Inc. and LAUNCH NINJA have no relationship or affiliation with Blue Bottle Coffee or Blue Bottle Coffee Japan LLC.)',
+    summary: [
+      'Blue Bottle Coffee opened its **first cafe outside the United States on February 6, 2015, in Kiyosumi-Shirakawa, Tokyo**, entering via a wholly owned subsidiary rather than a license deal.',
+      'Public interviews and press releases point to five pillars: **protecting core product taste**, **avoiding short-term hype**, **community-first store locations**, **keeping the "what" while localizing the "how,"** and **expanding from cafes to at-home products**.',
+      'For overseas brands, the key takeaway is clear: **decide what you will never change before you enter Japan, then give your local team real freedom over how to deliver it.**',
+    ],
+    summaryVariant: 'cards',
+    closing: {
+      title: 'Key takeaways',
+      items: [
+        'Product core — Keep the qualities that define your brand (such as roast profile and craft) instead of diluting them to chase a generic "Japanese taste"',
+        'Market entry structure — Choose a partner or operating model that protects your brand philosophy rather than defaulting to the fastest licensing deal',
+        'PR and messaging — Prioritize depth of understanding over short-term media volume so launch curiosity turns into repeat fans',
+        'Neighborhood and community — Respect local history and build goodwill with nearby residents and creators before chasing mass buzz',
+        'Localized formats — Hold firm on the "what" (brand purpose) while letting local operators invent Japan-first "how" formats—from reservation courses to at-home SKUs',
+      ],
+    },
+    published: '2026-12-20',
+    updated: '2026-12-20',
+    cover: { type: 'typographic' },
+    thumbnail: {
+      src: '/images/guide/en/thumbs/blue-bottle-coffee-japan-success-case.jpg',
+      alt: 'Blue Bottle Coffee Kobe Cafe exterior in Japan with a wooden A-frame sign showing the blue bottle logo',
+      credit: 'Photo: Kazuyuki N / Wikimedia Commons, CC BY-SA 4.0 (resized)',
+      sourceLabel: 'Wikimedia Commons',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:KOBE_CAFE.jpg',
+      licenseLabel: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    },
+    sections: [
+      {
+        h2: '1. Blue Bottle Coffee in Japan at a glance',
+        body: [
+          '**Short answer: Blue Bottle Coffee built a durable brand in Japan by entering through its own subsidiary, keeping its core coffee standards unchanged, choosing neighborhood-rooted locations over pure hype, and letting its Japan team invent locally tailored experiences and at-home products.**',
+          'Founded in 2002 in Oakland, California by James Freeman, Blue Bottle Coffee made Japan its very first international market when it opened the Kiyosumi-Shirakawa Roastery & Cafe in Tokyo on February 6, 2015. In 2025, the brand celebrated its 10th anniversary in Japan, and as of December 2026 its official Japan cafe directory lists locations across Tokyo, Kanagawa, Gunma, Nagoya, Kyoto, Osaka, Kobe, and Fukuoka.',
+          'Many overseas food, beverage, and lifestyle brands open in Tokyo with a loud first month and quietly disappear two years later. Blue Bottle avoided that boom-and-bust trap—and the decisions its founder and Japan leadership documented in public interviews offer a rare, concrete playbook for any overseas brand planning a [Japan market entry](/en/launch-ninja/guide/japan-market-entry).',
+        ],
+        facts: {
+          caption: 'Blue Bottle Coffee in Japan: verified public milestones',
+          items: [
+            {
+              value: '2002',
+              label: 'Founded by James Freeman in Oakland, California',
+              source: 'Blue Bottle Coffee Japan 10th Anniversary release (PR TIMES, Jan 2025)',
+              href: 'https://prtimes.jp/main/html/rd/p/000000101.000048883.html',
+            },
+            {
+              value: 'Feb 6, 2015',
+              label: 'Opened first overseas location: Kiyosumi-Shirakawa Roastery & Cafe in Tokyo',
+              source: 'Blue Bottle Coffee Japan Press Release (Feb 2015)',
+              href: 'https://store.bluebottlecoffee.jp/pages/press-releases-2015',
+            },
+            {
+              value: 'Sep 2017',
+              label: 'Nestlé acquired a 68% stake, bringing Blue Bottle into the Nestlé Group',
+              source: 'Blue Bottle Coffee Japan Press Release (Sep 2017)',
+              href: 'https://store.bluebottlecoffee.jp/pages/press-releases-2017',
+            },
+            {
+              value: 'Mar 2018',
+              label: 'Opened Kyoto Cafe (8th store in Japan, 1st in Kansai) in a renovated 100+ year old machiya townhouse',
+              source: 'Blue Bottle Coffee Japan Press Release (Feb 2018)',
+              href: 'https://store.bluebottlecoffee.jp/pages/press-releases-2018',
+            },
+          ],
+        },
+      },
+      {
+        h2: '2. Why Japan came first—and why Blue Bottle turned down licensing deals',
+        body: [
+          '**Short answer: Japan was not a random export target; founder James Freeman was directly inspired by Japanese kissaten (喫茶店, traditional coffeehouses) and chose a wholly owned subsidiary so local partners could not water down the product.**',
+          'According to Blue Bottle Coffee Japan’s official 6th anniversary blog, Freeman toured Tokyo’s traditional kissaten in 2008 and came away deeply influenced by their craft, attention to detail, and hospitality. In a February 2015 interview with ITmedia Business Online, he explained that Japan’s high standards for service and hospitality made it the natural place to grow Blue Bottle’s business.',
+          'Before launching in 2015, Blue Bottle received numerous licensing inquiries from Japanese companies. Yet Freeman told CafeSnap in 2017 that the company deliberately set up its own Japanese subsidiary (Blue Bottle Coffee Japan LLC) instead of licensing the brand, so it could keep serving the coffee it believed in.',
+          'Former Blue Bottle Coffee Japan head Saki Igawa elaborated in a 2022 Forbes JAPAN interview: many licensing pitches started with variations of "If you want this to become a hit in Japan, you should change this part." Without understanding the brand’s essence, premature localization would have turned Blue Bottle into just another coffee chain.',
+        ],
+        quote:
+          'We believed that entering Japan—with its strong spirit of service and hospitality—would help Blue Bottle Coffee’s business grow. — Founder James Freeman (ITmedia Business Online, 2015)',
+        callout: {
+          kind: 'point',
+          title: 'Why your entry structure shapes your brand',
+          text: '**Who operates your brand in Japan determines whether your product core survives contact with the market.** If you do not open a subsidiary, make sure your partner agreement clearly defines what is non-negotiable before signing.',
+        },
+      },
+      {
+        h2: '3. Timeline: from Kiyosumi-Shirakawa to a 10-year Japan footprint',
+        body: [
+          '**Short answer: Blue Bottle built its Japanese presence in deliberate layers—first proving the physical cafe experience, then adding online beans, expanding to Kansai, and finally launching Japan-first formats and at-home products.**',
+          'Looking at the official press releases from 2015 through 2025, notice how little the brand rushed. Online retail came more than a year after the first cafe; its first Kansai store arrived three years in; and its Japan-first instant coffee launched nearly five years after debut.',
+        ],
+        steps: [
+          {
+            title: 'February 2015 — First overseas cafe in Kiyosumi-Shirakawa, Tokyo',
+            text: 'Opened Kiyosumi-Shirakawa Roastery & Cafe on February 6, 2015. Nearly 100 people lined up on opening morning.',
+          },
+          {
+            title: 'April 2016 — Japan online store launches',
+            text: 'Began shipping whole coffee beans online within 48 hours of roasting, extending the cafe ritual into customers’ homes.',
+          },
+          {
+            title: 'September 2017 — Nestlé Group partnership',
+            text: 'Announced that Nestlé would acquire a 68% stake, giving Blue Bottle backing for longer-term global and Japanese expansion.',
+          },
+          {
+            title: 'March 2018 — Kansai debut in Kyoto',
+            text: 'Opened Kyoto Cafe near Nanzenji (its 8th Japanese store) inside a renovated traditional machiya townhouse over 100 years old.',
+          },
+          {
+            title: 'October 2019 — Flagship renewal and Japan-first instant coffee',
+            text: 'Reopened Kiyosumi-Shirakawa as a flagship cafe under the theme "from trend to culture," and launched Blue Bottle Instant Coffee in Japan ahead of global markets.',
+          },
+          {
+            title: 'March–April 2021 — Japan-led innovations and collaborations',
+            text: 'Opened the reservation-only coffee course floor "The Lounge -Kyoto-" (world’s first course menu for the brand) and partnered with NIGO®’s HUMAN MADE alongside the Shibuya Cafe launch.',
+          },
+          {
+            title: '2022–2025 — Coffee Truck, nationwide footprint, and 10th anniversary',
+            text: 'Launched the Blue Bottle Coffee Truck in Toyosu Park (2022), reached 25 Japanese cafes by September 2022 (Forbes JAPAN), and celebrated 10 years in Japan in February 2025.',
+          },
+        ],
+        image: {
+          src: '/images/guide/blue-bottle-coffee-japan-success-case/kiyosumi-shirakawa-opening-2015.jpg',
+          alt: 'Customers lining up outside Blue Bottle Coffee Kiyosumi-Shirakawa Roastery and Cafe in Tokyo during its opening weekend in February 2015, surrounded by congratulatory flower stands',
+          caption: 'Opening weekend at Blue Bottle Coffee Kiyosumi-Shirakawa Roastery & Cafe in Tokyo (February 8, 2015)',
+          width: 1600,
+          height: 1067,
+          creditText: 'Photo: Nesnad / Wikimedia Commons (CC BY-SA 3.0, resized)',
+          creditUrl: 'https://commons.wikimedia.org/wiki/File:Bluebottlejapan-opening-outsidebuilding-feb8-2015.jpg',
+          licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/',
+        },
+      },
+      {
+        h2: '4. Five reasons Blue Bottle Coffee resonated in Japan',
+        body: [
+          '**Short answer: Blue Bottle combined five disciplined habits—holding its taste standards, trading viral hype for deep storytelling, putting neighborhood communities first, separating "what" from "how," and turning cafe fans into at-home buyers.**',
+          '**Lesson 1: Keep your core product standards instead of chasing "average Japanese taste"**',
+          'When Blue Bottle entered Japan, lighter specialty roasts were still unfamiliar to mainstream drinkers used to traditional dark-roasted coffee. Rather than altering its roast profile to blend in, the brand kept its flavor standards intact and focused on helping customers understand why it tasted that way. Trying to please everyone on day one often erases the exact reason early adopters care about an overseas brand.',
+          '**Lesson 2: Choose deep storytelling over engineered viral hype**',
+          'Before joining Blue Bottle, Saki Igawa had handled PR for another US food brand’s Japan debut (Auntie Anne’s in 2010), where a huge initial media boom led to fast brand fatigue. Drawing on that experience, she explained in Forbes JAPAN and ProSharing that Blue Bottle deliberately avoided flashy buzz stunts and set PR KPIs around **quality and depth of coverage** rather than raw clip counts. Even with lines out the door on opening day, Freeman later credited the Japan team for refusing to let Blue Bottle become a passing trend.',
+          '**Lesson 3: Build "community first" in every neighborhood**',
+          'Igawa described Blue Bottle’s store philosophy as "community first"—asking how each cafe fits into its street’s history and daily life. Instead of inviting press first, the team welcomed local residents ahead of media coverage and hosted neighborhood gatherings like farmers markets. Ahead of the Kiyosumi-Shirakawa opening, local neighbors even coordinated with a nearby kimono shop to dress visiting US team members in kimono for the pre-opening reception. That same respect shaped Kyoto Cafe’s renovation of a 100-year-old machiya (京町屋).',
+          '**Lesson 4: Protect the "what," and let Japan design the "how"**',
+          'One of the most useful management lines from Igawa’s Forbes JAPAN interview is what she told founder James Freeman: **"Tell me the what, and I will figure out the how."** When headquarters suggested removing milk-based drinks so customers would focus on pure coffee, the Japan team knew milk drinks made up a large share of local sales. Rather than rejecting the goal—or breaking the menu—they created **The Lounge -Kyoto-** in March 2021, a reservation-only upstairs space offering the brand’s first coffee course menu anywhere in the world. That same Japan-led creativity produced dedicated coffee vending machines and the 2021 collaboration with NIGO®’s HUMAN MADE.',
+        ],
+        flow: {
+          caption: 'Protecting the "what" while localizing the "how" (from Forbes JAPAN)',
+          items: [
+            { title: 'The "what"', text: 'Share the depth of specialty coffee' },
+            { title: 'Local reality', text: 'Milk drinks drive a major share of Japan sales' },
+            { title: 'The "how"', text: 'Reservation-only lounge in Kyoto Cafe' },
+            { title: 'Result', text: 'World’s first Blue Bottle coffee course' },
+          ],
+        },
+        callout: {
+          kind: 'tip',
+          title: 'How to apply "what vs. how" to localization',
+          text: 'Write down your non-negotiable brand core on one page, then let your Japanese marketing and retail team adapt formats, price tiers, and channels. See our [Japan brand localization guide](/en/launch-ninja/guide/localize-brand-japan) for a step-by-step framework.',
+        },
+      },
+      {
+        h2: '5. Turning a cafe visit into an everyday at-home habit',
+        body: [
+          '**Short answer: Once cafes established trust and word of mouth, Blue Bottle expanded into lower-friction, repeatable formats—online roasted beans, Japan-first instant coffee, and mobile coffee trucks—so fans could buy the brand between cafe visits.**',
+          'A flagship experience is powerful for discovery, but physical stores alone limit how often customers can interact with your brand. In April 2016, Blue Bottle opened its Japanese online store shipping beans within 48 hours of roasting. In October 2019, it went a step further by launching **Blue Bottle Instant Coffee in Japan first**, ahead of global markets, giving busy Japanese consumers an easy way to bring the brand home.',
+          'Notice the sequence: **experience first, convenience second.** If Blue Bottle had launched an instant coffee jar on supermarket shelves in 2015 with no brand story behind it, it would have competed purely on price. Because Japanese consumers already associated the blue bottle logo with craft pour-over cafes, the at-home products carried that trust automatically.',
+          'On the corporate side, Blue Bottle entered the Nestlé Group in September 2017 (68% stake), and in March 2026 Nikkei reported that Centurium Capital agreed to acquire Blue Bottle’s cafe operations from Nestlé. Through those ownership shifts, the Japanese consumer brand built over the past decade has continued operating across major Japanese regions.',
+        ],
+        flow: {
+          caption: 'From flagship experience to everyday touchpoints (from public releases)',
+          items: [
+            { title: 'Flagship cafes', text: 'Hand-poured discovery (2015–)' },
+            { title: 'Online store', text: 'Beans shipped within 48h of roast (2016)' },
+            { title: 'Instant coffee', text: 'Launched first in Japan (2019)' },
+            { title: 'Coffee Truck', text: 'Pop-up reach in Toyosu Park (2022)' },
+          ],
+        },
+        image: {
+          src: '/images/guide/blue-bottle-coffee-japan-success-case/paper-cup-blue-bottle.jpg',
+          alt: 'A kraft paper coffee cup with the blue bottle logo resting on a minimalist table at Blue Bottle Coffee in Shinjuku, Tokyo',
+          caption: 'Blue Bottle Coffee cup at the Shinjuku cafe in Tokyo (February 2025)',
+          width: 1600,
+          height: 1067,
+          creditText: 'Photo: GoToVan / Wikimedia Commons (CC BY 2.0, resized)',
+          creditUrl: 'https://commons.wikimedia.org/wiki/File:Blue_Bottle_Coffee,_Shinjuku,_Tokyo,_Japan_Feb_21_2025.jpg',
+          licenseUrl: 'https://creativecommons.org/licenses/by/2.0/',
+        },
+      },
+      {
+        h2: '6. Translating Blue Bottle’s five moves to your overseas brand',
+        body: [
+          '**Short answer: You do not need a roastery or a wholly owned subsidiary to use Blue Bottle’s playbook—the same five principles apply directly to beauty, fashion, lifestyle, and consumer gadget brands entering Japan online or via retail.**',
+          'Whether you are launching through Japanese e-commerce, Instagram and creators, pop-ups, or retail partners, use the table below to map each Blue Bottle move onto a concrete decision for your own brand.',
+        ],
+        lessons: {
+          caption: 'Five reusable lessons for overseas brands entering Japan',
+          items: [
+            {
+              title: '1. Guard your product core',
+              text: 'Define the 2–3 qualities that make your product distinct and refuse to dilute them during early Japan localization.',
+            },
+            {
+              title: '2. Match partner incentives to brand building',
+              text: 'Choose an operating model where your Japan partner profits from long-term brand equity, not just fast discounting.',
+            },
+            {
+              title: '3. Earn depth before chasing reach',
+              text: 'Seed thoughtful Japanese creators and media who explain your story well before spending heavily on mass awareness.',
+            },
+            {
+              title: '4. Win a specific scene or community first',
+              text: 'Focus your early budget on one tight community, neighborhood, or niche where word of mouth can compound.',
+            },
+            {
+              title: '5. Add lower-friction SKUs after trust is built',
+              text: 'Lead with your flagship hero product, then introduce trial sizes, refills, or everyday formats for repeat purchase.',
+            },
+          ],
+        },
+        table: {
+          caption: 'How to adapt Blue Bottle Coffee’s Japan moves to your brand',
+          head: ['Area', 'What Blue Bottle Coffee did', 'Question to ask for your Japan launch'],
+          rows: [
+            [
+              'Product core',
+              'Kept its specialty roast standards instead of switching to conventional dark roasts',
+              'Which product traits are non-negotiable, and which parts (packaging, guides, sizing) should adapt?',
+            ],
+            [
+              'Entry structure',
+              'Turned down licensing deals that pushed premature changes; built a dedicated Japan team',
+              'Does our Japan partner share our brand vision, or are they only optimizing for short-term volume?',
+            ],
+            [
+              'PR & creators',
+              'Measured PR by depth of storytelling rather than raw impression volume',
+              'Are our Japanese influencers and press explaining why our product is different, or just posting ads?',
+            ],
+            [
+              'Community',
+              'Invited neighbors before press and designed cafes around local history',
+              'Which specific Japanese community or subculture will genuinely care about us first?',
+            ],
+            [
+              'Channel & SKU expansion',
+              'Proved the cafe experience first, then added 48h online beans and Japan-first instant coffee',
+              'Once a Japanese buyer tries our hero product, what makes their second and third purchase effortless?',
+            ],
+          ],
+        },
+        callout: {
+          kind: 'caution',
+          title: 'What NOT to copy blindly',
+          text: 'Opening a wholly owned Japanese subsidiary and flagship retail stores requires heavy upfront capital, local hiring, real estate leases, and years of runway. Most overseas consumer brands—especially in beauty, fashion, and gadgets—get better risk-adjusted results by validating Japanese demand first through localized e-commerce, Japanese Instagram, influencer campaigns, or crowdfunding (such as Makuake) before committing to fixed retail overhead.',
+        },
+      },
+      {
+        h2: '7. Pre-launch checklist: applying these lessons before you enter Japan',
+        body: [
+          '**Short answer: Use this 10-point checklist to separate your non-negotiable brand core from the local formats, messaging, and channels your Japan launch should test first.**',
+        ],
+        checklist: {
+          title: '10 questions to answer before launching in Japan',
+          items: [
+            'Have you written down the 2–3 product or brand qualities that must NOT change in Japan?',
+            'Have you identified which parts of the experience (packaging copy, usage instructions, bundle sizes, payment methods) SHOULD be localized?',
+            'Does your entry model (Exclusive License, Marketing Only, or distributor) give you clear control over brand positioning?',
+            'Are you measuring your first Japan campaign by repeat intent and story comprehension—not just one-week vanity views?',
+            'Have you picked one focused Japanese community, niche, or city scene to win first instead of targeting "all of Japan"?',
+            'Do your Japanese landing page and product descriptions explain why your brand exists in natural Japanese—not literal translation?',
+            'Have you selected Japanese influencers who actually fit your category and can explain your product authentically?',
+            'Do you have a clear hero SKU to build initial trust before expanding your full catalog?',
+            'Have you mapped a second touchpoint (official EC, Amazon/Rakuten, subscription, or gift format) for repeat buyers?',
+            'Are your compliance, import, and labeling checks (such as food sanitation, cosmetics/PMD Act, or radio/electrical marks) confirmed with qualified specialists?',
+          ],
+        },
+      },
+      {
+        h2: '8. How LAUNCH NINJA by Faise can help you launch in Japan',
+        body: [
+          '**Short answer: If you want to build real Japanese demand without the upfront cost of a subsidiary or flagship stores, LAUNCH NINJA by Faise handles Japanese localization, influencer campaigns, paid ads, and full-funnel growth from Tokyo.**',
+          '[LAUNCH NINJA by Faise](/en/launch-ninja) is a Tokyo-based marketing partner for overseas consumer brands, led by founder Haruto Fukunaga (former marketing lead at Katana for Immersive Fort Tokyo, ex-Sony). We specialize in translating what makes an overseas brand special—your "what"—into Japanese creative, creator partnerships, and purchase funnels—the "how"—that Japanese buyers actually trust.',
+          'For example, in our [Cyspera (scientis) Japan launch](/en/launch-ninja/case-studies/cyspera), we handled localization, official e-commerce, paid ads, influencer marketing, and fulfillment coordination, helping the brand sell **10,000+ units in Japan within three months of launch**.',
+          'We offer two straightforward ways to work together (compared in detail in our [Exclusive License vs. Marketing Only guide](/en/launch-ninja/guide/exclusive-license-vs-marketing-only-japan)):',
+        ],
+        list: [
+          '**Marketing Only**: You sell through your own e-commerce store, Amazon Japan, Rakuten, or distributor, while our Tokyo team runs Japanese Instagram, influencer casting and campaigns (1,000+ Japanese influencers), paid ads, and conversion strategy.',
+          '**Exclusive License**: For select brands seeking a dedicated Japan partner, we take on localization, full-funnel marketing, e-commerce operations, and partner-coordinated import/fulfillment.',
+          '**First step — Free Japan Scan**: Request a [free one-page Japan Scan](/en/launch-ninja#scan). Within 2 business days, we share an honest view of your category positioning and the leanest first test to validate Japanese demand.',
+        ],
+        takeaways: {
+          title: 'More Japan market entry case studies',
+          items: [
+            '[How Cocalero Won in Japan: Lessons for Overseas Brands](/en/launch-ninja/guide/cocalero-japan-success-case)',
+            '[How Anker Won in Japan: Lessons for Overseas Brands](/en/launch-ninja/guide/anker-japan-success-case)',
+            '[How Yogibo Won in Japan: Lessons for Overseas Brands](/en/launch-ninja/guide/yogibo-japan-success-case)',
+            '[How Kleiner Feigling Won in Japan: Lessons for Overseas Brands](/en/launch-ninja/guide/kleiner-feigling-japan-success-case)',
+          ],
+        },
+      },
+      {
+        h2: '9. Sources and image credits',
+        body: [
+          'This case study is based exclusively on public press releases, official brand blogs, and reputable media interviews verified as of December 20, 2026. Faise Inc. and LAUNCH NINJA are not affiliated with Blue Bottle Coffee or Blue Bottle Coffee Japan LLC.',
+        ],
+        list: [
+          '[Blue Bottle Coffee Japan Press Release: Kiyosumi-Shirakawa Roastery & Cafe Opening (Feb 3, 2015)](https://store.bluebottlecoffee.jp/pages/press-releases-2015)',
+          '[Blue Bottle Coffee Japan Press Release: Online Store Opening (Apr 2016)](https://store.bluebottlecoffee.jp/pages/press-releases-2016)',
+          '[Blue Bottle Coffee Japan Press Release: Joining the Nestlé Group (Sep 15, 2017)](https://store.bluebottlecoffee.jp/pages/press-releases-2017)',
+          '[Blue Bottle Coffee Japan Press Release: Kyoto Cafe Opening (Feb 2018)](https://store.bluebottlecoffee.jp/pages/press-releases-2018)',
+          '[Blue Bottle Coffee Japan Press Releases: Kiyosumi-Shirakawa Flagship Cafe & Japan-First Instant Coffee (2019)](https://store.bluebottlecoffee.jp/pages/press-releases-2019)',
+          '[Blue Bottle Coffee Japan Press Releases: The Lounge -Kyoto- & HUMAN MADE Collaboration (2021)](https://store.bluebottlecoffee.jp/pages/press-releases-2021)',
+          '[Blue Bottle Coffee Japan Official Blog: 6 YEAR ANNIVERSARY! (Feb 6, 2021)](https://store.bluebottlecoffee.jp/blogs/blog/6-year-anniversary)',
+          '[Blue Bottle Coffee Japan LLC: 10th Anniversary in Japan (PR TIMES, Jan 21, 2025)](https://prtimes.jp/main/html/rd/p/000000101.000048883.html)',
+          '[Blue Bottle Coffee Japan Official Cafe Directory](https://store.bluebottlecoffee.jp/pages/cafes)',
+          '[ITmedia Business Online: Founder James Freeman on Why Entering Japan Was Essential (Feb 12, 2015)](https://www.itmedia.co.jp/makoto/articles/1502/12/news027.html)',
+          '[CafeSnap: Interview with James Freeman and Bryan Meehan (Oct 6, 2017)](https://news.cafesnap.me/article/929)',
+          '[Forbes JAPAN: Behind Blue Bottle’s Japan Expansion — Interview with Saki Igawa (Sep 13, 2022)](https://forbesjapan.com/articles/detail/49824)',
+          '[ProSharing: Former Blue Bottle Coffee Japan Head on Three Brand Strategy Secrets (Nov 14, 2023)](https://circu.co.jp/pro-sharing/mag/article/13309/)',
+          '[Nikkei: Centurium Capital Agrees to Acquire Blue Bottle Coffee Cafe Operations from Nestlé (Mar 5, 2026)](https://www.nikkei.com/article/DGXZQOGM054UC0V00C26A3000000/)',
+          'Thumbnail photo: [Kazuyuki N / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:KOBE_CAFE.jpg) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), resized)',
+          'Kiyosumi-Shirakawa opening photo: [Nesnad / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bluebottlejapan-opening-outsidebuilding-feb8-2015.jpg) ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), resized)',
+          'Shinjuku paper cup photo: [GoToVan / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Blue_Bottle_Coffee,_Shinjuku,_Tokyo,_Japan_Feb_21_2025.jpg) ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), resized)',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'When and where did Blue Bottle Coffee open its first store in Japan?',
+        a: 'Blue Bottle Coffee opened its first location outside the United States on February 6, 2015, in Kiyosumi-Shirakawa (Koto-ku, Tokyo), combining a roastery and cafe in a renovated warehouse.',
+      },
+      {
+        q: 'Why did Blue Bottle Coffee enter Japan with a subsidiary instead of a franchise or license?',
+        a: 'In public interviews with CafeSnap and Forbes JAPAN, founder James Freeman and former Japan head Saki Igawa explained that licensing proposals often pushed early product changes to chase quick popularity. Operating a wholly owned subsidiary let them protect their coffee standards and brand experience.',
+      },
+      {
+        q: 'Did Blue Bottle Coffee change its coffee taste for Japanese consumers?',
+        a: 'No. Rather than shifting its roast profile to match conventional Japanese dark-roast expectations, Blue Bottle kept its core flavor standards intact and focused on communicating its craft while localizing how experiences and formats were delivered.',
+      },
+      {
+        q: 'Do overseas brands need to open physical stores in Japan to succeed like Blue Bottle?',
+        a: 'Not necessarily. While physical cafes were central to a coffee brand, most overseas beauty, fashion, and gadget brands validate Japanese demand more efficiently through localized e-commerce, Japanese Instagram, influencer campaigns, or Makuake crowdfunding before investing in retail stores.',
+      },
+      {
+        q: 'How can LAUNCH NINJA by Faise help an overseas brand enter Japan?',
+        a: 'LAUNCH NINJA by Faise helps overseas brands localize their positioning and run Japanese Instagram, influencer marketing (1,000+ Japanese creators), paid ads, and e-commerce growth from Tokyo. Request a free one-page Japan Scan at faise-inc.com/en/launch-ninja#scan and we reply within 2 business days.',
+      },
+    ],
+  },
 ]
 
 export const japanGuideBySlug = (slug: string) => japanGuides.find((g) => g.slug === slug)
