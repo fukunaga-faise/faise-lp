@@ -29,6 +29,7 @@ const TITLES = [
   ['find-influencers-in-japan-for-brands', 'How to find influencers in Japan for your brand'],
   ['find-distributor-in-japan', 'How to find a distributor or importer in Japan'],
   ['japan-market-entry-agency', 'How to choose the best Japan market entry agency'],
+  ['blue-bottle-coffee-japan-success-case', 'How Blue Bottle Coffee Won in Japan: Lessons for Overseas Brands'],
 ]
 
 function variant(slug) {
