@@ -41,3 +41,9 @@
 - Internal link added from choose-marketing-agency-japan. OG PNG added (only the new one committed), render-guide-covers.mjs and public/llms.txt updated.
 - tsc/build passed; pushed to master (5632b4b); Vercel deployment READY (verified via Vercel connector).
 - Backlog: P4 next (consumer behavior, PR/press releases); P1 influencer examples, TikTok; P2 budget thinking; check CTR of influencer guide (2–4 weeks); Type D for 'japanese tips for content creators'; Type B FAQPage entries for other guides. Note: playbook says 1,000+ creators; site says 5,000+ (update playbook).
+
+## 2026-12-20 (JST, Sun) — P4, Type A: new guide (scheduled run)
+- Added /en/launch-ninja/guide/pr-in-japan-for-overseas-brands ("PR in Japan for overseas brands"), P4. News-angle questions, release anatomy table, teaser/launch/milestone sequence, connecting PR to store/Amazon/ads, translation-earbuds case facts only as published, FAQ (5), CTA via caseStudy block. No prices, no platform or client names.
+- Internal link added from customer-support-japan-overseas-brands. OG PNG added (only the new one committed), render-guide-covers.mjs and public/llms.txt updated.
+- tsc/build passed; pushed to master (49458c2); Vercel deployment READY (verified via Vercel connector).
+- Backlog: P4 consumer behavior / product-category launch guides; P1 influencer examples, TikTok; P2 budget thinking; check CTR of influencer guide (2–4 weeks); Type D for 'japanese tips for content creators'; Type B FAQPage entries for other guides; add link to the new guide from marketing-in-japan. Note: playbook says 1,000+ creators; site says 5,000+ (update playbook).
