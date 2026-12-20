@@ -1,18 +1,21 @@
 import type { Metadata } from 'next'
 import Image, { getImageProps } from 'next/image'
 import {
-  AGENCY_PATH, BOOK_HREF, BRAND, BRAND_LINE, CASES_PATH, CTA, IMG, LP_PATH, VIDEO_HREF,
-  capabilities, casePath, faq, final, founder, founderExperience, founderVideo, hero, lpCases, lpMeta, phases,
-  plans, results, ways, workItem, type CaseStudy, type Work,
+  AGENCY_PATH, BOOK_HREF, BRAND, BRAND_LINE, CTA, IMG, LP_PATH, VIDEO_HREF,
+  capabilities, entry, faq, final, founder, founderExperience, founderVideo, hero, keyResults, lpMeta, phases,
+  plans, ways, workItem, type Work,
 } from '@/lib/faise-tokyo'
 import { FOUNDER_ID, FOUNDER_LINKEDIN_URL, ORG_ID, SITE_URL } from '@/lib/site'
 import TrackedAnchor from '@/components/TrackedAnchor'
 import { photos, type Photo } from '@/lib/tokyo-photos'
-import CaseVisual, { PhotoFill } from './CaseVisual'
-import Gallery, { type Tile as GalleryTile } from './Gallery'
+import { PREVIEW } from '@/lib/preview'
+import { PhotoFill } from './CaseVisual'
+import { CreativePortfolio, CreatorNetwork } from './Creative'
 import Header from './Header'
 import Inquiry from './Inquiry'
 import { Button, FaqRows, Footer, Head, TextLink, keepHyphens, pad, wrap } from './ui'
+import { MissingSlot, PlaceholderTag } from './Placeholder'
+import SelectedWork from './SelectedWork'
 import VideoPlayer from './VideoPlayer'
 
 // FAISE JAPAN の英語トップ（/en/faise-japan）。文言と数字は src/lib/faise-tokyo.ts だけに置く。
@@ -51,7 +54,7 @@ const jsonLd = {
   ],
 }
 
-const TOP_FAQ = [0, 4, 5, 6, 8, 12] // 先に見せる6問：子会社・英語・担当者・費用・単発・成果の測り方
+const TOP_FAQ = [4, 0, 14, 15, 16, 6, 12] // 先に見せる7問：日本語・海外から・販売実績なし・Makuake のみ・担当範囲・費用・成果の測り方
 const faqTop = TOP_FAQ.map((i) => faq[i])
 const faqRest = faq.filter((f) => !faqTop.includes(f))
 
@@ -86,8 +89,11 @@ function HeroSection() {
         </div>
       </div>
       <div className={`${wrap} flex flex-col gap-5 py-5 md:flex-row md:items-center md:justify-between md:gap-10`}>
-        <p className="max-w-[40em] text-[19px] font-semibold leading-[1.3] tracking-[-0.02em] md:text-[22px]">{keepHyphens(hero.sub)}</p>
-        <Button id="hero_book" placement="hero" lpEvent="hero_book_call_click" tone="ink" arrow className="w-full shrink-0 md:w-auto">{CTA.bookHero}</Button>
+        <p className="max-w-[36em] text-[18px] font-semibold leading-[1.35] tracking-[-0.018em] lg:text-[20px]">{keepHyphens(hero.sub)}</p>
+        <div className="flex shrink-0 flex-col gap-3 sm:flex-row md:flex-col lg:flex-row">
+          <Button id="hero_book" placement="hero" lpEvent="hero_book_call_click" tone="ink" arrow>{CTA.bookHero}</Button>
+          <Button id="hero_work" placement="hero" href={`${LP_PATH}#work`} tone="outline">{CTA.explore}</Button>
+        </div>
       </div>
     </section>
   )
@@ -98,87 +104,18 @@ function KeyResults() {
   return (
     <section id="results" aria-label="Key results" className="bg-white">
       <div className={wrap}>
-        <ul className="divide-y divide-ink border-y border-ink md:grid md:grid-cols-[1fr_1.25fr_1fr] md:divide-x md:divide-y-0">
-          {results.slice(0, 3).map((r, i) => (
-            <li key={r.caseSlug}>
-              <TrackedAnchor href={casePath(r.caseSlug)} ctaId={`result_${r.caseSlug}`} ctaText={r.title} placement="results" className={`group flex items-center gap-4 py-5 md:h-full md:flex-col md:items-start md:gap-2 md:py-7 md:pr-3 min-[1360px]:flex-row min-[1360px]:items-center min-[1360px]:gap-5 ${i ? 'md:pl-6 lg:pl-8' : ''}`}>
+        <ul className="divide-y divide-ink border-y border-ink md:grid md:grid-cols-[1fr_1.1fr_1.25fr] md:divide-x md:divide-y-0">
+          {keyResults.map((r, i) => (
+            <li key={r.id}>
+              <TrackedAnchor href={r.href} ctaId={`result_${r.id}`} ctaText={r.title} placement="results" className={`group flex items-center gap-4 py-5 md:h-full md:flex-col md:items-start md:gap-2 md:py-7 md:pr-3 min-[1360px]:flex-row min-[1360px]:items-center min-[1360px]:gap-5 ${i ? 'md:pl-6 lg:pl-8' : ''}`}>
                 <span className="t-num text-[clamp(44px,13.6vw,53px)] md:text-[clamp(52px,5.4vw,84px)] group-hover:text-accent-deep">{r.value}</span>
                 <span className="max-w-[9em] text-[16px] font-semibold leading-[1.2] tracking-[-0.015em] md:max-w-none md:text-[17px] min-[1360px]:max-w-[9em]">{keepHyphens(r.title)}</span>
               </TrackedAnchor>
             </li>
           ))}
         </ul>
+        <MissingSlot id="client-logos" className="mt-5">Client logos appear here once each brand has approved the use of its logo.</MissingSlot>
       </div>
-    </section>
-  )
-}
-
-// ---- 実績：成果を説明する場所。写真を大きく、説明は短く。詳しい話は事例ページへ
-function CaseRow({ c, flip }: { c: CaseStudy; flip: boolean }) {
-  const k = c.card!
-  return (
-    <article className="grid gap-5 lg:grid-cols-12 lg:items-end lg:gap-10">
-      <TrackedAnchor href={casePath(c.slug)} ctaId={`work_${c.slug}`} ctaText={k.title} placement="selected_work" className={`block lg:col-span-8 ${flip ? 'lg:order-2' : ''}`}>
-        <CaseVisual visual={c.visual} className="aspect-[4/3] lg:aspect-[16/9.4]" sizes="(min-width: 1024px) 66vw, 100vw" />
-      </TrackedAnchor>
-      <div className={`lg:col-span-4 ${flip ? 'lg:order-1' : ''}`}>
-        <h3 className="text-[17px] font-semibold tracking-[-0.015em]"><span className="mr-3 text-accent-deep">{c.num}</span>{keepHyphens(k.title)}</h3>
-        <p className="mt-4 flex flex-wrap items-end gap-x-4 gap-y-2 lg:block">
-          <span className="t-num text-[clamp(60px,6.8vw,104px)]">{k.value}</span>
-          <span className="block pb-1 text-[18px] font-semibold leading-[1.2] tracking-[-0.02em] lg:mt-3 lg:pb-0 lg:text-[21px]">{keepHyphens(k.result)}</span>
-        </p>
-        <p className="mt-4 max-w-[30em] text-[16px] leading-[1.5] text-mute">{keepHyphens(k.text)}</p>
-        <dl className="mt-4 space-y-1 text-[15px] leading-[1.45]">
-          {[['Industry', k.industry], ['Product', k.product], ['We did', k.scope]].map(([t, d]) => (
-            <div key={t} className="grid grid-cols-[76px_1fr]">
-              <dt className="text-mute">{t}</dt>
-              <dd>{d}</dd>
-            </div>
-          ))}
-        </dl>
-        {k.note && <p className="mt-3 text-[14px] leading-[1.45] text-mute">{k.note}</p>}
-        <TextLink href={casePath(c.slug)} id={`read_${c.slug}`} placement="selected_work" className="mt-2">Read the case</TextLink>
-      </div>
-    </article>
-  )
-}
-function SelectedWork() {
-  return (
-    <section id="work" className={`bg-white ${pad}`}>
-      <span id="cases" data-anchor aria-hidden="true" />
-      <div className={wrap}>
-        <div className="flex flex-wrap items-end justify-between gap-x-10 gap-y-3">
-          <Head jp="実績">Selected work</Head>
-          <TextLink href={CASES_PATH} id="work_all" placement="work">All case studies</TextLink>
-        </div>
-        <div className="mt-8 space-y-14 md:mt-12 md:space-y-20">
-          {lpCases.map((c, i) => <CaseRow key={c.slug} c={c} flip={i % 2 === 1} />)}
-        </div>
-      </div>
-    </section>
-  )
-}
-
-// ---- ギャラリー：制作力を見せる場所。実際に使われた広告・画面・投稿だけを、元の色のまま並べる。上の実績欄と同じ画像は使わない
-const shelf: [string, Omit<GalleryTile, 'work'>][] = [
-  ['reel-2', { box: 'h-[440px] md:h-[640px] aspect-[487/781]' }],
-  ['texture', { box: 'h-[300px] md:h-[440px] aspect-square', drop: 'mt-10 md:mt-28' }],
-  ['ad-portrait', { box: 'h-[440px] md:h-[640px] aspect-[2/3]' }],
-  ['store', { box: 'h-[240px] md:h-[430px] aspect-[16/10]', pos: 'object-left-top', drop: 'mt-24 md:mt-[210px]' }],
-  ['reel-1', { box: 'h-[400px] md:h-[560px] aspect-[327/531]' }],
-]
-function CreativeGallery() {
-  const tiles = shelf.flatMap(([key, t]) => {
-    const work = workItem(key)
-    return work ? [{ ...t, work }] : []
-  })
-  return (
-    <section id="gallery" className="on-dark overflow-hidden bg-ink py-16 text-white md:py-24">
-      <div className={wrap}>
-        <Head jp="制作" light>Made for Japan.</Head>
-        <p className="t-lead mt-4 max-w-[34em] text-white/80">Ads, store pages and creator videos we made for Japanese shoppers. Select one to look closer or play it.</p>
-      </div>
-      <Gallery tiles={tiles} />
     </section>
   )
 }
@@ -188,8 +125,16 @@ function FounderSection() {
   return (
     <section id="founder" className={`bg-paper ${pad}`}>
       <div className={`${wrap} grid gap-8 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:gap-12 lg:gap-20`}>
-        <div className="relative aspect-[4/5] self-start overflow-hidden">
-          <Image src={IMG('founder')} alt={`${founder.name}, ${founder.title}`} fill sizes="(min-width: 768px) 42vw, 100vw" className="object-cover object-top" />
+        <div className="self-start">
+          <div className="relative aspect-[4/5] overflow-hidden">
+            <Image src={IMG('founder')} alt={`${founder.name}, ${founder.title}`} fill sizes="(min-width: 768px) 42vw, 100vw" className="object-cover object-top" />
+          </div>
+          {PREVIEW && (
+            <div className="relative mt-5 aspect-[16/9] overflow-hidden">
+              <Image src="/placeholders/team-shoot.webp" alt="" fill sizes="40vw" className="object-cover" />
+              <span className="absolute left-2 top-2"><PlaceholderTag>Placeholder: real team or shoot photo</PlaceholderTag></span>
+            </div>
+          )}
         </div>
         <div className="md:self-center">
           <h2 className="t-h2 max-w-[9em]">{founder.h2}</h2>
@@ -258,6 +203,27 @@ function ServicesSection() {
   )
 }
 
+// ---- 日本進出の流れ：試す → 出す → 売る → 広げる
+function MarketEntry() {
+  return (
+    <section id="market-entry" className="bg-white pt-16 md:pt-24">
+      <div className={wrap}>
+        <Head jp="日本進出">{entry.h2}</Head>
+        <ol className="mt-8 grid border-t-2 border-ink md:mt-10 md:grid-cols-2 md:gap-x-10 lg:grid-cols-4 lg:gap-x-8">
+          {entry.steps.map((x) => (
+            <li key={x.title} className="flex flex-col border-b border-line py-6 lg:border-b-0">
+              <h3 className="font-head text-[clamp(30px,2.8vw,42px)] leading-none">{x.title}</h3>
+              <p className="mt-3 max-w-[30em] text-[16px] leading-[1.5] text-mute">{keepHyphens(x.body)}</p>
+              <TextLink href={x.link.href} id={`entry_${x.title.toLowerCase()}`} placement="market_entry" className="mt-2 self-start lg:mt-auto">{x.link.label}</TextLink>
+            </li>
+          ))}
+        </ol>
+        <p className="mt-3 max-w-[52em] text-[15px] leading-[1.55] text-mute">{entry.note}</p>
+      </div>
+    </section>
+  )
+}
+
 // ---- 90日：数字と見出しで読ませ、作業は1文にまとめる
 function ProcessSection() {
   return (
@@ -321,10 +287,10 @@ export function WaysSection() {
   )
 }
 
-// よく聞かれる6問を先に見せ、残りは1つにたたむ（構造化データと同じ14問がページ内にある）
+// よく聞かれる7問を先に見せ、残りは1つにたたむ（構造化データと同じ全問がページ内にある）
 function FaqSection() {
   return (
-    <section id="faq" className="bg-paper py-14 md:py-20">
+    <section id="faq" className="bg-white py-14 md:py-20">
       <div className={`${wrap} grid gap-6 lg:grid-cols-[1fr_2fr] lg:gap-16`}>
         <div>
           <Head jp="質問">Questions</Head>
@@ -388,11 +354,13 @@ export default function Home() {
         <HeroSection />
         <KeyResults />
         <SelectedWork />
-        <CreativeGallery />
-        <FounderSection />
+        <CreatorNetwork />
+        <CreativePortfolio />
+        <MarketEntry />
         <ServicesSection />
         <ProcessSection />
         <WaysSection />
+        <FounderSection />
         <FaqSection />
         <FinalCta />
       </main>

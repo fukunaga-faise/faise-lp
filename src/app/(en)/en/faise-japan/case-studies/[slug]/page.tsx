@@ -22,7 +22,7 @@ export default function Page({ params }: { params: { slug: string } }) {
   const c = caseBySlug(params.slug)
   if (!c) notFound()
   const url = `${SITE_URL}${casePath(c.slug)}`
-  const ld = [{ '@type': 'Article', '@id': `${url}#article`, headline: c.headline, description: c.meta.description, url, mainEntityOfPage: url, inLanguage: 'en', dateModified: '2026-12-19', author: { '@id': ORG_ID }, publisher: { '@id': ORG_ID } }]
+  const ld = [{ '@type': 'Article', '@id': `${url}#article`, headline: c.headline, description: c.meta.description, url, mainEntityOfPage: url, inLanguage: 'en', dateModified: '2026-12-20', author: { '@id': ORG_ID }, publisher: { '@id': ORG_ID } }]
   const creative = c.workKeys.map(workItem).filter((w) => w !== undefined)
   return (
     <SubPage

@@ -23,7 +23,10 @@ function InViewVideo({ w }: { w: Work }) {
   return <video ref={ref} src={w.video} poster={w.img} muted loop playsInline preload="none" aria-label={w.alt} className="absolute inset-0 h-full w-full object-cover" />
 }
 
-export default function Gallery({ tiles }: { tiles: Tile[] }) {
+const BLEED = 'mt-9 scroll-px-5 px-5 md:mt-12 md:scroll-px-10 md:px-10 min-[1480px]:scroll-px-[calc((100vw-1480px)/2+40px)] min-[1480px]:px-[calc((100vw-1480px)/2+40px)]'
+
+// rail：横スクロール列の余白。指定がなければ画面いっぱいに広げる。light：明るい背景で使うとき
+export default function Gallery({ tiles, label, light = false, rail: railClass = BLEED }: { tiles: Tile[]; label: string; light?: boolean; rail?: string }) {
   const [at, setAt] = useState<number | null>(null)
   const dialog = useRef<HTMLDialogElement>(null)
   const rail = useRef<HTMLUListElement>(null)
@@ -42,7 +45,7 @@ export default function Gallery({ tiles }: { tiles: Tile[] }) {
 
   return (
     <>
-      <ul ref={rail} tabIndex={0} aria-label="Ads, store pages and creator videos made for Japan" className="no-scrollbar mt-9 flex snap-x scroll-px-5 items-start gap-4 overflow-x-auto px-5 pb-1 md:mt-12 md:scroll-px-10 md:gap-7 md:px-10 min-[1480px]:scroll-px-[calc((100vw-1480px)/2+40px)] min-[1480px]:px-[calc((100vw-1480px)/2+40px)]">
+      <ul ref={rail} tabIndex={0} aria-label={label} className={`no-scrollbar flex min-w-0 snap-x items-start gap-4 overflow-x-auto pb-1 md:gap-6 ${railClass}`}>
         {tiles.map(({ work: t, box, pos = 'object-top', drop = '' }, i) => {
           const playable = !!t.video || !!embed(t)
           return (
@@ -58,14 +61,15 @@ export default function Gallery({ tiles }: { tiles: Tile[] }) {
               >
                 <span className={`relative block overflow-hidden ${box}`}>
                   {t.video ? <InViewVideo w={t} /> : <Image src={t.img} alt={t.alt} fill sizes="(min-width: 768px) 760px, 480px" className={`object-cover ${pos}`} />}
+                  {t.placeholder && <span className="absolute left-2 top-2 bg-[#FFE45C] px-2 py-1 text-[13px] font-semibold leading-none text-ink">Illustrative placeholder</span>}
                   {playable && (
                     <span aria-hidden="true" className="absolute bottom-3 right-3 flex h-12 w-12 items-center justify-center rounded-full bg-white text-ink transition-colors group-hover:bg-accent group-hover:text-white">
                       <svg width="14" height="16" viewBox="0 0 14 16" fill="currentColor"><path d="M0 0v16l14-8z" /></svg>
                     </span>
                   )}
                 </span>
-                <span className="mt-3 block text-[15px] font-medium text-white underline-offset-4 group-hover:underline">{t.title}</span>
-                <span className="block text-[14px] text-white/65">{t.category}</span>
+                <span className={`mt-3 block text-[16px] font-semibold underline-offset-4 group-hover:underline ${light ? 'text-ink' : 'text-white'}`}>{t.title}</span>
+                <span className={`block text-[14px] ${light ? 'text-mute' : 'text-white/65'}`}>{t.category}</span>
                 <span className="sr-only">{playable ? 'Play video' : 'View larger'}</span>
               </button>
             </li>

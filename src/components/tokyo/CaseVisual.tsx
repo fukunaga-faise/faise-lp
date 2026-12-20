@@ -32,15 +32,15 @@ export default function CaseVisual({ visual, className = '', sizes = '100vw' }: 
       </div>
     )
   if (visual === 'product') {
-    const reel = workItem('reel-3')
+    const page = workItem('mobile')
     return (
       <div className={`flex overflow-hidden bg-sand ${className}`}>
         <div className="relative flex-1">
           <Image src={IMG('product-cyspera')} alt="Cyspera Intensive Pigment Corrector by scientis, 50 g tube" fill sizes="40vw" className="object-cover" />
         </div>
-        {reel && (
+        {page && (
           <div className="relative flex-1">
-            <Image src={reel.img} alt={reel.alt} fill sizes={sizes} className="object-cover object-top" />
+            <Image src={page.img} alt={page.alt} fill sizes={sizes} className="object-cover object-top" />
           </div>
         )}
       </div>

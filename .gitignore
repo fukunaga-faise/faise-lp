@@ -15,3 +15,7 @@
 .DS_Store
 Thumbs.db
 *.tsbuildinfo
+
+# 仮素材のコピー先（scripts/placeholders.mjs がプレビュー時だけ作る）
+/public/placeholders/
+.vercel
