@@ -39,7 +39,6 @@ const products = [
   { href: '/clinic', name: 'バズクル', note: '美容クリニック向けの成果報酬型集客' },
   { href: '/group-casting', name: 'グループキャスティング割', note: '宿泊施設・レジャー施設・自治体向けの観光PR' },
   { href: '/japan-launch', name: 'Japan Launch', note: '海外ブランドの日本上陸支援（日本語）' },
-  { href: '/en/faise-japan', name: 'LAUNCH NINJA', note: '海外ブランド向けの日本マーケティング（英語）' },
 ]
 
 const jsonLd = {
@@ -131,7 +130,7 @@ export default function CompanyPage() {
           </ul>
 
           <p className="mt-10 text-[14.5px] leading-[1.95] text-[#555]">
-            ご相談は<a href="#contact-form" className="underline underline-offset-4 hover:text-brand">お問い合わせフォーム</a>、または {CONTACT_EMAIL} まで。個人情報の取り扱いは<Link href="/privacy" className="underline underline-offset-4 hover:text-brand">個人情報保護方針</Link>をご覧ください。英語での会社案内は <Link href="/en/faise-japan/about" className="underline underline-offset-4 hover:text-brand">About LAUNCH NINJA</Link> にまとめています。
+            ご相談は<a href="#contact-form" className="underline underline-offset-4 hover:text-brand">お問い合わせフォーム</a>、または {CONTACT_EMAIL} まで。個人情報の取り扱いは<Link href="/privacy" className="underline underline-offset-4 hover:text-brand">個人情報保護方針</Link>をご覧ください。英語での会社案内は<Link href="/en/faise-japan/about" className="underline underline-offset-4 hover:text-brand">英語サイトの会社紹介</Link>にまとめています。
           </p>
         </div>
       </article>

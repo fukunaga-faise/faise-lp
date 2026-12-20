@@ -19,12 +19,6 @@ const products = [
     img: '/images/products/group-casting.jpg',
     body: '宿泊施設・レジャー施設・自治体向けの観光PRサービスです。仲の良いインフルエンサー複数組を一緒に旅へ招き、それぞれのInstagramで発信してもらいます。1回の旅で複数のフォロワー層に届き、1組ずつ招く場合と比べて費用は1/3以下です。',
   },
-  {
-    name: 'LAUNCH NINJA',
-    href: '/en/faise-japan',
-    img: '/images/products/launch-ninja.jpg',
-    body: '海外の消費者向けブランドの日本進出を支援するサービスです（英語サイト）。日本での独占ライセンスを受けて自社EC・Amazon・楽天・小売まで展開するか、ローカライズ・広告・インフルエンサーなどのマーケティングだけを担うかを選べます。',
-  },
 ]
 
 export default function Products() {
@@ -40,7 +34,7 @@ export default function Products() {
           <p className="mt-5 text-[14.5px] md:text-[15px] leading-[2] tracking-[0.03em] text-[#555]">Faiseでは、自社サービスの開発・運営も行っています。</p>
         </Reveal>
 
-        <ul className="mt-10 grid gap-12 md:mt-14 md:grid-cols-2 md:gap-8 lg:grid-cols-3 lg:gap-x-10">
+        <ul className="mt-10 grid gap-12 md:mt-14 md:grid-cols-2 md:gap-8 lg:gap-x-10">
           {products.map((p, i) => (
             <li key={p.href}>
               <Reveal delay={i * 0.08}>

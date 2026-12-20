@@ -63,8 +63,8 @@ const TOPIC_CTA: Record<CtaTopic, { kicker: string; title: string; body: string;
   },
   overseas: {
     kicker: 'JAPAN LAUNCH',
-    title: '海外ブランドの日本進出は、LAUNCH NINJAへ',
-    body: '海外ブランドの日本進出を、日本語での伝え直し、インフルエンサー、広告、販売の支援としてご相談いただけます。日本語の案内は Japan Launch、英語の案内は LAUNCH NINJA です。無料の Japan Fit Check は、2営業日以内にご連絡します。',
+    title: '海外ブランドの日本進出は、Japan Launchへ',
+    body: '海外ブランドの日本進出を、日本語での伝え直し、インフルエンサー、広告、販売の支援としてご相談いただけます。無料の Japan Fit Check は、2営業日以内にご連絡します。',
     primary: contact,
     secondary: { href: '/japan-launch', label: '日本進出支援を見る' },
   },
