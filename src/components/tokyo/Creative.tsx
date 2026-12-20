@@ -1,6 +1,7 @@
 import { INFLUENCER_PATH, workItem, type Work } from '@/lib/faise-tokyo'
 import { PREVIEW } from '@/lib/preview'
 import { influencer } from '@/lib/tokyo-pages'
+import Backdrop, { backdropHost } from './Backdrop'
 import Gallery, { type Tile } from './Gallery'
 import { MissingSlot } from './Placeholder'
 import { Head, TextLink, pad, wrap } from './ui'
@@ -22,7 +23,8 @@ export function CreatorNetwork() {
     ...(PREVIEW ? ['Tech', 'Food', 'Travel', 'Fashion'].map((t) => ({ work: ph(`creator-${t.toLowerCase()}`, t, 300, 480), box: V })) : []),
   ]
   return (
-    <section id="creators" className={`overflow-hidden bg-paper ${pad}`}>
+    <section id="creators" className={`bg-paper ${pad} ${backdropHost}`}>
+      <Backdrop name="sakura" className="left-0 top-0 w-[115%] opacity-25 md:w-[58%] md:opacity-35" />
       <div className={`${wrap} grid gap-8 lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)] lg:gap-14`}>
         <div className="lg:self-center">
           <h2 className="font-head text-[clamp(38px,4.3vw,66px)] leading-[0.97]">Connect with the creators Japan trusts.</h2>
@@ -58,7 +60,8 @@ export function CreativePortfolio() {
       : []),
   ]
   return (
-    <section id="gallery" className="on-dark overflow-hidden bg-ink py-16 text-white md:py-24">
+    <section id="gallery" className={`on-dark bg-ink py-16 text-white md:py-24 ${backdropHost}`}>
+      <Backdrop name="alley-light" className="-right-[30%] -top-[6%] w-[130%] opacity-20 md:right-0 md:-top-[12%] md:w-[58%] md:opacity-35" />
       <div className={wrap}>
         <Head jp="制作" light className="max-w-[12em]">Creative that feels native to Japan.</Head>
         <p className="t-lead mt-4 max-w-[38em] text-white/80">We build content around local consumer behavior, not just translated global assets.</p>

@@ -9,6 +9,7 @@ import { FOUNDER_ID, FOUNDER_LINKEDIN_URL, ORG_ID, SITE_URL } from '@/lib/site'
 import TrackedAnchor from '@/components/TrackedAnchor'
 import { photos, type Photo } from '@/lib/tokyo-photos'
 import { PREVIEW } from '@/lib/preview'
+import Backdrop, { backdropHost } from './Backdrop'
 import { PhotoFill } from './CaseVisual'
 import { CreativePortfolio, CreatorNetwork } from './Creative'
 import Header from './Header'
@@ -123,7 +124,8 @@ function KeyResults() {
 // ---- 創業者：自然な色の写真。前職の実績は Faise の実績と分けて書く
 function FounderSection() {
   return (
-    <section id="founder" className={`bg-paper ${pad}`}>
+    <section id="founder" className={`bg-paper ${pad} ${backdropHost}`}>
+      <Backdrop name="waves" sizes="100vw" className="bottom-0 left-0 w-[180%] opacity-[.13] md:w-full" />
       <div className={`${wrap} grid gap-8 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:gap-12 lg:gap-20`}>
         <div className="self-start">
           <div className="relative aspect-[4/5] overflow-hidden">
@@ -206,7 +208,8 @@ function ServicesSection() {
 // ---- 日本進出の流れ：試す → 出す → 売る → 広げる
 function MarketEntry() {
   return (
-    <section id="market-entry" className="bg-white pt-16 md:pt-24">
+    <section id="market-entry" className={`bg-white pb-[46vw] pt-16 md:pb-[31vw] md:pt-24 ${backdropHost}`}>
+      <Backdrop name="tokyo" sizes="100vw" className="-bottom-[3vw] right-0 w-[150%] opacity-60 md:-bottom-[4vw] md:w-full" />
       <div className={wrap}>
         <Head jp="日本進出">{entry.h2}</Head>
         <ol className="mt-8 grid border-t-2 border-ink md:mt-10 md:grid-cols-2 md:gap-x-10 lg:grid-cols-4 lg:gap-x-8">
@@ -227,7 +230,8 @@ function MarketEntry() {
 // ---- 90日：数字と見出しで読ませ、作業は1文にまとめる
 function ProcessSection() {
   return (
-    <section id="first-90-days" className="on-dark bg-ink py-16 text-white md:py-20">
+    <section id="first-90-days" className={`on-dark bg-ink py-16 text-white md:py-24 ${backdropHost}`}>
+      <Backdrop name="waves-light" sizes="100vw" className="bottom-0 left-0 w-[220%] opacity-[.16] md:w-full md:opacity-20" />
       <div className={wrap}>
         <h2 className="t-h2">Your first 90 days</h2>
         <ol className="mt-9 grid gap-9 md:mt-12 md:grid-cols-3 md:gap-10">
@@ -250,7 +254,8 @@ function ProcessSection() {
 // ---- 契約の形：写真と文章の一覧。金額は出さない（目安は FAQ の1問だけ）
 export function WaysSection() {
   return (
-    <section id="how-we-work" className={`bg-white ${pad}`}>
+    <section id="how-we-work" className={`bg-white ${pad} ${backdropHost}`}>
+      <Backdrop name="pine" className="right-0 top-0 w-[110%] opacity-20 md:w-[62%] md:opacity-30" />
       <span id="pricing" data-anchor aria-hidden="true" />
       <div className={`${wrap} grid gap-8 lg:grid-cols-12 lg:gap-14`}>
         <div className="relative h-[260px] overflow-hidden sm:h-[420px] lg:col-span-5 lg:h-auto">
@@ -290,7 +295,8 @@ export function WaysSection() {
 // よく聞かれる7問を先に見せ、残りは1つにたたむ（構造化データと同じ全問がページ内にある）
 function FaqSection() {
   return (
-    <section id="faq" className="bg-white py-14 md:py-20">
+    <section id="faq" className={`bg-white py-14 md:py-20 ${backdropHost}`}>
+      <Backdrop name="alley" className="-left-[4%] bottom-0 hidden w-[40%] max-w-[600px] opacity-30 lg:block" />
       <div className={`${wrap} grid gap-6 lg:grid-cols-[1fr_2fr] lg:gap-16`}>
         <div>
           <Head jp="質問">Questions</Head>

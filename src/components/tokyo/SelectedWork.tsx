@@ -2,6 +2,7 @@ import Image from 'next/image'
 import TrackedAnchor from '@/components/TrackedAnchor'
 import { CASES_PATH, casePath, lpCases, luxora, makuake, type CaseStudy } from '@/lib/faise-tokyo'
 import { PREVIEW } from '@/lib/preview'
+import Backdrop, { backdropHost } from './Backdrop'
 import CaseVisual from './CaseVisual'
 import { MissingSlot, PlaceholderTag } from './Placeholder'
 import { Head, TextLink, keepHyphens, pad, wrap } from './ui'
@@ -148,7 +149,8 @@ function CaseCard({ c }: { c: CaseStudy }) {
 
 export default function SelectedWork() {
   return (
-    <section id="work" className={`bg-white ${pad}`}>
+    <section id="work" className={`bg-white ${pad} ${backdropHost}`}>
+      <Backdrop name="fuji" className="-right-[18%] top-[56px] w-[120%] opacity-25 md:right-0 md:top-[72px] md:w-[58%] md:opacity-30 lg:opacity-55" />
       <span id="cases" data-anchor aria-hidden="true" />
       <div className={wrap}>
         <div className="flex flex-wrap items-end justify-between gap-x-10 gap-y-3">
