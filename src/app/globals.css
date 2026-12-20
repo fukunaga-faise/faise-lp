@@ -139,7 +139,7 @@ body {
 /* 英語サイト：Noto Sans JP を読み込まないので、本文フォントの変数を Inter に向ける（RootShell の fontClassName） */
 .font-en {
   --font-noto: var(--font-inter);
-  /* Faise Tokyo：本文は Inter、見出しは Inter Tight（src/lib/fonts-en.ts）。旧 LAUNCH NINJA の色名（beni など）は赤と黒に読み替える */
+  /* Faise Japan：本文は Inter、見出しは Inter Tight（src/lib/fonts-en.ts）。旧 LAUNCH NINJA の色名（beni など）は赤と黒に読み替える */
   --font-mincho: var(--font-head);
   --font-display: var(--font-inter);
   --c-beni: 194 0 9;

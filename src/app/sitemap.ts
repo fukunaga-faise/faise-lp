@@ -18,7 +18,7 @@ function page(path: string, priority: number, lastModified: Date): Entry[] {
 // Japan Launch は英語版がメイン（x-default も英語）
 function japanLaunch(lastModified: Date): Entry[] {
   const ja = `${SITE_URL}/japan-launch`
-  const en = `${SITE_URL}/en/launch-ninja`
+  const en = `${SITE_URL}/en/faise-japan`
   const alternates = { languages: { en, ja, 'x-default': en } }
   return [
     { url: en, lastModified, changeFrequency: 'weekly', priority: 0.9, alternates },
@@ -38,18 +38,18 @@ function latestGuideDate(items: { updated?: string; published?: string }[]) {
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date()
-  // 旧 /en/japan-launch は 301 の転送元なのでサイトマップに入れない。英語ガイドは GUIDE_BASE（/en/launch-ninja/guide）だけ。
+  // 旧 /en/japan-launch は 301 の転送元なのでサイトマップに入れない。英語ガイドは GUIDE_BASE（/en/faise-japan/guide）だけ。
   const entries: MetadataRoute.Sitemap = [
     ...page('/', 1, now),
     ...page('/clinic', 0.8, now),
     ...page('/group-casting', 0.8, now),
     ...page('/company', 0.5, now),
     ...page('/privacy', 0.3, now),
-    ...page('/en/launch-ninja/privacy', 0.3, now),
+    ...page('/en/faise-japan/privacy', 0.3, now),
     ...japanLaunch(now),
     ...services.flatMap((s) => page(`/services/${s.slug}`, 0.7, now)),
     ...cases.filter((c) => c.slug !== 'beauty-clinic').flatMap((c) => page(`/works/${c.slug}`, 0.7, now)),
-    // Faise Tokyo（英語サイト）の下層ページと代理店向けページ
+    // Faise Japan（英語サイト）の下層ページと代理店向けページ
     ...Object.values(tokyoPages).map((p) => ({ url: `${SITE_URL}${p.path}`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.7 })),
     // サービス別・事例別のページ（1テーマ1ページ）
     ...[...serviceDetails.map((s) => s.path), ...tokyoCases.map((c) => casePath(c.slug))].map((path) => ({ url: `${SITE_URL}${path}`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.7 })),

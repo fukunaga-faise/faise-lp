@@ -83,7 +83,7 @@ export function Footer() {
         <div className="flex flex-col gap-3 md:items-end">
           {/* 英語サイト（Japan Launch LP）では、日本進出ガイドへのリンク */}
           {lang === 'en' && (
-            <Link href="/en/launch-ninja/guide" className="text-[12.5px] tracking-[0.04em] text-[#555] transition-colors hover:text-brand">
+            <Link href="/en/faise-japan/guide" className="text-[12.5px] tracking-[0.04em] text-[#555] transition-colors hover:text-brand">
               Japan market entry guides
             </Link>
           )}
@@ -106,7 +106,7 @@ export function Footer() {
           <Link href="/company" className="text-[12.5px] tracking-[0.04em] text-[#555] transition-colors hover:text-brand">
             {lang === 'ja' ? '会社概要' : 'Company'}
           </Link>
-          <Link href={lang === 'ja' ? '/privacy' : '/en/launch-ninja/privacy'} className="text-[12.5px] tracking-[0.04em] text-[#555] transition-colors hover:text-brand">
+          <Link href={lang === 'ja' ? '/privacy' : '/en/faise-japan/privacy'} className="text-[12.5px] tracking-[0.04em] text-[#555] transition-colors hover:text-brand">
             {lang === 'ja' ? '個人情報保護方針' : 'Privacy policy'}
           </Link>
           <p className="text-[10.5px] tracking-[0.04em] text-[#666]">© {copyrightYear()} Faise Inc. All rights reserved.</p>

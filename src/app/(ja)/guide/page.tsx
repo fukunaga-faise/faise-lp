@@ -82,7 +82,7 @@ export default function GuideIndex() {
             ))}
           </ul>
           <p className="mt-10 text-[14px] leading-[1.9] text-[#555]">
-            美容クリニックの方は<Link href="/clinic/guide" className="text-brand underline underline-offset-4">美容クリニックの集客ガイド</Link>、海外ブランドの方は<Link href="/en/launch-ninja/guide" className="text-brand underline underline-offset-4">Japan marketing guides（英語）</Link>もご覧ください。
+            美容クリニックの方は<Link href="/clinic/guide" className="text-brand underline underline-offset-4">美容クリニックの集客ガイド</Link>、海外ブランドの方は<Link href="/en/faise-japan/guide" className="text-brand underline underline-offset-4">Japan marketing guides（英語）</Link>もご覧ください。
           </p>
         </div>
       </section>

@@ -18,7 +18,7 @@ export default function Page({ params }: { params: { slug: string } }) {
   if (!s) notFound()
   const url = `${SITE_URL}${s.path}`
   const ld = [
-    { '@type': 'Service', '@id': `${url}#service`, name: `${s.name} by Faise Tokyo`, serviceType: s.name, description: s.answer, url, provider: { '@id': ORG_ID }, areaServed: { '@type': 'Country', name: 'Japan' }, availableLanguage: ['English', 'Japanese'] },
+    { '@type': 'Service', '@id': `${url}#service`, name: `${s.name} by Faise Japan`, serviceType: s.name, description: s.answer, url, provider: { '@id': ORG_ID }, areaServed: { '@type': 'Country', name: 'Japan' }, availableLanguage: ['English', 'Japanese'] },
     faqLd(url, s.faq),
   ]
   return (

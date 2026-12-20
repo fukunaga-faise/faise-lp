@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   description,
   alternates: {
     canonical: '/privacy',
-    languages: { ja: '/privacy', en: '/en/launch-ninja/privacy' },
+    languages: { ja: '/privacy', en: '/en/faise-japan/privacy' },
   },
   openGraph: {
     title,
@@ -110,7 +110,7 @@ export default function PrivacyPage() {
             メール: <TrackedAnchor href={`mailto:${CONTACT_EMAIL}`} event="contact" ctaText={CONTACT_EMAIL} className="underline underline-offset-4 hover:text-brand">{CONTACT_EMAIL}</TrackedAnchor>
           </p>
           <p className={p}>
-            英語版は <Link href="/en/launch-ninja/privacy" className="underline underline-offset-4 hover:text-brand">Privacy policy</Link> です。会社の概要は<Link href="/company" className="underline underline-offset-4 hover:text-brand">会社概要</Link>をご覧ください。
+            英語版は <Link href="/en/faise-japan/privacy" className="underline underline-offset-4 hover:text-brand">Privacy policy</Link> です。会社の概要は<Link href="/company" className="underline underline-offset-4 hover:text-brand">会社概要</Link>をご覧ください。
           </p>
           <p className="mt-10 text-[13px] tracking-[0.04em] text-[#777]">制定日: 2026年12月6日</p>
         </div>

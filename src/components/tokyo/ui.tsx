@@ -5,7 +5,7 @@ import type { LpEvent } from '@/lib/analytics'
 import { AGENCY_PATH, BOOK_HREF, BRAND_LINE, CASES_PATH, CTA, GUIDES_PATH, LP_PATH, WAYS_HREF, SERVICES_PATH } from '@/lib/faise-tokyo'
 import { COMPANY_LINKEDIN_URL, CONTACT_EMAIL, FOUNDER_LINKEDIN_URL, copyrightYear } from '@/lib/site'
 
-// Faise Tokyo（英語サイト）共通の小さな部品。サーバーコンポーネント
+// Faise Japan（英語サイト）共通の小さな部品。サーバーコンポーネント
 export const wrap = 'mx-auto w-full max-w-[1480px] px-5 md:px-10'
 export const pad = 'py-16 md:py-24'
 
@@ -78,7 +78,7 @@ export function Footer() {
       <div className={wrap}>
         <div className="grid grid-cols-2 gap-x-6 gap-y-10 lg:grid-cols-12">
           <div className="col-span-2 lg:col-span-5">
-            <p aria-hidden="true" className="t-num text-[clamp(56px,7vw,104px)]">Faise<br />Tokyo</p>
+            <p aria-hidden="true" className="t-num text-[clamp(56px,7vw,104px)]">Faise<br />Japan</p>
             <p className="mt-7 max-w-[20em] text-[17px] leading-[1.5] text-white/75">{BRAND_LINE}</p>
           </div>
           {groups.map((g) => (
@@ -95,7 +95,7 @@ export function Footer() {
           ))}
         </div>
         <div className="mt-10 flex flex-col gap-3 border-t border-white/20 pt-6 text-[14px] text-white/65 md:flex-row md:justify-between">
-          <p>Faise Tokyo is a brand of Faise Inc. (株式会社Faise), 4-18-25 Oi, Shinagawa-ku, Tokyo 140-0014, Japan. Scene photos are illustrative. Store pages, ads and creator posts are real work.</p>
+          <p>Faise Japan is a brand of Faise Inc. (株式会社Faise), 4-18-25 Oi, Shinagawa-ku, Tokyo 140-0014, Japan. Scene photos are illustrative. Store pages, ads and creator posts are real work.</p>
           <p className="flex gap-6">
             <Link href={`${LP_PATH}/privacy`} className="hover:text-white">Privacy</Link>
             <span>© {copyrightYear()} Faise Inc.</span>

@@ -10,7 +10,7 @@ import { FinalCta, OG_IMAGE } from './Home'
 import Header from './Header'
 import { Footer, keepHyphens, wrap } from './ui'
 
-// Faise Tokyo の下層ページ共通の枠：ヘッダー・パンくず・見出し・問い合わせ・フッター・構造化データと、本文の部品
+// Faise Japan の下層ページ共通の枠：ヘッダー・パンくず・見出し・問い合わせ・フッター・構造化データと、本文の部品
 export function subPageMetadata(p: PageMeta): Metadata {
   return {
     title: { absolute: p.title },

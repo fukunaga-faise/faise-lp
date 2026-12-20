@@ -97,7 +97,7 @@ export default function JapanLaunchForm({ lang }: { lang: Lang }) {
       {status === 'error' && <p role="alert" className="text-sm text-red-600 sm:col-span-2">{f.error[lang]}</p>}
       <p className="text-[12.5px] leading-relaxed text-[#777] sm:col-span-2">
         {f.privacyBefore[lang]}
-        <Link href={lang === 'ja' ? '/privacy' : '/en/launch-ninja/privacy'} className="underline underline-offset-2 hover:text-beni">
+        <Link href={lang === 'ja' ? '/privacy' : '/en/faise-japan/privacy'} className="underline underline-offset-2 hover:text-beni">
           {f.privacyLink[lang]}
         </Link>
         {f.privacyAfter[lang]}

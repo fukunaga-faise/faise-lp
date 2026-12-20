@@ -58,7 +58,7 @@ export const overviewForm: FormDef = {
   id: 'overview_pdf',
   submit: 'Get the PDF',
   done: 'overview_pdf_submit',
-  thanks: { title: 'Here is your PDF.', body: 'We’ll email you the link too, so it’s easy to share with your team.', link: { label: 'Download the overview (PDF)', href: '/downloads/faise-tokyo-overview.pdf' } },
+  thanks: { title: 'Here is your PDF.', body: 'We’ll email you the link too, so it’s easy to share with your team.', link: { label: 'Download the overview (PDF)', href: '/downloads/faise-japan-overview.pdf' } },
   fields: [{ ...FULL_NAME, label: 'Name' }, EMAIL, { name: 'company', label: 'Company or brand', type: 'text', autoComplete: 'organization' }],
 }
 export const agencyForm: FormDef = {

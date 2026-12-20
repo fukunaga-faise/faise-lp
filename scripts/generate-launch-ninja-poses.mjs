@@ -1,4 +1,4 @@
-// LAUNCH NINJA（/en/launch-ninja）の各セクションに登場させる、4人の「ポーズ違い」の切り抜きイラスト（背景透過）を生成する。
+// LAUNCH NINJA（/en/faise-japan）の各セクションに登場させる、4人の「ポーズ違い」の切り抜きイラスト（背景透過）を生成する。
 // 各キャラの既存の一枚絵（public/images/japan-ninja/<name>.png）を参照画像として渡し（images/edits）、顔・衣装・配色をそろえる。
 // 実行: node --env-file=<OPENAI_API_KEY を含む .env> scripts/generate-launch-ninja-poses.mjs [ポーズ名 ...]（省略で全部）
 // 出力: public/images/japan-ninja/poses/<pose>.png（透過）と web/pose-<pose>.webp（表示用）

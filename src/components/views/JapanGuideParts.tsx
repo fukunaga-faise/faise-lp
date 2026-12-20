@@ -6,7 +6,7 @@ import { BOOK_HREF, BRAND, IMG, LP_PATH, VIDEO_HREF, casePath } from '@/lib/fais
 import { GUIDE_AUTHOR, GUIDE_BASE, guideImage, type GuideImageKey } from '@/lib/japan-guides'
 import { FOUNDER_LINKEDIN_URL } from '@/lib/site'
 
-// 英語ガイド記事の共通パーツ。ヘッダー・フッター・問い合わせ導線は Faise Tokyo の LP と同じものを使う
+// 英語ガイド記事の共通パーツ。ヘッダー・フッター・問い合わせ導線は Faise Japan の LP と同じものを使う
 export { Footer } from '@/components/tokyo/ui'
 export const CONTACT_HREF = BOOK_HREF
 export const GuideNav = Header
@@ -27,7 +27,7 @@ export function FitCheckBox() {
       <p className="mt-4 max-w-[38em] text-[17px] leading-[1.6] text-white/90">Send us a product page. We’ll reply within 2 business days with a free Japan growth review from our Tokyo team.</p>
       <div className="mt-7 flex flex-wrap gap-x-8 gap-y-3 text-[16px] font-medium">
         <Link href={VIDEO_HREF} className="underline underline-offset-[6px]">Get a free growth review →</Link>
-        <Link href={LP_PATH} className="underline underline-offset-[6px]">See how Faise Tokyo works →</Link>
+        <Link href={LP_PATH} className="underline underline-offset-[6px]">See how Faise Japan works →</Link>
       </div>
     </div>
   )

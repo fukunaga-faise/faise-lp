@@ -1,13 +1,13 @@
-// FAISE TOKYO（英語サイト /en/launch-ninja 以下）の文言・実績・料金・FAQ をここで一元管理する。
+// FAISE JAPAN（英語サイト /en/faise-japan 以下）の文言・実績・料金・FAQ をここで一元管理する。
 // 方針：公開済みの事実と代表から提供された数字だけを書く（創作しない）。未確認の情報は OPEN_ITEMS に書き、画面には出さない。
 // 前職（Sony・Katana）の実績は founderExperience だけに置き、Faise の実績（results / cases）とは混ぜない。
 
 import { BOOKING_URL } from './booking'
 
-export const BRAND = 'Faise Tokyo'
+export const BRAND = 'Faise Japan'
 export const BRAND_LINE = 'Japan Growth Partner for Global Consumer Brands'
 export const LEGAL_NAME = 'Faise Inc.'
-export const LP_PATH = '/en/launch-ninja'
+export const LP_PATH = '/en/faise-japan'
 export const AGENCY_PATH = '/en/agency-partners'
 export const CASES_PATH = `${LP_PATH}/case-studies`
 export const SERVICES_PATH = `${LP_PATH}/services`
@@ -35,11 +35,11 @@ export const IMG = (name: string) => `/images/tokyo/${name}.webp`
 export const SHOW_UNCLEARED = process.env.VERCEL_ENV !== 'production'
 
 export const lpMeta = {
-  title: 'Japan Marketing & Growth Partner for Global Brands | Faise Tokyo',
+  title: 'Japan Marketing & Growth Partner for Global Brands | Faise Japan',
   description:
     'Grow your sales in Japan with a Tokyo-based team specializing in Japanese creators, paid media, and e-commerce optimization for global consumer brands.',
   definition:
-    'Faise Tokyo is a Tokyo-based, founder-led marketing team for overseas consumer brands. It grows sales in Japan through local creators, paid media and e-commerce optimization, and works with clients in English. The brand keeps its product, inventory and sales channels; Faise runs the marketing.',
+    'Faise Japan is a Tokyo-based, founder-led marketing team for overseas consumer brands. It grows sales in Japan through local creators, paid media and e-commerce optimization, and works with clients in English. The brand keeps its product, inventory and sales channels; Faise runs the marketing.',
 }
 
 export const nav = [
@@ -144,7 +144,7 @@ export const cases: CaseStudy[] = [
     headline: 'From ¥3M to ¥30M in monthly e-commerce revenue.',
     stats: [{ value: '10×', label: 'monthly revenue' }, { value: '12', label: 'months' }],
     summary: 'We changed how a Japanese beauty store turns visitors into repeat customers: purchase flow, messaging, advertising and retention.',
-    meta: { title: 'Case Study: Luxora, 10× Monthly E-commerce Revenue in 12 Months | Faise Tokyo', description: 'How a Japanese beauty and skincare store grew monthly e-commerce revenue from ¥3M to ¥30M in 12 months: purchase flow, brand messaging, ads and repeat-purchase work by Faise in Tokyo.' },
+    meta: { title: 'Case Study: Luxora, 10× Monthly E-commerce Revenue in 12 Months | Faise Japan', description: 'How a Japanese beauty and skincare store grew monthly e-commerce revenue from ¥3M to ¥30M in 12 months: purchase flow, brand messaging, ads and repeat-purchase work by Faise in Tokyo.' },
     context: 'Luxora is a Japanese online store for skincare and cosmetics, built on Shopify.',
     challenge: 'Monthly revenue stood at ¥3M. The store needed a clearer path from first visit to purchase, and from the first purchase to the next.',
     strategy: 'Work on the whole path from acquisition to purchase instead of one channel at a time, then raise the value of each customer with upsell, cross-sell and repeat-purchase programs.',
@@ -166,7 +166,7 @@ export const cases: CaseStudy[] = [
     headline: 'How Japanese creator content reduced acquisition costs by 28%.',
     stats: [{ value: '100+', label: 'creators' }, { value: '50M+', label: 'total views' }, { value: '28%', label: 'lower CPA' }],
     summary: 'We cast Japanese creators who showed the product in everyday life, then turned their strongest videos into paid social ads.',
-    meta: { title: 'Case Study: Portable Power Station, 100+ Japanese Creators and 28% Lower CPA | Faise Tokyo', description: 'How a portable power station brand used Japanese influencer marketing: 100+ creators, 50M+ total views, a 38.1M-view Reel, and creator videos run as ads that cut CPA by 28%.' },
+    meta: { title: 'Case Study: Portable Power Station, 100+ Japanese Creators and 28% Lower CPA | Faise Japan', description: 'How a portable power station brand used Japanese influencer marketing: 100+ creators, 50M+ total views, a 38.1M-view Reel, and creator videos run as ads that cut CPA by 28%.' },
     context: 'A portable power station brand from mainland China, advertising in Japan. The client is confidential.',
     challenge: 'Show a technical product in everyday Japanese life, and improve on the brand’s existing ads.',
     strategy: 'Let creators show the product in use first. Then put media behind the best of those videos.',
@@ -184,7 +184,7 @@ export const cases: CaseStudy[] = [
     headline: '¥32.4M in Japanese crowdfunding pre-sales.',
     stats: [{ value: '108×', label: 'the funding goal' }, { value: '630', label: 'backers' }, { value: '$210K', label: 'approx. in USD' }],
     summary: 'We supported the Japan launch across three channels at once: a crowdfunding pre-sale, a Japanese Instagram account and a localized store.',
-    meta: { title: 'Case Study: AI Translation Earbuds Raised ¥32.4M in a Japanese Crowdfunding Pre-Sale | Faise Tokyo', description: 'How a gadget brand from mainland China launched AI translation earbuds in Japan: a crowdfunding pre-sale that raised ¥32.4M from 630 backers (108× the goal), a Japanese Instagram account and a localized store.' },
+    meta: { title: 'Case Study: AI Translation Earbuds Raised ¥32.4M in a Japanese Crowdfunding Pre-Sale | Faise Japan', description: 'How a gadget brand from mainland China launched AI translation earbuds in Japan: a crowdfunding pre-sale that raised ¥32.4M from 630 backers (108× the goal), a Japanese Instagram account and a localized store.' },
     context: 'A hardware brand from mainland China launching AI translation earbuds in Japan. The client is confidential.',
     challenge: 'Introduce a new kind of product to Japanese buyers, across several channels at the same time.',
     strategy: 'Open with a pre-sale on a Japanese crowdfunding platform, supported by a Japanese Instagram account and a localized store.',
@@ -203,7 +203,7 @@ export const cases: CaseStudy[] = [
     headline: '10,000+ skincare units sold in Japan within three months.',
     stats: [{ value: '10,000+', label: 'units sold' }, { value: '3', label: 'months from launch' }],
     summary: 'We led the Japan launch of a Swiss skincare brand, from positioning and product pages to ads, creators and shipping.',
-    meta: { title: 'Case Study: Cyspera Sold 10,000+ Units in Japan in Three Months | Faise Tokyo', description: 'How Faise led the Japan launch of Cyspera by scientis: localization, a Japanese online store, in-house ads, Japanese influencers and fulfillment. 10,000+ units sold within three months.' },
+    meta: { title: 'Case Study: Cyspera Sold 10,000+ Units in Japan in Three Months | Faise Japan', description: 'How Faise led the Japan launch of Cyspera by scientis: localization, a Japanese online store, in-house ads, Japanese influencers and fulfillment. 10,000+ units sold within three months.' },
     context: 'Cyspera is a skincare brand from the Swiss company scientis.',
     challenge: 'Bring a Swiss skincare brand to Japanese consumers, with a message and product information written for them.',
     strategy: 'Run positioning, store, advertising and creators as one launch, with one team.',
@@ -224,7 +224,7 @@ export const cases: CaseStudy[] = [
     headline: 'One team for the store, social, creators and ads.',
     stats: [{ value: '5', label: 'areas, one team' }, { value: '100+', label: 'creators' }, { value: '400+', label: 'Instagram posts' }],
     summary: 'We supported a lifestyle brand’s Japan launch across five areas, from its Japanese store to ads.',
-    meta: { title: 'Case Study: Launching an Ergonomic Chair in Japan, from Store to Ads | Faise Tokyo', description: 'How a lifestyle brand from Hong Kong launched an ergonomic chair in Japan with one team: a Japanese online store, Instagram, X and LINE, 100+ creators, and Meta and Google ads.' },
+    meta: { title: 'Case Study: Launching an Ergonomic Chair in Japan, from Store to Ads | Faise Japan', description: 'How a lifestyle brand from Hong Kong launched an ergonomic chair in Japan with one team: a Japanese online store, Instagram, X and LINE, 100+ creators, and Meta and Google ads.' },
     context: 'A lifestyle brand from Hong Kong launching an ergonomic chair in Japan. The client is confidential.',
     challenge: 'Open every customer-facing channel in Japan for one launch.',
     strategy: 'Run the store, social accounts, creators and ads from one team.',
@@ -352,7 +352,7 @@ export const final = {
 
 export const company = [
   { k: 'Company', v: 'Faise Inc. (株式会社Faise)' },
-  { k: 'Brand', v: 'Faise Tokyo' },
+  { k: 'Brand', v: 'Faise Japan' },
   { k: 'Founded', v: 'December 2025' },
   { k: 'Address', v: '4-18-25 Oi, Shinagawa-ku, Tokyo 140-0014, Japan' },
   { k: 'Founder & CEO', v: 'Haruto Fukunaga' },

@@ -9,7 +9,7 @@ import { COMPANY_LINKEDIN_URL, FOUNDER_ID, FOUNDER_LINKEDIN_URL, ORG_ID, PRTIMES
 // 代表紹介。「Haruto Fukunaga」「Faise CEO」で調べた人の受け皿
 export const metadata = subPageMetadata(pages.founder)
 const ANSWER =
-  'Haruto Fukunaga is the founder and CEO of Faise Inc., the Tokyo company behind Faise Tokyo, a Japan growth partner for overseas consumer brands. Before founding Faise in December 2025, Haruto worked at Sony (2021–2023) and at Katana Inc., a Japanese marketing firm (2023–2025). Haruto lived in the United States for seven years and works with clients in English.'
+  'Haruto Fukunaga is the founder and CEO of Faise Inc., the Tokyo company behind Faise Japan, a Japan growth partner for overseas consumer brands. Before founding Faise in December 2025, Haruto worked at Sony (2021–2023) and at Katana Inc., a Japanese marketing firm (2023–2025). Haruto lived in the United States for seven years and works with clients in English.'
 
 export default function Page() {
   const url = `${SITE_URL}${pages.founder.path}`

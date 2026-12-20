@@ -1,19 +1,19 @@
-// Faise Tokyo（英語サイト）の下層ページ：タイトル・説明・サービス別ページ・インフルエンサー・FAQ の文言。
+// Faise Japan（英語サイト）の下層ページ：タイトル・説明・サービス別ページ・インフルエンサー・FAQ の文言。
 // 方針：検索される言葉をタイトルと h1 に入れ、最初の段落で結論を言う。数字と事例は faise-tokyo.ts にある事実だけを使う。
 import { AGENCY_PATH, CASES_PATH, INFLUENCER_PATH, LP_PATH, SERVICES_PATH, casePath, faq } from './faise-tokyo'
 
 export type PageMeta = { path: string; title: string; description: string; h1: string; crumb: string; parent?: { name: string; path: string } }
 
 export const pages = {
-  services: { path: SERVICES_PATH, title: 'Japan Marketing Services for Overseas Brands | Faise Tokyo', description: 'Influencer marketing, paid media, creative, e-commerce and social media in Japan from one Tokyo team. See what each service covers, how the first 90 days run and the ways to work with us.', h1: 'Japan marketing services', crumb: 'Services' },
-  cases: { path: CASES_PATH, title: 'Japan Marketing Case Studies: Beauty, Gadgets & E-commerce | Faise Tokyo', description: 'What Faise Tokyo has done in Japan: 10× monthly e-commerce revenue in 12 months, ¥32.4M in crowdfunding pre-sales, 28% lower CPA and 10,000+ skincare units sold in three months.', h1: 'Case studies from Japan', crumb: 'Case studies' },
-  influencer: { path: INFLUENCER_PATH, title: 'Influencer Marketing Agency in Japan: 5,000+ Japanese Influencers | Faise Tokyo', description: 'Influencer marketing in Japan for overseas brands: 5,000+ Japanese influencers with 9M+ combined followers on Instagram, TikTok, YouTube and X, Japanese briefing, content checks, ads and reporting in English.', h1: 'Influencer marketing in Japan, with 5,000+ Japanese creators', crumb: 'Influencer marketing' },
-  about: { path: `${LP_PATH}/about`, title: 'About Faise Tokyo: a Founder-Led Marketing Team in Japan', description: 'Faise Tokyo is a founder-led marketing team in Tokyo for overseas consumer brands. Who runs it, how we work, how we compare with other options in Japan, and company facts.', h1: 'A founder-led marketing team in Tokyo', crumb: 'About' },
-  faq: { path: `${LP_PATH}/faq`, title: 'FAQ: Working with a Marketing Agency in Japan | Faise Tokyo', description: 'Answers for overseas brands about marketing and selling in Japan: budgets, influencer marketing, Amazon Japan and Rakuten, distributors, certification, and working in English.', h1: 'Questions about marketing in Japan', crumb: 'FAQ' },
-  founder: { path: `${LP_PATH}/founder`, title: 'Haruto Fukunaga, Founder & CEO of Faise Inc. | Faise Tokyo', description: 'Haruto Fukunaga is the founder and CEO of Faise Inc. in Tokyo. A former Sony and Katana marketer raised partly in the United States, Haruto leads Japan growth for overseas consumer brands.', h1: 'Haruto Fukunaga, founder and CEO', crumb: 'Founder' },
-  reviews: { path: `${LP_PATH}/reviews`, title: 'Faise Inc. Reviews & Reputation: What You Can Verify | Faise Tokyo', description: 'Checking Faise Inc. before you work with us? Here is what you can verify yourself (company registration, our founder, named results), what we keep confidential, and why.', h1: 'What you can verify before working with us', crumb: 'Reviews & reputation' },
-  overview: { path: `${LP_PATH}/overview`, title: 'Faise Tokyo in 3 Minutes: Company Overview (PDF)', description: 'A 3-minute overview of Faise Tokyo, a Japan growth partner for global consumer brands: who we help, what we do, the first 90 days, ways to work and results. Read it here or get the PDF.', h1: 'Faise Tokyo in 3 minutes', crumb: '3-minute overview' },
-  agency: { path: AGENCY_PATH, title: 'White-Label Japan Marketing Partner for Agencies | Faise Tokyo', description: 'A local team in Tokyo for international agencies: Japanese creator campaigns, localized creative and paid media execution under your brand, with English communication and reporting.', h1: 'Your local team for clients in Japan', crumb: 'Agency partners' },
+  services: { path: SERVICES_PATH, title: 'Japan Marketing Services for Overseas Brands | Faise Japan', description: 'Influencer marketing, paid media, creative, e-commerce and social media in Japan from one Tokyo team. See what each service covers, how the first 90 days run and the ways to work with us.', h1: 'Japan marketing services', crumb: 'Services' },
+  cases: { path: CASES_PATH, title: 'Japan Marketing Case Studies: Beauty, Gadgets & E-commerce | Faise Japan', description: 'What Faise Japan has done in Japan: 10× monthly e-commerce revenue in 12 months, ¥32.4M in crowdfunding pre-sales, 28% lower CPA and 10,000+ skincare units sold in three months.', h1: 'Case studies from Japan', crumb: 'Case studies' },
+  influencer: { path: INFLUENCER_PATH, title: 'Influencer Marketing Agency in Japan: 5,000+ Japanese Influencers | Faise Japan', description: 'Influencer marketing in Japan for overseas brands: 5,000+ Japanese influencers with 9M+ combined followers on Instagram, TikTok, YouTube and X, Japanese briefing, content checks, ads and reporting in English.', h1: 'Influencer marketing in Japan, with 5,000+ Japanese creators', crumb: 'Influencer marketing' },
+  about: { path: `${LP_PATH}/about`, title: 'About Faise Japan: a Founder-Led Marketing Team in Japan', description: 'Faise Japan is a founder-led marketing team in Tokyo for overseas consumer brands. Who runs it, how we work, how we compare with other options in Japan, and company facts.', h1: 'A founder-led marketing team in Tokyo', crumb: 'About' },
+  faq: { path: `${LP_PATH}/faq`, title: 'FAQ: Working with a Marketing Agency in Japan | Faise Japan', description: 'Answers for overseas brands about marketing and selling in Japan: budgets, influencer marketing, Amazon Japan and Rakuten, distributors, certification, and working in English.', h1: 'Questions about marketing in Japan', crumb: 'FAQ' },
+  founder: { path: `${LP_PATH}/founder`, title: 'Haruto Fukunaga, Founder & CEO of Faise Inc. | Faise Japan', description: 'Haruto Fukunaga is the founder and CEO of Faise Inc. in Tokyo. A former Sony and Katana marketer raised partly in the United States, Haruto leads Japan growth for overseas consumer brands.', h1: 'Haruto Fukunaga, founder and CEO', crumb: 'Founder' },
+  reviews: { path: `${LP_PATH}/reviews`, title: 'Faise Inc. Reviews & Reputation: What You Can Verify | Faise Japan', description: 'Checking Faise Inc. before you work with us? Here is what you can verify yourself (company registration, our founder, named results), what we keep confidential, and why.', h1: 'What you can verify before working with us', crumb: 'Reviews & reputation' },
+  overview: { path: `${LP_PATH}/overview`, title: 'Faise Japan in 3 Minutes: Company Overview (PDF)', description: 'A 3-minute overview of Faise Japan, a Japan growth partner for global consumer brands: who we help, what we do, the first 90 days, ways to work and results. Read it here or get the PDF.', h1: 'Faise Japan in 3 minutes', crumb: '3-minute overview' },
+  agency: { path: AGENCY_PATH, title: 'White-Label Japan Marketing Partner for Agencies | Faise Japan', description: 'A local team in Tokyo for international agencies: Japanese creator campaigns, localized creative and paid media execution under your brand, with English communication and reporting.', h1: 'Your local team for clients in Japan', crumb: 'Agency partners' },
 } satisfies Record<string, PageMeta>
 
 // ---- サービス別ページ（1サービス1ページ）
@@ -36,10 +36,10 @@ const RETAINER = 'Part of the Japan Growth Team, our ongoing monthly partnership
 export const serviceDetails: ServiceDetail[] = [
   {
     slug: 'japanese-localization', name: 'E-commerce, localization and conversion', path: svc('japanese-localization'), parent, crumb: 'E-commerce & localization',
-    title: 'Japanese Localization for Overseas Brands: Store, Product Pages & Social | Faise Tokyo',
+    title: 'Japanese Localization for Overseas Brands: Store, Product Pages & Social | Faise Japan',
     description: 'Japanese localization and conversion for overseas consumer brands: we research Japanese buyers and competitors, then rebuild your store, product pages and landing pages in Japanese.',
     h1: 'Japanese localization for overseas brands: store, product pages and conversion',
-    answer: 'Faise Tokyo localizes overseas brands for Japan. We research Japanese buyers and local competitors, then rebuild your message, store, product pages and landing pages in Japanese, and keep improving them on conversion data.',
+    answer: 'Faise Japan localizes overseas brands for Japan. We research Japanese buyers and local competitors, then rebuild your message, store, product pages and landing pages in Japanese, and keep improving them on conversion data.',
     forWho: ['Brands whose Japanese pages get traffic but few purchases', 'Brands whose Japanese pages were translated, not rewritten', 'Brands preparing to launch in Japan'],
     steps: [
       { title: 'Research', body: 'We study competitors and speak with Japanese users to learn what buyers look for in your category.' },
@@ -58,10 +58,10 @@ export const serviceDetails: ServiceDetail[] = [
   },
   {
     slug: 'japan-ads-management', name: 'Paid media and creative production', path: svc('japan-ads-management'), parent, crumb: 'Paid media & creative',
-    title: 'Meta & Google Ads in Japan: Ad Creatives and Ad Management | Faise Tokyo',
+    title: 'Meta & Google Ads in Japan: Ad Creatives and Ad Management | Faise Japan',
     description: 'Performance marketing in Japan for overseas brands: Japanese-first ad creatives made in-house, and Meta, Google and TikTok campaigns managed from Tokyo. Creator-led ads cut CPA by 28% for one client.',
     h1: 'Ad creatives and ad management in Japan: Meta, Google and TikTok',
-    answer: 'Faise Tokyo makes ad creatives for Japanese buyers in-house and runs Meta, Google and TikTok campaigns in Japan, based on the channel scope we agree with you. For one client, creator-led ads brought CPA down by 28% against the brand’s previous ads.',
+    answer: 'Faise Japan makes ad creatives for Japanese buyers in-house and runs Meta, Google and TikTok campaigns in Japan, based on the channel scope we agree with you. For one client, creator-led ads brought CPA down by 28% against the brand’s previous ads.',
     forWho: ['Brands whose global ads underperform in Japan', 'Brands that need fresh Japanese creatives every month', 'Brands selling on their own store, Amazon Japan or Rakuten'],
     steps: [
       { title: 'Concept', body: 'We start from what Japanese buyers need to hear, not from a translated global ad.' },
@@ -80,10 +80,10 @@ export const serviceDetails: ServiceDetail[] = [
   },
   {
     slug: 'japan-pr-crowdfunding', name: 'Press, PR and crowdfunding in Japan', path: svc('japan-pr-crowdfunding'), parent, crumb: 'PR & crowdfunding',
-    title: 'Press Releases, PR & Crowdfunding in Japan for Overseas Brands | Faise Tokyo',
+    title: 'Press Releases, PR & Crowdfunding in Japan for Overseas Brands | Faise Japan',
     description: 'PR in Japan for overseas brands: we find the story Japanese media and buyers want, write and distribute Japanese press releases, and run crowdfunding pre-sales when they fit the product.',
     h1: 'Press releases, PR and crowdfunding in Japan for overseas brands',
-    answer: 'Faise Tokyo runs launches and PR in Japan for overseas brands. We find the angle Japanese media and buyers want to talk about, write and distribute Japanese press releases, and, when it fits the product, run a pre-sale on a Japanese crowdfunding platform before general launch.',
+    answer: 'Faise Japan runs launches and PR in Japan for overseas brands. We find the angle Japanese media and buyers want to talk about, write and distribute Japanese press releases, and, when it fits the product, run a pre-sale on a Japanese crowdfunding platform before general launch.',
     forWho: ['Gadgets and new product categories that need a story', 'Brands that want to test demand in Japan before general launch', 'Brands launching a new product in Japan'],
     steps: [
       { title: 'Angle', body: 'We find the launch story that Japanese media and buyers will care about.' },
@@ -102,10 +102,10 @@ export const serviceDetails: ServiceDetail[] = [
   },
   {
     slug: 'amazon-japan-rakuten', name: 'Amazon Japan and Rakuten marketing', path: svc('amazon-japan-rakuten'), parent, crumb: 'Amazon Japan & Rakuten',
-    title: 'Amazon Japan & Rakuten Marketing for Overseas Brands | Faise Tokyo',
+    title: 'Amazon Japan & Rakuten Marketing for Overseas Brands | Faise Japan',
     description: 'Selling on Amazon Japan and Rakuten Ichiba as an overseas brand: Japanese product pages, marketplace ads, reviews and creator content, run by a Tokyo team that works with you in English.',
     h1: 'Amazon Japan and Rakuten marketing for overseas brands',
-    answer: 'Faise Tokyo helps overseas brands sell more on Amazon Japan and Rakuten Ichiba. You keep the account and the inventory. We write the Japanese product pages, run marketplace ads, build early reviews and bring in creator content.',
+    answer: 'Faise Japan helps overseas brands sell more on Amazon Japan and Rakuten Ichiba. You keep the account and the inventory. We write the Japanese product pages, run marketplace ads, build early reviews and bring in creator content.',
     forWho: ['Brands already on Amazon Japan with flat sales', 'Brands that sell on Amazon in other countries and want Japan next', 'Brands that want Rakuten as well as Amazon'],
     steps: [
       { title: 'Review', body: 'We look at your listings, ads, price range and local competitors.' },
@@ -130,7 +130,7 @@ export const serviceLinks = [
 
 // ---- インフルエンサー
 export const influencer = {
-  answer: 'Faise Tokyo is an influencer marketing agency in Tokyo for overseas brands. We work with a network of more than 5,000 Japanese influencers on Instagram, TikTok, YouTube and X, with over 9 million followers combined. We cast and brief them in Japanese, check every post and report in English.',
+  answer: 'Faise Japan is an influencer marketing agency in Tokyo for overseas brands. We work with a network of more than 5,000 Japanese influencers on Instagram, TikTok, YouTube and X, with over 9 million followers combined. We cast and brief them in Japanese, check every post and report in English.',
   stats: [
     { value: '5,000+', label: 'Japanese influencers in our network' },
     { value: '9M+', label: 'combined followers' },
@@ -150,7 +150,7 @@ export const influencer = {
 
 // ---- 比較（他社を名指ししない一般的な比較。断定を避ける）
 export const compare = {
-  cols: ['Run it from abroad', 'Global agency', 'Distributor', 'Faise Tokyo'],
+  cols: ['Run it from abroad', 'Global agency', 'Distributor', 'Faise Japan'],
   rows: [
     { k: 'Who controls the brand and channels', v: ['You', 'You', 'Often shared', 'You'] },
     { k: 'Japanese copy and product pages', v: ['Hard without native speakers', 'Varies', 'Varies', 'Our Tokyo team'] },

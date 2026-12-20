@@ -31,28 +31,34 @@ const nextConfig = {
     ]
   },
   async redirects() {
-    // 英語サイトは Faise Tokyo（/en/launch-ninja 以下）だけ。旧 URL（/en/japan-launch 以下）は新しい URL へ 301 で恒久転送する。
+    // 英語サイトは Faise Japan（/en/faise-japan 以下）だけ。旧 URL（/en/japan-launch 以下）は新しい URL へ 301 で恒久転送する。
     // permanent: true は 308 になる。Search Console が旧ガイド URL を正規のまま残しているため、ここでは 301 を明示する。
     // /en/japan-launch/guide/* は :path* に含まれる。末尾スラッシュは middleware が先に 301 する。
     // 以前の英訳ページ（/en、/en/clinic、/en/services/…、/en/works/…）も LP へ 301 する。
     const englishRetired = ['/en', '/en/clinic/:path*', '/en/services/:path*', '/en/works/:path*'].map((source) => ({
       source,
-      destination: '/en/launch-ninja',
+      destination: '/en/faise-japan',
       statusCode: 301,
     }))
     const renamed = [
       // 独占販売のサービスは終了（2026-12）
-      { source: '/en/launch-ninja/services/exclusive-distribution-japan', destination: '/en/launch-ninja/services', statusCode: 301 },
-      { source: '/en/japan-launch/services/exclusive-distribution-japan', destination: '/en/launch-ninja/services', statusCode: 301 },
-      { source: '/en/japan-launch', destination: '/en/launch-ninja', statusCode: 301 },
-      { source: '/en/japan-launch/:path*', destination: '/en/launch-ninja/:path*', statusCode: 301 },
+      { source: '/en/launch-ninja/services/exclusive-distribution-japan', destination: '/en/faise-japan/services', statusCode: 301 },
+      { source: '/en/faise-japan/services/exclusive-distribution-japan', destination: '/en/faise-japan/services', statusCode: 301 },
+      { source: '/en/japan-launch/services/exclusive-distribution-japan', destination: '/en/faise-japan/services', statusCode: 301 },
+      // 2026-12-20 に /en/launch-ninja から /en/faise-japan へ変更。1回の転送で新しい URL に届くようにする
+      { source: '/en/launch-ninja', destination: '/en/faise-japan', statusCode: 301 },
+      { source: '/en/launch-ninja/:path*', destination: '/en/faise-japan/:path*', statusCode: 301 },
+      { source: '/downloads/:old(faise-tokyo|launch-ninja)-overview.pdf', destination: '/downloads/faise-japan-overview.pdf', statusCode: 301 },
+      { source: '/og/faise-tokyo.jpg', destination: '/og/faise-japan.jpg', statusCode: 301 },
+      { source: '/en/japan-launch', destination: '/en/faise-japan', statusCode: 301 },
+      { source: '/en/japan-launch/:path*', destination: '/en/faise-japan/:path*', statusCode: 301 },
     ]
     // 受付ネコの手は終了。旧URLはトップへ恒久転送（308）。
     const retired = [{ source: '/uketsuke-neko', destination: '/', permanent: true }]
     // 問い合わせ URL の推測アクセス：日本語はトップのフォーム、英語は LP の問い合わせフォームへ
     const contact = contactPaths.flatMap((source) => [
       { source, destination: '/#contact-form', permanent: true },
-      { source: `/en${source}`, destination: '/en/launch-ninja#book', permanent: true },
+      { source: `/en${source}`, destination: '/en/faise-japan#book', permanent: true },
     ])
     return [...retired, ...renamed, ...englishRetired, ...contact]
   },

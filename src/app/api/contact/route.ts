@@ -81,24 +81,24 @@ function resolveFrom() {
   return { from: configured, autoReply }
 }
 
-// 英語サイト（Faise Tokyo）の自動返信。フォームごとに「次に何が届くか」だけを変える
+// 英語サイト（Faise Japan）の自動返信。フォームごとに「次に何が届くか」だけを変える
 const TOKYO_NEXT: Record<string, { subject: string; next: string }> = {
   growth_call: { subject: 'We received your call request', next: 'Thank you for requesting a call with Haruto.\nWe will reply within 2 business days with times for your 15-minute call.' },
   video_review: { subject: 'We received your product', next: 'Thank you for requesting a Japan growth review.\nWe will look at your product through the eyes of a Japanese shopper and reply within 2 business days.' },
-  agency_partner: { subject: 'We received your message', next: 'Thank you for your interest in working with Faise Tokyo as an agency partner.\nHaruto will reply within 2 business days.' },
+  agency_partner: { subject: 'We received your message', next: 'Thank you for your interest in working with Faise Japan as an agency partner.\nHaruto will reply within 2 business days.' },
 }
 TOKYO_NEXT.article_scan = TOKYO_NEXT.video_review
 const TOKYO_SIGN = `You can reply to this email if you would like to add anything.
-Privacy policy: ${SITE_URL}/en/launch-ninja/privacy
+Privacy policy: ${SITE_URL}/en/faise-japan/privacy
 
-Faise Tokyo
+Faise Japan
 Faise Inc.
 4-18-25 Oi, Shinagawa-ku, Tokyo
-${SITE_URL}/en/launch-ninja`
+${SITE_URL}/en/faise-japan`
 
 function tokyoReply(name: string, formName: string) {
-  const t = TOKYO_NEXT[formName] ?? { subject: 'We received your message', next: 'Thank you for contacting Faise Tokyo.\nWe will reply within 2 business days.' }
-  return { subject: `${t.subject} | Faise Tokyo`, text: `Hello ${name},\n\n${t.next}\n\n${TOKYO_SIGN}` }
+  const t = TOKYO_NEXT[formName] ?? { subject: 'We received your message', next: 'Thank you for contacting Faise Japan.\nWe will reply within 2 business days.' }
+  return { subject: `${t.subject} | Faise Japan`, text: `Hello ${name},\n\n${t.next}\n\n${TOKYO_SIGN}` }
 }
 
 // 通知メールの件名に使う種別名
@@ -119,7 +119,7 @@ Thank you for contacting Faise Inc.
 We will review your message and reply within 2 business days.
 
 You can reply to this email if you would like to add anything.
-Privacy policy: ${SITE_URL}/en/launch-ninja/privacy
+Privacy policy: ${SITE_URL}/en/faise-japan/privacy
 
 Faise Inc.
 4-18-25 Oi, Shinagawa-ku, Tokyo
@@ -161,14 +161,14 @@ ${SITE_URL}`,
 // 資料請求の自動返信（PDF のリンク付き）
 function overviewReply(name: string) {
   return {
-    subject: 'Your Faise Tokyo overview (PDF)',
+    subject: 'Your Faise Japan overview (PDF)',
     text: `Hello ${name},
 
-Here is the 3-minute overview of Faise Tokyo you requested:
-${SITE_URL}/downloads/faise-tokyo-overview.pdf
+Here is the 3-minute overview of Faise Japan you requested:
+${SITE_URL}/downloads/faise-japan-overview.pdf
 
 If you would like to talk about your growth in Japan, request a 15-minute call with Haruto:
-${SITE_URL}/en/launch-ninja#book
+${SITE_URL}/en/faise-japan#book
 
 ${TOKYO_SIGN}`,
   }
@@ -192,7 +192,7 @@ export async function POST(req: NextRequest) {
   const articleSlug = oneLine(body.article_slug, 80)
   const isArticleScan = formName === 'article_scan'
   const isOverviewPdf = formName === 'overview_pdf'
-  const tokyoForm = TOKYO_FORMS[formName] ? formName : '' // 英語サイト（Faise Tokyo）のフォーム
+  const tokyoForm = TOKYO_FORMS[formName] ? formName : '' // 英語サイト（Faise Japan）のフォーム
   const isJapanLaunch = body.inquiryType === 'japan-launch'
   const company = oneLine(body.company, 200)
   const website = oneLine(body.website, 500)
@@ -225,9 +225,9 @@ export async function POST(req: NextRequest) {
   const source = sourceLines(body, fromPage, pageUrl)
   const subject = (
     tokyoForm
-      ? `【Faise Tokyo・英語】${TOKYO_FORMS[tokyoForm]}：${name} 様（${new URL(website).hostname}）`
+      ? `【Faise Japan・英語】${TOKYO_FORMS[tokyoForm]}：${name} 様（${new URL(website).hostname}）`
       : isOverviewPdf
-      ? `【資料請求・英語】${company || name} 様が Faise Tokyo の3分資料（PDF）を請求`
+      ? `【資料請求・英語】${company || name} 様が Faise Japan の3分資料（PDF）を請求`
       : isArticleScan
       ? `【無料レビュー・記事】${name} 様より（${articleSlug || fromPage}）`
       : isJapanLaunch
@@ -239,7 +239,7 @@ export async function POST(req: NextRequest) {
 
   const adminText = tokyoForm
     ? [
-        `問い合わせ種別: ${TOKYO_FORMS[tokyoForm]}（英語サイト Faise Tokyo）`,
+        `問い合わせ種別: ${TOKYO_FORMS[tokyoForm]}（英語サイト Faise Japan）`,
         `フォーム: ${tokyoForm}`,
         ...source,
         '',
@@ -257,7 +257,7 @@ export async function POST(req: NextRequest) {
       ].join('\n')
     : isOverviewPdf
     ? [
-        '問い合わせ種別: 資料請求（Faise Tokyo 3分資料・PDF）',
+        '問い合わせ種別: 資料請求（Faise Japan 3分資料・PDF）',
         'フォーム: overview_pdf',
         '※ 相談の前段階の見込み客です。2営業日以内に、こちらから一度ご連絡ください。',
         ...source,

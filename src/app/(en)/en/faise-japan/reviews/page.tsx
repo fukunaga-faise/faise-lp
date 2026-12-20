@@ -8,7 +8,7 @@ import { COMPANY_LINKEDIN_URL, FOUNDER_LINKEDIN_URL, PRTIMES_COMPANY_URL, SITE_U
 export const metadata = subPageMetadata(pages.reviews)
 const faq = [
   { q: 'Is Faise Inc. a real, registered company?', a: 'Yes. Faise Inc. (株式会社Faise) is registered in Japan and based at 4-18-25 Oi, Shinagawa-ku, Tokyo. You can look it up in the National Tax Agency’s corporate number registry.' },
-  { q: 'Is Faise Tokyo the same company as LAUNCH NINJA?', a: 'Yes. LAUNCH NINJA was the earlier name of this service. Faise Tokyo is run by the same company, Faise Inc.' },
+  { q: 'Is Faise Japan the same company as LAUNCH NINJA?', a: 'Yes. LAUNCH NINJA was the earlier name of this service. Faise Japan is run by the same company, Faise Inc.' },
   { q: 'Why don’t you show testimonials?', a: 'We only publish what we can back up and have permission to share. Many clients ask us to keep their names confidential, so we describe the product and the result instead of writing anonymous reviews.' },
   { q: 'Faise was founded in 2025. Is the team experienced?', a: 'The company is new, the people are not. Our founder worked at Sony and at Katana, a Japanese marketing firm. The team includes ad specialists who used to work at Meta and Google and an in-house shooting crew led by a former film director. We have supported more than 40 product launches in Japan.' },
   { q: 'How do we protect ourselves before signing?', a: 'We sign an NDA on request before you share anything. The proposal lists our fee and every separately quoted cost before you sign.' },

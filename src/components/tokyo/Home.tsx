@@ -15,8 +15,8 @@ import Inquiry from './Inquiry'
 import { Button, FaqRows, Footer, Head, TextLink, keepHyphens, pad, wrap } from './ui'
 import VideoPlayer from './VideoPlayer'
 
-// FAISE TOKYO の英語トップ（/en/launch-ninja）。文言と数字は src/lib/faise-tokyo.ts だけに置く。
-export const OG_IMAGE = '/og/faise-tokyo.jpg'
+// FAISE JAPAN の英語トップ（/en/faise-japan）。文言と数字は src/lib/faise-tokyo.ts だけに置く。
+export const OG_IMAGE = '/og/faise-japan.jpg'
 
 export function homeMetadata(): Metadata {
   const { title, description } = lpMeta

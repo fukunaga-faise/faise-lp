@@ -8,10 +8,10 @@ import TypographicCover, { coverVariant } from '@/components/guide/TypographicCo
 import { GUIDE_BASE, guideCoverAsset, isTypographicCover, japanGuides } from '@/lib/japan-guides'
 import { SITE_URL } from '@/lib/site'
 
-const title = 'Guides to Marketing and Selling in Japan for Overseas Brands | Faise Tokyo'
+const title = 'Guides to Marketing and Selling in Japan for Overseas Brands | Faise Japan'
 const description =
-  'Practical guides for overseas brands from Faise Tokyo, a Tokyo-based marketing team: marketing in Japan, choosing a marketing agency, selling on Amazon Japan, localization, PSE and Giteki, Japan market entry, influencer marketing and launching a beauty brand in Japan.'
-const OG = '/og/faise-tokyo.jpg'
+  'Practical guides for overseas brands from Faise Japan, a Tokyo-based marketing team: marketing in Japan, choosing a marketing agency, selling on Amazon Japan, localization, PSE and Giteki, Japan market entry, influencer marketing and launching a beauty brand in Japan.'
+const OG = '/og/faise-japan.jpg'
 
 export const metadata: Metadata = {
   title,

@@ -27,7 +27,7 @@ export default function Header() {
       </a>
       <header className="fixed inset-x-0 top-0 z-50 bg-paper print:hidden">
         <div className="mx-auto flex h-16 w-full max-w-[1480px] items-center justify-between px-5 md:h-[72px] md:px-10">
-          <Link href={LP_PATH} aria-label="Faise Tokyo home">
+          <Link href={LP_PATH} aria-label="Faise Japan home">
             <Logo />
           </Link>
           <nav aria-label="Main" className="ml-auto mr-10 hidden lg:block">

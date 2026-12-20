@@ -8,10 +8,10 @@ import { Footer } from '@/components/tokyo/ui'
 import { BRAND, LP_PATH } from '@/lib/faise-tokyo'
 import { CONTACT_EMAIL, SITE_URL } from '@/lib/site'
 
-const PATH = '/en/launch-ninja/privacy'
-const title = 'Privacy policy | Faise Tokyo'
+const PATH = '/en/faise-japan/privacy'
+const title = 'Privacy policy | Faise Japan'
 const description =
-  'How Faise Inc. handles personal information from inquiries, including the forms on Faise Tokyo: purpose of use, no sale of data, email delivery, Google Analytics 4 cookies, and how to request access or deletion.'
+  'How Faise Inc. handles personal information from inquiries, including the forms on Faise Japan: purpose of use, no sale of data, email delivery, Google Analytics 4 cookies, and how to request access or deletion.'
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -44,7 +44,7 @@ export default function PrivacyPage() {
           <Breadcrumb items={[{ name: BRAND, path: LP_PATH }, { name: 'Privacy policy', path: PATH }]} />
           <h1 className="mt-7 text-[clamp(36px,5vw,60px)] font-head leading-[1.05]">Privacy policy</h1>
           <p className={p}>
-            Faise Inc. (株式会社Faise) handles personal information from inquiries on this website, including the forms on Faise Tokyo, as follows.
+            Faise Inc. (株式会社Faise) handles personal information from inquiries on this website, including the forms on Faise Japan, as follows.
           </p>
 
           <h2 className={h2}>Who we are</h2>
@@ -59,7 +59,7 @@ export default function PrivacyPage() {
           <p className={p}>When you send a form, we receive the fields you fill in. That can include:</p>
           <ul className="mt-4 list-disc space-y-2 pl-6 text-[17px] leading-[1.6] text-[#333]">
             <li>Name, company or brand, email address, phone number, and your message</li>
-            <li>On the Faise Tokyo forms: your website or product URL, whether you already sell in Japan, your estimated monthly budget, your main challenge, and the way of working you asked about</li>
+            <li>On the Faise Japan forms: your website or product URL, whether you already sell in Japan, your estimated monthly budget, your main challenge, and the way of working you asked about</li>
             <li>The page you sent the form from, the referring page when the browser provides it, and the campaign tags in the link you arrived from</li>
           </ul>
 
@@ -107,7 +107,7 @@ export default function PrivacyPage() {
           <p className={p}>
             Japanese version: <Link href="/privacy" className="underline underline-offset-4 hover:text-accent">個人情報保護方針</Link>.
             Company overview: <Link href="/company" className="underline underline-offset-4 hover:text-accent">株式会社Faise</Link>.
-            About this service: <Link href="/en/launch-ninja/about" className="underline underline-offset-4 hover:text-accent">About Faise Tokyo</Link>.
+            About this service: <Link href="/en/faise-japan/about" className="underline underline-offset-4 hover:text-accent">About Faise Japan</Link>.
           </p>
           <p className="mt-10 text-[13px] tracking-[0.04em] text-[#777]">Effective 19 December 2026</p>
         </div>

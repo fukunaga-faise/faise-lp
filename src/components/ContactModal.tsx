@@ -193,7 +193,7 @@ export default function ContactModal({ isOpen, onClose }: Props) {
 
                   <p className="text-[12px] leading-relaxed text-[#888]">
                     {t.privacyBefore[lang]}
-                    <Link href={lang === 'ja' ? '/privacy' : '/en/launch-ninja/privacy'} className="underline underline-offset-2 hover:text-brand">
+                    <Link href={lang === 'ja' ? '/privacy' : '/en/faise-japan/privacy'} className="underline underline-offset-2 hover:text-brand">
                       {t.privacyLink[lang]}
                     </Link>
                     {t.privacyAfter[lang]}

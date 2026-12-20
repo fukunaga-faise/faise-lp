@@ -70,7 +70,7 @@ const jsonLd = {
         { '@type': 'Offer', itemOffered: { '@id': `${SITE_URL}/group-casting#service` } },
         { '@type': 'Offer', itemOffered: { '@id': `${SITE_URL}/services/sns#service` } },
         { '@type': 'Offer', itemOffered: { '@id': `${SITE_URL}/services/digital-ads#service` } },
-        { '@type': 'Offer', itemOffered: { '@id': `${SITE_URL}/en/launch-ninja#service` } },
+        { '@type': 'Offer', itemOffered: { '@id': `${SITE_URL}/en/faise-japan#service` } },
       ],
       description:
         '株式会社Faiseは東京・品川のマーケティング会社です。戦略・コンセプト設計、広告制作、インフルエンサーマーケティング、SNS運用、広告運用の5つのサービスで、事業が選ばれる仕組みを戦略から実行まで一貫して設計・支援します。',

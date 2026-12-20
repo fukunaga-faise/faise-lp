@@ -1,4 +1,4 @@
-// Faise Tokyo の英語ガイド用 OGP（1200×630）。見出しは src/lib/japan-guides.ts の h1 をそのまま読むので、ここに書き写さなくてよい。
+// Faise Japan の英語ガイド用 OGP（1200×630）。見出しは src/lib/japan-guides.ts の h1 をそのまま読むので、ここに書き写さなくてよい。
 // node scripts/render-guide-covers.mjs        → まだ画像がない記事だけ作る（毎日の記事追加はこれ）
 // node scripts/render-guide-covers.mjs --all  → 全記事を作り直す
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
@@ -44,7 +44,7 @@ function svg(slug, title) {
   const gap = Math.round(size * 1.1)
   const y0 = 566 - (lines.length - 1) * gap
   const text = lines.map((l, i) => `<text x="72" y="${y0 + i * gap}" font-family="${FONT}" font-size="${size}" font-weight="800" letter-spacing="${-size * 0.04}" fill="${fg}">${esc(l)}</text>`).join('')
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><rect width="1200" height="630" fill="${bg}"/><circle cx="82" cy="77" r="12" fill="${mark}"/><text x="108" y="86" font-family="${FONT}" font-size="25" font-weight="900" letter-spacing="-0.4" fill="${fg}">FAISE TOKYO</text>${text}</svg>`
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><rect width="1200" height="630" fill="${bg}"/><circle cx="82" cy="77" r="12" fill="${mark}"/><text x="108" y="86" font-family="${FONT}" font-size="25" font-weight="900" letter-spacing="-0.4" fill="${fg}">FAISE JAPAN</text>${text}</svg>`
 }
 
 mkdirSync(outDir, { recursive: true })

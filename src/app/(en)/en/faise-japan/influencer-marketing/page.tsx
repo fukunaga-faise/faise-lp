@@ -12,7 +12,7 @@ export default function Page() {
   const url = `${SITE_URL}${pages.influencer.path}`
   const reels = visibleWork.filter((w) => w.key.startsWith('reel-'))
   const ld = [
-    { '@type': 'Service', '@id': `${url}#service`, name: 'Influencer marketing in Japan by Faise Tokyo', serviceType: ['Influencer marketing agency in Japan', 'Influencer casting', 'Creator content for ads'], description: influencer.answer, url, provider: { '@id': ORG_ID }, areaServed: { '@type': 'Country', name: 'Japan' }, availableLanguage: ['English', 'Japanese'] },
+    { '@type': 'Service', '@id': `${url}#service`, name: 'Influencer marketing in Japan by Faise Japan', serviceType: ['Influencer marketing agency in Japan', 'Influencer casting', 'Creator content for ads'], description: influencer.answer, url, provider: { '@id': ORG_ID }, areaServed: { '@type': 'Country', name: 'Japan' }, availableLanguage: ['English', 'Japanese'] },
     faqLd(url, influencerFaq),
   ]
   return (

@@ -59,7 +59,7 @@ const CTA_COPY = {
   title: 'How does your product read in Japan?',
   body: 'Send us a product page. We’ll reply within 2 business days with a free Japan growth review from our Tokyo team.',
   primary: { href: VIDEO_HREF, label: 'Get a free growth review' },
-  secondary: { href: LP_PATH, label: 'See how Faise Tokyo works' },
+  secondary: { href: LP_PATH, label: 'See how Faise Japan works' },
 }
 
 export function generateStaticParams() {
@@ -155,7 +155,7 @@ export default function JapanGuidePage({ params }: { params: { slug: string } })
         datePublished: g.published,
         dateModified: g.updated,
         image: `${SITE_URL}${cover.src}`,
-        author: { '@type': 'Person', '@id': FOUNDER_ID, name: GUIDE_AUTHOR.name, jobTitle: GUIDE_AUTHOR.jobTitle, worksFor: { '@id': ORG_ID }, url: `${SITE_URL}/en/launch-ninja/founder`, sameAs: [FOUNDER_LINKEDIN_URL] },
+        author: { '@type': 'Person', '@id': FOUNDER_ID, name: GUIDE_AUTHOR.name, jobTitle: GUIDE_AUTHOR.jobTitle, worksFor: { '@id': ORG_ID }, url: `${SITE_URL}/en/faise-japan/founder`, sameAs: [FOUNDER_LINKEDIN_URL] },
         publisher: { '@id': ORG_ID },
         about: { '@id': `${SITE_URL}${LP_PATH}#service` },
       },

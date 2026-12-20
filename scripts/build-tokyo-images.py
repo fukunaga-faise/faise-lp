@@ -1,4 +1,4 @@
-# Faise Tokyo（/en/launch-ninja）用の画像を書き出す。元画像は実際のストアのスクリーンショット・実際の広告・代表写真だけ（AI 生成画像は使わない）。
+# Faise Japan（/en/faise-japan）用の画像を書き出す。元画像は実際のストアのスクリーンショット・実際の広告・代表写真だけ（AI 生成画像は使わない）。
 # 実行: python scripts/build-tokyo-images.py <スクリーンショットのフォルダ> <元素材のフォルダ>
 import sys
 from PIL import Image

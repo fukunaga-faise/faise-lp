@@ -45,7 +45,7 @@ export default function Page() {
         <div className="grid gap-10 sm:grid-cols-2">
           {[
             { h: 'Your team', l: model.yours },
-            { h: 'Faise Tokyo', l: model.ours },
+            { h: 'Faise Japan', l: model.ours },
           ].map((s) => (
             <div key={s.h}>
               <h3 className="t-h3 mb-4">{s.h}</h3>

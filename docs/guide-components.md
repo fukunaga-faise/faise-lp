@@ -1,6 +1,6 @@
 # ガイド記事の視覚ブロック
 
-`/guide`（日本語）と `/en/launch-ninja/guide`（英語 LAUNCH NINJA）、`/clinic/guide` は、同じ読み方の枠（結論、目次、番号つき見出し、読了時間、記事中と末尾の相談カード、関連記事、ページ上部へ戻る）で表示します。本文はサーバーで描画します。見出しは `h1` / `h2` / `h3`、比較は `<table>` のままです。
+`/guide`（日本語）と `/en/faise-japan/guide`（英語 LAUNCH NINJA）、`/clinic/guide` は、同じ読み方の枠（結論、目次、番号つき見出し、読了時間、記事中と末尾の相談カード、関連記事、ページ上部へ戻る）で表示します。本文はサーバーで描画します。見出しは `h1` / `h2` / `h3`、比較は `<table>` のままです。
 
 数字・体験談・引用は、その記事かサイトに既にある事実だけを使います。新しい統計は足しません。
 
@@ -170,7 +170,7 @@ ctaTopic: 'clinic'
 
 ## 英語ガイドのサムネイル
 
-`src/lib/japan-guides.ts` の `Guide.thumbnail` は任意です。ある記事は一覧（`/en/launch-ninja/guide`）、記事末尾の More guides、記事の見出しと日付のあと（導入の前）にこの写真を出します。無い記事は上のとおり `cover` の見た目に戻ります。OGP と Twitter 画像は `cover` のままです。サムネイルには切り替えません。
+`src/lib/japan-guides.ts` の `Guide.thumbnail` は任意です。ある記事は一覧（`/en/faise-japan/guide`）、記事末尾の More guides、記事の見出しと日付のあと（導入の前）にこの写真を出します。無い記事は上のとおり `cover` の見た目に戻ります。OGP と Twitter 画像は `cover` のままです。サムネイルには切り替えません。
 
 | フィールド | 役割 |
 | --- | --- |
@@ -198,7 +198,7 @@ thumbnail: {
 
 ## スマホの目次
 
-`/guide` と `/en/launch-ninja/guide` の狭い画面（`lg` 未満）では、目次を閉じた状態の `details` にします。開くと従来と同じリストです。デスクトップのサイド目次は開いたままです。`/clinic/guide` の目次は変えていません。
+`/guide` と `/en/faise-japan/guide` の狭い画面（`lg` 未満）では、目次を閉じた状態の `details` にします。開くと従来と同じリストです。デスクトップのサイド目次は開いたままです。`/clinic/guide` の目次は変えていません。
 
 ## 相談カード
 

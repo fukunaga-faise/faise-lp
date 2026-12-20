@@ -1,4 +1,4 @@
-// Faise Tokyo（英語サイト）の街・撮影風景のイメージ写真を生成し、public/images/tokyo/photo/ に webp で書き出す。
+// Faise Japan（英語サイト）の街・撮影風景のイメージ写真を生成し、public/images/tokyo/photo/ に webp で書き出す。
 // 実行: OPENAI_API_KEY を設定して node scripts/generate-tokyo-photos.mjs [名前...]
 // すべて AI 生成のイメージで、実在の顧客・商品・人物ではない。実績の証拠として使わないこと。
 // 実写が用意できたら、同じファイル名で置き換えればサイトに反映される。PHOTO_OUT で書き出し先を変えられる。

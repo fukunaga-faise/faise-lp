@@ -210,7 +210,7 @@ export const marketingGuides: MarketingGuide[] = [
             ],
           },
           { t: 'point', title: 'Faiseが特に向いているケース', items: ['戦略だけ・運用だけではなく、戦略から実行・改善まで一つの会社に任せたい', '新しい事業・施設・商品の立ち上げで、集客の仕組みから設計したい', 'インフルエンサーやSNSを、話題づくりで終わらせず、予約・購入などの成果につなげたい', '美容クリニック、美容・コスメブランド、EC、店舗、エンタメ、観光・集客施設などのBtoCの事業'] },
-          { t: 'p', text: '美容クリニックの方には成果報酬型の集客サービス「[バズクル](/clinic)」、海外ブランドの方には日本進出支援「[LAUNCH NINJA](/en/launch-ninja)」もご用意しています。' },
+          { t: 'p', text: '美容クリニックの方には成果報酬型の集客サービス「[バズクル](/clinic)」、海外ブランドの方には日本進出支援「[LAUNCH NINJA](/en/faise-japan)」もご用意しています。' },
         ],
       },
     ],
@@ -796,7 +796,7 @@ export const marketingGuides: MarketingGuide[] = [
           { t: 'p', text: '輸入、認証（PSE・技適など）、物流、日本語カスタマーサポートは、専門のパートナーと連携して対応します。協業の形は、「独占契約：日本での展開をFaiseに一任」と「マーケティング代理：日本の集客をFaiseが代行」の2つから選べます。条件はブランドごとに個別にご提案します。' },
           { t: 'p', text: '実績として、スイスのスキンケアブランド scientis の「シスペラ（Cyspera）」の日本展開を支援し、Amazonやオンラインストアでの販売、広告運用、インフルエンサーによるプロモーションを担っています。チームには、日本市場のマーケティングに強いメンバーや、現役で活動するインフルエンサーが在籍しています。' },
           { t: 'p', text: '代表の福永遥斗は、幼少期の7年間をアメリカで過ごし、ソニー株式会社（マーケティング・事業開発）、株式会社刀を経て、2025年に株式会社Faiseを設立しました。海外で愛されているものを、日本でも愛されるものにする。二つの国で育った経験を生かした橋渡しを、仕事の軸にしています。' },
-          { t: 'p', text: '詳しい内容は、[海外ブランドの日本上陸支援 Japan Launch](/japan-launch)のページをご覧ください。英語での情報は[LAUNCH NINJA by Faise](/en/launch-ninja)にまとめています。' },
+          { t: 'p', text: '詳しい内容は、[海外ブランドの日本上陸支援 Japan Launch](/japan-launch)のページをご覧ください。英語での情報は[LAUNCH NINJA by Faise](/en/faise-japan)にまとめています。' },
         ],
       },
       {
@@ -1455,7 +1455,7 @@ export const marketingGuides: MarketingGuide[] = [
             text: 'クライナーの事例で見た「日本での見せ方と言葉」「体験される場所」「SNSやインフルエンサーとの接点」は、Faiseが引き受けるローカライズ、インフルエンサーのプロモーション、EC・小売への展開と重なる部分です。自社の商品なら、どの場面から始めるべきかを一緒に整理できます。',
           },
           { t: 'p', text: '実績として、スイスのスキンケアブランド scientis の「シスペラ（Cyspera）」の日本展開を支援し、Amazonやオンラインストアでの販売、広告運用、インフルエンサーによるプロモーションを担っています。代表の福永遥斗は、幼少期の7年間をアメリカで過ごし、ソニー株式会社、株式会社刀を経て、2025年に株式会社Faiseを設立しました。' },
-          { t: 'p', text: '詳しい内容は、[海外ブランドの日本上陸支援 Japan Launch](/japan-launch)のページをご覧ください。英語での情報は[LAUNCH NINJA by Faise](/en/launch-ninja)にまとめています。' },
+          { t: 'p', text: '詳しい内容は、[海外ブランドの日本上陸支援 Japan Launch](/japan-launch)のページをご覧ください。英語での情報は[LAUNCH NINJA by Faise](/en/faise-japan)にまとめています。' },
         ],
       },
       {
@@ -1819,7 +1819,7 @@ export const marketingGuides: MarketingGuide[] = [
           { t: 'p', text: '2017年のTVCMのプレスリリースには、Yogibo Japanが「日本総代理店」として、より多くの人に覚えてもらうためにストーリーCMを制作したと書かれています。販売と広告を同じ会社が持つことで、売り方と伝え方をそろえやすくなります。' },
           { t: 'p', text: '2022年1月のプレスリリースでは、買収の狙いとして、各国でブランドデザインが均一でないこと、そして海外ブランドを扱う他の日本代理店が契約を解除されて業績が悪化した例があり、防衛策として必要だったことも説明されています。' },
           { t: 'caution', title: '契約の形は、事前に決めておく', items: ['代理店契約の範囲（独占か、期間はどのくらいか）を書面で確認する。', '更新や解除の条件、ブランドの使い方のルールを、最初に話し合っておく。'] },
-          { t: 'p', text: 'この点は、日本の代理店にとっても、海外ブランドにとっても大切な視点です。契約の形の違いは、[独占契約とマーケティング代理の比較（英語）](/en/launch-ninja/guide/exclusive-license-vs-marketing-only-japan)でも整理しています。' },
+          { t: 'p', text: 'この点は、日本の代理店にとっても、海外ブランドにとっても大切な視点です。契約の形の違いは、[独占契約とマーケティング代理の比較（英語）](/en/faise-japan/guide/exclusive-license-vs-marketing-only-japan)でも整理しています。' },
         ],
       },
       {
@@ -1941,7 +1941,7 @@ export const marketingGuides: MarketingGuide[] = [
       {
         h2: '株式会社Faiseが、海外ブランドの日本上陸を支援できること',
         blocks: [
-          { t: 'p', text: '株式会社Faiseは、海外ブランドの日本上陸を支援する「[LAUNCH NINJA by Faise](/en/launch-ninja)」（日本向けの窓口は[Japan Launch](/japan-launch)）を提供しています。日本に拠点を置かなくても、Faiseの日本チームがブランドを日本の消費者に届ける形です。' },
+          { t: 'p', text: '株式会社Faiseは、海外ブランドの日本上陸を支援する「[LAUNCH NINJA by Faise](/en/faise-japan)」（日本向けの窓口は[Japan Launch](/japan-launch)）を提供しています。日本に拠点を置かなくても、Faiseの日本チームがブランドを日本の消費者に届ける形です。' },
           {
             t: 'table',
             caption: 'Yogibo の事例と、Faiseの支援の接点',
@@ -2224,7 +2224,7 @@ export const marketingGuides: MarketingGuide[] = [
       {
         h2: '株式会社Faiseが、海外ブランドの日本上陸を支援できること',
         blocks: [
-          { t: 'p', text: '株式会社Faiseは、海外ブランドの日本上陸を支援する「[LAUNCH NINJA by Faise](/en/launch-ninja)」（日本向けの窓口は[Japan Launch](/japan-launch)）を提供しています。日本に拠点を置かなくても、Faiseの日本チームがブランドを日本の消費者に届ける形です。' },
+          { t: 'p', text: '株式会社Faiseは、海外ブランドの日本上陸を支援する「[LAUNCH NINJA by Faise](/en/faise-japan)」（日本向けの窓口は[Japan Launch](/japan-launch)）を提供しています。日本に拠点を置かなくても、Faiseの日本チームがブランドを日本の消費者に届ける形です。' },
           {
             t: 'table',
             caption: 'Ankerの事例と、Faiseの支援の接点',
@@ -3087,7 +3087,7 @@ export const marketingGuides: MarketingGuide[] = [
       {
         h2: '株式会社Faiseが、海外ブランドの日本上陸を支援できること',
         blocks: [
-          { t: 'p', text: '株式会社Faiseは、海外ブランドの日本上陸支援「[LAUNCH NINJA by Faise](/en/launch-ninja)」（日本向け窓口は[Japan Launch](/japan-launch)）を提供しています。' },
+          { t: 'p', text: '株式会社Faiseは、海外ブランドの日本上陸支援「[LAUNCH NINJA by Faise](/en/faise-japan)」（日本向け窓口は[Japan Launch](/japan-launch)）を提供しています。' },
           {
             t: 'table',
             caption: 'コカレロの事例と、Faiseの支援の接点',
@@ -3658,7 +3658,7 @@ export const marketingGuides: MarketingGuide[] = [
       {
         h2: '株式会社Faiseが、海外ブランドの日本上陸を支援できること',
         blocks: [
-          { t: 'p', text: '株式会社Faiseは、海外ブランドの日本上陸支援「[LAUNCH NINJA by Faise](/en/launch-ninja)」（日本向け窓口は[Japan Launch](/japan-launch)）を提供しています。' },
+          { t: 'p', text: '株式会社Faiseは、海外ブランドの日本上陸支援「[LAUNCH NINJA by Faise](/en/faise-japan)」（日本向け窓口は[Japan Launch](/japan-launch)）を提供しています。' },
           {
             t: 'table',
             caption: 'ブルーボトルコーヒーの事例と、Faiseの支援の接点',
