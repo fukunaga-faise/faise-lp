@@ -5,14 +5,14 @@ import { AGENCY_PATH, CASES_PATH, INFLUENCER_PATH, LP_PATH, SERVICES_PATH, caseP
 export type PageMeta = { path: string; title: string; description: string; h1: string; crumb: string; parent?: { name: string; path: string } }
 
 export const pages = {
-  services: { path: SERVICES_PATH, title: 'Japan Marketing Services & Pricing | Faise Tokyo', description: 'Influencer marketing, paid media, creative, e-commerce and social media in Japan from one Tokyo team. See what each service covers, how a launch runs and what it costs: retainers from $6,000 per month.', h1: 'Japan marketing services and pricing', crumb: 'Services' },
+  services: { path: SERVICES_PATH, title: 'Japan Marketing Services for Overseas Brands | Faise Tokyo', description: 'Influencer marketing, paid media, creative, e-commerce and social media in Japan from one Tokyo team. See what each service covers, how the first 90 days run and the ways to work with us.', h1: 'Japan marketing services', crumb: 'Services' },
   cases: { path: CASES_PATH, title: 'Japan Marketing Case Studies: Beauty, Gadgets & E-commerce | Faise Tokyo', description: 'What Faise Tokyo has done in Japan: 10× monthly e-commerce revenue in 12 months, ¥32.4M in crowdfunding pre-sales, 28% lower CPA and 10,000+ skincare units sold in three months.', h1: 'Case studies from Japan', crumb: 'Case studies' },
   influencer: { path: INFLUENCER_PATH, title: 'Influencer Marketing Agency in Japan: 5,000+ Japanese Influencers | Faise Tokyo', description: 'Influencer marketing in Japan for overseas brands: 5,000+ Japanese influencers with 9M+ combined followers on Instagram, TikTok, YouTube and X, Japanese briefing, content checks, ads and reporting in English.', h1: 'Influencer marketing in Japan, with 5,000+ Japanese creators', crumb: 'Influencer marketing' },
   about: { path: `${LP_PATH}/about`, title: 'About Faise Tokyo: a Founder-Led Marketing Team in Japan', description: 'Faise Tokyo is a founder-led marketing team in Tokyo for overseas consumer brands. Who runs it, how we work, how we compare with other options in Japan, and company facts.', h1: 'A founder-led marketing team in Tokyo', crumb: 'About' },
   faq: { path: `${LP_PATH}/faq`, title: 'FAQ: Working with a Marketing Agency in Japan | Faise Tokyo', description: 'Answers for overseas brands about marketing and selling in Japan: budgets, influencer marketing, Amazon Japan and Rakuten, distributors, certification, and working in English.', h1: 'Questions about marketing in Japan', crumb: 'FAQ' },
   founder: { path: `${LP_PATH}/founder`, title: 'Haruto Fukunaga, Founder & CEO of Faise Inc. | Faise Tokyo', description: 'Haruto Fukunaga is the founder and CEO of Faise Inc. in Tokyo. A former Sony and Katana marketer raised partly in the United States, Haruto leads Japan growth for overseas consumer brands.', h1: 'Haruto Fukunaga, founder and CEO', crumb: 'Founder' },
   reviews: { path: `${LP_PATH}/reviews`, title: 'Faise Inc. Reviews & Reputation: What You Can Verify | Faise Tokyo', description: 'Checking Faise Inc. before you work with us? Here is what you can verify yourself (company registration, our founder, named results), what we keep confidential, and why.', h1: 'What you can verify before working with us', crumb: 'Reviews & reputation' },
-  overview: { path: `${LP_PATH}/overview`, title: 'Faise Tokyo in 3 Minutes: Company Overview (PDF)', description: 'A 3-minute overview of Faise Tokyo, a Japan growth partner for global consumer brands: who we help, what we do, the first 90 days, pricing and results. Read it here or get the PDF.', h1: 'Faise Tokyo in 3 minutes', crumb: '3-minute overview' },
+  overview: { path: `${LP_PATH}/overview`, title: 'Faise Tokyo in 3 Minutes: Company Overview (PDF)', description: 'A 3-minute overview of Faise Tokyo, a Japan growth partner for global consumer brands: who we help, what we do, the first 90 days, ways to work and results. Read it here or get the PDF.', h1: 'Faise Tokyo in 3 minutes', crumb: '3-minute overview' },
   agency: { path: AGENCY_PATH, title: 'White-Label Japan Marketing Partner for Agencies | Faise Tokyo', description: 'A local team in Tokyo for international agencies: Japanese creator campaigns, localized creative and paid media execution under your brand, with English communication and reporting.', h1: 'Your local team for clients in Japan', crumb: 'Agency partners' },
 } satisfies Record<string, PageMeta>
 
@@ -31,7 +31,7 @@ export type ServiceDetail = PageMeta & {
 }
 const svc = (slug: string) => `${SERVICES_PATH}/${slug}`
 const parent = { name: 'Services', path: SERVICES_PATH }
-const RETAINER = 'Part of the Japan Growth Team retainer, from $6,000 per month.'
+const RETAINER = 'Part of the Japan Growth Team, our ongoing monthly partnership.'
 
 export const serviceDetails: ServiceDetail[] = [
   {
@@ -48,7 +48,7 @@ export const serviceDetails: ServiceDetail[] = [
       { title: 'Improve', body: 'We test what converts and keep improving the pages.' },
     ],
     includes: ['Japanese online store and product pages', 'Landing pages', 'Amazon Japan and Rakuten product pages', 'Conversion rate optimization', 'Japanese social accounts', 'Ad copy and creator briefs in Japanese'],
-    fee: `${RETAINER} One landing page or product page improvement is also included in the 30-day Japan Growth Sprint, from $4,000.`,
+    fee: `${RETAINER} One landing page or product page improvement can also be scoped as a one-time project.`,
     proof: { text: 'From ¥3M to ¥30M in monthly e-commerce revenue', href: casePath('luxora') },
     faq: [
       { q: 'Is localization different from translation?', a: 'Yes. Translation changes the language. Localization changes what you say and how you prove it. Japanese buyers expect more detail, more evidence and a different tone, so we rewrite the message for them.' },
@@ -145,7 +145,7 @@ export const influencer = {
   ],
   types: ['Gifting and product reviews', 'Paid posts and short videos', 'Launch campaigns with many creators at once', 'Long-term ambassadors', 'Creator content used as ads'],
   categories: 'Beauty, gadgets, travel, fashion, cooking, food and dining, lifestyle, parenting, sports and more.',
-  fee: 'Campaign management is part of the Japan Growth Team retainer, from $6,000 per month. Creator fees, product samples and shipping are quoted separately.',
+  fee: 'Campaign management is part of the Japan Growth Team, our ongoing monthly partnership. A single campaign can be scoped as a project. Creator fees, product samples and shipping are quoted separately.',
 }
 
 // ---- 比較（他社を名指ししない一般的な比較。断定を避ける）

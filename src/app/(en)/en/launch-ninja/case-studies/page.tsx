@@ -1,12 +1,14 @@
 import CaseVisual from '@/components/tokyo/CaseVisual'
 import SubPage, { subPageMetadata } from '@/components/tokyo/SubPage'
 import { TextLink, keepHyphens, wrap } from '@/components/tokyo/ui'
-import { casePath, cases } from '@/lib/faise-tokyo'
+import { casePath, orderedCases } from '@/lib/faise-tokyo'
 import { pages } from '@/lib/tokyo-pages'
 import { SITE_URL } from '@/lib/site'
 
 // 事例一覧。許可のないブランド名は出さず、商品の種類と国だけを書く
 export const metadata = subPageMetadata(pages.cases)
+
+const cases = orderedCases()
 
 export default function Page() {
   const url = `${SITE_URL}${pages.cases.path}`

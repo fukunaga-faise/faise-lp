@@ -1,7 +1,7 @@
 import { notFound } from 'next/navigation'
 import SubPage, { Block, LinkRows, Lines, Steps, faqLd, subPageMetadata } from '@/components/tokyo/SubPage'
 import { FaqRows, TextLink } from '@/components/tokyo/ui'
-import { INFLUENCER_PATH, PRICING_HREF } from '@/lib/faise-tokyo'
+import { INFLUENCER_PATH, WAYS_HREF } from '@/lib/faise-tokyo'
 import { serviceDetail, serviceDetails, serviceLinks } from '@/lib/tokyo-pages'
 import { ORG_ID, SITE_URL } from '@/lib/site'
 
@@ -32,10 +32,10 @@ export default function Page({ params }: { params: { slug: string } }) {
       <Block title="What’s included">
         <Lines items={s.includes} two />
       </Block>
-      <Block title="Pricing" tint>
+      <Block title="Ways to start" tint>
         <p className="t-lead max-w-[38em]">{s.fee}</p>
-        <TextLink href={PRICING_HREF} id="svc_pricing" placement="service" className="mt-4">
-          See all engagements
+        <TextLink href={WAYS_HREF} id="svc_pricing" placement="service" className="mt-4">
+          Ways to work with us
         </TextLink>
       </Block>
       {s.proof && (

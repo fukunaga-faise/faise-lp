@@ -2,15 +2,18 @@
 const P = (n: string) => `/images/tokyo/photo/${n}.webp`
 export type Photo = { src: string; alt: string; pos?: string }
 export const photos = {
-  // Hero の人物（透過）。赤い円は CSS
-  figure: { src: P('figure'), alt: 'A woman in profile wearing large metal headphones, in front of a red circle' },
+  // ブランドの世界観：モノクロに赤だけ。Hero の赤い円と見出しは CSS・HTML
+  hero: { src: P('hero'), alt: 'A woman in a red jacket and headphones smiling at Shibuya crossing, with the same headphones on a giant red street screen', pos: 'object-[62%_22%]' },
+  heroMobile: { src: P('hero-m'), alt: 'A woman in a red jacket and headphones smiling at Shibuya crossing, with the same headphones on a giant red street screen', pos: 'object-[50%_62%]' },
   city: { src: P('city'), alt: 'Pedestrians with umbrellas crossing Shibuya at night', pos: 'object-[50%_65%]' },
   tower: { src: P('tower'), alt: 'Tokyo at night with Tokyo Tower lit in red', pos: 'object-[90%_50%]' },
   shop: { src: P('shop'), alt: 'Shoppers walking down a tree-lined street in Tokyo', pos: 'object-[60%_60%]' },
-  power: { src: P('power'), alt: 'A man filming a portable power station at a campsite', pos: 'object-[50%_60%]' },
-  gadget: { src: P('gadget'), alt: 'Wireless earbuds on brushed metal', pos: 'object-[50%_55%]' },
-  creator: { src: P('creator'), alt: 'A creator filming a skincare video with a phone and ring light', pos: 'object-[60%_30%]' },
-  crew: { src: P('crew'), alt: 'A film crew shooting a skincare commercial', pos: 'object-[70%_40%]' },
-  desk: { src: P('desk'), alt: 'Two people reviewing printed creative at a table', pos: 'object-[35%_40%]' },
-  set: { src: P('set'), alt: 'A cinema camera and lights on a film set', pos: 'object-[60%_45%]' },
+  board: { src: P('board'), alt: 'Two people studying a wall of printed skincare layouts held with red tape', pos: 'object-[50%_35%]' },
+  // サービスと利用シーン：カラー
+  desk: { src: P('scene-desk'), alt: 'Two people planning a campaign over colour prints in a Tokyo office', pos: 'object-[50%_40%]' },
+  creator: { src: P('scene-creator'), alt: 'A creator filming a skincare video with a phone and ring light', pos: 'object-[50%_30%]' },
+  crew: { src: P('scene-crew'), alt: 'A film crew shooting a skincare commercial against a pink backdrop', pos: 'object-[70%_40%]' },
+  social: { src: P('scene-social'), alt: 'Hands filming a colourful cafe table with a phone', pos: 'object-[50%_60%]' },
+  power: { src: P('scene-power'), alt: 'A man filming friends at a campsite at dusk', pos: 'object-[50%_60%]' },
+  gadget: { src: P('scene-gadget'), alt: 'Two travellers talking at a small coffee shop in Tokyo', pos: 'object-[60%_40%]' },
 } satisfies Record<string, Photo>

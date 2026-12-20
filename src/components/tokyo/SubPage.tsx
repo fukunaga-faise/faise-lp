@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import type { ReactNode } from 'react'
-import { BRAND, LP_PATH, casePath, cases } from '@/lib/faise-tokyo'
+import { BRAND, LP_PATH, casePath, orderedCases } from '@/lib/faise-tokyo'
 import type { PageMeta } from '@/lib/tokyo-pages'
 import { ORG_ID, SITE_URL } from '@/lib/site'
 import { photos, type Photo } from '@/lib/tokyo-photos'
@@ -55,7 +55,6 @@ const heroPhoto: Record<string, Photo> = {
   [`${LP_PATH}/about`]: photos.city,
   [`${LP_PATH}/faq`]: photos.shop,
   [`${LP_PATH}/reviews`]: photos.tower,
-  [`${LP_PATH}/services`]: photos.set,
   [`${LP_PATH}/influencer-marketing`]: photos.creator,
   [`${LP_PATH}/services/japanese-localization`]: photos.shop,
   [`${LP_PATH}/services/japan-ads-management`]: photos.crew,
@@ -187,4 +186,4 @@ export function Facts({ items }: { items: { k: string; v: string }[] }) {
   )
 }
 
-export const caseLinks = (exclude?: string) => cases.filter((c) => c.slug !== exclude).map((c) => ({ title: c.name, body: c.headline, href: casePath(c.slug) }))
+export const caseLinks = (exclude?: string) => orderedCases().filter((c) => c.slug !== exclude).map((c) => ({ title: c.name, body: c.headline, href: casePath(c.slug) }))

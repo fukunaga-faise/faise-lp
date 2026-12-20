@@ -57,8 +57,8 @@ function inline(text: string) {
 const CTA_COPY = {
   kicker: '',
   title: 'How does your product read in Japan?',
-  body: 'Send us a product page. We’ll reply within 2 business days with a free 2-minute video review from our Tokyo team.',
-  primary: { href: VIDEO_HREF, label: 'Get a free video review' },
+  body: 'Send us a product page. We’ll reply within 2 business days with a free Japan growth review from our Tokyo team.',
+  primary: { href: VIDEO_HREF, label: 'Get a free growth review' },
   secondary: { href: LP_PATH, label: 'See how Faise Tokyo works' },
 }
 
@@ -315,7 +315,7 @@ export default function JapanGuidePage({ params }: { params: { slug: string } })
       </article>
 
       <BackToTop href="#guide-top" label="Back to top" className="bottom-24 md:bottom-5" />
-      <GuideStickyCta mode="anchor" tone="ninja" href="#article-scan" label="Get a free video review" ctaId="en_guide_sticky" />
+      <GuideStickyCta mode="anchor" tone="ninja" href="#article-scan" label="Get a free growth review" ctaId="en_guide_sticky" />
       <Footer />
     </main>
   )

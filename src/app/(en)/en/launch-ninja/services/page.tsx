@@ -1,5 +1,5 @@
 import SubPage, { Block, LinkRows, Steps, subPageMetadata } from '@/components/tokyo/SubPage'
-import { PricingSection, ServiceVisual } from '@/components/tokyo/Home'
+import { ServiceVisual, WaysSection } from '@/components/tokyo/Home'
 import { TextLink, wrap } from '@/components/tokyo/ui'
 import { capabilities, phases, plans } from '@/lib/faise-tokyo'
 import { pages, serviceLinks } from '@/lib/tokyo-pages'
@@ -16,7 +16,7 @@ export default function Page() {
         '@type': 'OfferCatalog', name: 'Japan marketing services',
         itemListElement: [
           ...capabilities.map((c) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: c.title, description: c.body } })),
-          ...plans.map((p) => ({ '@type': 'Offer', name: p.name, description: `${p.forWho} ${p.price}${p.unit ? ' per month' : ''}. ${p.term}.` })),
+          ...plans.map((p) => ({ '@type': 'Offer', name: p.name, description: p.forWho })),
         ],
       },
     },
@@ -49,7 +49,7 @@ export default function Page() {
       <Block title="Your first 90 days" tint>
         <Steps items={phases.map((p) => ({ title: `${p.days}: ${p.title}`, body: `${p.items.join('. ')}.` }))} />
       </Block>
-      <PricingSection heading="Pricing." />
+      <WaysSection />
       <Block title="Each service in detail" tint>
         <LinkRows items={serviceLinks} />
       </Block>

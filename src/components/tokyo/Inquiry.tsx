@@ -5,13 +5,13 @@ import { readVisitAttribution, trackLpEvent } from '@/lib/analytics'
 import { BOOKING_IS_CALENDLY, BOOKING_URL } from '@/lib/booking'
 import LeadForm, { callForm, videoForm } from './LeadForm'
 
-// 最終セクションの問い合わせ：「15分の通話」と「2分の動画レビュー」を切り替える。
-// #video-review へのリンクで動画レビュー、#book・#scan（旧リンク）で通話を開く。
+// 最終セクションの問い合わせ：「15分の通話」と「無料の Japan Growth Review」を切り替える。
+// #video-review へのリンクで無料レビュー、#book・#scan（旧リンク）で通話を開く。
 // 予約カレンダーは NEXT_PUBLIC_BOOKING_URL があるときだけ表示する。ないときは通話の申し込みフォームだけ。
 type Mode = 'call' | 'video'
 const tabs: { key: Mode; label: string }[] = [
   { key: 'call', label: '15-minute call' },
-  { key: 'video', label: 'Free video review' },
+  { key: 'video', label: 'Free growth review' },
 ]
 
 function bookingSrc(embed: boolean) {
@@ -61,6 +61,7 @@ function Booking() {
 
 export default function Inquiry() {
   const [mode, setMode] = useState<Mode>('call')
+  const [plan, setPlan] = useState('') // 「Ways to work」のどのボタンから来たか。問い合わせと一緒に送る
   useEffect(() => {
     const apply = (hash: string) => {
       if (hash === '#video-review') setMode('video')
@@ -70,8 +71,10 @@ export default function Inquiry() {
     const onHash = () => apply(window.location.hash)
     // Next.js のページ内リンクは hashchange を起こさないので、クリックも見る
     const onClick = (e: MouseEvent) => {
-      const a = (e.target as Element | null)?.closest?.('a[href*="#"]')
-      if (a) apply((a as HTMLAnchorElement).hash)
+      const a = (e.target as Element | null)?.closest?.<HTMLAnchorElement>('a[href*="#"]')
+      if (!a) return
+      apply(a.hash)
+      if (a.dataset.plan) setPlan(a.dataset.plan)
     }
     window.addEventListener('hashchange', onHash)
     document.addEventListener('click', onClick)
@@ -98,13 +101,19 @@ export default function Inquiry() {
         ))}
       </div>
       {/* 入力中の内容が切り替えで消えないよう、両方を残して片方を隠す */}
+      {plan && (
+        <p className="mt-6 flex items-center justify-between gap-4 border-l-4 border-accent bg-white px-4 py-2 text-[15px]">
+          <span>You’re asking about: <strong className="font-semibold">{plan}</strong></span>
+          <button type="button" onClick={() => setPlan('')} className="min-h-[44px] underline underline-offset-4">Remove</button>
+        </p>
+      )}
       <div id="panel-call" role="tabpanel" aria-labelledby="tab-call" hidden={mode !== 'call'} className="pt-8">
         {BOOKING_URL && <Booking />}
-        <LeadForm def={callForm} labelledBy="tab-call" />
+        <LeadForm def={callForm} extra={{ plan }} labelledBy="tab-call" />
       </div>
       <div id="panel-video" role="tabpanel" aria-labelledby="tab-video" hidden={mode !== 'video'} className="pt-8">
-        <p className="mb-7 max-w-[36em] text-[16px] leading-[1.6] text-mute">Send us a product page. We’ll record a short video on how it reads to a Japanese shopper and what we’d change first.</p>
-        <LeadForm def={videoForm} labelledBy="tab-video" />
+        <p className="mb-7 max-w-[36em] text-[16px] leading-[1.6] text-mute">Send us your website or a product page. We’ll tell you how it reads to a Japanese shopper and what we’d change first.</p>
+        <LeadForm def={videoForm} extra={{ plan }} labelledBy="tab-video" />
       </div>
     </div>
   )

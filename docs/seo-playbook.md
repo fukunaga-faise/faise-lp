@@ -18,7 +18,7 @@ At least one inquiry from an overseas brand every two days, through a booked cal
    - P4 Localization & Japanese consumers (consumer behavior, PR, customer support, product-category launch guides)
 3. **Put the exact search phrase in the title and h1.** The first sentence of the body, and of each FAQ answer, gives the answer directly. Use h2 sections.
 4. **Add something other sites don't have.** Use Faise's own published experience: Luxora, Cyspera, the anonymized cases, 5,000+ creators, 9M+ combined followers, the genres. Never invent anything.
-5. **Every article ends by pointing to the next step**: the free 2-minute Japan video review (/en/launch-ninja#video-review), a 15-minute call (/en/launch-ninja#book) or /en/launch-ninja/services.
+5. **Every article ends by pointing to the next step**: the free Japan growth review (/en/launch-ninja#video-review), a 15-minute call (/en/launch-ninja#book) or /en/launch-ninja/services.
 6. **No thin mass content.** One genuinely useful page beats several thin ones (Google's scaled-content-abuse policy).
 7. **Be transparent about who, how and why.** The guide footer says AI-assisted, checked against official sources and our own work, written for overseas brands.
 8. **Monthly CTR review.** When a page has many impressions and a low CTR, rewrite the title and description to match the queries it actually gets. Look at those queries in Search Console, filtered by page.
@@ -57,7 +57,7 @@ Based on an X article on AI-search site structure (a 3-page site rebuilt into ~2
   - /en/launch-ninja/founder, for searches like "Haruto Fukunaga" and "Faise CEO".
   - /en/launch-ninja/reviews, for searches like "Faise reviews". It holds verifiable facts only, with no ratings or testimonials.
 - Two entry points:
-  - 15-minute call or free video review (contact).
+  - 15-minute call or free Japan growth review (contact).
   - Agencies: /en/agency-partners (custom quotes, no price table).
   - 3-minute overview: /en/launch-ninja/overview, plus the PDF at public/downloads/faise-tokyo-overview.pdf.
   - The PDF is a print of the /en/launch-ninja/overview page (Chrome, A4, backgrounds on). Print it again when that page changes.
@@ -80,3 +80,5 @@ Based on an X article on AI-search site structure (a 3-page site rebuilt into ~2
 - Write natural native English and self-check before publishing.
 - After adding a guide, run `node scripts/render-guide-covers.mjs` (it makes only missing covers and reads the h1 from the data).
 - No new dependencies. Never print secrets. Never post to or register on external sites.
+
+**Prices (2026-12-20):** show our price only as the answer to a "how much" FAQ: ongoing partnerships from $6,000 per month with an initial three-month engagement, projects scoped separately. Never write $4,000 or $10,000, and never put our price in headings or tables. Link "ways to work" to /en/launch-ninja#how-we-work.

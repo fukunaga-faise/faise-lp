@@ -84,7 +84,7 @@ function resolveFrom() {
 // 英語サイト（Faise Tokyo）の自動返信。フォームごとに「次に何が届くか」だけを変える
 const TOKYO_NEXT: Record<string, { subject: string; next: string }> = {
   growth_call: { subject: 'We received your call request', next: 'Thank you for requesting a call with Haruto.\nWe will reply within 2 business days with times for your 15-minute call.' },
-  video_review: { subject: 'We received your product', next: 'Thank you for requesting a Japan video review.\nWe will look at your product and reply within 2 business days.' },
+  video_review: { subject: 'We received your product', next: 'Thank you for requesting a Japan growth review.\nWe will look at your product through the eyes of a Japanese shopper and reply within 2 business days.' },
   agency_partner: { subject: 'We received your message', next: 'Thank you for your interest in working with Faise Tokyo as an agency partner.\nHaruto will reply within 2 business days.' },
 }
 TOKYO_NEXT.article_scan = TOKYO_NEXT.video_review
@@ -104,7 +104,7 @@ function tokyoReply(name: string, formName: string) {
 // 通知メールの件名に使う種別名
 const TOKYO_FORMS: Record<string, string> = {
   growth_call: '15分通話の申し込み',
-  video_review: '無料の動画レビュー依頼',
+  video_review: '無料の Japan Growth Review 依頼',
   agency_partner: '代理店パートナーの問い合わせ',
 }
 
@@ -202,8 +202,8 @@ export async function POST(req: NextRequest) {
     console.log('[contact] honeypot hit')
     return NextResponse.json({ success: true })
   }
-  // 英語サイトのフォームは、会社・商品の URL が必須。通話の申し込みは販売状況も必須
-  if (tokyoForm && (!isWebUrl(website) || (tokyoForm === 'growth_call' && !oneLine(body.selling, 80)))) {
+  // 英語サイトのフォームは、名前・メール・会社か商品の URL だけが必須。ほかは任意
+  if (tokyoForm && !isWebUrl(website)) {
     return NextResponse.json({ error: '必須項目を入力してください' }, { status: 400 })
   }
 
@@ -229,7 +229,7 @@ export async function POST(req: NextRequest) {
       : isOverviewPdf
       ? `【資料請求・英語】${company || name} 様が Faise Tokyo の3分資料（PDF）を請求`
       : isArticleScan
-      ? `【動画レビュー・記事】${name} 様より（${articleSlug || fromPage}）`
+      ? `【無料レビュー・記事】${name} 様より（${articleSlug || fromPage}）`
       : isJapanLaunch
         ? `【Japan Launch${isEnglish ? '・英語' : ''}】${company || name} 様より Japan Fit Check のお申し込み`
         : `【無料相談${isClinic ? '・美容クリニック' : ''}${isEnglish ? '・英語' : ''}】${company || name} 様よりお問い合わせ`
@@ -246,9 +246,11 @@ export async function POST(req: NextRequest) {
         `お名前: ${name}`,
         `メールアドレス: ${email}`,
         `${tokyoForm === 'video_review' ? '商品URL' : 'Webサイト'}: ${website}`,
-        ...(tokyoForm === 'growth_call'
+        ...(tokyoForm !== 'agency_partner'
           ? [`日本での販売状況: ${orBlank(body.selling, 80)}`, `日本マーケティング予算（月・広告費と外注費を含む総額）: ${orBlank(body.budget, 80)}`]
           : []),
+        `興味のあるプラン: ${oneLine(body.plan, 80) || '指定なし'}`,
+        `押したボタン: ${oneLine(body.cta, 120) || '不明'}`,
         '',
         tokyoForm === 'agency_partner' ? 'クライアントが日本で必要としていること:' : '課題:',
         block(body.challenge),
@@ -266,7 +268,7 @@ export async function POST(req: NextRequest) {
       ].join('\n')
     : isArticleScan
     ? [
-        '問い合わせ種別: 無料の動画レビュー依頼（英語ガイド記事）',
+        '問い合わせ種別: 無料の Japan Growth Review 依頼（英語ガイド記事）',
         'フォーム: article_scan',
         `記事スラッグ: ${articleSlug || '不明'}`,
         ...source,

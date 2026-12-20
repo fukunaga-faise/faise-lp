@@ -59,13 +59,13 @@ export default function PrivacyPage() {
           <p className={p}>When you send a form, we receive the fields you fill in. That can include:</p>
           <ul className="mt-4 list-disc space-y-2 pl-6 text-[17px] leading-[1.6] text-[#333]">
             <li>Name, company or brand, email address, phone number, and your message</li>
-            <li>On the Faise Tokyo forms: your website or product URL, whether you already sell in Japan, your estimated monthly budget, and your main challenge</li>
+            <li>On the Faise Tokyo forms: your website or product URL, whether you already sell in Japan, your estimated monthly budget, your main challenge, and the way of working you asked about</li>
             <li>The page you sent the form from, the referring page when the browser provides it, and the campaign tags in the link you arrived from</li>
           </ul>
 
           <h2 className={h2}>Why we use it</h2>
           <ul className="mt-4 list-disc space-y-2 pl-6 text-[17px] leading-[1.6] text-[#333]">
-            <li>To reply to your inquiry, arrange a call, or prepare the video review or overview you asked for</li>
+            <li>To reply to your inquiry, arrange a call, or prepare the growth review or overview you asked for</li>
             <li>To contact you about a project you asked us to discuss</li>
             <li>To understand inquiries well enough to improve how we respond</li>
           </ul>

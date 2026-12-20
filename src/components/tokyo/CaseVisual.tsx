@@ -22,7 +22,7 @@ export default function CaseVisual({ visual, className = '', sizes = '100vw' }: 
   if (visual === 'cpa') return <Illustrative p={photos.power} sizes={sizes} className={className} />
   if (visual === 'revenue')
     return (
-      <div className={`relative overflow-hidden bg-accent ${className}`}>
+      <div className={`relative overflow-hidden bg-sand ${className}`}>
         <div className="absolute left-[12%] top-[11%] aspect-[16/10] w-[100%] shadow-[0_24px_60px_rgba(21,21,21,.22)]">
           <Image src={IMG('store-catalog')} alt="The Luxora online store in Japanese" fill sizes={sizes} className="object-cover object-left-top" />
         </div>
@@ -32,17 +32,17 @@ export default function CaseVisual({ visual, className = '', sizes = '100vw' }: 
       </div>
     )
   if (visual === 'product') {
-    const reel = workItem('reel-2')
+    const reel = workItem('reel-3')
     return (
-      <div className={`relative overflow-hidden bg-[#E4E4E1] ${className}`}>
+      <div className={`flex overflow-hidden bg-sand ${className}`}>
+        <div className="relative flex-1">
+          <Image src={IMG('product-cyspera')} alt="Cyspera Intensive Pigment Corrector by scientis, 50 g tube" fill sizes="40vw" className="object-cover" />
+        </div>
         {reel && (
-          <div className="absolute inset-y-0 right-0 w-[64%]">
+          <div className="relative flex-1">
             <Image src={reel.img} alt={reel.alt} fill sizes={sizes} className="object-cover object-top" />
           </div>
         )}
-        <div className={`absolute inset-y-[12%] left-0 ${reel ? 'w-[36%]' : 'w-full'}`}>
-          <Image src="/images/japan-ninja/web/case-cyspera.webp" alt="Cyspera Intensive Pigment Corrector by scientis, 50 g tube" fill sizes="20vw" className="object-contain mix-blend-multiply" />
-        </div>
       </div>
     )
   }

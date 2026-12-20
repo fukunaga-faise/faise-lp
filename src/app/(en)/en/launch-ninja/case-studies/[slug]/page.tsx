@@ -69,8 +69,8 @@ export default function Page({ params }: { params: { slug: string } }) {
             <h2 className="t-h2">From the work.</h2>
             <ul className="mt-10 flex flex-col gap-5 sm:flex-row sm:flex-wrap sm:items-start">
               {creative.map((w) => (
-                <li key={w.key} className={w.w > w.h ? 'w-full lg:w-[calc(66.6%-10px)]' : 'w-full max-w-[420px] sm:w-[calc(33.3%-14px)]'}>
-                  <Image src={w.img} alt={w.alt} width={w.w} height={w.h} sizes={w.w > w.h ? '(min-width: 1024px) 66vw, 100vw' : '(min-width: 640px) 33vw, 100vw'} className="h-auto w-full" />
+                <li key={w.key} className={w.w > w.h * 1.2 ? 'w-full lg:w-[calc(66.6%-10px)]' : 'w-full max-w-[420px] sm:w-[calc(33.3%-14px)]'}>
+                  <Image src={w.img} alt={w.alt} width={w.w} height={w.h} sizes={w.w > w.h * 1.2 ? '(min-width: 1024px) 66vw, 100vw' : '(min-width: 640px) 33vw, 100vw'} className="h-auto w-full" />
                   <p className="mt-3 text-[15px] text-mute">{w.title}</p>
                 </li>
               ))}

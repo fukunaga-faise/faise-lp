@@ -24,9 +24,9 @@ export function FitCheckBox() {
   return (
     <div className="mt-20 bg-accent px-6 py-10 text-white md:px-12 md:py-14">
       <h2 className="text-[clamp(26px,3vw,40px)] font-head leading-[1.1]">How does your product read in Japan?</h2>
-      <p className="mt-4 max-w-[38em] text-[17px] leading-[1.6] text-white/90">Send us a product page. We’ll reply within 2 business days with a free 2-minute video review from our Tokyo team.</p>
+      <p className="mt-4 max-w-[38em] text-[17px] leading-[1.6] text-white/90">Send us a product page. We’ll reply within 2 business days with a free Japan growth review from our Tokyo team.</p>
       <div className="mt-7 flex flex-wrap gap-x-8 gap-y-3 text-[16px] font-medium">
-        <Link href={VIDEO_HREF} className="underline underline-offset-[6px]">Get a free video review →</Link>
+        <Link href={VIDEO_HREF} className="underline underline-offset-[6px]">Get a free growth review →</Link>
         <Link href={LP_PATH} className="underline underline-offset-[6px]">See how Faise Tokyo works →</Link>
       </div>
     </div>

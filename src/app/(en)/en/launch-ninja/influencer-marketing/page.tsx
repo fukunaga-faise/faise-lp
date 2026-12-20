@@ -26,13 +26,14 @@ export default function Page() {
           <div className={wrap}>
             <h2 className="t-h2">Recent creator content.</h2>
             <ul className="mt-10 grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-5">
-              {reels.map((w) => (
-                <li key={w.key} className="last:hidden md:last:block">
-                  <a href={w.href} target="_blank" rel="noopener" className="block">
-                    <Image src={w.img} alt={w.alt} width={w.w} height={w.h} sizes="(min-width: 768px) 33vw, 50vw" className="aspect-[9/14] w-full object-cover" />
-                  </a>
-                </li>
-              ))}
+              {reels.map((w) => {
+                const img = <Image src={w.img} alt={w.alt} width={w.w} height={w.h} sizes="(min-width: 768px) 33vw, 50vw" className="aspect-[9/14] w-full object-cover" />
+                return (
+                  <li key={w.key} className="last:hidden md:last:block">
+                    {w.href ? <a href={w.href} target="_blank" rel="noopener" className="block">{img}</a> : img}
+                  </li>
+                )
+              })}
             </ul>
           </div>
         </section>
@@ -43,7 +44,7 @@ export default function Page() {
       <Block title="Campaign types" tint>
         <Lines items={influencer.types} />
       </Block>
-      <Block title="Pricing">
+      <Block title="Ways to start">
         <p className="t-lead max-w-[38em]">{influencer.fee}</p>
       </Block>
       <Block title="Results and guides" tint>
