@@ -68,9 +68,9 @@ function Pic({ w, className = '', priority = false, sizes, pos = 'object-top' }:
 
 // ---- ヒーロー：モノクロの渋谷に赤だけ。赤い円（CSS）と見出し（HTML）を写真に重ねる。PC とスマホで構図の違う写真を使う
 function HeroSection() {
-  const common = { alt: photos.hero.alt, sizes: '100vw', priority: true, quality: 72 }
-  const { props: pc } = getImageProps({ ...common, src: photos.hero.src, width: 1536, height: 1024 })
-  const { props: sp } = getImageProps({ ...common, src: photos.heroMobile.src, width: 1024, height: 1536 })
+  const common = { alt: photos.hero.alt, sizes: '100vw', priority: true, quality: 55 }
+  const { props: pc } = getImageProps({ ...common, src: photos.hero.src, width: 2103, height: 1402 })
+  const { props: sp } = getImageProps({ ...common, src: photos.heroMobile.src, width: 1122, height: 1402 })
   return (
     <section className="bg-white pt-16 md:pt-[72px]">
       <div className="hero-stage relative overflow-hidden bg-ink">
@@ -79,7 +79,7 @@ function HeroSection() {
           <img {...sp} alt={photos.hero.alt} className="hero-photo absolute inset-0 h-full w-full object-cover" />
         </picture>
         <div className={`${wrap} relative h-full`}>
-          <span aria-hidden="true" className="hero-disc absolute rounded-full bg-accent" />
+          <span aria-hidden="true" className="hero-disc absolute rounded-full" />
           <h1 className="hero-title relative text-white">
             <span className="block">Grow your</span> <span className="block">brand in</span> <span className="block">Japan.</span>
           </h1>

@@ -3,8 +3,8 @@ const P = (n: string) => `/images/tokyo/photo/${n}.webp`
 export type Photo = { src: string; alt: string; pos?: string }
 export const photos = {
   // ブランドの世界観：モノクロに赤だけ。Hero の赤い円と見出しは CSS・HTML
-  hero: { src: P('hero'), alt: 'A woman in a red jacket and headphones smiling at Shibuya crossing, with the same headphones on a giant red street screen', pos: 'object-[62%_22%]' },
-  heroMobile: { src: P('hero-m'), alt: 'A woman in a red jacket and headphones smiling at Shibuya crossing, with the same headphones on a giant red street screen', pos: 'object-[50%_62%]' },
+  hero: { src: P('hero-samurai'), alt: 'A samurai in red and black armor wearing headphones at Shibuya crossing, with the same headphones on a giant red street screen', pos: 'object-[62%_22%]' },
+  heroMobile: { src: P('hero-samurai-m'), alt: 'A samurai in red and black armor wearing headphones at Shibuya crossing, with the same headphones on a giant red street screen', pos: 'object-[50%_62%]' },
   city: { src: P('city'), alt: 'Pedestrians with umbrellas crossing Shibuya at night', pos: 'object-[50%_65%]' },
   tower: { src: P('tower'), alt: 'Tokyo at night with Tokyo Tower lit in red', pos: 'object-[90%_50%]' },
   shop: { src: P('shop'), alt: 'Shoppers walking down a tree-lined street in Tokyo', pos: 'object-[60%_60%]' },

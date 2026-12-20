@@ -168,13 +168,19 @@ body {
 .t-lead { font-size: clamp(1.0625rem, 1.3vw, 1.25rem); line-height: 1.55; letter-spacing: -0.008em; }
 .t-num { letter-spacing: -0.06em; line-height: 0.86; font-weight: 900; }
 /* 英語トップのヒーロー：高さ（--hh）を基準に、赤い円と見出しの大きさを決める（どの画面でも見出しが円に収まる） */
-.hero-stage { --hh: 167vw; height: var(--hh); }
-.hero-photo { object-position: 50% 100%; }
-.hero-disc { width: 94vw; aspect-ratio: 1; left: -11vw; top: -20vw; }
-.hero-title { font-family: var(--font-head), 'Helvetica Neue', Arial, sans-serif; font-weight: 900; line-height: 0.95; letter-spacing: -0.045em; word-spacing: 0.15em; font-size: 15vw; padding-top: 5vw; }
+/* --d は赤い円の直径。円・見出しはすべて --d から決まる */
+.hero-stage { --hh: 125vw; --d: 74.5vw; --top: -14.1vw; height: var(--hh); }
+.hero-photo { object-position: 50% 0; }
+.hero-disc { width: var(--d); aspect-ratio: 1; left: -13.8vw; top: var(--top); background: #B50100; }
+.hero-title { font-family: var(--font-hero), 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif; font-weight: 900; font-stretch: 62%; line-height: 0.82; letter-spacing: -0.015em; word-spacing: 0.06em; font-size: calc(var(--d) * 0.205); padding-top: calc(var(--top) + var(--d) * 0.28); }
 @media (min-width: 640px) {
-  .hero-stage { --hh: max(380px, min(calc(100svh - 178px), 52vw, 900px)); }
-  .hero-photo { object-position: 50% 12%; transform: scale(1.03); transform-origin: 0 20%; }
-  .hero-disc { width: calc(var(--hh) * 1); left: calc(var(--hh) * -0.13); top: calc(var(--hh) * -0.04); }
-  .hero-title { font-size: calc(var(--hh) * 0.164); padding-top: calc(var(--hh) * 0.215); }
+  .hero-stage { --hh: max(380px, min(calc(100svh - 178px), 52vw, 1040px)); --d: calc(var(--hh) * 1.04); --top: calc(var(--hh) * -0.1); }
+  .hero-photo { object-position: 50% 64%; }
+  .hero-disc { left: calc(var(--d) * -0.09); }
+  .hero-title { font-size: calc(var(--hh) * 0.23); padding-top: calc(var(--hh) * 0.215); }
+}
+/* 本文の最大幅より広い画面：円を大きくして、左端で切れる構図を保つ */
+@media (min-width: 1481px) {
+  .hero-stage { --side: calc((100vw - 1480px) / 2); --d: calc(var(--hh) * 1.04 + var(--side) * 0.8); --top: calc(var(--hh) * 0.94 - var(--d)); }
+  .hero-disc { left: calc(var(--side) * -1 - var(--hh) * 0.09); }
 }
