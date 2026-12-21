@@ -44,7 +44,7 @@ function LuxoraFeature() {
         <div className="space-y-9">
           {l.kpis.map((k) => <BeforeAfter key={k.value} k={k} />)}
         </div>
-        <CaseVisual visual="revenue" className="aspect-[4/3] lg:aspect-auto lg:h-full" sizes="(min-width: 1024px) 60vw, 100vw" />
+        <CaseVisual visual="revenue" className="lg:self-center" sizes="(min-width: 1024px) 60vw, 100vw" />
       </div>
       <div className="mt-10 md:mt-12">
         <h4 className="t-h3">What we delivered</h4>

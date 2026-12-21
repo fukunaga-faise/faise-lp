@@ -19,7 +19,7 @@ export default function Page() {
         <div className={`${wrap} space-y-16 md:space-y-24`}>
           {cases.map((c) => (
             <article key={c.slug} className="grid gap-8 lg:grid-cols-12 lg:gap-12">
-              {c.visual !== 'none' && <CaseVisual visual={c.visual} className={`lg:col-span-7 ${c.visual === 'product' ? 'aspect-square lg:aspect-[5/4]' : 'aspect-[4/3] lg:aspect-[3/2]'}`} sizes="(min-width: 1024px) 58vw, 100vw" />}
+              {c.visual !== 'none' && <CaseVisual visual={c.visual} className={`lg:col-span-7 ${c.visual === 'product' ? 'aspect-square lg:aspect-[5/4]' : c.visual === 'revenue' ? 'lg:self-center' : 'aspect-[4/3] lg:aspect-[3/2]'}`} sizes="(min-width: 1024px) 58vw, 100vw" />}
               <div className={c.visual === 'none' ? 'border-t-2 border-ink pt-8 lg:col-span-12' : 'lg:col-span-5 lg:self-end'}>
                 <p className="text-[15px] text-mute">
                   {c.name}, {c.category}
