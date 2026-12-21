@@ -3674,20 +3674,21 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'pse-giteki-japan',
-    title: 'PSE and Giteki for Gadgets Sold in Japan',
-    h1: 'PSE and Giteki for gadgets sold in Japan',
+    title: 'PSE and Giteki Certification in Japan: A Practical Guide for Overseas Brands | Faise Japan',
+    h1: 'PSE and Giteki certification in Japan: a practical guide for overseas gadget brands',
     description:
-      'An overview of Japan’s PSE mark for electrical products and Giteki certification for radio equipment such as Bluetooth and Wi-Fi devices: what they cover, who is responsible, and how to plan them into a Japan launch.',
+      'A practical guide to Japan’s PSE mark (Electrical Appliances and Materials Safety Act) and Giteki certification (Radio Act) for overseas hardware and electronics brands: Diamond vs. Round PSE, the December 2025 METI rule for overseas sellers, Bluetooth and Wi-Fi rules, marketplace checks, and launch sequencing.',
     lead:
-      'For gadget and hardware brands, certification is often the step that decides when a Japan launch can happen. Two schemes come up most often: the PSE mark for electrical products and Giteki certification for devices that use radio. This guide explains the basics so you can plan for them early.',
+      'For overseas gadget, consumer electronics and smart-home brands, regulatory compliance is usually the step that decides when your Japan launch can actually happen. Two schemes come up on almost every hardware launch: the PSE mark for electrical products and Giteki certification for wireless devices. This guide from Faise Japan, a Tokyo marketing agency that helps overseas consumer brands enter and grow in Japan, explains what each scheme covers, what changed under Japan’s December 2025 product safety rules for overseas sellers, and how to sequence certification alongside your Japanese launch.',
     summary: [
-      'PSE applies to many electrical products sold in Japan, under the Electrical Appliances and Materials Safety Act; some products need third-party conformity assessment.',
-      'Giteki certification applies to radio equipment, including Bluetooth and Wi-Fi devices, under Japan’s Radio Act.',
-      'The company that manufactures or imports the product in Japan carries the responsibility, so decide early who that will be.',
-      'Plan certification into the launch timeline, and confirm the exact requirements for your product with a specialist.',
+      '**PSE covers electrical safety:** 457 product categories under METI’s Electrical Appliances and Materials Safety Act, split into 116 Diamond PSE (third-party tested) and 341 Round PSE (self-confirmed) items.',
+      '**Giteki covers radio signals:** Bluetooth, Wi-Fi and other radio devices generally need Technical Regulations Conformity Certification from a Registered Certification Body under MIC’s Radio Act.',
+      '**Overseas sellers are directly covered since Dec 2025:** under METI’s amended Product Safety Acts, foreign businesses selling PS-mark items directly to Japanese consumers must notify METI and appoint a Domestic Administrator in Japan.',
+      '**Run compliance before marketing spend:** confirm your Bill of Materials, importer role and lab lead times before booking Japanese creators, Makuake launches or paid ads.',
     ],
+    summaryVariant: 'cards',
     published: '2026-12-05',
-    updated: '2026-12-14',
+    updated: '2026-12-21',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/pse-giteki-japan.jpg',
@@ -3696,48 +3697,263 @@ export const japanGuides: Guide[] = [
       sourceLabel: 'Pexels',
       sourceUrl: 'https://www.pexels.com/photo/charging-smartphone-and-white-earphones-on-wooden-table-4195335/',
     },
+    closing: {
+      title: 'Key takeaways',
+      items: [
+        'Audit every SKU and accessory — Chargers, cables and lithium-ion batteries often trigger PSE even when the main device does not',
+        'Decide who carries legal responsibility — Confirm your Japanese importer or METI Domestic Administrator before picking sales channels',
+        'Do not rely on FCC or CE alone — Foreign test reports help preparation, but Japanese PSE and Giteki marks are still required where applicable',
+        'Sequence compliance and marketing — Lock lab schedules first, and prepare Japanese product pages and creator outreach in parallel',
+      ],
+      variant: 'cards',
+    },
     sections: [
       {
-        h2: '1. PSE: electrical products',
+        h2: '1. What are PSE and Giteki, and why do they decide your launch date?',
         body: [
-          'Japan’s Electrical Appliances and Materials Safety Act covers a wide range of electrical products. Covered products must meet technical standards and carry the PSE mark before they are sold. The law divides products into two groups: specified electrical appliances, marked with a diamond-shaped PSE mark, which need a conformity assessment by a registered third-party body; and other covered products, marked with a round PSE mark, where the business confirms conformity itself.',
-          'Responsibility sits with the business that manufactures or imports the product in Japan, which must notify the authorities and keep records. Products such as AC adapters and some lithium-ion batteries are commonly affected.',
+          'If your product plugs into a Japanese wall outlet, runs on a lithium-ion battery, or connects over Bluetooth or Wi-Fi, you will almost certainly encounter **PSE** and **Giteki (技適)**. Both are mandatory Japanese conformity schemes enforced at the national level, and Japanese marketplaces routinely block listings that cannot prove compliance.',
+          'PSE stands for **Product Safety Electrical Appliance & Material**, administered by the Ministry of Economy, Trade and Industry (METI) under the Electrical Appliances and Materials Safety Act (often called DENAN). Giteki is short for **Gijutsu Kijun Tekigou Shoumei (技術基準適合証明)**, administered by the Ministry of Internal Affairs and Communications (MIC) under Japan’s Radio Act.',
+          'Because testing, factory inspections and marking take real lead time, treating certification as an afterthought is one of the fastest ways to delay a Japan launch. Brands that check both schemes early can build Japanese localization and creator plans around a realistic ship date instead of pausing mid-campaign.',
+        ],
+        facts: {
+          caption: 'Key regulatory facts from METI and MIC',
+          items: [
+            {
+              value: '457 items',
+              label: 'Electrical product categories regulated under Japan’s DENAN Cabinet Order',
+              source: 'METI',
+              href: 'https://www.meti.go.jp/english/policy/economy/consumer/pse/',
+            },
+            {
+              value: '116 vs. 341',
+              label: 'Category A Specified (Diamond PSE) vs. Category B Non-Specified (Round PSE) items',
+              source: 'METI',
+              href: 'https://www.meti.go.jp/english/policy/economy/consumer/pse/',
+            },
+            {
+              value: 'Dec 25, 2025',
+              label: 'Enforcement date bringing direct overseas sellers under METI’s Four Product Safety Acts',
+              source: 'METI',
+              href: 'https://www.meti.go.jp/product_safety/tokuteiyunyu/tokuteiyunyu.html',
+            },
+            {
+              value: 'Radio Act',
+              label: 'Using uncertified Bluetooth or Wi-Fi radio equipment in Japan can infringe national law',
+              source: 'MIC Radio Use Portal',
+              href: 'https://www.tele.soumu.go.jp/e/adm/monitoring/illegal/monitoring_qa/purchase/purchase.htm',
+            },
+          ],
+        },
+        table: {
+          caption: 'PSE (Diamond), PSE (Round) and Giteki at a glance',
+          head: ['Scheme', 'Ministry & law', 'Assessment method', 'Typical consumer products'],
+          rows: [
+            [
+              'Diamond PSE (Category A)',
+              'METI — Electrical Appliances and Materials Safety Act (116 Specified items)',
+              'Third-party conformity assessment by a Registered CAB, plus factory inspection',
+              'AC/DC power adapters, extension cords, fuses, certain chargers',
+            ],
+            [
+              'Round PSE (Category B)',
+              'METI — Electrical Appliances and Materials Safety Act (341 Non-Specified items)',
+              'Self-confirmation of technical compliance and inspection records by notifying business',
+              'Mobile batteries (lithium-ion), LED lamps, fans, small kitchen and cooling appliances',
+            ],
+            [
+              'Giteki (Technical Conformity Mark)',
+              'MIC — Radio Act (Article 38-2-2 / Construction Design Attestation Article 38-2-24)',
+              'Testing and certification by an MIC Registered Certification Body (or MRA-recognized CAB)',
+              'Bluetooth earbuds, Wi-Fi cameras, wireless keyboards, smartwatches, IoT sensors',
+            ],
+          ],
+        },
+      },
+      {
+        h2: '2. PSE mark: Diamond PSE vs. Round PSE (and lithium-ion batteries)',
+        body: [
+          'Under Japan’s Electrical Appliances and Materials Safety Act, METI designates **457 electrical product items** that must meet Japanese technical standards and display the PSE mark before they can be sold in Japan. Products outside those 457 items are not subject to PSE, though they may still fall under other Japanese safety laws.',
+          'The 457 items are divided into two tiers based on hazard risk. **Category A — Specified Electrical Appliances and Materials (116 items)** carry a **diamond-shaped PSE mark** and require conformity assessment from a METI-registered third-party Conformity Assessment Body (CAB), along with factory quality-control checks. Common examples for overseas hardware brands include AC/DC power supply units and extension power cords.',
+          '**Category B — Non-Specified Electrical Appliances and Materials (341 items)** carry a **round PSE mark**. For Category B items, the notifying supplier is responsible for confirming that the product meets Japanese technical standards, running required factory inspections, keeping test records and affixing the round PSE mark alongside the notifying supplier’s name.',
+          'A category that catches many overseas gadget brands off guard is **portable power banks and lithium-ion secondary batteries**. Under METI’s DENAN guidance, mobile batteries — including lithium-polymer models that use lithium-ion redox chemistry — are regulated as lithium-ion secondary batteries and generally require Round PSE compliance before sale in Japan.',
+        ],
+        image: {
+          src: '/images/guide/en/pse-giteki-japan-powerbank.jpg',
+          alt: 'Black portable power bank charging a smartphone via an orange USB cable on a wooden desk',
+          caption: 'Portable power banks, lithium-ion batteries and bundled AC/DC power adapters are among the most common items that trigger PSE requirements in Japan.',
+          width: 1600,
+          height: 900,
+          creditText: 'Photo: Eleonora Vokueva / Pexels',
+          creditUrl: 'https://www.pexels.com/photo/smartphone-charging-with-power-bank-on-wooden-surface-37475662/',
+        },
+        callout: {
+          kind: 'point',
+          title: 'Audit accessories separately from the main gadget',
+          text: 'Even if your main device is USB-powered and outside PSE scope, a bundled Japanese wall charger (AC/DC adapter) or removable lithium-ion battery pack inside the box can still require PSE certification. Many overseas brands simplify their first launch by sourcing a PSE-certified Japanese adapter locally or shipping USB-C cable only where appropriate.',
+        },
+      },
+      {
+        h2: '3. The December 2025 METI rule change for overseas sellers',
+        body: [
+          'Historically, METI’s Electrical Appliances and Materials Safety Act placed legal responsibility on a **domestic Japanese manufacturer or importer** — meaning a foreign company without a registered Japanese entity could not file a business notification on its own. Overseas brands selling cross-border often relied on a Japanese importer of record or local distributor.',
+          'That framework changed on **December 25, 2025**, when amendments to Japan’s Four Product Safety Acts (including Article 3 of the Electrical Appliances and Materials Safety Act) took effect. Under the amended law, an overseas business that sells PS-mark products directly to Japanese consumers via digital platforms without going through a domestic Japanese importer is now regulated directly as a **Specified Import Business Operator (特定輸入事業者 / Tokutei Yunyu Jigyousha)**.',
+          'To sell covered PSE products directly to Japanese consumers under this status, the overseas business must submit a notification to METI, confirm compliance with Japanese technical standards, affix the PSE mark and **appoint a Domestic Administrator (国内管理人 / Kokunai Kanrinin)** located in Japan who can respond to METI inquiries and safety matters. Domestic Japanese importers remain regulated under the existing rules as before.',
+        ],
+        quote: 'Decide early whether you will sell through a Japanese importer of record or register as a Specified Import Business Operator with a Domestic Administrator — your label text and marketplace documentation depend on it.',
+      },
+      {
+        h2: '4. Giteki certification: Bluetooth, Wi-Fi and wireless devices under Japan’s Radio Act',
+        body: [
+          'Any gadget that transmits radio waves — including **Bluetooth, Wi-Fi, Zigbee, Thread, NFC or cellular modules** — is governed by Japan’s Radio Act, overseen by the Ministry of Internal Affairs and Communications (MIC). Unless an exemption applies, consumer wireless devices must pass technical conformity review by an MIC Registered Certification Body (RCB) and display the **Giteki mark** along with their certification number.',
+          'MIC’s Radio Use Portal states clearly that using uncertified radio equipment in Japan can infringe the Radio Act. That makes Giteki a legal requirement not only for selling, but also for **Japanese customers, journalists and influencers who turn your product on in Japan** — a critical point if you plan to seed review units to creators before general availability.',
+          'For mass-produced hardware, brands almost always use **Construction Design Attestation (工事設計認証 / Kouji Sekkei Ninshou, Radio Act Article 38-2-24)**, where a sample unit and quality-control documentation are examined for a model series rather than certifying every individual unit one by one.',
+          'Can you reuse **FCC (US) or CE (EU) test reports**? Existing reports help your lab prepare, and Japan has Mutual Recognition Agreements (MRAs) covering radio equipment with the **EU (2002), Singapore (2002), the United States (2008) and the United Kingdom (October 2023)**, allowing recognized foreign Conformity Assessment Bodies to issue Japanese Giteki certification. However, FCC or CE approval itself does **not** replace Giteki — you still need Japanese certification and the Giteki mark before sale.',
+        ],
+        image: {
+          src: '/images/guide/en/pse-giteki-japan-wireless.jpg',
+          alt: 'Wireless keyboard and white wireless earbuds with charging case on a sunlit wooden desk',
+          caption: 'Bluetooth earbuds, wireless keyboards, mice and smart-home devices emit radio signals and generally require Giteki certification before being sold or used in Japan.',
+          width: 1600,
+          height: 1205,
+          creditText: 'Photo: Kate Trifo / Pexels (cropped)',
+          creditUrl: 'https://www.pexels.com/photo/a-keyboard-mouse-and-wireless-headphones-on-a-wooden-table-top-4383929/',
+        },
+        callout: {
+          kind: 'tip',
+          title: 'Pre-certified modules and where the Giteki mark goes',
+          items: [
+            '**Check your wireless module first:** if your hardware uses a Bluetooth or Wi-Fi module that already holds Giteki certification, confirm with a certification specialist whether host-level reassessment is needed (changes to antennas, RF layout or metal enclosures often require verification).',
+            '**Plan physical or e-labeling early:** MIC notes that the Technical Conformity Mark is typically printed on the identification plate or bottom face of the device. For devices with built-in displays, electronic labeling may be allowed under MIC rules — confirm exact display requirements before finalizing tooling or packaging.',
+          ],
+        },
+      },
+      {
+        h2: '5. What Amazon Japan, Rakuten and Makuake ask for before you sell',
+        body: [
+          'Even before customs or government inspectors ask questions, **Japanese sales channels enforce PSE and Giteki checks directly**. If you plan to launch on [Amazon Japan](/en/faise-japan/guide/sell-on-amazon-japan), [Rakuten Ichiba](/en/faise-japan/guide/sell-on-rakuten-japan) or [Makuake](/en/faise-japan/guide/makuake-japan-launch), build document readiness into your go-live checklist.',
+          'For covered electrical products, marketplaces commonly request copies of your **METI business notification (届出書)**, third-party conformity certificates (for Diamond PSE items), test or inspection records, and **clear photographs of the physical product label** showing the PSE mark, rated voltage/frequency (Japan uses 100V, 50Hz in eastern Japan and 60Hz in western Japan) and the notifying supplier’s name.',
+          'For wireless gadgets, marketplaces and crowdfunding reviewers typically ask for your **Giteki certification number** and proof that the mark will be affixed before shipment to Japanese backers or customers. Missing or mismatched documents can cause a listing to be suppressed right after ads or creator posts drive traffic to the page.',
+        ],
+        flow: {
+          caption: 'Typical compliance flow from hardware review to Japanese marketplace listing',
+          items: [
+            { title: '1. BOM & radio audit', text: 'Check main unit, battery, charger and RF modules against METI & MIC rules' },
+            { title: '2. Entity & role setup', text: 'Confirm Japanese importer of record or METI Domestic Administrator' },
+            { title: '3. Testing & certification', text: 'Complete CAB/RCB testing, METI notification and Giteki attestation' },
+            { title: '4. Labeling & channel review', text: 'Apply Japanese marks/labels and submit proof to Amazon, Rakuten or Makuake' },
+          ],
+        },
+      },
+      {
+        h2: '6. How to plan PSE and Giteki into your Japan launch timeline',
+        body: [
+          'The best way to avoid wasted ad spend is to **separate compliance-gated work from parallel marketing work**. You should not lock a public launch date or pay influencers to post until your certification path and ship date are confirmed, but you can prepare your [Japanese brand localization](/en/faise-japan/guide/localize-brand-japan), product page structure and creator shortlist while lab testing is underway.',
+          'If you are still mapping out your broader entry sequence — including channel order and Japanese customer support — pair this guide with our [step-by-step Japan market entry guide](/en/faise-japan/guide/japan-market-entry).',
+        ],
+        steps: [
+          {
+            title: 'List every SKU, battery and accessory',
+            text: 'Create a single sheet covering the main device, power adapter, cables, lithium-ion battery specs and every wireless frequency (Bluetooth, Wi-Fi, NFC).',
+          },
+          {
+            title: 'Confirm applicable schemes with a specialist lab',
+            text: 'Ask an accredited testing lab or compliance consultant which items fall under Diamond PSE, Round PSE, Giteki, or other Japanese safety rules, and whether existing FCC/CE reports reduce test scope.',
+          },
+          {
+            title: 'Lock in your responsible party in Japan',
+            text: 'Decide who will be named on the METI notification and product label — a Japanese importer/distributor, your own Japan subsidiary, or a Domestic Administrator under the December 2025 rule.',
+          },
+          {
+            title: 'Run testing and Japanese localization in parallel',
+            text: 'While samples are in the lab, rewrite product pages into natural Japanese, prepare metric specs, draft Japanese manuals and warranty terms, and build your creator shortlist.',
+          },
+          {
+            title: 'Verify physical labels before mass shipment',
+            text: 'Inspect pre-shipment photos of the PSE mark, Giteki number, Japanese rating plate and packaging inserts so marketplace reviews pass smoothly before ads or creator posts go live.',
+          },
+        ],
+        checklist: {
+          title: 'Pre-launch PSE & Giteki readiness checklist',
+          items: [
+            'Every SKU, power adapter, cord and lithium-ion battery has been checked against METI’s 457 PSE items.',
+            'Product voltage and frequency compatibility for Japan (100V, 50/60Hz) has been verified.',
+            'All Bluetooth, Wi-Fi and other radio functions have a confirmed Giteki certification path.',
+            'The responsible party in Japan (importer of record or METI Domestic Administrator) is agreed in writing.',
+            'Physical product labels and packaging artwork include the required PSE mark, notifying business name and Giteki mark/number.',
+            'Japanese-language user manual and safety warnings are reviewed by a native Japanese speaker.',
+            'Compliance documents and label photos are ready for Amazon Japan, Rakuten or Makuake review.',
+            'Creator seeding and paid ad schedules are timed after compliance and inventory arrival are confirmed.',
+          ],
+        },
+      },
+      {
+        h2: '7. Common pitfalls overseas hardware brands run into',
+        body: [
+          'Most compliance delays in Japan are preventable. They rarely come from exotic technical failures; they happen when teams assume US or EU rules carry over unchanged, or when marketing starts before the hardware team checks accessories and labeling.',
+          REG_NOTE,
+        ],
+        callout: {
+          kind: 'caution',
+          title: 'Five mistakes that delay Japan hardware launches',
+          items: [
+            '**Assuming FCC or CE approval is enough:** US and European marks do not authorize sale or radio use in Japan. Confirm Japanese PSE and Giteki requirements separately.',
+            '**Forgetting bundled chargers or batteries:** Shipping an uncertified wall adapter or lithium-ion battery pack inside the box can hold up customs clearance or marketplace approval even when the main gadget is exempt.',
+            '**Seeding uncertified wireless units to Japanese reviewers:** Under Japan’s Radio Act, operating uncertified radio equipment in Japan can be illegal — confirm Giteki status (or any applicable MIC special experimental procedure) before sending demo units.',
+            '**Overlooking the December 2025 Domestic Administrator rule:** Overseas sellers shipping PSE items directly to Japanese consumers via online platforms can no longer ignore METI notification obligations.',
+            '**Mismatched label and notification details:** The notifying supplier name printed next to the PSE mark on the product must match the official METI filing, or marketplace compliance teams may reject the listing.',
+          ],
+        },
+      },
+      {
+        h2: '8. How Faise Japan helps gadget and hardware brands launch in Japan',
+        body: [
+          'Faise Japan is a Tokyo-based marketing agency that helps overseas consumer brands in gadgets, lifestyle and beauty enter and grow in Japan. You keep your product, inventory and sales channels; we run your Japan marketing — localization, Japanese creator campaigns, paid ads, and [Amazon Japan and Rakuten](/en/faise-japan/services/amazon-japan-rakuten) growth. We do not act as an exclusive distributor or buy wholesale inventory, and for PSE, Giteki and import procedures we can coordinate with external specialist partners while preparing your Japanese launch assets in parallel.',
+          'Our creator network spans more than 5,000 Japanese influencers with over 9 million combined followers. For a portable power station brand, we cast 100+ Japanese creators showing the product in everyday life, reaching 50M+ views; for [Cyspera by scientis](/en/faise-japan/case-studies/cyspera), we sold more than 10,000 units within three months of launch. Those are past results, not guarantees. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and from Katana, where he led marketing for the Immersive Fort Tokyo theme park.',
+          'If you are preparing a hardware launch in Japan, request a [free Japan growth review](/en/faise-japan#video-review). Share your product page and target timeline, and we will tell you how your product reads to Japanese shoppers and how to sequence your marketing alongside compliance. You can also explore our [Anker Japan case study](/en/faise-japan/guide/anker-japan-success-case) and our [Japan market entry cost guide](/en/faise-japan/guide/japan-market-entry-cost).',
         ],
       },
       {
-        h2: '2. Giteki: radio equipment',
+        h2: '9. Sources',
         body: [
-          'Devices that send radio signals — including Bluetooth and Wi-Fi products — are regulated under Japan’s Radio Act. They generally need technical conformity certification, often called Giteki, from a registered certification body, and must carry the Giteki mark. Using uncertified radio equipment in Japan can break the law, so retailers and marketplaces often ask for proof of certification.',
+          'This guide is based on the following official Japanese government sources, checked on December 21, 2026. Regulatory requirements can change and depend on exact product specifications; always confirm with a qualified certification body or legal specialist.',
         ],
-        figure: { img: 'gadgets', caption: 'Wireless earbuds, smart home devices and wearables usually need Giteki certification before they can be sold in Japan.' },
-      },
-      {
-        h2: '3. Plan certification into your launch',
-        ordered: true,
         list: [
-          'List every product and accessory you plan to sell, including chargers and batteries.',
-          'Check which schemes apply to each item, and which test reports you already have from other markets.',
-          'Decide who will act as the importer and the responsible business in Japan.',
-          'Build testing and certification time into the launch plan before booking marketing.',
-          'Prepare Japanese labels and manuals alongside certification.',
-        ],
-        body: ['Existing test reports from other markets can help, but they do not replace Japanese certification on their own.'],
-      },
-      {
-        h2: '4. Important note',
-        body: [REG_NOTE],
-      },
-      {
-        h2: '5. How Faise Japan helps gadget brands',
-        body: [
-          'Faise Japan is a Tokyo-based marketing agency for overseas brands. For gadget and hardware brands, we coordinate PSE, Giteki and import with specialist partners, prepare Japanese labels and manuals, and run the marketing — Japanese product pages, creators, ads, Amazon Japan and Rakuten.',
+          'Ministry of Economy, Trade and Industry (METI), Electrical Appliances and Materials Safety Act (English overview — 457 items, 116 Specified / 341 Non-Specified): https://www.meti.go.jp/english/policy/economy/consumer/pse/',
+          'METI, Amendment to the Four Product Safety Acts bringing overseas businesses under regulation (enforced December 25, 2025, Japanese): https://www.meti.go.jp/product_safety/tokuteiyunyu/tokuteiyunyu.html',
+          'METI, FAQ on Mobile Batteries under the Electrical Appliances and Materials Safety Act (Japanese): https://www.meti.go.jp/policy/consumer/seian/denan/mlb_faq.html',
+          'Ministry of Internal Affairs and Communications (MIC) Radio Use Portal, Technical Conformity Mark and the purchase and use of radio equipment (English): https://www.tele.soumu.go.jp/e/adm/monitoring/illegal/monitoring_qa/purchase/purchase.htm',
+          'MIC Radio Use Portal, Technical Regulations Conformity Certification System & Mutual Recognition Agreements (English): https://www.tele.soumu.go.jp/e/sys/equ/tech/',
+          'Thumbnail photo: Karolina Grabowska / Kaboompics / Pexels (Pexels License): https://www.pexels.com/photo/charging-smartphone-and-white-earphones-on-wooden-table-4195335/',
+          'Body photo 1: Eleonora Vokueva / Pexels (Pexels License): https://www.pexels.com/photo/smartphone-charging-with-power-bank-on-wooden-surface-37475662/',
+          'Body photo 2: Kate Trifo / Pexels (Pexels License, cropped): https://www.pexels.com/photo/a-keyboard-mouse-and-wireless-headphones-on-a-wooden-table-top-4383929/',
         ],
       },
     ],
     faq: [
-      { q: 'Do Bluetooth products need certification in Japan?', a: 'Generally yes. Bluetooth and Wi-Fi devices are radio equipment under Japan’s Radio Act and usually need Giteki certification and the Giteki mark before they can be sold and used in Japan.' },
-      { q: 'What is the difference between the diamond and round PSE marks?', a: 'The diamond mark is for specified electrical appliances, which need third-party conformity assessment. The round mark is for other covered products, where the responsible business confirms conformity itself.' },
-      { q: 'Can we use our FCC or CE test reports in Japan?', a: 'They can help with preparation, but Japanese certification is still required where it applies. Confirm the requirements for your product with a specialist or certification body.' },
+      {
+        q: 'Do Bluetooth and Wi-Fi products need Giteki certification in Japan?',
+        a: 'Generally yes. Bluetooth, Wi-Fi and most other radio-emitting consumer devices are regulated under Japan’s Radio Act and require Technical Regulations Conformity Certification (Giteki) from an MIC Registered Certification Body (or MRA-recognized foreign CAB) plus the Giteki mark before they can be sold and used in Japan.',
+      },
+      {
+        q: 'What is the difference between the diamond and round PSE marks?',
+        a: 'Under METI’s Electrical Appliances and Materials Safety Act, the diamond PSE mark applies to 116 Specified Electrical Appliances and Materials (Category A, such as AC/DC power adapters and extension cords) that require third-party conformity assessment by a registered body. The round PSE mark applies to 341 Non-Specified items (Category B, such as mobile batteries and LED lamps) where the notifying supplier confirms conformity itself and keeps inspection records.',
+      },
+      {
+        q: 'Can we use our FCC or CE test reports to sell in Japan?',
+        a: 'FCC and CE approvals do not replace Japanese PSE or Giteki marks. However, existing test data can help a lab prepare, and Japan’s Mutual Recognition Agreements (with the EU, Singapore, the US and the UK) allow recognized overseas Conformity Assessment Bodies to issue Giteki certification to Japanese technical standards.',
+      },
+      {
+        q: 'How does the December 2025 METI rule change affect overseas e-commerce sellers?',
+        a: 'Since December 25, 2025, foreign businesses that sell PS-mark products directly to Japanese consumers through digital platforms without a domestic Japanese importer are regulated directly as Specified Import Business Operators (特定輸入事業者). They must submit a notification to METI, ensure compliance with Japanese technical standards, affix the PSE mark and appoint a Domestic Administrator (国内管理人) in Japan.',
+      },
+      {
+        q: 'Do portable power banks and bundled chargers need PSE certification?',
+        a: 'Often yes. Under METI guidance, portable mobile batteries (lithium-ion and lithium-polymer secondary batteries) generally fall under Round PSE, while AC/DC wall adapters typically fall under Diamond PSE. Always check bundled chargers, cables and batteries separately from the main device.',
+      },
+      {
+        q: 'Should we complete PSE and Giteki before launching on Makuake or Amazon Japan?',
+        a: 'Confirm your certification path and lead time before announcing any launch date. Amazon Japan and Rakuten require compliance documentation and product label photos to keep listings active, and Makuake projects for electrical or wireless gadgets must ensure compliant products are delivered to Japanese backers.',
+      },
     ],
   },
   {
