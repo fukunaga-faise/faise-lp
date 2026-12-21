@@ -47,3 +47,9 @@
 - Internal link added from customer-support-japan-overseas-brands. OG PNG added (only the new one committed), render-guide-covers.mjs and public/llms.txt updated.
 - tsc/build passed; pushed to master (49458c2); Vercel deployment READY (verified via Vercel connector).
 - Backlog: P4 consumer behavior / product-category launch guides; P1 influencer examples, TikTok; P2 budget thinking; check CTR of influencer guide (2–4 weeks); Type D for 'japanese tips for content creators'; Type B FAQPage entries for other guides; add link to the new guide from marketing-in-japan. Note: playbook says 1,000+ creators; site says 5,000+ (update playbook).
+
+## 2026-12-21 (JST, Mon) — P1, Type A: new guide (scheduled run)
+- Added /en/faise-japan/guide/influencer-disclosure-rules-japan ("Influencer disclosure rules in Japan"), P1. Which posts count as ads (table), label wording per Consumer Affairs Agency, 4-step routine, claims vs disclosure, consequences, FAQ (6), CTA via caseStudy block. Only facts already on the site; no prices, no names.
+- Internal links added from find-influencers-in-japan-for-brands and influencer-marketing-japan. OG PNG added, public/llms.txt updated.
+- tsc/build passed; pushed to master (79a8281). Vercel deployment READY (verified via connector).
+- Backlog: P2 next (budget thinking); P4 consumer behavior / product-category launch guides; P1 influencer examples, TikTok; CTR check of influencer guide (2–4 weeks); Type D for 'japanese tips for content creators'; Type B FAQPage entries; link PR guide from marketing-in-japan. Update playbook: creators 5,000+.
