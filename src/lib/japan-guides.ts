@@ -2427,6 +2427,7 @@ export const japanGuides: Guide[] = [
           'Since October 1, 2023, advertising that hides the fact that it is an ad is a violation of Japan’s Act against Unjustifiable Premiums and Misleading Representations. The Consumer Affairs Agency says this covers ads that companies ask or instruct influencers to post, including SNS posts and review posts.',
           'The regulated party is the advertiser, not the influencer. The agency says expressions such as “広告” (ad), “宣伝”, “プロモーション” and “PR”, or a sentence such as “posted with a product provided by Company A”, can make it clear. For video, it considers it desirable to show the label throughout, and a label placed only in a reply thread is often not clear enough.',
           'For violations, the agency can order the advertiser to correct the misleading impression and prevent a recurrence.',
+          'For labels, wording and a brief checklist, see [Influencer disclosure rules in Japan](/en/faise-japan/guide/influencer-disclosure-rules-japan).',
         ],
         callout: {
           kind: 'caution',
@@ -4337,7 +4338,7 @@ export const japanGuides: Guide[] = [
       {
         h2: '5. What to put in the brief',
         body: [
-          'A good brief is short, in Japanese, and leaves the creator room to speak in their own words. It should state the product points Japanese buyers care about, the required ad label and wording, which claims are not allowed (cosmetics and health products have their own limits), where and for how long the content may be reused as ads, and the delivery date. Our [influencer marketing guide](/en/faise-japan/guide/influencer-marketing-japan) explains usage rights, pricing models and the stealth marketing rule in detail.',
+          'A good brief is short, in Japanese, and leaves the creator room to speak in their own words. It should state the product points Japanese buyers care about, the required ad label and wording, which claims are not allowed (cosmetics and health products have their own limits), where and for how long the content may be reused as ads, and the delivery date. Our [influencer marketing guide](/en/faise-japan/guide/influencer-marketing-japan) explains usage rights, pricing models and the stealth marketing rule in detail, and our [influencer disclosure rules guide](/en/faise-japan/guide/influencer-disclosure-rules-japan) covers labels step by step.',
         ],
         checklist: {
           title: 'Before you brief anyone',
@@ -5027,6 +5028,115 @@ export const japanGuides: Guide[] = [
       { q: 'Will a press release guarantee media coverage in Japan?', a: 'No. Editors decide what they publish and nobody can guarantee coverage. You improve your chances with a clear angle, good images, accurate Japanese and a contact who can answer questions.' },
       { q: 'How many press releases should a Japan launch have?', a: 'Usually a short sequence: a teaser, a launch release on the day people can buy, and milestone releases when there is real news to share, such as a new product or pre-sale results.' },
       { q: 'Does Faise Japan write and send Japanese press releases?', a: 'Yes. We write Japanese press releases, distribute them in Japan and connect them to your store, Amazon Japan, Rakuten, creators and ads. Request a free Japan growth review at faise-inc.com/en/faise-japan#video-review.' },
+    ],
+  },
+  {
+    slug: 'influencer-disclosure-rules-japan',
+    title: 'Influencer Disclosure Rules in Japan: What Overseas Brands Must Label (Stealth Marketing Rule)',
+    h1: 'Influencer disclosure rules in Japan',
+    description:
+      'What are the influencer disclosure rules in Japan? How the stealth marketing rule works for overseas brands, which posts need a label, wording that works, and a checklist for the brief and for posts after they go live.',
+    lead:
+      'Under Japan’s stealth marketing rule, in force since October 1, 2023, an influencer post that is really an ad must say so, and the advertiser, not the influencer, is the party the rule applies to. For an overseas brand this means two things: put the label wording into the Japanese brief, and check every post after it goes live. This guide from Faise Japan, a Tokyo-based marketing agency for overseas consumer brands, explains which posts count as ads, which labels the Consumer Affairs Agency treats as clear, and how we build disclosure into campaigns. It is general information, not legal advice.',
+    summary: [
+      'Since **October 1, 2023**, advertising that hides the fact that it is advertising violates Japan’s Act against Unjustifiable Premiums and Misleading Representations.',
+      'The rule covers posts a company **asks or instructs** an influencer to make. **The advertiser is the regulated party**, so a brand abroad is responsible too.',
+      'Use a clear label such as “広告”, “PR” or “プロモーション”, or a sentence such as “posted with a product provided by Company A”. Do not bury it among hashtags or in a reply.',
+      'Put the wording in the Japanese brief, check posts after they go live, and keep a record. Product claims for cosmetics and health goods have their own limits.',
+    ],
+    published: '2026-12-21',
+    updated: '2026-12-21',
+    cover: { type: 'typographic' },
+    sections: [
+      {
+        h2: '1. The short answer: label every ad, and the brand is responsible',
+        body: [
+          'If your brand pays for an influencer post, supplies the product for it, or tells the creator what to say, treat it as an ad and label it as one. Japan’s Consumer Affairs Agency says that, since October 1, 2023, ads that hide the fact that they are ads are a violation of the Act against Unjustifiable Premiums and Misleading Representations.',
+          'The rule applies to the advertiser. The creator may be well meaning and still post without a label, and the problem is then yours. That is why disclosure belongs in the brief and in your post-live check, not in the creator’s good judgment.',
+        ],
+      },
+      {
+        h2: '2. Which influencer posts count as ads',
+        body: [
+          'The Consumer Affairs Agency says the rule covers ads that a company asks or instructs a third party, such as an influencer, to post, including social media posts and review posts. The test is whether the content is, in substance, the company’s own message. Whether money changed hands is only part of that.',
+        ],
+        table: {
+          caption: 'Typical situations and how to treat them',
+          head: ['Situation', 'Treat it as an ad?', 'What to do'],
+          rows: [
+            ['You pay a creator to post about your product', 'Yes', 'Label it clearly and put the wording in the brief'],
+            ['You send a free product and ask for a post', 'Yes, it can be treated as the company’s representation', 'Label it, for example “posted with a product provided by Company A”'],
+            ['A creator buys your product and posts without any request from you', 'Generally no, because it is not your message', 'No label is needed, but do not repost it as your own ad without checking usage rights'],
+            ['You reuse a creator’s post as a paid ad', 'Yes', 'Keep the label and agree reuse rights in advance'],
+          ],
+        },
+        callout: {
+          kind: 'caution',
+          title: 'When in doubt, label',
+          text: 'The line between a gift and a request can be thin. If you asked for the post or told the creator what to say, label it. ' + REG_NOTE,
+        },
+      },
+      {
+        h2: '3. Wording that makes an ad clear',
+        body: [
+          'The Consumer Affairs Agency says expressions such as “広告” (ad), “宣伝”, “プロモーション” and “PR”, or a sentence such as “posted with a product provided by Company A”, can make it clear that a post is an ad. For video, it considers it desirable to show the label throughout. A label placed only in a reply thread is often not clear enough.',
+        ],
+        list: [
+          'Put the label at the start of the caption or on screen, where a reader sees it without tapping “more”.',
+          'Use plain Japanese. “PR” or “広告” is easier to see than a long sentence.',
+          'Do not hide it inside a block of hashtags, and do not write it in a color or size that disappears into the background.',
+          'On Instagram, use the paid partnership label as well when it applies. Platform rules are separate from Japanese law, and you need to meet both.',
+        ],
+      },
+      {
+        h2: '4. What to do when you run a campaign from abroad',
+        body: ['This is the routine we use at Faise Japan, and a brand running a campaign alone can copy it:'],
+        steps: [
+          { title: 'Write the label into the Japanese brief', text: 'State the exact wording and where it goes, and say that posts without it cannot go live.' },
+          { title: 'Agree what you may reuse', text: 'If a post will become an ad, state it in the brief so the label and usage rights carry over.' },
+          { title: 'Check the draft or the live post', text: 'Read the caption and watch the video from the start. Confirm the label, the claims and the product name.' },
+          { title: 'Keep a record', text: 'Save the brief, the approved wording and a screenshot of each live post, so you can show what was agreed and done.' },
+        ],
+      },
+      {
+        h2: '5. Claims are a separate problem',
+        body: [
+          'Disclosure only tells readers it is an ad. What the post says is limited by other rules. Cosmetics and health products have their own limits on what can be said about effects, and the content must not mislead. Have claims checked before posts go live. Our [guide to launching a beauty brand in Japan](/en/faise-japan/guide/launch-beauty-brand-japan) explains the claims side for skincare and cosmetics.',
+        ],
+      },
+      {
+        h2: '6. What happens if a post is not labeled',
+        body: [
+          'The Consumer Affairs Agency can order the advertiser to correct the misleading impression and to prevent a recurrence. Beyond any formal step, an unlabeled campaign can damage trust with the very audience you want to win, because Japanese readers notice when an ad poses as a personal opinion. For a new brand with no local reputation, that is the larger risk.',
+        ],
+      },
+      {
+        h2: '7. How we handle disclosure at Faise Japan',
+        body: [
+          'We brief creators in Japanese, write the label into every brief, check content and ad labels before and after posts go live, and report to you in English. Our network includes more than 5,000 Japanese influencers with 9M+ combined followers, and we have supported 40+ product launches in Japan, including a portable power station campaign with 100+ creators and 50M+ views. See [how to find influencers in Japan](/en/faise-japan/guide/find-influencers-in-japan-for-brands) for vetting, and [influencer marketing in Japan](/en/faise-japan/guide/influencer-marketing-japan) for costs, platforms and usage rights.',
+          'Not sure whether your planned campaign meets the rule? Send us the plan with the form below for a free Japan growth review.',
+        ],
+        caseStudy: true,
+      },
+      {
+        h2: 'Sources',
+        body: [
+          'The rules in this guide are taken from the sources below, as checked on December 21, 2026. Rules change, so confirm the current versions before you act.',
+        ],
+        list: [
+          'Consumer Affairs Agency (Japan), Stealth marketing is a violation of the Act against Unjustifiable Premiums and Misleading Representations from October 1, 2023 (Japanese): https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing',
+          'Consumer Affairs Agency (Japan), Q&A on stealth marketing (Japanese): https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/stealth_marketing',
+          'Instagram Help Center, Get started with branded content on Instagram: https://help.instagram.com/1123581461537025',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Do influencers in Japan have to disclose sponsored posts?', a: 'Yes. Since October 1, 2023, advertising that hides the fact that it is advertising violates Japan’s Act against Unjustifiable Premiums and Misleading Representations. The rule applies to the advertiser, so the brand should put the label into the brief and check posts.' },
+      { q: 'Who is responsible for the label, the influencer or the brand?', a: 'The advertiser. The Consumer Affairs Agency treats the company that asks or instructs the post as the regulated party, so an overseas brand is responsible even if the creator makes the post.' },
+      { q: 'Does a free product count as an ad in Japan?', a: 'It can. If you provided the product and asked for a post, the post can be treated as the company’s representation. A sentence such as “posted with a product provided by Company A” can make that clear.' },
+      { q: 'What label should a Japanese influencer use?', a: 'The Consumer Affairs Agency lists expressions such as “広告”, “宣伝”, “プロモーション” and “PR” as examples that can make an ad clear. Put it where readers see it first, and show it throughout a video.' },
+      { q: 'What happens if an influencer post is not labeled?', a: 'The Consumer Affairs Agency can order the advertiser to correct the misleading impression and prevent a recurrence. It can also damage trust with the audience you are trying to win.' },
+      { q: 'Does Faise Japan check ad labels for overseas brands?', a: 'Yes. We write the label into the Japanese brief and check content and labels before and after posts go live. Request a free Japan growth review at faise-inc.com/en/faise-japan#video-review.' },
     ],
   },
 ]
