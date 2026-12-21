@@ -121,7 +121,7 @@ export const japanGuides: Guide[] = [
       ],
     },
     published: '2026-12-18',
-    updated: '2026-12-18',
+    updated: '2026-12-21',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/cocalero-japan-success-case.jpg',
@@ -241,6 +241,7 @@ export const japanGuides: Guide[] = [
         h2: '6. Five lessons for overseas brands entering Japan',
         body: [
           'Cocalero operates in alcoholic beverages, which have their own licensing and distribution rules. Still, five strategic patterns from its Japan run apply directly to beauty, consumer goods, lifestyle and food-and-beverage brands.',
+          'A different product category, with stores people could try before they bought, is covered in our [Yogibo Japan case study](/en/faise-japan/guide/yogibo-japan-success-case). Faise had no part in either brand’s growth in Japan.',
         ],
         lessons: {
           caption: 'Five reusable lessons from Cocalero’s Japan launch',
@@ -369,7 +370,7 @@ export const japanGuides: Guide[] = [
       ],
     },
     published: '2026-12-16',
-    updated: '2026-12-16',
+    updated: '2026-12-21',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/anker-japan-success-case.jpg',
@@ -564,6 +565,7 @@ export const japanGuides: Guide[] = [
         body: [
           'Most overseas brands cannot run a Japanese support team or open dozens of stores in year one. The principles still scale down: focus on one channel, listen hard, fix fast, and grow only what works.',
           'For the bigger picture, read our guides on [how to enter the Japanese market](/en/faise-japan/guide/japan-market-entry) and [localizing your brand for Japan](/en/faise-japan/guide/localize-brand-japan). If you sell gadgets, check [PSE and giteki certification](/en/faise-japan/guide/pse-giteki-japan) early.',
+          'For a lifestyle brand that grew in Japan through stores people could try, then wider awareness, see our [Yogibo Japan case study](/en/faise-japan/guide/yogibo-japan-success-case). Faise had no part in Yogibo’s growth in Japan.',
         ],
         steps: [
           { title: 'Pick one channel', text: 'Usually Amazon Japan or Rakuten for gadgets that people compare and want quickly.' },
@@ -4609,7 +4611,7 @@ export const japanGuides: Guide[] = [
       ],
     },
     published: '2026-12-20',
-    updated: '2026-12-20',
+    updated: '2026-12-21',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/blue-bottle-coffee-japan-success-case.jpg',
@@ -4782,6 +4784,7 @@ export const japanGuides: Guide[] = [
         body: [
           '**Short answer: You do not need a roastery or a wholly owned subsidiary to use Blue Bottle’s playbook—the same five principles apply directly to beauty, fashion, lifestyle, and consumer gadget brands entering Japan online or via retail.**',
           'Whether you are launching through Japanese e-commerce, Instagram and creators, pop-ups, or retail partners, use the table below to map each Blue Bottle move onto a concrete decision for your own brand.',
+          'For a furniture brand that grew in Japan by letting people try the product in stores, see our [Yogibo Japan case study](/en/faise-japan/guide/yogibo-japan-success-case). Faise had no part in Yogibo’s or Blue Bottle Coffee’s growth in Japan.',
         ],
         lessons: {
           caption: 'Five reusable lessons for overseas brands entering Japan',

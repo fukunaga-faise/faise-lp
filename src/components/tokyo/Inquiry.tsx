@@ -109,6 +109,7 @@ export default function Inquiry() {
       )}
       <div id="panel-call" role="tabpanel" aria-labelledby="tab-call" hidden={mode !== 'call'} className="pt-8">
         {BOOKING_URL && <Booking />}
+        <p className="mb-7 max-w-[36em] text-[16px] leading-[1.6] text-mute">After you submit, Haruto will reply by email with times for your 15-minute call.</p>
         <LeadForm def={callForm} extra={{ plan }} labelledBy="tab-call" />
       </div>
       <div id="panel-video" role="tabpanel" aria-labelledby="tab-video" hidden={mode !== 'video'} className="pt-8">

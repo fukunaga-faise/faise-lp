@@ -152,7 +152,7 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
               執筆：{GUIDE_AUTHOR.jobTitle}{' '}
               <a href={FOUNDER_LINKEDIN_URL} target="_blank" rel="noopener" className="underline decoration-[#ccc] underline-offset-4 hover:text-brand">{GUIDE_AUTHOR.name}</a>
             </p>
-            <p className={`mt-8 ${prose}`}>{g.lead}</p>
+            <p className={`mt-8 ${prose}`}>{rich(g.lead)}</p>
 
             <Takeaways tone="faise" title="この記事の結論" items={g.summary} />
             <TableOfContents label="目次" items={toc} tone="faise" className="mt-10 lg:hidden" />
