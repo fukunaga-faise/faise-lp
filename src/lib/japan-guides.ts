@@ -3384,7 +3384,7 @@ export const japanGuides: Guide[] = [
       {
         h2: '5. Amazon, Rakuten and your own store',
         body: [
-          'Amazon Japan is rarely the only channel. Rakuten Ichiba is another major marketplace with its own customers and promotions, and your own Japanese online store gives you direct customer relationships and room to tell the brand story. Keep pricing consistent across channels so none of them undercuts the others.',
+          'Amazon Japan is rarely the only channel. Rakuten Ichiba is another major marketplace with its own customers and promotions, and your own Japanese online store gives you direct customer relationships and room to tell the brand story. Keep pricing consistent across channels so none of them undercuts the others. Not sure which marketplace to open first? See [Amazon Japan vs Rakuten](/en/faise-japan/guide/amazon-japan-vs-rakuten-for-overseas-brands).',
         ],
       },
       {
@@ -3398,7 +3398,7 @@ export const japanGuides: Guide[] = [
     faq: [
       { q: 'Can a foreign company sell on Amazon Japan?', a: 'Yes. Overseas companies can sell on Amazon.co.jp. The main work is arranging import into Japan, any required certification, a Japanese listing and Japanese customer support.' },
       { q: 'Do we need an importer of record to use Amazon’s fulfillment in Japan?', a: 'Yes. Goods shipped into Japan need an importer of record to clear customs and pay duties and taxes. Many overseas brands use a Japanese partner for this.' },
-      { q: 'Should we sell on Amazon Japan or Rakuten first?', a: 'It depends on the product and the target buyer. Many brands start with one marketplace and their own store, then add the other once listings and reviews are established.' },
+      { q: 'Should we sell on Amazon Japan or Rakuten first?', a: 'It depends on the product and the target buyer. Many brands start with one marketplace and their own store, then add the other once listings and reviews are established. See our [Amazon Japan vs Rakuten comparison](/en/faise-japan/guide/amazon-japan-vs-rakuten-for-overseas-brands).' },
     ],
   },
   {
@@ -5137,6 +5137,115 @@ export const japanGuides: Guide[] = [
       { q: 'What label should a Japanese influencer use?', a: 'The Consumer Affairs Agency lists expressions such as “広告”, “宣伝”, “プロモーション” and “PR” as examples that can make an ad clear. Put it where readers see it first, and show it throughout a video.' },
       { q: 'What happens if an influencer post is not labeled?', a: 'The Consumer Affairs Agency can order the advertiser to correct the misleading impression and prevent a recurrence. It can also damage trust with the audience you are trying to win.' },
       { q: 'Does Faise Japan check ad labels for overseas brands?', a: 'Yes. We write the label into the Japanese brief and check content and labels before and after posts go live. Request a free Japan growth review at faise-inc.com/en/faise-japan#video-review.' },
+    ],
+  },
+  {
+    slug: 'amazon-japan-vs-rakuten-for-overseas-brands',
+    title: 'Amazon Japan vs Rakuten: Which Should an Overseas Brand Start With?',
+    h1: 'Amazon Japan vs Rakuten: which should an overseas brand start with?',
+    description:
+      'Amazon Japan vs Rakuten for overseas brands: how the two marketplaces differ, what each requires of a foreign seller, the published fees to compare, which one suits which product, and when your own Japanese store should come first.',
+    lead:
+      'Start with Amazon Japan if your product is bought by search and has clear specifications; start with Rakuten Ichiba if you want a branded shop and can run it in Japanese every day; and consider your own Japanese store first only if you can bring the traffic yourself. This guide from Faise Japan, a Tokyo-based marketing agency for overseas consumer brands, compares the two marketplaces on how they work, what they require of a foreign seller and where the effort really goes. Fees and conditions come from the official pages named in the sources and can change, so confirm them before you decide.',
+    summary: [
+      '**Amazon Japan is centered on the product listing**, and many sellers can share one product page. **Rakuten Ichiba is centered on the shop**: you design the pages, run campaigns and talk to customers as a store.',
+      'Both are open to overseas companies. Amazon needs an importer of record if you use its fulfillment in Japan. Rakuten offers a direct contract for companies in eligible countries or a route through a service partner, and it requires highly proficient Japanese for operations.',
+      'Neither marketplace creates demand for a new brand. Japanese product pages, early reviews, ads and creator content that sends buyers to the page decide results on both.',
+      'Many brands start with one marketplace and add the other once pages and reviews are in place. Keep prices consistent across channels.',
+    ],
+    published: '2026-12-22',
+    updated: '2026-12-22',
+    cover: { type: 'typographic' },
+    sections: [
+      {
+        h2: '1. The short answer: which marketplace first',
+        body: [
+          'Pick the marketplace where your buyers already look for your kind of product. If shoppers search for the product by type and compare specifications, Amazon Japan is usually the faster start. If your brand needs room to tell a story, run campaigns and build a shop of its own, Rakuten Ichiba fits better, and it asks more of you each day in Japanese.',
+          'Most overseas brands we meet should not open both in the same week. One marketplace done well, with a strong Japanese listing and a first set of real reviews, beats two thin shops.',
+        ],
+      },
+      {
+        h2: '2. How the two marketplaces differ',
+        body: [
+          'On Amazon Japan the product listing is the center, and many sellers can share one product page. On Rakuten Ichiba each merchant runs its own shop inside the mall, with its own storefront, product pages, shop policies and promotions. Rakuten’s overseas-merchant FAQ describes its approach as brand-focused: a brand can build a customized official shop that serves both for sales and for brand awareness.',
+        ],
+        table: {
+          caption: 'Amazon Japan and Rakuten Ichiba side by side',
+          head: ['Question', 'Amazon Japan', 'Rakuten Ichiba'],
+          rows: [
+            ['What is the center?', 'The product listing', 'Your shop'],
+            ['Best for', 'Products bought by search, with clear specs', 'Brands that want their own shop, brand pages and campaigns'],
+            ['Route for overseas companies', 'Seller account; an importer of record is needed if you use Amazon’s fulfillment in Japan', 'Direct contract (eligible countries) or a Rakuten service partner'],
+            ['Japanese language', 'Listing and support in natural Japanese', 'Highly proficient Japanese for setup, support, page upkeep, orders, returns and campaigns; Rakuten’s merchant system, RMS, is Japanese only'],
+            ['Operating effort', 'Medium: listing, reviews, ads and fulfillment', 'High: your own shop, pages and campaigns'],
+            ['Who bears the shipping', 'Handled through fulfillment or your own logistics', 'Rakuten lists shipping as the overseas business’s responsibility'],
+          ],
+        },
+      },
+      {
+        h2: '3. What each one requires of a foreign seller',
+        body: [
+          'Amazon Japan: overseas companies can sell on Amazon.co.jp. If you use Amazon’s fulfillment in Japan, someone has to act as the importer of record and handle customs, duties and consumption tax on import. Many overseas brands work with a Japanese partner for this rather than setting up their own entity. Check early whether the product needs certification such as PSE or Giteki; see [PSE and Giteki in Japan](/en/faise-japan/guide/pse-giteki-japan).',
+          'Rakuten Ichiba: Rakuten says a Japanese entity is not required for the direct route, which is open to companies in a list of eligible countries and regions. Companies elsewhere can contract through a Rakuten service partner. Rakuten also lists logistics to Japanese customers, compliance with Japanese law, foreign-exchange risk and a qualified credit report as requirements, and states that onboarding takes about one and a half months from application to shop opening. See [how to sell on Rakuten Ichiba](/en/faise-japan/guide/sell-on-rakuten-japan) for the detail.',
+        ],
+      },
+      {
+        h2: '4. Fees to compare (check the current pages)',
+        body: [
+          'Amazon publishes two seller plans: the Individual plan at ¥100 per unit sold, and the Professional plan at ¥4,900 a month excluding tax, whichever number of units you sell. On top of that Amazon charges a referral fee by category, which it says is mostly between 5% and 15.4%. Fulfillment and advertising are separate.',
+          'Rakuten’s fees for the direct contract include a registration fee, a monthly fixed fee on an annual contract, sales-based system fees, a Rakuten Super Points fee and a system enhancement fee. Service-partner costs vary by partner. Because fees differ by plan and change over time, build your budget from each marketplace’s current page, not from a blog. The larger costs on both are usually Japanese content, advertising, operations and logistics. Our [cost guide](/en/faise-japan/guide/japan-market-entry-cost) lists the cost lines.',
+        ],
+      },
+      {
+        h2: '5. When your own Japanese store should come first',
+        body: [
+          'A marketplace brings shoppers who are already searching. An own store gives you the customer relationship and full control of the story, but nobody arrives unless you bring them. That makes it a good first channel only when you already have an audience, an ad budget in Japan or creator content ready to send traffic. Otherwise most brands run a marketplace first, then add the own store. Our [Japan ecommerce entry guide](/en/faise-japan/guide/japan-ecommerce-market-entry) compares all the routes.',
+        ],
+      },
+      {
+        h2: '6. A simple way to decide',
+        body: ['Answer these in order:'],
+        ordered: true,
+        list: [
+          'Do shoppers search for your product by type and compare specs? Lean to Amazon Japan.',
+          'Is the brand story and a branded shop the point, and can someone run it in Japanese daily? Lean to Rakuten Ichiba.',
+          'Is your product certified for Japan and is the importer settled? If not, fix that before either.',
+          'Will you bring traffic through creators and ads? If yes, an own store becomes realistic as well.',
+          'Add the second marketplace only after the first has pages and reviews that work.',
+        ],
+      },
+      {
+        h2: '7. What matters more than the choice: demand and pages',
+        body: [
+          'Neither marketplace sends buyers to a brand nobody knows. Japanese product pages that read naturally, first real reviews, marketplace ads and creator content that sends interested buyers to the page are what move sales. Never offer rewards for reviews; it breaks marketplace rules and damages trust. Sponsored creator posts must be labeled; see our [disclosure rules guide](/en/faise-japan/guide/influencer-disclosure-rules-japan). The [Amazon Japan guide](/en/faise-japan/guide/sell-on-amazon-japan) covers listing setup.',
+        ],
+      },
+      {
+        h2: '8. How Faise Japan helps',
+        body: [
+          'Faise Japan writes Japanese listings, runs Amazon Japan and Rakuten, produces ad creatives, runs paid campaigns and casts Japanese creators from a network of more than 5,000 influencers with 9M+ combined followers. You keep the product, inventory and sales channels. For Cyspera by scientis, we sold more than 10,000 units within three months of launch.',
+          'Not sure which marketplace fits your product? Send us the product with the form below for a free Japan growth review.',
+        ],
+        caseStudy: true,
+      },
+      {
+        h2: 'Sources',
+        body: [
+          'The marketplace conditions summarized here follow the official pages below and our guides to each marketplace, as of December 2026. They change, so confirm the current versions before you act.',
+        ],
+        list: [
+          'Amazon Japan seller site (plans and referral fees): https://sell.amazon.co.jp',
+          'Rakuten, How to open a shop on Rakuten and the overseas-merchant FAQ: https://global.rakuten.com',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Should an overseas brand sell on Amazon Japan or Rakuten first?', a: 'Start where your buyers already look. Amazon Japan suits products bought by search with clear specifications. Rakuten Ichiba suits brands that want their own shop and can run it in Japanese. Many brands start with one marketplace and add the other once pages and reviews are in place.' },
+      { q: 'Can a foreign company sell on Amazon Japan and Rakuten without a Japanese entity?', a: 'Overseas companies can sell on Amazon.co.jp, and Rakuten says a Japanese entity is not required for its direct contract in eligible countries. Companies in other countries can use a Rakuten service partner. Amazon fulfillment needs an importer of record.' },
+      { q: 'Which is cheaper, Amazon Japan or Rakuten?', a: 'It depends on plan, category and sales. Amazon lists a Professional plan at ¥4,900 a month excluding tax plus referral fees of mostly 5% to 15.4%. Rakuten lists registration, monthly and sales-based fees. Check both current pages, and remember content, ads and operations usually cost more.' },
+      { q: 'Does Rakuten require Japanese language skills?', a: 'Yes. Rakuten says highly proficient Japanese is required for store setup, customer support, page upkeep, order and return management and campaigns, and its merchant system RMS is provided only in Japanese.' },
+      { q: 'Should we open our own Japanese online store instead?', a: 'Only first if you can bring the traffic yourself through an audience, ads or creators. A marketplace brings shoppers who already search. Most brands add an own store after a marketplace is working.' },
+      { q: 'Can Faise Japan run Amazon Japan and Rakuten for our brand?', a: 'Yes. We write Japanese listings, run both marketplaces, make ad creatives and cast creators. You keep product, inventory and sales channels. Request a free Japan growth review at faise-inc.com/en/faise-japan#video-review.' },
     ],
   },
   {
