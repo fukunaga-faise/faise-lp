@@ -10,6 +10,15 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const outDir = join(root, 'public/images/guide/en')
 const src = readFileSync(join(root, 'src/lib/japan-guides.ts'), 'utf8')
 const GUIDES = [...src.matchAll(/^ {4}slug: '([^']+)',[\s\S]*?^ {4}h1:\s*'([^']+)'/gm)].map((m) => [m[1], m[2]])
+// OG headline when it should differ from the on-page h1. Also covers a slug the parse misses.
+const COVER_HEADLINES = [
+  ['korean-cosme-japan-success-case', 'How Korean Cosmetics & VT Cosmetics Won in Japan: Lessons for Overseas Brands'],
+]
+for (const [slug, title] of COVER_HEADLINES) {
+  const row = GUIDES.find((g) => g[0] === slug)
+  if (row) row[1] = title
+  else GUIDES.push([slug, title])
+}
 
 const TONES = [
   ['#EBEBE8', '#0A0A0A', '#E8000B'],
