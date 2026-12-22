@@ -5139,6 +5139,281 @@ export const japanGuides: Guide[] = [
       { q: 'Does Faise Japan check ad labels for overseas brands?', a: 'Yes. We write the label into the Japanese brief and check content and labels before and after posts go live. Request a free Japan growth review at faise-inc.com/en/faise-japan#video-review.' },
     ],
   },
+  {
+    slug: 'korean-cosme-japan-success-case',
+    title: 'How Korean Cosmetics & VT Cosmetics Won in Japan: Lessons for Overseas Brands',
+    h1: 'How Korean cosmetics won in Japan: VT Cosmetics case study and lessons for overseas brands',
+    description:
+      'South Korea overtook France as Japan’s top source of imported cosmetics in 2022 and held a 30.8% share in 2025. Using VT COSMETICS as a case study, Faise Japan breaks down five reusable Japan market entry lessons from public interviews and press releases.',
+    lead:
+      'Walk into a Loft, Plaza, Matsumoto Kiyoshi, or Don Quijote anywhere in Japan today and Korean skincare occupies prime eye-level shelves. That was not true a decade ago, when French luxury houses led Japan’s imported cosmetics market and K-Beauty was still a niche category. In this case study from Faise Japan, we trace how Korean cosmetics—focusing on skincare brand VT COSMETICS—went from handing out flyers in Tokyo in 2018 to 20,000+ Japanese retail locations, and distill five practical lessons overseas consumer brands can apply to their own Japan launch. (Note: Faise Inc. has no relationship or affiliation with VT COSMETICS or VT JAPAN Inc. Nothing in this article makes any cosmetic or medical efficacy claim.)',
+    summary: [
+      'South Korea **overtook France in 2022** as Japan’s #1 source of imported cosmetics by value and held a **30.8% share (¥141.77 billion)** in 2025.',
+      'VT COSMETICS entered Japan in **2017** (establishing a Japanese subsidiary the same year), built early demand through **honest reviews, broad creator gifting, and persistent in-store sales pitches**, and scaled to **20,000+ Japanese retail stores**.',
+      'Five reusable lessons stand out: **commit to Japan early**, **pair everyday reviews with creators**, **give retail buyers proof it will sell**, **fit Japanese daily habits**, and **use trust from one hero line to launch the next**.',
+    ],
+    summaryVariant: 'cards',
+    closing: {
+      title: 'Key takeaways',
+      items: [
+        'Market priority — Treating Japan as a serious primary market—not an afterthought—shapes product decisions, local staffing, and retail credibility',
+        'Reviews and creators — Combining everyday consumer giveaways (~100 shoppers) with micro- and mega-influencers builds social proof that Japanese buyers trust',
+        'Retail buyer transparency — Sharing marketing plans, budgets, home-market sales, and real reviews helps earn shelf space at Japanese variety stores and drugstores',
+        'Daily-habit localization — Adapting formats to Japanese routines (like a 30-sheet low-waste boxed mask) turns a trend into a repeat purchase',
+        'Compounding trust — Once shoppers trust one hero line, pop-up sampling and local co-development make it far easier to introduce unfamiliar new formats',
+      ],
+    },
+    published: '2026-12-22',
+    updated: '2026-12-22',
+    cover: { type: 'typographic' },
+    thumbnail: {
+      src: '/images/guide/en/thumbs/korean-cosme-japan-success-case.jpg',
+      alt: 'Minimalist white skincare cream containers arranged beside a green leaf on a neutral stone tray',
+      credit: 'Photo: PNW Production / Pexels',
+      sourceLabel: 'Pexels',
+      sourceUrl: 'https://www.pexels.com/photo/leaf-and-cream-containers-8490221/',
+    },
+    sections: [
+      {
+        h2: '1. K-Beauty in Japan by the numbers: from niche trend to #1 import category',
+        body: [
+          '**Short answer: Korean cosmetics moved from a youth-driven niche to the largest imported cosmetics category in Japan, overtaking France in 2022 and expanding tenfold on major variety-store shelves.**',
+          'For decades, France dominated Japan’s imported cosmetics market on the strength of heritage prestige brands. According to Jiji.com (September 2024), South Korea surpassed France for the first time in 2022 on a value basis and retained the top position in 2023. Figures from the Japan Cosmetic Importers Association reported by Syogyo Online (March 2026) show South Korea stayed #1 in full-year 2025 at **¥141.77 billion (+5.6% year on year)**, representing **30.8%** of Japan’s ¥446.07 billion in cosmetics imports.',
+          'Adoption moved from early-adopter Gen Z shoppers into the mainstream. An Intage survey cited by Jiji.com found that **19.9% of Japanese women** bought Korean cosmetics in 2023, rising to roughly **one in three** among teens and women in their twenties. Retail assortment followed demand: @DIME reported in May 2024 that at Loft—one of Japan’s most influential lifestyle and beauty variety chains—Korean cosmetics SKU count in FY2023 reached **10x** its FY2020 level, while sales share grew **5x**.',
+        ],
+        facts: {
+          caption: 'Korean cosmetics in Japan (public data)',
+          items: [
+            {
+              value: '2022',
+              label: 'Year South Korea first overtook France as Japan’s #1 cosmetics import origin by value',
+              source: 'Jiji.com (Sep 2024)',
+              href: 'https://www.jiji.com/jc/v8?id=20240912world',
+            },
+            {
+              value: '30.8%',
+              label: 'South Korea’s share of Japan’s 2025 cosmetics imports (¥141.77B, +5.6% YoY)',
+              source: 'Syogyo Online (Mar 2026)',
+              href: 'https://syogyo.jp/news/2026/03/post_043406',
+            },
+            {
+              value: '19.9%',
+              label: 'Share of Japanese women who purchased Korean cosmetics in 2023 (approx. 1 in 3 among teens & 20s)',
+              source: 'Intage / Jiji.com (Sep 2024)',
+              href: 'https://www.jiji.com/jc/v8?id=20240912world',
+            },
+            {
+              value: '10x',
+              label: 'Growth in Korean cosmetics SKUs at Loft in FY2023 vs. FY2020 (sales share up 5x)',
+              source: '@DIME (May 2024)',
+              href: 'https://dime.jp/genre/1782562/',
+            },
+          ],
+        },
+        image: {
+          src: '/images/guide/en/korean-cosme-japan-success-case-bottles.jpg',
+          alt: 'Three minimalist amber glass skincare bottles with pump, spray, and dropper tops arranged on a white marble surface',
+          caption: 'Korean skincare brands expanded across Japan’s e-commerce platforms, variety stores, and drugstores by pairing accessible pricing with daily-use formats (illustrative photo).',
+          width: 1600,
+          height: 1067,
+          creditText: 'Photo: Monstera Production / Pexels',
+          creditUrl: 'https://www.pexels.com/photo/bottles-of-cosmetic-products-placed-on-white-surface-6621461/',
+        },
+      },
+      {
+        h2: '2. Why VT COSMETICS is a useful case study for overseas brands',
+        body: [
+          '**Short answer: VT COSMETICS prioritized Japan before the K-Beauty boom peaked, turning Japan into its largest single market and scaling from ¥700 million in 2020 Japan sales to 20,000+ physical stores by 2026.**',
+          'Many overseas founders assume K-Beauty brands succeeded in Japan simply because of K-Pop tailwinds. VT COSMETICS shows a much more methodical playbook. While many Korean peers focused heavily on China, AFPBB News (September 2023) and Mynavi News (September 2024) report that VT deliberately prioritized Japan—entering in **2017** with sales in Ginza and establishing a Japanese subsidiary the same year (WWDJAPAN, March 2023; the local operating entity renamed from VT CUBE JAPAN Inc. to VT JAPAN Inc. in March 2026).',
+          'Public reporting shows rapid growth once the groundwork took hold. WWDJAPAN reported in March 2023 that VT’s Japan revenue rose from **¥700 million in 2020** to **¥3 billion in 2021** and **¥6 billion in 2022**, making Japan its largest market at roughly **70% of its ¥9.5 billion total 2022 revenue**. Separately, Mynavi News cited Hana Securities analyst data showing Japan sales growing from **KRW 10.5 billion in FY2020** to **KRW 125 billion in FY2023** (note that sources report on different accounting bases and currencies). In a December 2026 Topdaily interview, VT CEO Jeong Cheol noted that VT Cosmetics’ total revenue reached **KRW 409.1 billion in 2025**, with distribution across **20,000+ major Japanese retail stores** including Loft, Plaza, Welcia, Matsumoto Kiyoshi, and Don Quijote.',
+        ],
+        table: {
+          caption: 'VT COSMETICS in Japan: key public milestones and profile',
+          head: ['Item', 'What public sources report'],
+          rows: [
+            ['Brand', 'VT COSMETICS, a South Korean skincare brand'],
+            ['Japan entry & local entity', 'Started selling in Ginza in 2017 (Mynavi News); established Japanese subsidiary in 2017 (WWDJAPAN), renamed to VT JAPAN Inc. in March 2026'],
+            ['Hero lines', 'CICA line (including CICA Daily Soothing Mask) and Reedle Shot line (50% of cosmetics sales in 2026 per Topdaily)'],
+            ['Japan sales (WWDJAPAN)', '¥700M (2020) → ¥3B (2021) → ¥6B (2022); Japan accounted for 70% of ¥9.5B total sales in 2022'],
+            ['Japan sales (Hana Securities via Mynavi)', 'KRW 10.5B (FY2020) → KRW 125B (FY2023)'],
+            ['Physical retail footprint (2026)', '20,000+ major stores in Japan including Loft, Plaza, Welcia, Matsumoto Kiyoshi, Don Quijote (Topdaily), plus DAISO Japan (37 SKUs from Dec 2025)'],
+          ],
+        },
+        steps: [
+          { title: '2017 — Japan entry & subsidiary', text: 'Launched initial sales in Ginza and established a Japanese subsidiary before the mainstream K-Beauty wave.' },
+          { title: '2018 — Ground-level learning', text: 'With low awareness, staff handed out flyers and samples directly to learn what Japanese shoppers actually wanted.' },
+          { title: '2020–2022 — CICA breakout', text: 'Having introduced the CICA line early in Japan, daily-use formats scaled Japan sales from ¥700M to ¥6B (WWDJAPAN).' },
+          { title: '2023 — Reedle Shot & local co-development', text: 'Reedle Shot drove major Qoo10 Mega Discount (+97.1% YoY) and Rakuten Super Sale (+109.1% YoY) spikes; launched a co-developed line with MASH Beauty Lab.' },
+          { title: '2025–2026 — Mass retail & 20,000+ stores', text: 'Launched 37 SKUs at DAISO Japan in December 2025 (¥100–¥500 excl. tax) and reached 20,000+ major Japanese retail doors.' },
+        ],
+      },
+      {
+        h2: '3. Five strategic moves behind VT’s growth in Japan',
+        body: [
+          '**Short answer: Public interviews point to five repeatable moves—building local online and offline dialogue simultaneously, seeding everyday reviews alongside creators, pitching retailers with transparent proof, adapting formats to Japanese daily habits, and using pop-up trials to bridge into new categories.**',
+          '**Move 1: Commit to both online feedback loops and offline retail dialogue.** According to Mynavi News, VT used its Japanese online channels to prioritize product trial and honest consumer reviews, feeding candid feedback back into product planning. At the same time, establishing a Japanese subsidiary allowed the team to tailor proposals to each offline retail channel’s specific audience rather than sending one generic pitch deck from headquarters.',
+          '**Move 2: Combine everyday consumer seeding with micro- and mega-influencers.** Rather than relying only on top-tier beauty celebrities, VT ran giveaway campaigns on X (formerly Twitter) and Instagram for roughly **100 everyday consumers**, asking them to try products and share honest impressions. Alongside this, VT gifted regularly starting with micro-influencers (tens of thousands to ~100,000 followers) up to mega-influencers (500,000+ followers)—sometimes reaching out a month before launch—and intentionally included non-beauty creators in areas like cooking and fitness to reach broader everyday shoppers.',
+        ],
+        table: {
+          caption: 'VT’s online seeding and creator approach in Japan (from Mynavi News interview)',
+          head: ['Audience tier', 'Reported approach'],
+          rows: [
+            ['Everyday consumers', 'Giveaway campaigns on X and Instagram (~100 recipients) asking for honest product impressions'],
+            ['Micro-influencers', 'Regular gifting starting with creators who have tens of thousands to ~100k followers'],
+            ['Mega-influencers', 'Regular gifting extended to creators with 500k+ followers'],
+            ['Category scope & timing', 'Broad lifestyle niches (such as cooking and fitness, not beauty-only); outreach sometimes began 1 month before launch'],
+          ],
+        },
+        callout: {
+          kind: 'caution',
+          title: 'Compliance note for overseas brands in Japan',
+          text: 'Whenever you gift products or pay creators in exchange for posts in Japan, clear advertising disclosure (such as “PR”) is legally required under Japan’s October 2023 stealth marketing regulations. See our [Japan influencer disclosure rules guide](/en/faise-japan/guide/influencer-disclosure-rules-japan) before running seeding campaigns.',
+        },
+      },
+      {
+        h2: '4. Winning physical shelves, daily habits, and the second act',
+        body: [
+          '**Short answer: Online buzz alone rarely secures Japanese retail shelves. VT paired persistent store visits and transparent data pitches with daily-use packaging and hands-on pop-ups for unfamiliar products.**',
+          '**Move 3: Show Japanese retail buyers proof—not just product brochures.** In 2018, even after a BTS model tie-up and fragrance pop-ups began lifting awareness, VT was still relatively unknown in Japan. According to Mynavi News, VT’s sales representatives visited physical stores repeatedly and openly shared their **marketing strategy, budget, Korean sales performance, and real consumer reviews**. Japanese retail buyers evaluate whether a brand will move off the shelf without discounting; transparent demand plans lower their perceived risk.',
+          '**Move 4: Design around Japanese daily habits.** VT expanded its CICA lineup around a simple everyday habit—“1 Day 1 CICA” (「1日1CICA」)—rather than reserving masks for special occasions. Its **30-sheet boxed mask** resonated with Japanese routines by combining daily convenience with minimal packaging waste, positioned broadly across genders and age groups from teens to fifties.',
+          '**Move 5: Compound trust into new categories and price tiers.** When VT introduced **Reedle Shot** in 2023, demand surged across Qoo10 Mega Discount (+97.1% YoY) and Rakuten Super Sale (+109.1% YoY), selling out at some online shops (AFPBB News). Because the spicule-based format was unfamiliar to many shoppers, VT hosted a **pop-up in Shin-Okubo** so customers could speak directly with staff and test it in person (Mynavi News). Trust earned from CICA also opened doors to a **spring 2023 co-developed natural skincare line with MASH Beauty Lab** (sold at Biople and Cosme Kitchen, WWDJAPAN) and a **December 2025 debut at DAISO Japan** with 37 SKUs priced at ¥100–¥500 excluding tax (VT press release).',
+        ],
+        flow: {
+          caption: 'How VT compounded awareness into nationwide retail (synthesized from public interviews)',
+          items: [
+            { title: 'Flyers & reviews', text: 'Direct sampling + ~100-person SNS giveaways' },
+            { title: 'Creator breadth', text: 'Micro to mega creators across lifestyle niches' },
+            { title: 'Transparent retail pitch', text: 'Shared budgets, Korea sales & reviews with buyers' },
+            { title: 'Daily-habit hero', text: '30-sheet low-waste CICA mask built trust' },
+            { title: 'New lines & doors', text: 'Shin-Okubo pop-up, MASH co-dev, DAISO & 20k+ stores' },
+          ],
+        },
+        quote: 'In Japan, retail buyers rarely say yes to a product pitch alone—they say yes when you show them the marketing budget, social proof, and daily-use reason shoppers will come back.',
+        image: {
+          src: '/images/guide/en/korean-cosme-japan-success-case-botanical.jpg',
+          alt: 'Minimalist white skincare pump bottle resting on marble beside fresh green botanical leaves',
+          caption: 'Turning a single botanical-inspired line into a daily routine helped create repeatable purchase habits and opened doors for subsequent launches (illustrative photo).',
+          width: 1600,
+          height: 1067,
+          creditText: 'Photo: Ann poan / Pexels',
+          creditUrl: 'https://www.pexels.com/photo/bottle-of-nourishing-cream-on-white-table-5798000/',
+        },
+      },
+      {
+        h2: '5. Five reusable lessons for overseas consumer brands entering Japan',
+        body: [
+          '**Short answer: You do not need to be a Korean skincare company—or open a Japanese subsidiary on day one—to apply VT’s playbook. The underlying mechanics apply to beauty, wellness, food, and lifestyle brands alike.**',
+          'Whether you sell skincare from Europe, supplements from the US, or lifestyle goods from Australia, Japanese shoppers and retail buyers look for the same signals of reliability. Here are five lessons you can apply directly to your launch sequence:',
+        ],
+        lessons: {
+          caption: 'Five Japan market entry lessons from Korean cosmetics & VT',
+          items: [
+            {
+              title: '1. Treat Japan as a primary test, not a leftover channel',
+              text: 'Winning demanding Japanese consumers forces higher product and messaging clarity that later strengthens global positioning.',
+            },
+            {
+              title: '2. Build review volume before chasing mass retail',
+              text: 'Japanese shoppers check reviews on X, Instagram, @cosme, Qoo10, and Rakuten before trying an unfamiliar foreign brand.',
+            },
+            {
+              title: '3. Look beyond niche-only influencers',
+              text: 'Pairing micro-creators with everyday lifestyle accounts helps a product cross from early adopters into mainstream daily use.',
+            },
+            {
+              title: '4. Arm retail buyers with demand evidence',
+              text: 'Bring home-market traction, Japanese review volume, and a clear marketing budget when pitching Loft, Plaza, or drugstore buyers.',
+            },
+            {
+              title: '5. Use hands-on trial for unfamiliar concepts',
+              text: 'When a product requires explanation, short pop-ups or trial sizes remove hesitation far faster than banner ads alone.',
+            },
+          ],
+        },
+        checklist: {
+          title: 'Pre-launch checklist for overseas beauty & consumer brands in Japan',
+          items: [
+            'Verify Japanese regulatory and import requirements (such as Pharmaceutical and Medical Device Act cosmetics manufacturing/marketing license, ingredient review, and Japanese-language labeling) with qualified specialists before shipping inventory.',
+            'Audit your product copy for Japanese advertising rules—avoid prohibited medical or efficacy claims.',
+            'Prepare compliant “PR” disclosure guidelines for every gifted or paid Japanese influencer campaign.',
+            'Choose your first online proof channel (official Japanese D2C, Qoo10, Rakuten Ichiba, or Amazon Japan) to accumulate Japanese reviews before pitching physical stores.',
+            'Define one clear “daily-use” hook that makes sense inside a Japanese household routine.',
+          ],
+        },
+        callout: {
+          kind: 'tip',
+          title: 'Related reading for beauty brands',
+          text: 'Planning a skincare or cosmetics launch? Read our step-by-step [guide to launching a beauty or skincare brand in Japan](/en/faise-japan/guide/launch-beauty-brand-japan) and our [Japanese Instagram marketing guide for overseas brands](/en/faise-japan/guide/japanese-instagram-marketing-overseas-brands).',
+        },
+      },
+      {
+        h2: '6. How Faise Japan can help you launch in Japan',
+        body: [
+          '**Short answer: You do not need to open a Tokyo subsidiary on day one to run a disciplined Japan launch. Faise Japan handles Japanese localization, influencer campaigns, paid ads, and full-funnel e-commerce growth from Tokyo.**',
+          '[Faise Japan](/en/faise-japan) is a Tokyo-based marketing partner for overseas consumer brands, led by founder Haruto Fukunaga (former marketing lead at Katana for Immersive Fort Tokyo, ex-Sony). We help overseas brands build real Japanese social proof—across Japanese Instagram, creator seeding, paid acquisition, and marketplace or D2C conversion—so you can validate demand before committing to heavy fixed overhead.',
+          'For example, in our [Cyspera (scientis) Japan launch](/en/faise-japan/case-studies/cyspera), we handled Japanese localization, official e-commerce, paid ads, influencer marketing, and fulfillment coordination, helping the skincare brand sell **10,000+ units in Japan within three months of launch**.',
+          'There are three ways to start:',
+        ],
+        list: [
+          '**A one-time project**: Japan market research, localized creative testing, and an initial seeding or paid campaign for brands validating demand.',
+          '**An ongoing growth partnership**: you sell through your own store, Amazon Japan, Rakuten, or a local distributor while our Tokyo team runs strategy, Japanese influencers, paid ads, and conversion optimization.',
+          '**A free first step**: request a [free Japan growth review](/en/faise-japan#video-review). Share your product page, and we reply within 2 business days with candid feedback on how it reads to a Japanese shopper.',
+        ],
+        takeaways: {
+          title: 'More Japan market entry case studies',
+          items: [
+            '[How Blue Bottle Coffee Won in Japan: Lessons for Overseas Brands](/en/faise-japan/guide/blue-bottle-coffee-japan-success-case)',
+            '[How Cocalero Won in Japan: Lessons for Overseas Brands](/en/faise-japan/guide/cocalero-japan-success-case)',
+            '[How Anker Won in Japan: Lessons for Overseas Brands](/en/faise-japan/guide/anker-japan-success-case)',
+            '[How Yogibo Won in Japan: Lessons for Overseas Brands](/en/faise-japan/guide/yogibo-japan-success-case)',
+            '[How Kleiner Feigling Won in Japan: Lessons for Overseas Brands](/en/faise-japan/guide/kleiner-feigling-japan-success-case)',
+          ],
+        },
+      },
+      {
+        h2: 'Sources & photo credits',
+        body: [
+          'All facts and figures in this article are compiled from public interviews, press releases, and industry reporting (verified December 22, 2026). Faise Inc. has no affiliation with VT COSMETICS or VT JAPAN Inc., and this article does not make any product efficacy claims.',
+        ],
+        list: [
+          '[Mynavi News: Behind VT’s Buzz Strategy for CICA and Reedle Shot (Sep 18, 2024, Japanese)](https://news.mynavi.jp/article/20240918-3020071/)',
+          '[WWDJAPAN: VT and MASH Beauty Lab Co-Develop Skincare Line; VT Japan Sales Trajectory (Mar 17, 2023, Japanese)](https://www.wwdjapan.com/articles/1532161)',
+          '[AFPBB News (KOREA WAVE): Prioritizing Japan Over China — VT Sales Surge on Qoo10 and Rakuten (Sep 26, 2023, Japanese)](https://www.afpbb.com/articles/-/3483356)',
+          '[Topdaily: VT CEO Jeong Cheol Interview on Brand Awareness, Revenue, and 20,000+ Japanese Stores (Dec 14, 2026, English)](https://en.topdaily.kr/articles/16033)',
+          '[VT COSMETICS: First Product Lineup at DAISO Japan — 37 SKUs (PR TIMES, Dec 3, 2025, Japanese)](https://prtimes.jp/main/html/rd/p/000000101.000096821.html)',
+          '[VT COSMETICS Official Notice: Company Name Change to VT JAPAN Inc. (Mar 16, 2026, Japanese)](https://vtcosmetics.jp/article/%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/1/5009/)',
+          '[Jiji.com: Why Korean Cosmetics Surpassed France in Japan’s Cosmetics Imports (Sep 16, 2024, Japanese)](https://www.jiji.com/jc/v8?id=20240912world)',
+          '[Syogyo Online: 2025 Japan Cosmetics Imports Reach ¥446.07B; South Korea #1 at 30.8% Share (Mar 13, 2026, Japanese)](https://syogyo.jp/news/2026/03/post_043406)',
+          '[@DIME: Loft Korean Cosmetics SKUs Up 10x vs. 2020 (May 9, 2024, Japanese)](https://dime.jp/genre/1782562/)',
+          'Thumbnail photo: [PNW Production / Pexels](https://www.pexels.com/photo/leaf-and-cream-containers-8490221/) (Pexels License, cropped to 1600×900)',
+          'Body photo 1: [Monstera Production / Pexels](https://www.pexels.com/photo/bottles-of-cosmetic-products-placed-on-white-surface-6621461/) (Pexels License)',
+          'Body photo 2: [Ann poan / Pexels](https://www.pexels.com/photo/bottle-of-nourishing-cream-on-white-table-5798000/) (Pexels License)',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'How big are Korean cosmetics in Japan today?',
+        a: 'According to Jiji.com, South Korea surpassed France in 2022 as Japan’s #1 source of imported cosmetics by value. Data from the Japan Cosmetic Importers Association reported by Syogyo Online shows South Korea held #1 in 2025 at ¥141.77 billion (+5.6% YoY), or 30.8% of Japan’s cosmetics imports.',
+      },
+      {
+        q: 'When did VT COSMETICS enter Japan and how did it start?',
+        a: 'VT COSMETICS began selling in Ginza and established its Japanese subsidiary in 2017 (Mynavi News; WWDJAPAN). In its early phase around 2018, when brand awareness was low, staff handed out flyers and samples directly while gathering online reviews and visiting physical retailers.',
+      },
+      {
+        q: 'What marketing tactics helped VT COSMETICS grow in Japan?',
+        a: 'Public interviews with Mynavi News and AFPBB News highlight combining everyday consumer giveaways (~100 people on X and Instagram) with micro- and mega-influencer gifting across lifestyle niches, pitching retail buyers transparently with marketing budgets and Korean sales data, focusing on daily-use packaging like a 30-sheet boxed mask, and running a Shin-Okubo pop-up so shoppers could test unfamiliar new launches in person.',
+      },
+      {
+        q: 'What compliance rules should overseas cosmetics brands check before launching in Japan?',
+        a: 'Cosmetics sold in Japan are regulated under the Pharmaceutical and Medical Device Act (PMD Act), requiring proper licensing/notification, ingredient review, and Japanese-language labeling—confirm specifics with qualified regulatory specialists. In addition, influencer gifting or paid posts must carry clear advertising disclosure (such as “PR”) under Japan’s October 2023 stealth marketing rules.',
+      },
+      {
+        q: 'Is Faise Japan affiliated with VT COSMETICS?',
+        a: 'No. Faise Inc. (Faise Japan) has no relationship or affiliation with VT COSMETICS or VT JAPAN Inc. This case study is an independent analysis based solely on public interviews, press releases, and industry reporting.',
+      },
+    ],
+  },
 ]
 
 export const japanGuideBySlug = (slug: string) => japanGuides.find((g) => g.slug === slug)
