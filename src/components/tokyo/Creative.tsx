@@ -48,7 +48,7 @@ export function CreativePortfolio() {
     ...real('mobile', `${H} aspect-[640/1313]`, 'Mobile product page', CATS.pages),
     ...real('store', 'h-[220px] md:h-[400px] aspect-[16/10]', 'Product page in Japanese', CATS.loc),
     ...real('texture', 'h-[300px] md:h-[400px] aspect-square', 'Product page image', CATS.ads),
-    ...real('store-list', `${H} aspect-[780/1382]`, 'Mobile store', CATS.pages),
+    ...real('store-list', 'h-[200px] md:h-[400px] aspect-[1673/940]', 'Online store', CATS.pages),
     ...real('ad-howto', 'h-[300px] md:h-[400px] aspect-square', 'How-to creative', CATS.ads),
     ...(PREVIEW
       ? [

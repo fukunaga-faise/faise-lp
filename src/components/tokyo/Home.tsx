@@ -170,7 +170,7 @@ const visuals: Record<string, { photo?: Photo; work?: string; pos?: string }> = 
   creators: { photo: photos.creator },
   'paid-media': { work: 'ad-howto' },
   creative: { photo: photos.crew },
-  ecommerce: { work: 'store-list', pos: 'object-top' },
+  ecommerce: { work: 'store-list', pos: 'object-center sm:object-left' },
   social: { photo: photos.social },
 }
 // サービスの写真（一覧ページと共用）

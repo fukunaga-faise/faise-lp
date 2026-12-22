@@ -20,11 +20,11 @@ function Illustrative({ p, sizes, className }: { p: Photo; sizes: string; classN
 export default function CaseVisual({ visual, className = '', sizes = '100vw' }: { visual: Visual; className?: string; sizes?: string }) {
   if (visual === 'goal') return <Illustrative p={photos.gadget} sizes={sizes} className={className} />
   if (visual === 'cpa') return <Illustrative p={photos.power} sizes={sizes} className={className} />
-  // Luxora：依頼主から受け取った店舗トップページの画像。横長のまま全体を見せる（枠の縦横比は使わない）
+  // Luxora：代表から受け取った店舗の画像。横長のまま全体を見せる（枠の縦横比は使わない）
   if (visual === 'revenue')
     return (
       <div className={`relative overflow-hidden bg-sand ${className}`}>
-        <Image src="/images/tokyo/luxora-store-home.webp" alt="The Luxora online store home page: doctor-developed skincare from ZO Skin Health, SkinCeuticals, Environ, Revision Skincare and Christina" width={1673} height={940} sizes={sizes} className="h-auto w-full" />
+        <Image src="/images/tokyo/luxora-store-home.webp" alt="Luxora online store design with the headline Doctor-Developed Skincare above a row of skincare products" width={1673} height={940} sizes={sizes} className="h-auto w-full" />
       </div>
     )
   if (visual === 'product') {

@@ -129,7 +129,7 @@ const reel = (n: number, w: number, h: number, href: string | undefined, alt: st
 })
 export const work: Work[] = [
   { key: 'texture', title: 'Product page creative', category: 'Beauty & Skincare', img: IMG('ad-texture'), w: 1000, h: 999, alt: 'Japanese product page creative for Cyspera: a close-up of cream on a woman’s cheek', cleared: true },
-  { key: 'store-list', title: 'Mobile store', category: 'E-commerce', img: IMG('store-list-mobile'), w: 780, h: 1382, alt: 'Skincare listing on the Luxora store in Japanese, on a phone', cleared: true },
+  { key: 'store-list', title: 'Online store', category: 'E-commerce', img: IMG('luxora-store-home'), w: 1673, h: 940, alt: 'Luxora online store design with the headline Doctor-Developed Skincare above a row of skincare products', cleared: true },
   { key: 'store', title: 'E-commerce localization', category: 'Premium Skincare', img: IMG('store-product'), w: 1600, h: 1000, alt: 'Japanese product page for Cyspera on the Luxora online store, with subscription plans and pricing in yen', cleared: true, href: 'https://www.luxora.shop/products/cyspera-dark-spot-treatment' },
   { key: 'mobile', title: 'Mobile product page', category: 'Premium Skincare', img: IMG('store-mobile'), w: 640, h: 1313, alt: 'The same Japanese product page on a phone', cleared: true },
   { key: 'catalog', title: 'Online store', category: 'Beauty & Skincare', img: IMG('store-catalog'), w: 1600, h: 1000, alt: 'Product listing page of the Luxora online store in Japanese, with customer ratings', cleared: true, href: 'https://www.luxora.shop/collections/doctorscosme' },
@@ -209,7 +209,7 @@ export const cases: CaseStudy[] = [
     ],
     role: 'Faise worked on the store, messaging, advertising and retention together, from acquisition through purchase.',
     related: 'Cyspera, our skincare launch case, is sold through this store. The two results overlap and should not be added together.',
-    services: [S.ecom, S.paid, S.creators], visual: 'revenue', workKeys: ['store-list'],
+    services: [S.ecom, S.paid, S.creators], visual: 'revenue', workKeys: [],
     links: [{ label: 'Visit luxora.shop', href: 'https://www.luxora.shop/' }],
   },
   {
