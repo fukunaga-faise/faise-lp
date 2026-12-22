@@ -53,3 +53,9 @@
 - Internal links added from find-influencers-in-japan-for-brands and influencer-marketing-japan. OG PNG added, public/llms.txt updated.
 - tsc/build passed; pushed to master (79a8281). Vercel deployment READY (verified via connector).
 - Backlog: P2 next (budget thinking); P4 consumer behavior / product-category launch guides; P1 influencer examples, TikTok; CTR check of influencer guide (2–4 weeks); Type D for 'japanese tips for content creators'; Type B FAQPage entries; link PR guide from marketing-in-japan. Update playbook: creators 5,000+.
+
+## 2026-12-22 (JST, Tue) — P2, Type A: new guide (scheduled run)
+- Added /en/faise-japan/guide/amazon-japan-vs-rakuten-for-overseas-brands ("Amazon Japan vs Rakuten: which should an overseas brand start with?"), P2. Comparison table, requirements for foreign sellers, published fees (as already on the site), when an own store comes first, decision steps, FAQ (6), CTA via caseStudy block. No Faise prices, no client names.
+- Internal links added from sell-on-amazon-japan and sell-on-rakuten-japan. OG PNG added, public/llms.txt updated. Sources list uses root domains of Amazon/Rakuten (not individually verified from the sandbox).
+- tsc/build passed; pushed to master (4a1b741); Vercel deployment READY (verified via connector).
+- Backlog: P3 next (comparison e.g. "marketing agency for overseas brands"); P4 consumer behavior / product-category launch guides; P1 influencer examples, TikTok; CTR check of influencer guide (2–4 weeks); Type D for 'japanese tips for content creators'; Type B FAQPage entries; link PR guide from marketing-in-japan. Update playbook: creators 5,000+.
