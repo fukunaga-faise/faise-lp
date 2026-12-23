@@ -59,3 +59,9 @@
 - Internal links added from sell-on-amazon-japan and sell-on-rakuten-japan. OG PNG added, public/llms.txt updated. Sources list uses root domains of Amazon/Rakuten (not individually verified from the sandbox).
 - tsc/build passed; pushed to master (4a1b741); Vercel deployment READY (verified via connector).
 - Backlog: P3 next (comparison e.g. "marketing agency for overseas brands"); P4 consumer behavior / product-category launch guides; P1 influencer examples, TikTok; CTR check of influencer guide (2–4 weeks); Type D for 'japanese tips for content creators'; Type B FAQPage entries; link PR guide from marketing-in-japan. Update playbook: creators 5,000+.
+
+## 2026-12-23 (JST, Wed) — P3, Type A: new guide (scheduled run)
+- Added /en/faise-japan/guide/english-speaking-marketing-agency-japan ("English-speaking marketing agency in Japan: what to look for"), P3. English-vs-Japanese split table, first-call questions, red flags, time zones, pilot, FAQ (6), CTA via caseStudy block. No prices, no names.
+- Internal links added from japan-market-entry-agency and marketing-agency-vs-country-manager-japan. OG PNG added, public/llms.txt updated.
+- tsc/build passed; pushed to master (5dbd976); Vercel deployment READY (verified via connector).
+- Backlog: P4 next (consumer behavior / product-category launch guides); P1 influencer examples, TikTok; P2 budget thinking; CTR check of influencer guide (2–4 weeks); Type D for 'japanese tips for content creators'; Type B FAQPage entries; link PR guide from marketing-in-japan. Update playbook: creators 5,000+.
