@@ -3326,20 +3326,30 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'sell-on-amazon-japan',
-    title: 'How to Sell on Amazon Japan as an Overseas Brand',
+    title: 'How to Sell on Amazon Japan as an Overseas Brand: A Practical Guide | Faise Japan',
     h1: 'How to sell on Amazon Japan as an overseas brand',
     description:
-      'A practical guide for overseas brands selling on Amazon Japan (Amazon.co.jp): account and importer setup, Japanese product listings, reviews, Amazon ads, fulfillment, compliance such as PSE, and how Amazon fits with Rakuten and your own store.',
+      'A practical guide to selling on Amazon Japan (Amazon.co.jp) as a foreign company: official seller fees, Customs Procedure Agent (ACP) and importer setup, FBA vs. cross-border shipping, Japanese listing localization, Brand Registry, reviews, and launch sequencing.',
     lead:
-      'Amazon Japan is one of the first places many overseas brands look when they want to sell in Japan. Opening an account is the easy part. What decides whether a product sells is everything around it: who imports the stock, how the Japanese listing reads, how the first reviews arrive and how traffic is driven to the page. This guide covers those points in the order they usually come up.',
+      'Amazon Japan (Amazon.co.jp) is often the fastest way for an overseas consumer brand to test demand in Japan without opening a local subsidiary. Yet opening a Seller Central account is the easy part. What decides whether a foreign brand builds steady sales is everything around the account: customs and importer setup, Japanese compliance, a listing written for Japanese shoppers, compliant early reviews, and external traffic. This guide from Faise Japan, a Tokyo-based marketing agency that helps overseas consumer brands enter and grow in Japan, walks through every step in the order it comes up.',
     summary: [
-      'Plan the import side first: stock sent into Japan needs an importer of record, and some products need Japanese certification before they can be sold.',
-      'Write the listing for Japanese buyers — natural Japanese, complete specifications and clear images — rather than translating an English page.',
-      'Early, genuine reviews and Amazon ads usually decide whether a new listing gets traction.',
-      'Amazon works best as part of a mix with Rakuten Ichiba, your own online store and creator content that sends people to the listing.',
+      '**Plan customs before opening the account:** FBA shipments into Japan require a resident Customs Procedure Agent (ACP) or licensed Japanese importer, plus category certifications.',
+      '**Localize the listing for Japanese buyers:** Natural Japanese copy, metric specifications, tax-inclusive pricing (10%), and lifestyle sub-images drive conversion.',
+      '**Pair Brand Registry with outside traffic:** Amazon ads capture search demand, but new overseas brands usually need Japanese creator content to build initial velocity.',
     ],
+    summaryVariant: 'cards',
+    closing: {
+      title: 'Key takeaways',
+      items: [
+        'Account & fees — Most overseas brands choose the Professional plan (¥4,900/month excl. tax) to unlock Amazon ads, Featured Offer eligibility, and restricted categories.',
+        'Import & compliance — Use a resident ACP (Form C No.7500) for general goods into FBA, a licensed Japanese importer for cosmetics/food, and check PSE/Giteki and METI’s December 2025 Domestic Administrator rule early.',
+        'Fulfillment — Local FBA in Japan generally outperforms cross-border shipping on Prime badge, delivery speed, and conversion.',
+        'Localization — Write for Japanese shoppers from scratch with complete metric specs, tax-inclusive prices (10% consumption tax), and clear Japanese customer support.',
+        'Growth — Enroll in Amazon Brand Registry for A+ Content and Vine, then combine Sponsored Products with Japanese Instagram/TikTok creators rather than relying on Amazon ads alone.',
+      ],
+    },
     published: '2026-12-05',
-    updated: '2026-12-14',
+    updated: '2026-12-23',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/sell-on-amazon-japan.jpg',
@@ -3350,55 +3360,256 @@ export const japanGuides: Guide[] = [
     },
     sections: [
       {
-        h2: '1. Set up the account and the import side',
+        h2: '1. What does it cost to sell on Amazon Japan?',
         body: [
-          'Overseas companies can sell on Amazon.co.jp, but the practical questions are about getting products into Japan. If you use Amazon’s fulfillment in Japan, someone has to act as the importer of record and handle customs, duties and consumption tax on import. Many overseas brands work with a Japanese partner for this rather than setting up their own entity.',
-          'Check early whether your product needs Japanese certification. Electrical products may need PSE marking, devices with Bluetooth or Wi-Fi need Giteki certification, and cosmetics have their own rules. Amazon may ask for proof of compliance for some categories.',
-          REG_NOTE,
+          'Amazon Japan charges a selling plan fee plus category referral fees, and optional Fulfillment by Amazon (FBA) shipping and storage fees. Overseas brands planning to run Amazon ads, qualify for the Featured Offer (top placement on product detail pages), or sell in restricted categories need the **Professional plan at ¥4,900 per month (excluding tax)**.',
+          'According to Amazon Japan’s official pricing page, most category **referral fees fall between 5% and 15.4%** of the sale price, depending on the category and price tier. Sales proceeds are dispersed into your registered bank account **every two weeks**, while Amazon charges your credit card for account fees.',
+          'FBA fulfillment fees depend on product dimensions and weight. As official reference examples on Amazon.co.jp’s pricing page (standard sizes, tax-inclusive), FBA shipping fees are listed at ¥222 for a smartphone case (¥666), ¥318 for a T-shirt (¥1,650), and ¥358 for a beauty toner (¥990) or coffee pack (¥1,090). Storage fees are billed separately and vary by season and cubic size.',
+        ],
+        facts: {
+          caption: 'Official Amazon Japan (Amazon.co.jp) fee & pricing benchmarks',
+          items: [
+            {
+              value: '¥4,900 / mo',
+              label: 'Professional selling plan (excl. tax); required for Amazon ads & Featured Offer',
+              source: 'Amazon Japan Pricing',
+              href: 'https://sell.amazon.co.jp/en/pricing',
+            },
+            {
+              value: '5% – 15.4%',
+              label: 'Typical category referral fee range across most product categories',
+              source: 'Amazon Japan Pricing',
+              href: 'https://sell.amazon.co.jp/en/pricing',
+            },
+            {
+              value: 'Every 2 weeks',
+              label: 'Standard payout cycle into your registered bank account',
+              source: 'Amazon Japan Pricing',
+              href: 'https://sell.amazon.co.jp/en/pricing',
+            },
+            {
+              value: '10% incl. tax',
+              label: 'Consumer prices in Japan must be displayed tax-inclusive (総額表示)',
+              source: 'Ministry of Finance',
+              href: 'https://www.mof.go.jp/tax_policy/summary/consumption/sougakuhyoji_gaiyou.htm',
+            },
+          ],
+        },
+        table: {
+          caption: 'Amazon Japan selling plans at a glance',
+          head: ['Feature', 'Individual Plan', 'Professional Plan'],
+          rows: [
+            ['Base fee', '¥100 per unit sold + selling fees', '¥4,900 / month (excl. tax) + selling fees'],
+            ['Best for', 'Testing under 49 units/month without ads', 'Active brands scaling on Amazon.co.jp'],
+            ['Amazon Advertising (Sponsored Products, etc.)', 'Not available', 'Available'],
+            ['Featured Offer (Buy Box) eligibility', 'No', 'Yes'],
+            ['Restricted categories & API / bulk reports', 'No', 'Yes'],
+          ],
+        },
+      },
+      {
+        h2: '2. How do overseas brands handle customs, ACP/IOR, and compliance?',
+        body: [
+          'You do not need to incorporate a Japanese company just to open an Amazon.co.jp seller account, but you **cannot ship commercial FBA inventory into Japan without a resident party handling customs**. Amazon Japan will not act as your Importer of Record (IOR).',
+          'Under Japan Customs rules, a non-resident business clearing imports into Japan must designate a resident **Customs Procedure Agent** (税関事務管理人, commonly called an **ACP** or Attorney for Customs Procedures) with an address or head office in Japan and notify the customs office in advance using **Customs Form C No.7500** (submitted in duplicate with a proxy contract, company registration documents, and a transaction flow chart). Note that unless the ACP itself holds a Japanese customs brokerage license, a licensed customs broker must still file the import declarations.',
+          'An ACP works for many general consumer goods (apparel, bags, non-regulated accessories), but **an ACP alone does not satisfy Japanese product-specific import laws**. Cosmetics and quasi-drugs require a licensed Japanese cosmetics marketing authorization holder under the PMD Act; food, beverages, and supplements require clearance under the Food Sanitation Act; electrical appliances require **PSE** compliance and wireless devices (Bluetooth/Wi-Fi) require **Giteki** certification. See our [PSE and Giteki certification guide](/en/faise-japan/guide/pse-giteki-japan) and [Japan market entry cost guide](/en/faise-japan/guide/japan-market-entry-cost) for deeper breakdowns.',
+        ],
+        image: {
+          src: '/images/guide/en/sell-on-amazon-japan-fulfillment.jpg',
+          alt: 'Five plain brown cardboard shipping boxes neatly sealed with tape and stacked on a wooden shelf against a white brick wall',
+          caption: 'Before shipping inventory to an Amazon Japan FBA warehouse, confirm who acts as your Customs Procedure Agent (ACP) or licensed importer.',
+          creditText: 'Photo: Ayrat / Pexels',
+          creditUrl: 'https://www.pexels.com/photo/photograph-of-brown-cardboard-boxes-12354555/',
+          licenseUrl: 'https://www.pexels.com/license/',
+        },
+        callout: {
+          kind: 'caution',
+          title: 'Important: METI’s December 2025 rule for overseas sellers & regulated goods',
+          items: [
+            'Since December 25, 2025, METI’s amended Product Safety Acts directly regulate overseas businesses selling PS-mark products (such as PSE electrical items) to Japanese consumers through digital platforms without a domestic importer — requiring METI notification and a Domestic Administrator (国内管理人) in Japan.',
+            'Cosmetics, skincare, supplements, food, and medical devices cannot rely on an ACP alone; confirm your licensed Japanese importer before shipping stock.',
+            REG_NOTE,
+          ],
+        },
+      },
+      {
+        h2: '3. Should you use FBA in Japan or ship cross-border (FBM)?',
+        body: [
+          'For most overseas consumer brands, **Fulfillment by Amazon (FBA) inside Japan is the stronger option** once you have validated initial product compliance. Japanese online shoppers are accustomed to fast domestic delivery, transparent delivery dates, and frictionless returns.',
+          'Fulfillment by Merchant (FBM) from an overseas warehouse avoids upfront FBA prep and Japanese import clearance for bulk stock, which can make sense for an early catalog test or made-to-order items. However, cross-border FBM listings lack the Prime badge, show longer delivery windows, and still require you to provide a Japanese return address or offer returnless/prepaid international returns under Amazon’s policy.',
+        ],
+        table: {
+          caption: 'FBA Japan vs. Cross-border FBM for overseas brands',
+          head: ['Factor', 'FBA in Japan', 'Cross-border FBM'],
+          rows: [
+            ['Prime badge & conversion', 'Eligible for Prime; higher shopper trust', 'No Prime badge; longer estimated delivery'],
+            ['Customs & import setup', 'Bulk import via ACP or licensed importer', 'Individual parcel clearance per order'],
+            ['Customer returns', 'Handled locally by Amazon Japan', 'Requires a Japan return address or prepaid return solution'],
+            ['Upfront inventory risk', 'Stock must be shipped and stored in Japan', 'Lower upfront inventory commitment'],
+            ['Best fit', 'Brands serious about ranking and scaling on Amazon.co.jp', 'Early SKU tests or oversized/custom items'],
+          ],
+        },
+      },
+      {
+        h2: '4. How should you localize your Amazon Japan product listing?',
+        body: [
+          'Machine-translating an English Amazon US listing into Japanese is one of the fastest ways to lose conversion on Amazon.co.jp. Japanese shoppers read product pages thoroughly, scrutinize specifications, and often abandon listings whose Japanese sounds awkward or leaves unanswered questions.',
+          'Start with Japanese keyword research rather than literal translations: Japanese shoppers mix kanji, katakana, and English brand or category terms differently from US shoppers. Build your title, five bullet points, and backend search terms around the exact phrases Japanese buyers type, while keeping the title clean and readable.',
+          'Visual localization matters just as much as text. While the main image must follow Amazon’s white-background rules, Japanese shoppers rely heavily on **annotated sub-images and A+ Content** that show real-life scale, metric dimensions (cm, mm, g, ml), compatibility, what is inside the box, and clear warranty or Japanese support details. Finally, remember that under Japan’s Ministry of Finance total price display rule (**総額表示方式**), consumer-facing prices must be shown **including 10% consumption tax**.',
+        ],
+        image: {
+          src: '/images/guide/en/sell-on-amazon-japan-listing.jpg',
+          alt: 'Minimalist wooden-legged white desk with an open laptop, ceramic cup, and two books in soft natural daylight',
+          caption: 'Treat your Amazon Japan product page as a Japanese storefront: natural copy, metric specs, and localized sub-images do the heavy lifting.',
+          creditText: 'Photo: Letícia Alvares / Pexels',
+          creditUrl: 'https://www.pexels.com/photo/modern-workspace-with-laptop-and-books-on-desk-36123565/',
+          licenseUrl: 'https://www.pexels.com/license/',
+        },
+        callout: {
+          kind: 'point',
+          title: 'Five listing details Japanese Amazon shoppers check immediately',
+          items: [
+            'Exact metric specifications: size in cm/mm, weight in g/kg, materials, voltage (Japan is 100V, 50Hz/60Hz), and package contents.',
+            'Sub-images with concise, native Japanese callouts showing how the product fits into Japanese homes or daily routines.',
+            'Tax-inclusive pricing (10% consumption tax) with no surprise fees at checkout.',
+            'Clear Japanese-language warranty terms and how to reach customer support in Japanese.',
+            'Accurate category compliance marks (e.g., PSE or Giteki) where applicable so shoppers and Amazon compliance teams see them clearly.',
+          ],
+        },
+      },
+      {
+        h2: '5. How do Brand Registry, early reviews, and Amazon Vine work in Japan?',
+        body: [
+          'Enrolling in **Amazon Brand Registry** is free and should be part of your launch plan before you scale spend. It unlocks A+ Content, a dedicated Brand Store, Sponsored Brands ads, and automated IP protection against unauthorized listing edits. Because Brand Registry requires a registered or pending trademark (a Japanese JPO trademark is the most direct path for Amazon.co.jp), start your trademark filing early.',
+          'According to Amazon Japan’s Brand Registry page, eligible new brand owners can also access **New Seller Incentives** — listed as up to **10% back on the first ¥7.5 million** in branded sales (then 5% back through the first year up to ¥150 million) plus **one free Amazon Vine enrollment** (stated as a ¥30,000 value), subject to Amazon’s current program terms.',
+          'Reviews are decisive on Amazon Japan: a brand-new listing with zero reviews converts poorly even with strong ads. Use **Amazon Vine** for compliant early reviews from trusted Vine Voices, pair it with honest packaging and prompt Japanese customer service, and **never offer discounts, gift cards, or rebates in exchange for reviews** — Amazon enforces review manipulation strictly and can suspend listings or accounts.',
+        ],
+        quote:
+          'Do not pour ad budget into a zero-review, machine-translated Amazon Japan listing. Fix the Japanese page, enroll in Brand Registry and Vine, and send warm traffic only when the page is ready to convert.',
+      },
+      {
+        h2: '6. How do you drive traffic and sequence Amazon Japan with other channels?',
+        body: [
+          'Inside Amazon.co.jp, **Sponsored Products** capture shoppers already searching for your category, while **Sponsored Brands** and your **Brand Store** help shoppers browse your full line once they recognize your name. For a new overseas brand with zero search volume in Japan, however, relying on Amazon ads alone often leads to high ad costs because you are bidding only on generic category keywords.',
+          'The brands that scale efficiently combine Amazon Japan with **external demand generation**: Japanese Instagram and TikTok creators demonstrating the product in everyday life, PR coverage, or a pre-launch crowdfunding campaign on [Makuake](/en/faise-japan/guide/makuake-japan-launch) that builds early Japanese reviews and social proof before general Amazon sales begin.',
+          'Amazon Japan also does not have to be your only marketplace. Many overseas brands start on Amazon.co.jp for faster onboarding and FBA logistics, then add [Rakuten Ichiba](/en/faise-japan/guide/sell-on-rakuten-japan) once they have proven product-market fit and a Japanese partner or entity. For a side-by-side comparison, read our [Amazon Japan vs. Rakuten guide](/en/faise-japan/guide/amazon-japan-vs-rakuten-for-overseas-brands) and our [influencer marketing in Japan guide](/en/faise-japan/guide/influencer-marketing-japan).',
+        ],
+        flow: {
+          caption: 'Recommended Amazon Japan launch sequence for overseas brands',
+          items: [
+            { title: '1. Compliance & ACP', text: 'Verify PSE/Giteki/PMD rules and appoint ACP or licensed importer' },
+            { title: '2. Brand Registry', text: 'File JPO trademark and unlock A+ Content & Brand Store' },
+            { title: '3. Localized FBA', text: 'Build native Japanese listing and ship initial stock to FBA' },
+            { title: '4. Vine & Creators', text: 'Earn compliant early reviews and seed Japanese creators' },
+            { title: '5. Ads & Expansion', text: 'Scale Sponsored Products, then evaluate Rakuten or retail' },
+          ],
+        },
+        steps: [
+          {
+            title: 'Days 1–30: Compliance, importer setup, and trademark filing',
+            text: 'Confirm category regulations, appoint an ACP (Form C No.7500) or licensed Japanese importer, open your Professional Seller Central account, and file your Japanese trademark for Brand Registry.',
+          },
+          {
+            title: 'Days 31–60: Native Japanese listing, FBA prep, and soft launch',
+            text: 'Create Japanese keyword-backed copy, localized sub-images, and A+ Content. Ship your first test batch into FBA Japan and enroll eligible hero SKUs in Amazon Vine.',
+          },
+          {
+            title: 'Days 61–90: Creator seeding, Sponsored Products, and iteration',
+            text: 'Launch Sponsored Products on focused Japanese keywords, run Japanese Instagram/TikTok creator campaigns that send branded search to Amazon.co.jp, and refine copy and images using real shopper questions and reviews.',
+          },
         ],
       },
       {
-        h2: '2. Build a listing for Japanese buyers',
-        body: ['Japanese shoppers read product pages closely. A strong listing usually includes:'],
+        h2: '7. Pre-launch checklist for overseas brands entering Amazon Japan',
+        body: [
+          'Before your first shipment leaves your warehouse, walk through this checklist with your operations and Japan marketing team. Fixing customs, labeling, or copy issues before inventory lands at FBA is far cheaper than resolving stranded stock in Japan.',
+        ],
+        checklist: {
+          title: 'Amazon Japan pre-launch readiness checklist',
+          items: [
+            'Professional Seller Central account verified (¥4,900/month excl. tax) with bank payout details configured.',
+            'Customs Procedure Agent (ACP, Form C No.7500) or licensed Japanese importer confirmed for your product category.',
+            'Category compliance checked (PSE/Giteki + METI Domestic Administrator if applicable; PMD Act or Food Sanitation Act for beauty/food).',
+            'Japanese trademark filed and Amazon Brand Registry eligibility confirmed.',
+            'Product title, bullets, A+ Content, and sub-images written by native Japanese speakers with metric units and 100V compatibility notes where relevant.',
+            'Retail prices set tax-inclusive (10% consumption tax) with referral fees, FBA fees, import duties, and ad margin modeled.',
+            'Japanese-language customer support and return handling workflow ready from day one.',
+            'Early review plan (Amazon Vine) and external traffic plan (Japanese creators, paid social, or Makuake) scheduled to match inventory arrival.',
+          ],
+        },
+        lessons: {
+          caption: 'Four principles that separate fast-growing overseas brands on Amazon.co.jp',
+          items: [
+            {
+              title: 'Lead with hero SKUs, not your whole catalog',
+              text: 'Concentrating FBA stock, Vine reviews, and creator traffic on 1–3 flagship products builds ranking far faster than spreading budget across 20 SKUs.',
+            },
+            {
+              title: 'Build branded search outside Amazon',
+              text: 'Japanese creators and Instagram/TikTok demos create shoppers who search your brand name on Amazon.co.jp, lowering your dependence on expensive generic bids.',
+            },
+            {
+              title: 'Treat Japanese customer support as a conversion lever',
+              text: 'Fast, polite Japanese responses prevent 1-star reviews that can stall a new listing for months.',
+            },
+            {
+              title: 'Keep your channel and brand ownership',
+              text: 'Owning your Brand Registry account and marketing data gives you leverage whether you stay DTC/marketplace-led or add Japanese retail later.',
+            },
+          ],
+        },
+      },
+      {
+        h2: '8. How Faise Japan helps overseas brands grow on Amazon Japan',
+        body: [
+          'Faise Japan is a Tokyo-based marketing agency that helps overseas consumer brands in beauty, skincare, gadgets, home appliances, fashion, and lifestyle enter and grow in Japan. You keep your product, inventory, and sales channels; we act as your Tokyo marketing team — handling strategy, localization, Japanese creator campaigns, paid ads, and [Amazon Japan and Rakuten](/en/faise-japan/services/amazon-japan-rakuten) growth. We do not act as an exclusive distributor or buy wholesale inventory, and for customs, ACP, or regulatory filings we coordinate alongside your external specialist partners.',
+          'Our creator network spans more than 5,000 Japanese influencers with over 9 million combined followers. For a portable power station brand, we cast 100+ Japanese creators showing the product in everyday life, reaching 50M+ views; for [Cyspera by scientis](/en/faise-japan/case-studies/cyspera), we sold more than 10,000 units within three months of launch. Those are past results, not guarantees. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and from Katana, where he led marketing for the Immersive Fort Tokyo theme park.',
+          'If you are preparing to launch or improve your sales on Amazon.co.jp, request a [free Japan growth review](/en/faise-japan#video-review). Share your product page and target timeline, and we will tell you how your product reads to Japanese shoppers and what to prioritize first. You can also explore our [brand localization guide](/en/faise-japan/guide/localize-brand-japan) and [how to enter the Japanese market](/en/faise-japan/guide/japan-market-entry).',
+        ],
+      },
+      {
+        h2: '9. Sources',
+        body: [
+          'This guide is based on the following official Amazon Japan and Japanese government sources, checked on December 23, 2026. Fees, incentive terms, and import regulations can change; always confirm current rules with Amazon Seller Central and a qualified customs or legal specialist.',
+        ],
         list: [
-          'A product title and bullet points written in natural Japanese, with the words buyers actually search for.',
-          'Complete specifications: size, weight, materials, compatibility and what is in the box.',
-          'Images that show the product in use and answer common questions, not only studio shots.',
-          'Prices shown including consumption tax, as required for consumer prices in Japan.',
-          'Clear information on warranty and how to get support in Japanese.',
+          'Amazon Japan, Selling Plans, Referral Fees and FBA Cost Examples (English): https://sell.amazon.co.jp/en/pricing',
+          'Amazon Japan, Amazon Brand Registry & New Seller Incentives: https://sell.amazon.co.jp/brand-registry',
+          'Japan Customs, FAQ 9601 — Customs Clearance Procedures for Persons Living Abroad (Customs Procedure Agent / Form C No.7500, English): https://www.customs.go.jp/english/c-answer_e/sonota/9601_e.htm',
+          'Ministry of Finance Japan, Overview of the Total Price Display System / 総額表示方式 (10% consumption tax inclusive pricing, Japanese): https://www.mof.go.jp/tax_policy/summary/consumption/sougakuhyoji_gaiyou.htm',
+          'Ministry of Economy, Trade and Industry (METI), Electrical Appliances and Materials Safety Act / PSE (English): https://www.meti.go.jp/english/policy/economy/consumer/pse/',
+          'METI, Amendment to the Four Product Safety Acts bringing overseas businesses under regulation (enforced December 25, 2025, Japanese): https://www.meti.go.jp/product_safety/tokuteiyunyu/tokuteiyunyu.html',
+          'Thumbnail photo: Kampus Production / Pexels (Pexels License): https://www.pexels.com/photo/close-up-of-person-packing-an-order-into-a-cardboard-box-7857523/',
+          'Body photo 1: Ayrat / Pexels (Pexels License): https://www.pexels.com/photo/photograph-of-brown-cardboard-boxes-12354555/',
+          'Body photo 2: Letícia Alvares / Pexels (Pexels License): https://www.pexels.com/photo/modern-workspace-with-laptop-and-books-on-desk-36123565/',
         ],
-        figure: { img: 'lifestyle', caption: 'Images that show the product in everyday use help Japanese buyers decide.' },
-      },
-      {
-        h2: '3. Earn the first reviews',
-        body: [
-          'New listings without reviews are hard to sell in Japan. The first reviews should come from real buyers: creator content and ads that bring the right people to the page, a product that matches its description, and fast, polite support in Japanese. Never offer rewards in exchange for reviews — it breaks Amazon’s rules and damages trust.',
-        ],
-      },
-      {
-        h2: '4. Drive traffic: Amazon ads and creator content',
-        body: [
-          'Amazon’s sponsored ads help new listings appear for relevant searches. Outside Amazon, content from Japanese creators on Instagram, YouTube, TikTok and X can send interested buyers straight to the listing, and the best posts can be reused as ads. Sponsored creator posts must be clearly disclosed under Japan’s stealth marketing rules.',
-        ],
-      },
-      {
-        h2: '5. Amazon, Rakuten and your own store',
-        body: [
-          'Amazon Japan is rarely the only channel. Rakuten Ichiba is another major marketplace with its own customers and promotions, and your own Japanese online store gives you direct customer relationships and room to tell the brand story. Keep pricing consistent across channels so none of them undercuts the others. Not sure which marketplace to open first? See [Amazon Japan vs Rakuten](/en/faise-japan/guide/amazon-japan-vs-rakuten-for-overseas-brands).',
-        ],
-      },
-      {
-        h2: '6. How Faise Japan helps',
-        body: [
-          'Faise Japan is a Tokyo-based marketing agency for overseas brands. We write Japanese listings, run Amazon and Rakuten, produce ad creatives, run paid campaigns and cast Japanese creators. You keep the product, inventory and sales channels. For Cyspera by scientis, we sold more than 10,000 units within three months of launch.',
-        ],
-        caseStudy: true,
       },
     ],
     faq: [
-      { q: 'Can a foreign company sell on Amazon Japan?', a: 'Yes. Overseas companies can sell on Amazon.co.jp. The main work is arranging import into Japan, any required certification, a Japanese listing and Japanese customer support.' },
-      { q: 'Do we need an importer of record to use Amazon’s fulfillment in Japan?', a: 'Yes. Goods shipped into Japan need an importer of record to clear customs and pay duties and taxes. Many overseas brands use a Japanese partner for this.' },
-      { q: 'Should we sell on Amazon Japan or Rakuten first?', a: 'It depends on the product and the target buyer. Many brands start with one marketplace and their own store, then add the other once listings and reviews are established. See our [Amazon Japan vs Rakuten comparison](/en/faise-japan/guide/amazon-japan-vs-rakuten-for-overseas-brands).' },
+      {
+        q: 'Can a foreign company sell on Amazon Japan without a Japanese entity?',
+        a: 'Yes. Overseas companies can register for an Amazon.co.jp seller account without incorporating in Japan. However, if you use FBA in Japan, you must appoint a resident Customs Procedure Agent (ACP, via Japan Customs Form C No.7500) for general goods, or work with a licensed Japanese importer for regulated categories such as cosmetics, food, supplements, or medical devices.',
+      },
+      {
+        q: 'How much does it cost to sell on Amazon Japan?',
+        a: 'According to Amazon Japan’s official pricing page, the Professional selling plan costs ¥4,900 per month (excluding tax), while the Individual plan costs ¥100 per unit sold. Category referral fees are mostly between 5% and 15.4%, and FBA shipping and storage fees are charged separately based on product size and weight.',
+      },
+      {
+        q: 'Can an ACP import cosmetics, skincare, or supplements for Amazon Japan FBA?',
+        a: 'No. An ACP handles customs procedures for non-resident importers of general merchandise, but cosmetics, quasi-drugs, food, supplements, and medical devices are governed by Japanese laws (such as the PMD Act and Food Sanitation Act) that require a licensed Japanese importer or marketing authorization holder.',
+      },
+      {
+        q: 'Do I need a Japanese trademark to enroll in Amazon Brand Registry in Japan?',
+        a: 'To protect your brand and unlock A+ Content, Brand Store, and Vine on Amazon.co.jp, you need an active registered or pending trademark recognized by Amazon Brand Registry — filing a Japanese trademark with the Japan Patent Office (JPO) is the standard route for brands selling in Japan.',
+      },
+      {
+        q: 'How do I get my first reviews on Amazon Japan safely?',
+        a: 'Use Amazon Vine (available to Brand Registered sellers, with one free enrollment currently listed under Amazon Japan’s New Seller Incentives for eligible new brands), ensure your product matches its Japanese description, and provide prompt Japanese customer support. Never offer incentives or rewards in exchange for reviews.',
+      },
+      {
+        q: 'Should an overseas brand start on Amazon Japan or Rakuten Ichiba?',
+        a: 'Many overseas brands start on Amazon Japan because onboarding is faster for non-Japanese entities and FBA simplifies domestic fulfillment. Rakuten Ichiba is a major channel with strong loyalty points and repeat buyers, but it typically requires deeper Japanese operational setup or a local partner. Many brands validate demand on Amazon.co.jp first and add Rakuten once traction is clear.',
+      },
     ],
   },
   {
