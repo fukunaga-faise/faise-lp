@@ -4362,7 +4362,7 @@ export const japanGuides: Guide[] = [
         h2: '7. How Faise Japan fits',
         body: [
           'Faise Japan is a Tokyo-based marketing team for overseas brands. One bilingual team handles Japanese creators, localization, PR and crowdfunding, paid media, and Amazon, Rakuten and online store marketing. We run your marketing in Japan, and you keep the product, inventory and sales channels. If you need help with logistics, import or certification, we can discuss external partners. In our network are more than 5,000 Japanese influencers with 9M+ combined followers, and we have supported 40+ product launches in Japan.',
-          'For Cyspera by scientis, we led the Japan launch, covering localization, the Japanese online store, ads, influencers and delivery, and sold more than 10,000 units within three months of launch. If you are weighing an agency against a hire, ask us on a [15-minute call](/en/faise-japan#book) what we would do in your first 90 days. For how to compare agencies, see [Marketing agencies in Japan: how to choose](/en/faise-japan/guide/choose-marketing-agency-japan).',
+          'For Cyspera by scientis, we led the Japan launch, covering localization, the Japanese online store, ads, influencers and delivery, and sold more than 10,000 units within three months of launch. If you are weighing an agency against a hire, ask us on a [15-minute call](/en/faise-japan#book) what we would do in your first 90 days. For how to compare agencies, see [Marketing agencies in Japan: how to choose](/en/faise-japan/guide/choose-marketing-agency-japan) and [what to look for in an English-speaking agency](/en/faise-japan/guide/english-speaking-marketing-agency-japan).',
         ],
         caseStudy: true,
       },
@@ -4720,7 +4720,7 @@ export const japanGuides: Guide[] = [
         h2: '1. What a Japan market entry agency does, and what it does not',
         body: [
           'A Japan market entry agency is a firm that helps a foreign brand start selling in Japan. In practice that means checking whether the product fits Japanese buyers, localizing the message, running a first test through creators, a marketplace or crowdfunding, and building the content and listings that follow. The agency usually does the marketing work; import, certification and logistics are handled with partners.',
-          'It differs from two neighbors. A consultant mainly advises: you receive analysis and a plan, and someone else runs it. A trading company or distributor buys your product and resells it; see [how to find a distributor or importer in Japan](/en/faise-japan/guide/find-distributor-in-japan). Many brands use an agency for demand and a distributor for logistics, so decide which job you are hiring for first. Our broader comparison of partner types is in [Marketing agencies in Japan: how to choose](/en/faise-japan/guide/choose-marketing-agency-japan).',
+          'It differs from two neighbors. A consultant mainly advises: you receive analysis and a plan, and someone else runs it. A trading company or distributor buys your product and resells it; see [how to find a distributor or importer in Japan](/en/faise-japan/guide/find-distributor-in-japan). Many brands use an agency for demand and a distributor for logistics, so decide which job you are hiring for first. Our broader comparison of partner types is in [Marketing agencies in Japan: how to choose](/en/faise-japan/guide/choose-marketing-agency-japan), and if language is your main concern, see [what to look for in an English-speaking marketing agency in Japan](/en/faise-japan/guide/english-speaking-marketing-agency-japan).',
         ],
       },
       {
@@ -5457,6 +5457,106 @@ export const japanGuides: Guide[] = [
       { q: 'Does Rakuten require Japanese language skills?', a: 'Yes. Rakuten says highly proficient Japanese is required for store setup, customer support, page upkeep, order and return management and campaigns, and its merchant system RMS is provided only in Japanese.' },
       { q: 'Should we open our own Japanese online store instead?', a: 'Only first if you can bring the traffic yourself through an audience, ads or creators. A marketplace brings shoppers who already search. Most brands add an own store after a marketplace is working.' },
       { q: 'Can Faise Japan run Amazon Japan and Rakuten for our brand?', a: 'Yes. We write Japanese listings, run both marketplaces, make ad creatives and cast creators. You keep product, inventory and sales channels. Request a free Japan growth review at faise-inc.com/en/faise-japan#video-review.' },
+    ],
+  },
+  {
+    slug: 'english-speaking-marketing-agency-japan',
+    title: 'English-Speaking Marketing Agency in Japan: What to Look For (2026)',
+    h1: 'English-speaking marketing agency in Japan: what to look for',
+    description:
+      'How to choose an English-speaking marketing agency in Japan: why English on the sales call is not enough, what should be in English and what must be in Japanese, a checklist of questions, and red flags for overseas brands.',
+    lead:
+      'An English-speaking marketing agency in Japan is only useful if the English covers the whole relationship, meaning strategy, approvals and reporting, while the customer-facing work is done in native Japanese. English on the sales call alone is not enough. This guide from Faise Japan, a Tokyo-based marketing agency for overseas consumer brands, explains what should be in English, what must be in Japanese, and how to test both before you sign. It is a buyer’s guide, not a ranked list of agencies.',
+    summary: [
+      'Split the work in two: **you** deal with the agency in English, and **Japanese buyers** deal with your brand in Japanese. A good agency does both well.',
+      'Ask for English in four places: the plan, the approval step for Japanese copy, the weekly or monthly report, and the contract.',
+      'Ask for Japanese in the places buyers see: product pages, creator briefs, ad copy, press releases and customer replies. Machine translation alone is a red flag.',
+      'Test with a small paid pilot and a written scope, not with a credentials deck.',
+    ],
+    published: '2026-12-23',
+    updated: '2026-12-23',
+    cover: { type: 'typographic' },
+    sections: [
+      {
+        h2: '1. The short answer: English for you, Japanese for your buyers',
+        body: [
+          'When an overseas brand searches for an English-speaking marketing agency in Japan, the real need is usually two separate things. First, a team you can talk to without a translator, who explains what is happening in plain English and reports in a format your head office understands. Second, a team whose Japanese is good enough to write creator briefs, product pages and ads that Japanese shoppers trust.',
+          'These are different skills, and some firms are strong at only one. A foreign-run consultancy may write clear English reports but outsource the Japanese. A Japanese agency may write excellent Japanese and have no one who can explain the plan to you. Ask which side the firm is strong on, and who covers the other.',
+        ],
+      },
+      {
+        h2: '2. What should be in English, and what must be in Japanese',
+        body: ['Use this split as a test when you compare firms.'],
+        table: {
+          caption: 'Where each language belongs',
+          head: ['Work item', 'Language', 'What to ask'],
+          rows: [
+            ['Strategy, plan and priorities', 'English', 'Is the plan written in English, with the reasoning, not only the tasks?'],
+            ['Approval of Japanese copy', 'English summary of Japanese text', 'Will you get a plain-English explanation of what the Japanese says and why?'],
+            ['Reports', 'English', 'Is there a regular written report with the same metrics each time?'],
+            ['Contract and scope', 'English (check the legal status of each version)', 'Which language version governs if they differ?'],
+            ['Product pages, ads, creator briefs, press releases', 'Japanese', 'Who writes the Japanese, and is it a native writer rather than a translation tool?'],
+            ['Customer messages and creator communication', 'Japanese', 'Who replies, and how fast?'],
+          ],
+        },
+        callout: {
+          kind: 'caution',
+          title: 'Translated copy is not localized copy',
+          text: 'Japanese that is grammatically correct can still sound foreign, over-claim, or break advertising rules. Ask to see a sample of Japanese copy the firm wrote and have a Japanese-speaking colleague or contact read it.',
+        },
+      },
+      {
+        h2: '3. Questions to ask in the first call',
+        body: ['Ask every firm the same questions and compare the written answers.'],
+        list: [
+          'Who will I speak to week to week, and is that person fluent in English?',
+          'Who writes the Japanese, and are they an employee or a freelancer?',
+          'How do you explain Japanese copy to me before it goes live?',
+          'What does a typical English report contain, and how often do I get it?',
+          'How long do you take to answer messages? (We reply within 2 business days at Faise Japan, and say so up front.)',
+          'Which parts of the work do you outsource, and to whom?',
+          'Who owns the creative, listings and accounts if we stop working together?',
+        ],
+      },
+      {
+        h2: '4. Red flags',
+        body: ['Stop and ask more questions when you see any of these.'],
+        list: [
+          'Only one person speaks English, and that person is the salesperson.',
+          'Samples are all in English, with no Japanese examples you can have checked.',
+          'The firm promises sales or rankings before anyone has reviewed your product.',
+          'Reports are screenshots with no explanation of what changed or why.',
+          'A long contract is required before any small test.',
+        ],
+      },
+      {
+        h2: '5. Time zones and ways of working',
+        body: [
+          'Tokyo is ahead of Europe and the Americas, so live calls are short and need planning. Ask for a fixed weekly or biweekly call slot, a shared written log of decisions, and a clear rule on which questions can be answered by message. Japanese partners often prefer to settle details in writing, so a firm that gives you written summaries after each call is working the way Japanese partners expect.',
+        ],
+      },
+      {
+        h2: '6. Run a small pilot first',
+        body: [
+          'The cheapest way to test English and Japanese quality together is a short, paid, written pilot with one product and one channel. Judge it on four things: whether the English plan was clear, whether the Japanese output read naturally to a native reader, whether the report explained results honestly, and whether the firm told you what it would stop doing. See [how to choose a Japan market entry agency](/en/faise-japan/guide/japan-market-entry-agency) for the scorecard and the 30/90-day deliverables, and [marketing agencies in Japan: how to choose](/en/faise-japan/guide/choose-marketing-agency-japan) for the types of partner.',
+        ],
+      },
+      {
+        h2: '7. How Faise Japan works with overseas brands',
+        body: [
+          'Faise Japan is a Tokyo-based, founder-led marketing team for overseas consumer brands. Calls, messages and reports are in English, and the work itself, from creator briefs to product pages, is done in Japanese. You do not need a Japanese subsidiary or a Japanese-speaking team. We have supported 40+ product launches in Japan and work with a network of more than 5,000 Japanese influencers with 9M+ combined followers. You keep the product, the inventory and the sales channels; we run the marketing. We are not a trading company and do not buy your stock.',
+          'If you want to see how we communicate before you commit, send your product with the form below. We reply in English with a free Japan growth review.',
+        ],
+        caseStudy: true,
+      },
+    ],
+    faq: [
+      { q: 'What is an English-speaking marketing agency in Japan?', a: 'A Japan-based marketing firm that communicates with overseas brands in English, covering strategy, approvals and reporting, while writing the customer-facing content in native Japanese.' },
+      { q: 'Is English on the sales call enough?', a: 'No. Ask who you will speak to after you sign, who writes the Japanese, and how Japanese copy is explained to you in English before it goes live.' },
+      { q: 'Do I need to speak Japanese to work with a Japan agency?', a: 'Not if the agency works in English. At Faise Japan, calls, messages and reports are in English, and the creator briefs, product pages and ads are done in Japanese.' },
+      { q: 'How can I check the quality of an agency’s Japanese?', a: 'Ask for a sample of Japanese copy the firm wrote and have a Japanese-speaking colleague or contact read it. Look for natural wording and claims that follow advertising rules, not only correct grammar.' },
+      { q: 'Should I choose a foreign-run agency or a Japanese agency?', a: 'Either can work. Ask each who covers the other language, who does the Japanese writing, and who stays your day-to-day contact. The test is the full workflow, not the nationality of the owner.' },
+      { q: 'How do I start with Faise Japan?', a: 'Request a free Japan growth review or a 15-minute call with Haruto on the Faise Japan page. We reply within 2 business days.' },
     ],
   },
   {
