@@ -1,40 +1,41 @@
-import { INFLUENCER_PATH, workItem, type Work } from '@/lib/faise-tokyo'
-import { PREVIEW } from '@/lib/preview'
+import Image from 'next/image'
+import { INFLUENCER_PATH } from '@/lib/faise-tokyo'
 import { influencer } from '@/lib/tokyo-pages'
 import Backdrop, { backdropHost } from './Backdrop'
 import CreativeWall from './CreativeWall'
-import Gallery, { type Tile } from './Gallery'
-import { MissingSlot } from './Placeholder'
 import { Head, TextLink, pad, wrap } from './ui'
 
-// 仮素材。プレビューにだけ出す（ファイルも公開版のビルドには入らない）。実物が届いたら work（faise-tokyo.ts）に追加してここから消す
-const ph = (key: string, title: string, w: number, h: number): Work => ({ key: `ph-${key}`, title, category: 'Not real work', img: `/placeholders/${key}.webp`, w, h, alt: `Illustrative placeholder: ${title}. Not real work.`, cleared: false, placeholder: true })
-const real = (key: string, box: string, title: string, category: string): Tile[] => {
-  const work = workItem(key)
-  return work ? [{ work: { ...work, title, category }, box }] : []
-}
-
-// ---- クリエイター：実際の投稿だけを出す。名前・人数・フォロワー数は書かない
-const V = 'h-[400px] w-[225px] md:h-[462px] md:w-[260px]'
+// ---- クリエイター：代表から受け取った一覧（2026-12-24）。アカウント名・氏名は出さない。動画も出さない
+const creators: [string, string][] = [
+  ['484K', 'Food'], ['346K', 'Beauty'], ['318K', 'Fashion'], ['388K', 'Lifestyle'],
+  ['557K', 'Gadget'], ['475K', 'Food'], ['340K', 'Beauty'], ['299K', 'Fashion'],
+  ['185K', 'Lifestyle'], ['286K', 'Beauty'], ['97K', 'Gadget'], ['54K', 'AI'],
+]
 export function CreatorNetwork() {
-  const tiles: Tile[] = [
-    ...real('reel-2', V, 'Skincare review', 'Beauty, Instagram Reel'),
-    ...real('reel-1', V, 'How to apply', 'Beauty, Instagram Reel'),
-    ...real('reel-3', V, 'Talking to camera', 'Beauty, Instagram Reel'),
-    ...(PREVIEW ? ['Tech', 'Food', 'Travel', 'Fashion'].map((t) => ({ work: ph(`creator-${t.toLowerCase()}`, t, 300, 480), box: V })) : []),
-  ]
   return (
     <section id="creators" className={`bg-paper ${pad} ${backdropHost}`}>
       <Backdrop name="sakura" className="left-0 top-0 w-[115%] opacity-25 md:w-[58%] md:opacity-35" />
-      <div className={`${wrap} grid gap-8 lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)] lg:gap-14`}>
-        <div className="lg:self-center">
-          <h2 className="font-head text-[clamp(38px,4.3vw,66px)] leading-[0.97]">Connect with the creators Japan trusts.</h2>
-          <p className="t-lead mt-5 max-w-[30em] text-mute">We cast and brief creators in Japanese, check every post, and run the strongest ones as ads.</p>
-          <p className="mt-5 max-w-[30em] border-t border-line pt-4 text-[16px] leading-[1.5]">{influencer.categories}</p>
-          <TextLink href={INFLUENCER_PATH} id="creators_more" placement="creators" className="mt-3">How creator campaigns work</TextLink>
-          <MissingSlot id="creators" className="mt-4">Needs 8 to 12 real posts with permission, across beauty, tech, lifestyle, food, travel and fashion.</MissingSlot>
+      <div className={wrap}>
+        <div className="grid gap-6 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:items-end lg:gap-14">
+          <h2 className="max-w-[12em] font-head text-[clamp(38px,4.3vw,66px)] leading-[0.97]">Connect with the creators Japan trusts.</h2>
+          <div>
+            <p className="t-lead max-w-[30em] text-mute">We cast and brief creators in Japanese, check every post, and run the strongest ones as ads.</p>
+            <TextLink href={INFLUENCER_PATH} id="creators_more" placement="creators" className="mt-3">How creator campaigns work</TextLink>
+          </div>
         </div>
-        <Gallery tiles={tiles} label="Posts by Japanese creators" light rail="-mr-5 pr-5 md:-mr-10 md:pr-10 lg:self-center" />
+        <ul className="mt-9 grid grid-cols-2 gap-2.5 md:mt-12 md:grid-cols-3 md:gap-4 lg:grid-cols-4">
+          {creators.map(([followers, field], i) => (
+            <li key={followers} className="flex flex-col gap-3 border border-line bg-white p-4 sm:flex-row sm:items-center sm:gap-4 md:px-5 md:py-7">
+              <Image src={`/images/tokyo/creators/${String(i + 1).padStart(2, '0')}.webp`} alt="" width={76} height={76} className="h-[68px] w-[68px] shrink-0 rounded-full border border-line object-cover xl:h-[76px] xl:w-[76px]" />
+              <div>
+                <p className="font-head text-[clamp(28px,2.6vw,38px)] leading-none">{followers}</p>
+                <p className="mt-1 text-[15px] leading-[1.3] text-mute">followers</p>
+                <p className="mt-1 text-[16px] font-semibold leading-[1.3] text-accent-deep">{field}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-6 text-[16px] leading-[1.5] text-mute">{influencer.categories}</p>
       </div>
     </section>
   )
