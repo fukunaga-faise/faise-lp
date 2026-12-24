@@ -5,7 +5,7 @@ import Backdrop, { backdropHost } from './Backdrop'
 import CreativeWall from './CreativeWall'
 import { Head, TextLink, pad, wrap } from './ui'
 
-// ---- クリエイター：代表から受け取った一覧（2026-12-24）。アカウント名・氏名は出さない。動画も出さない
+// ---- クリエイター：代表から受け取った一覧（2026-12-24）。アカウント名・氏名は出さない。動画も出さない。アイコンは同日に受け取ったイメージ画像（本人の写真ではないので注記する）
 const creators: [string, string][] = [
   ['484K', 'Food'], ['346K', 'Beauty'], ['318K', 'Fashion'], ['388K', 'Lifestyle'],
   ['557K', 'Gadget'], ['475K', 'Food'], ['340K', 'Beauty'], ['299K', 'Fashion'],
@@ -25,17 +25,17 @@ export function CreatorNetwork() {
         </div>
         <ul className="mt-9 grid grid-cols-2 gap-2.5 md:mt-12 md:grid-cols-3 md:gap-4 lg:grid-cols-4">
           {creators.map(([followers, field], i) => (
-            <li key={followers} className="flex flex-col gap-3 border border-line bg-white p-4 sm:flex-row sm:items-center sm:gap-4 md:px-5 md:py-7">
-              <Image src={`/images/tokyo/creators/${String(i + 1).padStart(2, '0')}.webp`} alt="" width={76} height={76} className="h-[68px] w-[68px] shrink-0 rounded-full border border-line object-cover xl:h-[76px] xl:w-[76px]" />
+            <li key={followers} className="flex flex-col gap-3 border border-line bg-white p-4 sm:flex-row sm:items-center sm:gap-4 md:px-5 md:py-5 xl:gap-6">
+              <Image src={`/images/tokyo/creators/v2-${String(i + 1).padStart(2, '0')}.webp`} alt="" width={240} height={240} sizes="120px" quality={90} className="h-[84px] w-[84px] shrink-0 rounded-full object-cover xl:h-[112px] xl:w-[112px]" />
               <div>
-                <p className="font-head text-[clamp(28px,2.6vw,38px)] leading-none">{followers}</p>
+                <p className="font-head text-[clamp(28px,2.8vw,42px)] leading-none">{followers}</p>
                 <p className="mt-1 text-[15px] leading-[1.3] text-mute">followers</p>
                 <p className="mt-1 text-[16px] font-semibold leading-[1.3] text-accent-deep">{field}</p>
               </div>
             </li>
           ))}
         </ul>
-        <p className="mt-6 text-[16px] leading-[1.5] text-mute">{influencer.categories}</p>
+        <p className="mt-6 text-[16px] leading-[1.5] text-mute">{influencer.categories} <span className="block text-[14px]">Profile images are illustrative.</span></p>
       </div>
     </section>
   )
