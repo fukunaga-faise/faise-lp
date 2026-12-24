@@ -1,6 +1,7 @@
 import Image from 'next/image'
 import { notFound } from 'next/navigation'
-import CaseVisual from '@/components/tokyo/CaseVisual'
+import CaseVisual, { Illustrative } from '@/components/tokyo/CaseVisual'
+import { casePhotos } from '@/lib/tokyo-photos'
 import CrowdfundingResult from '@/components/tokyo/CrowdfundingResult'
 import Figures from '@/components/tokyo/Figures'
 import PageEvent from '@/components/tokyo/PageEvent'
@@ -41,7 +42,10 @@ export default function Page({ params }: { params: { slug: string } }) {
       <PageEvent event="case_study_view" id={c.slug} />
       {c.visual !== 'none' && (
         <div className={`${wrap} pt-10 md:pt-16`}>
-          {c.visual === 'goal' ? <CrowdfundingResult /> : c.visual === 'figures' ? <Figures items={c.stats} dark /> : <CaseVisual visual={c.visual} className={c.visual === 'revenue' ? '' : 'aspect-[4/3] md:aspect-[16/9]'} />}
+          {c.visual === 'goal' ? <CrowdfundingResult /> : c.visual === 'figures' ? <div className="lg:grid lg:grid-cols-2">
+              <Illustrative p={casePhotos[c.slug]} sizes="(min-width: 1024px) 50vw, 100vw" className="aspect-[3/2] lg:order-2 lg:aspect-auto" />
+              <Figures items={c.stats} dark split />
+            </div> : <CaseVisual visual={c.visual} className={c.visual === 'revenue' ? '' : 'aspect-[4/3] md:aspect-[16/9]'} />}
         </div>
       )}
       {/* 上の大きな数字がそのまま結果の事例では繰り返さない */}

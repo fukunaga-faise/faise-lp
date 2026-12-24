@@ -16,4 +16,18 @@ export const photos = {
   social: { src: P('scene-social'), alt: 'Hands filming a colourful cafe table with a phone', pos: 'object-[50%_60%]' },
   power: { src: P('scene-power'), alt: 'A man filming friends at a campsite at dusk', pos: 'object-[50%_60%]' },
   gadget: { src: P('scene-gadget'), alt: 'Two travellers talking at a small coffee shop in Tokyo', pos: 'object-[60%_40%]' },
+  // 実績カード用のイメージ（実際の商品・クリエイター・院内ではない）
+  casePower: { src: P('case-power'), alt: 'A woman filming a plain portable power station at a lakeside campsite', pos: 'object-[50%_60%]' },
+  caseReel: { src: P('case-reel'), alt: 'A man making a surprised face while filming a funny body cream video at home', pos: 'object-[50%_35%]' },
+  caseLip: { src: P('case-lip'), alt: 'Two people comparing lip color swatches at a meeting table', pos: 'object-center' },
+  caseClinic: { src: P('case-clinic'), alt: 'A visitor filming herself in a bright beauty clinic lounge', pos: 'object-[50%_35%]' },
 } satisfies Record<string, Photo>
+
+// 事例のスラッグ → 写真
+export const casePhotos: Record<string, Photo> = {
+  'power-station': photos.casePower,
+  'k-beauty-viral-reels': photos.caseReel,
+  'makeup-creator-collaboration': photos.caseLip,
+  'seoul-clinic-japanese-patients': photos.caseClinic,
+  'skincare-launch': photos.crew,
+}
