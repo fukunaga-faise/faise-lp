@@ -92,23 +92,6 @@ export const luxora = {
   ],
 }
 
-// ---- Makuake の主役：AI 翻訳イヤホン（代表提供の資料の数字）。商品名・ブランド名・アカウント名・リンクは出さない（代表の指示）
-export const crowdfunding = {
-  eyebrow: 'AI hardware launch / AI translation earbuds',
-  headline: '¥32.4M raised on Makuake: 108×\u00a0the funding goal.',
-  sub: 'Makuake is Japan’s leading crowdfunding platform for new products.',
-  kpis: [
-    { value: '¥32.4M', label: 'raised on Makuake (about $210K)' },
-    { value: '108×', label: 'the funding goal' },
-    { value: '630', label: 'backers' },
-  ],
-  ran: [
-    { title: 'Makuake launch', body: 'Japan pre-sale campaign, end to end.' },
-    { title: 'Japanese Instagram', body: '400+ posts, 5,100+ followers.' },
-    { title: 'Localized store', body: 'The brand’s online store in Japanese.' },
-  ],
-}
-
 // ---- もう1件の Makuake：ゲーム機型モバイルバッテリー。上とは別の案件。担当範囲と URL は未確認なので書かない
 export const makuake = {
   eyebrow: 'Japan market entry / Consumer electronics',
@@ -118,7 +101,7 @@ export const makuake = {
     { label: 'Share of goal reached', value: '3,319%' },
     { label: 'Funding goal', value: '¥100,000' },
   ],
-  shot: { src: `${EV}makuake-gaming-power-bank.webp`, w: 1500, h: 583 },
+  shot: { src: `${EV}makuake-gaming-result.webp`, w: 1525, h: 581 },
   caption: 'Actual Makuake campaign result for a gaming power bank. Completed campaign.',
   evidence: {
     id: 'makuake', title: 'Gaming power bank: Makuake campaign', src: `${EV}makuake-gaming-power-bank-full.webp`, w: 1533, h: 700,
@@ -165,8 +148,6 @@ export const challenges = {
   firstLaunch: { text: 'Planning your first launch in Japan?', link: 'See our 3-Month Japan Growth Plan', href: `${LP_PATH}#growth-plan` },
 }
 
-// ---- 事例（LP・一覧・詳細ページで共通）
-export type Visual = 'revenue' | 'goal' | 'figures' | 'none'
 export type CaseStudy = {
   slug: string
   num?: string // LP に出す番号。なければ一覧ページだけ
@@ -185,7 +166,6 @@ export type CaseStudy = {
   role: string
   related?: string // 事例どうしの関係
   services: { label: string; href: string }[]
-  visual: Visual
   workKeys: string[]
   links?: { label: string; href: string }[]
 }
@@ -202,6 +182,7 @@ export const cases: CaseStudy[] = [
     name: 'Luxora', category: 'E-commerce / Beauty',
     headline: 'From ¥3M to ¥30M in monthly e-commerce revenue.',
     stats: [{ value: '10×', label: 'monthly sales, ¥3M to ¥30M in 12 months' }, { value: '4.66×', label: 'conversion rate, 0.65% to 3.03%' }],
+    compare: [{ label: 'Before: ¥3M a month', pct: 10 }, { label: 'After 12 months: ¥30M a month', pct: 100 }],
     summary: 'We changed how a Japanese beauty store turns visitors into repeat customers: purchase flow, messaging, advertising and retention.',
     meta: { title: 'Case Study: Luxora, 10× Monthly E-commerce Revenue in 12 Months | Faise Japan', description: 'How a Japanese beauty and skincare store grew monthly e-commerce revenue from ¥3M to ¥30M in 12 months: purchase flow, brand messaging, ads and repeat-purchase work by Faise in Tokyo.' },
     context: 'Luxora is a Japanese online store for skincare and cosmetics, built on Shopify.',
@@ -217,7 +198,7 @@ export const cases: CaseStudy[] = [
     ],
     role: 'Faise worked on the store, messaging, advertising and retention together, from acquisition through purchase.',
     related: 'Some sales are counted in more than one of our case studies, so the results should not be added together.',
-    services: [S.ecom, S.paid, S.creators], visual: 'revenue', workKeys: [],
+    services: [S.ecom, S.paid, S.creators], workKeys: [],
     links: [{ label: 'Visit luxora.shop', href: 'https://www.luxora.shop/' }],
   },
   {
@@ -236,13 +217,14 @@ export const cases: CaseStudy[] = [
       { title: 'Creator-led ads', body: 'Ran the best creator videos as paid social ads. CPA came in 28% below the brand’s previous ads.' },
     ],
     role: 'Faise handled creator casting and ad operations in Japan.',
-    services: [S.creators, S.paid], visual: 'figures', workKeys: [],
+    services: [S.creators, S.paid], workKeys: [],
   },
   {
     slug: 'translation-earbuds', num: '02',
     name: 'AI translation earbuds', category: 'AI Hardware', origin: 'Mainland China',
     headline: '¥32.4M raised on Makuake: 108×\u00a0the funding goal.',
-    stats: [{ value: '108×', label: 'the funding goal' }, { value: '630', label: 'backers' }, { value: '$210K', label: 'approx. in USD' }],
+    compare: [{ label: 'Funding goal (100%)', pct: 0.93 }, { label: 'Raised (10,800% of the goal)', pct: 100 }],
+    stats: [{ value: '¥32.4M', label: 'raised on Makuake' }, { value: '108×', label: 'the funding goal' }, { value: '630', label: 'backers' }, { value: '$210K', label: 'approx. in USD' }],
     summary: 'We ran the Japan launch across three channels at once: a Makuake pre-sale, a Japanese Instagram account and a localized store.',
     meta: { title: 'Makuake Case Study: AI Translation Earbuds Raised ¥32.4M, 108× the Goal | Faise Japan', description: 'How a gadget brand from mainland China launched AI translation earbuds in Japan: a Makuake crowdfunding pre-sale that raised ¥32.4M from 630 backers (108× the goal), a Japanese Instagram account and a localized store.' },
     context: 'A hardware brand from mainland China launching AI translation earbuds in Japan. The client is confidential.',
@@ -254,7 +236,7 @@ export const cases: CaseStudy[] = [
       { title: 'Store localization', body: 'Localized the brand’s Japanese online store.' },
     ],
     role: 'Faise ran the Makuake pre-sale end to end, ran the Japanese Instagram account and localized the store.',
-    services: [S.launch, S.ecom], visual: 'goal', workKeys: [],
+    services: [S.launch, S.ecom], workKeys: [],
   },
   {
     slug: 'k-beauty-viral-reels', num: '04',
@@ -274,7 +256,7 @@ export const cases: CaseStudy[] = [
       { title: 'Repeated exposure', body: 'One creator across 7 Reels gave the audience many chances to meet the product.' },
     ],
     role: 'Faise handled ambassador casting and content planning.',
-    services: [S.creators], visual: 'figures', workKeys: [],
+    services: [S.creators], workKeys: [],
   },
   {
     slug: 'seoul-clinic-japanese-patients', num: '05',
@@ -293,12 +275,12 @@ export const cases: CaseStudy[] = [
       { title: 'Treatment stories', body: 'Creators share their own experience in Japanese.' },
     ],
     role: 'Faise runs the Japanese Instagram account and casts the creators every month.',
-    services: [S.creators, S.social], visual: 'figures', workKeys: [],
+    services: [S.creators, S.social], workKeys: [],
   },
   {
     slug: 'skincare-launch', name: 'Cyspera', category: 'Skincare', origin: 'Switzerland',
     headline: '10,000+ skincare units sold in Japan within six months.',
-    stats: [{ value: '10,000+', label: 'units sold' }, { value: '6', label: 'months from launch' }],
+    stats: [{ value: '10,000+', label: 'units sold' }, { value: '6', label: 'months from launch' }, { value: '1,600+', label: 'units a month, on average' }],
     summary: 'We led the Japan launch of Cyspera, a Swiss skincare brand, from positioning and product pages to ads, creators and shipping.',
     meta: { title: 'Case Study: Cyspera Sold 10,000+ Units in Japan in Six Months | Faise Japan', description: 'How Faise led the Japan launch of Cyspera, a Swiss skincare brand: localization, a Japanese online store, in-house ads, Japanese influencers and fulfillment. 10,000+ units sold within six months.' },
     context: 'Cyspera is a skincare brand from Switzerland. This was its launch in Japan.',
@@ -313,13 +295,14 @@ export const cases: CaseStudy[] = [
     ],
     role: 'Faise led the launch in Japan across positioning, store, advertising, creators and shipping.',
     related: 'Some sales are counted in more than one of our case studies, so the results should not be added together.',
-    services: [S.ecom, S.creators, S.paid], visual: 'figures', workKeys: ['reel-2', 'reel-1', 'reel-3'],
+    services: [S.ecom, S.creators, S.paid], workKeys: ['reel-2', 'reel-1', 'reel-3'],
   },
   // 担当は Makuake での売り方など（2026-12-24 確認）。商品の企画はしていないので、そう読める書き方をしない
   {
     slug: 'gaming-power-bank', name: 'Gaming power bank', category: 'Consumer Electronics',
     headline: '¥3.32M in pre-orders on Makuake: 3,319% of the goal.',
     stats: [{ value: '¥3.32M', label: 'in pre-orders on Makuake' }, { value: '361', label: 'supporters' }, { value: '3,319%', label: 'of the ¥100,000 goal' }],
+    compare: [{ label: 'Goal: ¥100,000', pct: 3 }, { label: 'Raised: ¥3.32M', pct: 100 }],
     summary: 'A power bank that is also a retro game console found 361 paying supporters in Japan before general sale. We worked on how to sell it on Makuake.',
     meta: { title: 'Makuake Case Study: Gaming Power Bank, ¥3.32M in Pre-Orders | Faise Japan', description: 'What a completed Makuake campaign for a gaming power bank shows: ¥3,319,800 from 361 supporters, 3,319% of the goal, and lessons for overseas gadget brands launching in Japan.' },
     context: 'A power bank with a built-in screen, buttons and 100 retro games, launched in Japan on Makuake. The campaign is completed.',
@@ -327,7 +310,7 @@ export const cases: CaseStudy[] = [
     strategy: 'Launch where people look for new things, and lead with the one idea that sets the product apart.',
     executed: [{ title: 'Selling on Makuake', body: 'Worked on how to present and sell the product to Makuake’s audience.' }],
     role: 'Faise worked on how the product was sold on Makuake. We did not plan the product itself.',
-    services: [S.launch, S.paid], visual: 'figures', workKeys: [],
+    services: [S.launch, S.paid], workKeys: [],
   },
 ]
 export const caseBySlug = (slug: string) => cases.find((c) => c.slug === slug)

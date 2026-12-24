@@ -24,6 +24,8 @@ const images = [
   ['scene-crew', L, 'Behind the scenes of a beauty commercial in a Tokyo studio with a pale pink backdrop: camera operator and cinema camera in the foreground, an adult Japanese model in a cream knit top touching her cheek, large softbox.' + COLOR],
   ['scene-power', L, 'Car camping in the Japanese countryside at dusk: an adult man seen from behind films two friends laughing beside a compact car with its tailgate open, warm string lights, cedar forest and blue mist. No electronic product visible except the phone he films with.' + COLOR],
   ['scene-gadget', L, 'Two adult travellers, one Japanese and one European, talking and laughing at the counter of a small Tokyo coffee shop, the European traveller wearing a tiny wireless earbud that is only just visible, warm evening light, street bokeh behind.' + COLOR],
+  // Cyspera の事例ページ：商品は写さず背景だけを作り、実物の商品写真を合成する（public/images/tokyo/cyspera-scene.webp）
+  ['cyspera-stage', L, 'Empty product photography set, no product and no objects in the centre. A low rounded block of pale honed limestone in the lower centre with a flat top surface at about 80 percent of the image height, against a softly textured warm grey-beige plaster wall in medium tone. Late morning sunlight from the upper left casts soft diagonal window light and blurred maple leaf shadows on the right half of the wall. A folded piece of off-white linen at the far left edge. Calm Japanese minimalism, luxury skincare campaign, straight-on camera at table height, 85mm lens, shallow depth of field, fine grain.' + END],
   // 実績カード用。実際の顧客の商品・クリエイター・院内ではなく、サイトでは必ず Illustrative image と注記する
 ]
 const out = process.env.PHOTO_OUT || path.resolve(import.meta.dirname, '..', 'public', 'images', 'tokyo', 'photo')

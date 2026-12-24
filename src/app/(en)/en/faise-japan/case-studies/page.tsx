@@ -1,5 +1,4 @@
-import CaseVisual, { CasePhoto } from '@/components/tokyo/CaseVisual'
-import Figures from '@/components/tokyo/Figures'
+import CaseMedia from '@/components/tokyo/CaseMedia'
 import SubPage, { subPageMetadata } from '@/components/tokyo/SubPage'
 import { TextLink, keepHyphens, wrap } from '@/components/tokyo/ui'
 import { caseDepth } from '@/lib/case-depth'
@@ -21,15 +20,23 @@ export default function Page() {
         <div className={`${wrap} space-y-16 md:space-y-24`}>
           {cases.map((c) => (
             <article key={c.slug} className="grid gap-8 lg:grid-cols-12 lg:gap-12">
-              {c.visual === 'figures' ? <div className="lg:col-span-7"><CasePhoto slug={c.slug} sizes="(min-width: 1024px) 58vw, 100vw" className="aspect-[3/2] lg:aspect-[16/9]" /><Figures items={c.stats} compare={c.compare} dark card /></div> : c.visual !== 'none' && <CaseVisual visual={c.visual} className={`lg:col-span-7 ${c.visual === 'revenue' || c.visual === 'goal' ? 'lg:self-center' : 'aspect-[4/3] lg:aspect-[3/2]'}`} sizes="(min-width: 1024px) 58vw, 100vw" />}
-              <div className={c.visual === 'none' ? 'border-t-2 border-ink pt-8 lg:col-span-12' : 'lg:col-span-5 lg:self-center'}>
+              <CaseMedia slug={c.slug} sizes="(min-width: 1024px) 58vw, 100vw" className="-mx-5 md:mx-0 lg:col-span-7 lg:self-start" />
+              <div className="lg:col-span-5">
                 <p className="text-[15px] text-mute">
                   {c.name}, {c.category}
                   {c.origin ? `. Brand from ${c.origin}` : ''}
                 </p>
                 <h2 className="mt-3 max-w-[16em] text-[clamp(32px,3.7vw,58px)] font-head leading-[0.98]">{keepHyphens(c.headline)}</h2>
                 <p className="mt-5 max-w-[36em] text-[17px] leading-[1.6] text-mute">{c.summary}</p>
-                <div className="mt-6 max-w-[36em] border-t border-line pt-5">
+                <dl className="mt-7 flex flex-wrap items-end gap-x-9 gap-y-5">
+                  {c.stats.slice(0, 2).map((f, i) => (
+                    <div key={f.label} className="flex flex-col-reverse">
+                      <dt className="mt-2.5 max-w-[14em] text-[15px] leading-[1.35] text-mute">{f.label}</dt>
+                      <dd className={`t-num ${i ? 'text-[clamp(36px,3.4vw,52px)]' : 'text-[clamp(60px,6vw,96px)] text-accent'}`}>{f.value}</dd>
+                    </div>
+                  ))}
+                </dl>
+                <div className="mt-7 max-w-[36em] border-t border-line pt-5">
                   <p className="text-[15px] font-semibold text-accent-deep">What you can take from it</p>
                   <p className="mt-1.5 text-[18px] font-bold leading-[1.3] tracking-[-0.02em]">{caseDepth[c.slug].lessons[0].title}</p>
                   <p className="mt-1.5 text-[16px] leading-[1.55] text-mute">{caseDepth[c.slug].lessons[0].body}</p>

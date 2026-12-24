@@ -1,7 +1,7 @@
 import Image from 'next/image'
 import TrackedAnchor from '@/components/TrackedAnchor'
 import { CASES_PATH, caseBySlug, casePath, luxora, workTiles, type WorkTile } from '@/lib/faise-tokyo'
-import { CasePhoto } from './CaseVisual'
+import { CaseTile } from './CaseMedia'
 import { Button, Head, TextLink, keepHyphens, pad, wrap } from './ui'
 
 // 実績。Luxora を左40%・写真60%で大きく見せ、その下に残り6件を3列で並べる（スマホは1列）。
@@ -39,9 +39,8 @@ function Featured() {
 }
 
 function TileImage({ t }: { t: WorkTile }) {
-  const box = 'aspect-[4/3] w-full sm:aspect-[3/2]'
   const sizes = '(min-width: 1024px) 32vw, (min-width: 640px) 48vw, 100vw'
-  return <CasePhoto slug={t.slug} sizes={sizes} className={box} note={null} />
+  return <CaseTile slug={t.slug} sizes={sizes} className="aspect-[16/9] w-full" />
 }
 
 const cta = 'inline-flex min-h-[44px] items-center gap-1.5 text-[16px] font-semibold underline decoration-ink/35 decoration-1 underline-offset-[6px] after:absolute after:inset-0 group-hover:text-accent-deep group-hover:decoration-accent'

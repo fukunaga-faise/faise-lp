@@ -1,16 +1,16 @@
 import Image from 'next/image'
 import { notFound } from 'next/navigation'
-import CaseVisual, { CasePhoto } from '@/components/tokyo/CaseVisual'
-import CrowdfundingResult from '@/components/tokyo/CrowdfundingResult'
-import Figures from '@/components/tokyo/Figures'
+import CaseMedia from '@/components/tokyo/CaseMedia'
+import CaseNumbers from '@/components/tokyo/CaseNumbers'
 import PageEvent from '@/components/tokyo/PageEvent'
-import SubPage, { Block, Lines, LinkRows, Stats, Steps, caseLinks, subPageMetadata } from '@/components/tokyo/SubPage'
+import SubPage, { Block, Lines, LinkRows, Steps, caseLinks, subPageMetadata } from '@/components/tokyo/SubPage'
 import { Button, TextLink, wrap } from '@/components/tokyo/ui'
 import Zoom from '@/components/tokyo/Zoom'
 import { caseDepth } from '@/lib/case-depth'
 import { BOOK_HREF, CASES_PATH, CTA, GUIDES_PATH, caseBySlug, casePath, cases, makuake, workItem, type CaseStudy } from '@/lib/faise-tokyo'
 import type { PageMeta } from '@/lib/tokyo-pages'
 import { ORG_ID, SITE_URL } from '@/lib/site'
+import { situationPhotos } from '@/lib/tokyo-photos'
 
 // 事例別ページ。数字と施策は faise-tokyo.ts の事実だけ。途中の推移など、資料のない情報は書かない
 export const dynamicParams = false
@@ -28,6 +28,7 @@ export default function Page({ params }: { params: { slug: string } }) {
   const url = `${SITE_URL}${casePath(c.slug)}`
   const ld = [{ '@type': 'Article', '@id': `${url}#article`, headline: c.headline, description: c.meta.description, url, mainEntityOfPage: url, inLanguage: 'en', dateModified: '2026-12-24', author: { '@id': ORG_ID }, publisher: { '@id': ORG_ID } }]
   const d = caseDepth[c.slug]
+  const photo = situationPhotos[c.slug]
   const creative = c.workKeys.map(workItem).filter((w) => w !== undefined)
   return (
     <SubPage
@@ -35,30 +36,15 @@ export default function Page({ params }: { params: { slug: string } }) {
       ld={ld}
       lead={c.summary}
       heroExtra={
-        <p className="mt-6 text-[16px] text-mute">
-          {c.name}, {c.category}
-          {c.origin ? `. Brand from ${c.origin}` : ''}
+        <p className="mt-7 text-[16px] font-semibold leading-[1.4] lg:mt-9">
+          {c.name}
+          <span className="block font-normal text-mute">{c.category}{c.origin ? `. Brand from ${c.origin}` : ''}</span>
         </p>
       }
+      hero={<CaseMedia slug={c.slug} hero sizes="(min-width: 1024px) 60vw, 100vw" />}
     >
       <PageEvent event="case_study_view" id={c.slug} />
-      {c.visual !== 'none' && (
-        <div className={`${wrap} pt-10 md:pt-16`}>
-          {c.visual === 'goal' ? <CrowdfundingResult /> : c.visual === 'figures' ? <div className="lg:grid lg:grid-cols-2">
-              <CasePhoto slug={c.slug} sizes="(min-width: 1024px) 50vw, 100vw" className="aspect-[3/2] lg:order-2 lg:aspect-auto" />
-              <Figures items={c.stats} compare={c.compare} dark split />
-            </div> : <CaseVisual visual={c.visual} className={c.visual === 'revenue' ? '' : 'aspect-[4/3] md:aspect-[16/9]'} />}
-        </div>
-      )}
-      {/* 上の大きな数字がそのまま結果の事例では繰り返さない */}
-      {c.visual === 'goal' || c.visual === 'figures' ? (
-        <div className={`${wrap} pb-14 pt-6 md:pb-24`}>{c.related && <p className="max-w-[40em] text-[16px] text-mute">{c.related}</p>}</div>
-      ) : (
-        <Block title="Results">
-          <Stats items={c.stats} />
-          {c.related && <p className="mt-8 max-w-[40em] text-[16px] text-mute">{c.related}</p>}
-        </Block>
-      )}
+      <CaseNumbers stats={c.stats} compare={c.compare} />
       <section className="bg-paper py-14 md:py-24">
         <div className={`${wrap} grid gap-10 lg:grid-cols-3 lg:gap-12`}>
           {[
@@ -73,11 +59,24 @@ export default function Page({ params }: { params: { slug: string } }) {
           ))}
         </div>
       </section>
-      <Block title="The situation in Japan">
-        <div className="max-w-[40em] space-y-5 text-[18px] leading-[1.65]">
-          {d.background.map((t) => <p key={t}>{t}</p>)}
-        </div>
-      </Block>
+      {photo ? (
+        <section className="bg-white py-14 md:py-24">
+          <div className={`${wrap} grid gap-9 lg:grid-cols-12 lg:items-center lg:gap-14`}>
+            <figure className="lg:order-2 lg:col-span-7">
+              <Image src={photo.src} alt={photo.alt} width={1536} height={1024} sizes="(min-width: 1024px) 56vw, 100vw" quality={85} className="h-auto w-full" />
+              <figcaption className="pt-2.5 text-[14px] text-mute">Illustrative image.</figcaption>
+            </figure>
+            <div className="lg:col-span-5">
+              <h2 className="text-balance text-[clamp(28px,3.1vw,46px)] font-head leading-[1.02]">The situation in Japan</h2>
+              <div className="mt-6 space-y-5 text-[18px] leading-[1.65] text-[#2B2B2A]">{d.background.map((t) => <p key={t}>{t}</p>)}</div>
+            </div>
+          </div>
+        </section>
+      ) : (
+        <Block title="The situation in Japan">
+          <div className="max-w-[40em] space-y-5 text-[18px] leading-[1.65]">{d.background.map((t) => <p key={t}>{t}</p>)}</div>
+        </Block>
+      )}
       <Block title="Why this approach suits Japan" tint>
         <Steps items={d.why} />
       </Block>
@@ -96,6 +95,7 @@ export default function Page({ params }: { params: { slug: string } }) {
             </div>
           ))}
         </dl>
+        {c.related && <p className="mt-9 max-w-[40em] text-[16px] text-mute">{c.related}</p>}
         {c.slug === 'gaming-power-bank' && (
           <Zoom item={makuake.evidence} label="View the original campaign page" className="mt-10">
             <Image src={makuake.shot.src} alt={makuake.evidence.alt} width={makuake.shot.w} height={makuake.shot.h} sizes="(min-width: 1024px) 62vw, 100vw" quality={85} className="h-auto w-full" />
@@ -103,14 +103,16 @@ export default function Page({ params }: { params: { slug: string } }) {
         )}
       </Block>
       {creative.length > 0 && (
-        <section className="bg-paper py-14 md:py-24">
-          <div className={wrap}>
-            <h2 className="t-h2">From the work.</h2>
-            <ul className="mt-10 flex flex-col gap-5 sm:flex-row sm:flex-wrap sm:items-start">
+        <section className="bg-sand py-14 md:py-24">
+          <div className={`${wrap} grid gap-9 lg:grid-cols-12 lg:items-end lg:gap-14`}>
+            <div className="lg:col-span-4">
+              <h2 className="text-balance text-[clamp(28px,3.1vw,46px)] font-head leading-[1.02]">From the work</h2>
+              <p className="mt-4 max-w-[24em] text-[17px] leading-[1.6] text-[#2B2B2A]">Stills from the Japanese creators’ Reels for this launch.</p>
+            </div>
+            <ul className="grid grid-cols-3 gap-2 sm:gap-5 lg:col-span-8">
               {creative.map((w) => (
-                <li key={w.key} className={w.w > w.h * 1.2 ? 'w-full lg:w-[calc(66.6%-10px)]' : 'w-full max-w-[420px] sm:w-[calc(33.3%-14px)]'}>
-                  <Image src={w.img} alt={w.alt} width={w.w} height={w.h} sizes={w.w > w.h * 1.2 ? '(min-width: 1024px) 66vw, 100vw' : '(min-width: 640px) 33vw, 100vw'} className="h-auto w-full" />
-                  <p className="mt-3 text-[15px] text-mute">{w.title}</p>
+                <li key={w.key}>
+                  <Image src={w.img} alt={w.alt} width={w.w} height={w.h} sizes="(min-width: 1024px) 20vw, 33vw" quality={90} className="aspect-[8/13] h-auto w-full object-cover" />
                 </li>
               ))}
             </ul>
