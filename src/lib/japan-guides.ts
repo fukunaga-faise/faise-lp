@@ -1,7 +1,7 @@
 // /en/faise-japan/guide 配下の英語ガイド記事（海外ブランド向けの日本進出ノウハウ）。ページ表示と構造化データで共通利用する。
 // ※Faise について書くのは Faise Japan の LP（faise-tokyo.ts）に載っている事実だけ：東京のマーケティング会社
 //   （商品・在庫・販売チャネルはブランドが持ち、Faise Japan がマーケティングを担う。独占ライセンス・卸は提供しない）、
-//   Cyspera（scientis）を発売3か月で1万個超、料金の目安は faise-tokyo.ts の FAQ と同じ（継続契約が月 $6,000〜・最初は3か月、単発は個別見積もり）。金額は FAQ 以外では強調しない。
+//   Cyspera（scientis）を発売3か月で1万個超、料金の金額はどこにも書かない（提案書で個別に提示）。
 // ※市場規模などの数字は出典なしでは書かない。法規制は一般的な解説にとどめ、最終確認は専門家・公式資料を促す。
 
 import { hero, images } from './japan-launch'
@@ -1750,7 +1750,7 @@ export const japanGuides: Guide[] = [
       { q: 'Do we need a Japanese company to sell in Japan?', a: 'Not to start. Overseas companies can sell on Japanese marketplaces from abroad — Rakuten describes a direct route without a Japanese entity for eligible countries — and a Japanese partner can handle import, certification and sales. A subsidiary makes sense once volume justifies fixed costs.' },
       { q: 'What does it cost to set up a company in Japan?', a: 'JETRO’s model for a two-person base puts company establishment and related filings at about US$6,200 for a subsidiary and about US$4,500 for a branch, before capital, office, hiring, visas and housing. The registration and license tax alone has a minimum of ¥150,000 for a kabushiki kaisha and ¥60,000 for a godo kaisha.' },
       { q: 'How much does a marketing agency in Japan cost?', a: 'It depends on the agency type, the channels and the scope. Agencies charge retainers, project fees, a share of ad spend, performance fees or a mix, and some partners take an exclusive license and earn from product sales instead. Ask for a proposal that lists every cost line before you sign.' },
-      { q: 'How much does Faise Japan charge?', a: 'It depends on your goals, market readiness and scope of work. Our ongoing growth partnerships start at $6,000 per month with an initial three-month engagement. Individual projects are scoped separately. Media spend, creator fees and other external costs are quoted separately.' },
+      { q: 'How much does Faise Japan charge?', a: 'It depends on your goals, market readiness and scope of work. We offer a 3-Month Japan Growth Plan and project-based requests. We confirm the scope and cost in a written proposal before you commit. Media spend, creator fees and other external costs are quoted separately.' },
     ],
   },
   {
