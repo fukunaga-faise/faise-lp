@@ -31,7 +31,7 @@ export type ServiceDetail = PageMeta & {
 }
 const svc = (slug: string) => `${SERVICES_PATH}/${slug}`
 const parent = { name: 'Services', path: SERVICES_PATH }
-const RETAINER = 'Part of the Japan Growth Team, our ongoing monthly partnership.'
+const RETAINER = 'Can be included in our 3-Month Japan Growth Plan, or booked as a single project.'
 
 export const serviceDetails: ServiceDetail[] = [
   {
@@ -48,11 +48,11 @@ export const serviceDetails: ServiceDetail[] = [
       { title: 'Improve', body: 'We test what converts and keep improving the pages.' },
     ],
     includes: ['Japanese online store and product pages', 'Landing pages', 'Amazon Japan and Rakuten product pages', 'Conversion rate optimization', 'Japanese social accounts', 'Ad copy and creator briefs in Japanese'],
-    fee: `${RETAINER} One landing page or product page improvement can also be scoped as a one-time project.`,
+    fee: `${RETAINER} One landing page or product page is enough to start.`,
     proof: { text: 'From ¥3M to ¥30M in monthly e-commerce revenue', href: casePath('luxora') },
     faq: [
       { q: 'Is localization different from translation?', a: 'Yes. Translation changes the language. Localization changes what you say and how you prove it. Japanese buyers expect more detail, more evidence and a different tone, so we rewrite the message for them.' },
-      { q: 'Can you localize only our product pages?', a: 'Yes. You can start with a few product pages in a Japan Growth Sprint and add more later.' },
+      { q: 'Can you localize only our product pages?', a: 'Yes. You can start with a few product pages as a single project and add more later.' },
     ],
     related: ['japan-ads-management', 'amazon-japan-rakuten'],
   },
@@ -145,7 +145,7 @@ export const influencer = {
   ],
   types: ['Gifting and product reviews', 'Paid posts and short videos', 'Launch campaigns with many creators at once', 'Long-term ambassadors', 'Creator content used as ads'],
   categories: 'Beauty, gadgets, travel, fashion, cooking, food and dining, lifestyle, parenting, sports and more.',
-  fee: 'Campaign management is part of the Japan Growth Team, our ongoing monthly partnership. A single campaign can be scoped as a project. Creator fees, product samples and shipping are quoted separately.',
+  fee: 'Creator campaigns are part of our 3-Month Japan Growth Plan. A single campaign can be booked as a project. Creator fees, product samples and shipping are quoted separately.',
 }
 
 // ---- 比較（他社を名指ししない一般的な比較。断定を避ける）

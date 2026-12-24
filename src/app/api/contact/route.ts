@@ -83,11 +83,11 @@ function resolveFrom() {
 
 // 英語サイト（Faise Japan）の自動返信。フォームごとに「次に何が届くか」だけを変える
 const TOKYO_NEXT: Record<string, { subject: string; next: string }> = {
-  growth_call: { subject: 'We received your call request', next: 'Thank you for requesting a call with Haruto.\nWe will reply within 2 business days with times for your 15-minute call.' },
-  video_review: { subject: 'We received your product', next: 'Thank you for requesting a Japan growth review.\nWe will look at your product through the eyes of a Japanese shopper and reply within 2 business days.' },
+  growth_call: { subject: 'We received your message', next: 'Thank you for contacting Faise Japan.\nHaruto will read your message and reply within 2 business days.' },
   agency_partner: { subject: 'We received your message', next: 'Thank you for your interest in working with Faise Japan as an agency partner.\nHaruto will reply within 2 business days.' },
 }
-TOKYO_NEXT.article_scan = TOKYO_NEXT.video_review
+TOKYO_NEXT.video_review = TOKYO_NEXT.growth_call // 以前のフォーム（開いたままのページからの送信用）
+TOKYO_NEXT.article_scan = TOKYO_NEXT.growth_call
 const TOKYO_SIGN = `You can reply to this email if you would like to add anything.
 Privacy policy: ${SITE_URL}/en/faise-japan/privacy
 
@@ -103,8 +103,8 @@ function tokyoReply(name: string, formName: string) {
 
 // 通知メールの件名に使う種別名
 const TOKYO_FORMS: Record<string, string> = {
-  growth_call: '15分通話の申し込み',
-  video_review: '無料の Japan Growth Review 依頼',
+  growth_call: 'ご相談',
+  video_review: 'ご相談（旧フォーム）',
   agency_partner: '代理店パートナーの問い合わせ',
 }
 
@@ -167,7 +167,7 @@ function overviewReply(name: string) {
 Here is the 3-minute overview of Faise Japan you requested:
 ${SITE_URL}/downloads/faise-japan-overview.pdf
 
-If you would like to talk about your growth in Japan, request a 15-minute call with Haruto:
+If you would like to talk about your growth in Japan, send us a message:
 ${SITE_URL}/en/faise-japan#book
 
 ${TOKYO_SIGN}`,
@@ -202,8 +202,12 @@ export async function POST(req: NextRequest) {
     console.log('[contact] honeypot hit')
     return NextResponse.json({ success: true })
   }
-  // 英語サイトのフォームは、名前・メール・会社か商品の URL だけが必須。ほかは任意
-  if (tokyoForm && !isWebUrl(website)) {
+  // 英語サイトのフォーム：代理店は URL が必須。ご相談は URL が任意で、相談内容（以前のフォームなら URL）が必須
+  const isConsult = isArticleScan || (!!tokyoForm && tokyoForm !== 'agency_partner')
+  if ((website || !isConsult) && (tokyoForm || isArticleScan) && !isWebUrl(website)) {
+    return NextResponse.json({ error: '必須項目を入力してください' }, { status: 400 })
+  }
+  if (isConsult && !website && !text(body.challenge)) {
     return NextResponse.json({ error: '必須項目を入力してください' }, { status: 400 })
   }
 
@@ -212,10 +216,8 @@ export async function POST(req: NextRequest) {
   }
   if (isOverviewPdf) {
     // 資料請求は名前とメールだけ
-  } else if (tokyoForm) {
+  } else if (tokyoForm || isArticleScan) {
     // 上で確認済み
-  } else if (isArticleScan) {
-    if (!isWebUrl(website)) return NextResponse.json({ error: '必須項目を入力してください' }, { status: 400 })
   } else if (!message && !isJapanLaunch) {
     return NextResponse.json({ error: '必須項目を入力してください' }, { status: 400 })
   }
@@ -225,11 +227,11 @@ export async function POST(req: NextRequest) {
   const source = sourceLines(body, fromPage, pageUrl)
   const subject = (
     tokyoForm
-      ? `【Faise Japan・英語】${TOKYO_FORMS[tokyoForm]}：${name} 様（${new URL(website).hostname}）`
+      ? `【Faise Japan・英語】${TOKYO_FORMS[tokyoForm]}：${name} 様${website ? `（${new URL(website).hostname}）` : ''}`
       : isOverviewPdf
       ? `【資料請求・英語】${company || name} 様が Faise Japan の3分資料（PDF）を請求`
       : isArticleScan
-      ? `【無料レビュー・記事】${name} 様より（${articleSlug || fromPage}）`
+      ? `【Faise Japan・英語】ご相談（記事）：${name} 様より（${articleSlug || fromPage}）`
       : isJapanLaunch
         ? `【Japan Launch${isEnglish ? '・英語' : ''}】${company || name} 様より Japan Fit Check のお申し込み`
         : `【無料相談${isClinic ? '・美容クリニック' : ''}${isEnglish ? '・英語' : ''}】${company || name} 様よりお問い合わせ`
@@ -245,14 +247,11 @@ export async function POST(req: NextRequest) {
         '',
         `お名前: ${name}`,
         `メールアドレス: ${email}`,
-        `${tokyoForm === 'video_review' ? '商品URL' : 'Webサイト'}: ${website}`,
-        ...(tokyoForm !== 'agency_partner'
-          ? [`日本での販売状況: ${orBlank(body.selling, 80)}`, `日本マーケティング予算（月・広告費と外注費を含む総額）: ${orBlank(body.budget, 80)}`]
-          : []),
+        `Webサイト: ${website || '未記入'}`,
         `興味のあるプラン: ${oneLine(body.plan, 80) || '指定なし'}`,
         `押したボタン: ${oneLine(body.cta, 120) || '不明'}`,
         '',
-        tokyoForm === 'agency_partner' ? 'クライアントが日本で必要としていること:' : '課題:',
+        tokyoForm === 'agency_partner' ? 'クライアントが日本で必要としていること:' : 'ご相談内容:',
         block(body.challenge),
       ].join('\n')
     : isOverviewPdf
@@ -268,14 +267,14 @@ export async function POST(req: NextRequest) {
       ].join('\n')
     : isArticleScan
     ? [
-        '問い合わせ種別: 無料の Japan Growth Review 依頼（英語ガイド記事）',
+        '問い合わせ種別: ご相談（英語ガイド記事）',
         'フォーム: article_scan',
         `記事スラッグ: ${articleSlug || '不明'}`,
         ...source,
         '',
         `お名前: ${name}`,
         `メールアドレス: ${email}`,
-        `ブランド・商品URL: ${website}`,
+        `Webサイト: ${website || '未記入'}`,
         '',
         'メッセージ:',
         block(body.challenge || message),

@@ -20,15 +20,11 @@ function Illustrative({ p, sizes, className }: { p: Photo; sizes: string; classN
 export default function CaseVisual({ visual, className = '', sizes = '100vw' }: { visual: Visual; className?: string; sizes?: string }) {
   if (visual === 'goal') return <Illustrative p={photos.gadget} sizes={sizes} className={className} />
   if (visual === 'cpa') return <Illustrative p={photos.power} sizes={sizes} className={className} />
+  // Luxora：代表から受け取った店舗の画像。横長のまま全体を見せる（枠の縦横比は使わない）
   if (visual === 'revenue')
     return (
       <div className={`relative overflow-hidden bg-sand ${className}`}>
-        <div className="absolute left-[12%] top-[11%] aspect-[16/10] w-[100%] shadow-[0_24px_60px_rgba(21,21,21,.22)]">
-          <Image src={IMG('store-catalog')} alt="The Luxora online store in Japanese" fill sizes={sizes} className="object-cover object-left-top" />
-        </div>
-        <div className="absolute -bottom-[14%] left-[5%] aspect-[640/1313] w-[25%] overflow-hidden shadow-[0_20px_50px_rgba(21,21,21,.35)]">
-          <Image src={IMG('store-mobile')} alt="A Luxora product page on a phone" fill sizes="30vw" className="object-cover object-top" />
-        </div>
+        <Image src="/images/tokyo/luxora-store-home.webp" alt="Luxora online store design with the headline Doctor-Developed Skincare above a row of skincare products" width={1673} height={940} sizes={sizes} className="h-auto w-full" />
       </div>
     )
   if (visual === 'product') {

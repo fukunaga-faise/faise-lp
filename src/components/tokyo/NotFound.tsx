@@ -14,7 +14,7 @@ export default function NotFound() {
             <h1 className="t-h2">We couldn’t find that page.</h1>
             <p className="t-lead mt-6 max-w-[28em] text-mute">It may have moved or no longer exist. Try one of these instead.</p>
             <Button href={BOOK_HREF} id="404_book" placement="404" className="mt-8">
-              Book a 15-minute call
+              Contact us
             </Button>
           </div>
           <div className="lg:col-span-6">

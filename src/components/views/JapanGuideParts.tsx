@@ -2,7 +2,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import Header from '@/components/tokyo/Header'
 import { Breadcrumb } from '@/components/tokyo/SubPage'
-import { BOOK_HREF, BRAND, IMG, LP_PATH, VIDEO_HREF, casePath } from '@/lib/faise-tokyo'
+import { BOOK_HREF, BRAND, IMG, LP_PATH, casePath } from '@/lib/faise-tokyo'
 import { GUIDE_AUTHOR, GUIDE_BASE, guideImage, type GuideImageKey } from '@/lib/japan-guides'
 import { FOUNDER_LINKEDIN_URL } from '@/lib/site'
 
@@ -23,10 +23,10 @@ export function GuideBreadcrumb({ current }: { current?: string }) {
 export function FitCheckBox() {
   return (
     <div className="mt-20 bg-accent px-6 py-10 text-white md:px-12 md:py-14">
-      <h2 className="text-[clamp(26px,3vw,40px)] font-head leading-[1.1]">How does your product read in Japan?</h2>
-      <p className="mt-4 max-w-[38em] text-[17px] leading-[1.6] text-white/90">Send us a product page. We’ll reply within 2 business days with a free Japan growth review from our Tokyo team.</p>
+      <h2 className="text-[clamp(26px,3vw,40px)] font-head leading-[1.1]">Planning to sell in Japan?</h2>
+      <p className="mt-4 max-w-[38em] text-[17px] leading-[1.6] text-white/90">Tell us about your brand and what you’d like to do. Our Tokyo team replies within 2 business days.</p>
       <div className="mt-7 flex flex-wrap gap-x-8 gap-y-3 text-[16px] font-medium">
-        <Link href={VIDEO_HREF} className="underline underline-offset-[6px]">Get a free growth review →</Link>
+        <Link href={BOOK_HREF} className="underline underline-offset-[6px]">Contact us →</Link>
         <Link href={LP_PATH} className="underline underline-offset-[6px]">See how Faise Japan works →</Link>
       </div>
     </div>

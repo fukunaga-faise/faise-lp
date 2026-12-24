@@ -39,7 +39,7 @@ export default function Page({ params }: { params: { slug: string } }) {
       <PageEvent event="case_study_view" id={c.slug} />
       {c.visual !== 'none' && (
         <div className={`${wrap} pt-10 md:pt-16`}>
-          <CaseVisual visual={c.visual} className={c.visual === 'product' ? 'aspect-square md:aspect-[4/3]' : 'aspect-[4/3] md:aspect-[16/9]'} />
+          <CaseVisual visual={c.visual} className={c.visual === 'product' ? 'aspect-square md:aspect-[4/3]' : c.visual === 'revenue' ? '' : 'aspect-[4/3] md:aspect-[16/9]'} />
         </div>
       )}
       <Block title="Results">
