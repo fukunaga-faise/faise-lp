@@ -44,12 +44,9 @@ const CATS = { photo: 'Product photography & brand films', ads: 'Paid social ad 
 export function CreativePortfolio() {
   const H = 'h-[400px] md:h-[560px]'
   const tiles: Tile[] = [
-    ...real('ad-portrait', `${H} aspect-[2/3]`, 'Vertical ad', CATS.ads),
-    ...real('mobile', `${H} aspect-[640/1313]`, 'Mobile product page', CATS.pages),
-    ...real('store', 'h-[220px] md:h-[400px] aspect-[16/10]', 'Product page in Japanese', CATS.loc),
-    ...real('texture', 'h-[300px] md:h-[400px] aspect-square', 'Product page image', CATS.ads),
-    ...real('store-list', 'h-[200px] md:h-[400px] aspect-[1673/940]', 'Online store', CATS.pages),
-    ...real('ad-howto', 'h-[300px] md:h-[400px] aspect-square', 'How-to creative', CATS.ads),
+    ...real('ads', 'h-[240px] md:h-[420px] aspect-[1249/510]', 'Ads shot and run by our team', CATS.ads),
+    ...real('store-list', 'h-[240px] md:h-[420px] aspect-[1673/940]', 'Online store', CATS.pages),
+    ...real('texture', 'h-[240px] md:h-[420px] aspect-square', 'Product page image', CATS.loc),
     ...(PREVIEW
       ? [
           { work: ph('video-2', CATS.ugc, 242, 430), box: `${H} aspect-[9/16]` },

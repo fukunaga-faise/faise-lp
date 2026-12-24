@@ -1,14 +1,15 @@
 import Image from 'next/image'
 import TrackedAnchor from '@/components/TrackedAnchor'
-import { CASES_PATH, casePath, lpCases, luxora, makuake, type CaseStudy } from '@/lib/faise-tokyo'
-import { PREVIEW } from '@/lib/preview'
+import { CASES_PATH, casePath, crowdfunding, lpCases, luxora, makuake, type CaseStudy } from '@/lib/faise-tokyo'
 import Backdrop, { backdropHost } from './Backdrop'
 import CaseVisual from './CaseVisual'
-import { MissingSlot, PlaceholderTag } from './Placeholder'
+import CrowdfundingResult from './CrowdfundingResult'
+import Figures from './Figures'
+import { MissingSlot } from './Placeholder'
 import { Head, TextLink, keepHyphens, pad, wrap } from './ui'
 import Zoom from './Zoom'
 
-// 実績。Luxora を主役に大きく、次に Makuake の実績画面、その下にほかの3件。
+// 実績。Luxora を主役に大きく、次に Makuake、その下にほかの4件。
 // 数字は src/lib/faise-tokyo.ts だけに置く。Makuake の画面写真は実物で、押すと原本が開く。
 
 // 前→後の比較。棒の長さは実際の値の比率
@@ -67,82 +68,67 @@ function LuxoraFeature() {
   )
 }
 
+// Makuake：¥32.4M の案件を主役に大きく、もう1件は実績画面つきで小さく続ける
 function MakuakeFeature() {
+  const c = crowdfunding
   const m = makuake
   return (
-    <article id="makuake" data-anchor className="grid gap-6 border-t-2 border-ink pt-8 md:pt-10 lg:grid-cols-[minmax(0,8fr)_minmax(0,4fr)] lg:items-center lg:gap-12">
-      <Zoom item={m.evidence} label="View the original campaign page">
-        <span className="block overflow-hidden bg-ink">
-          <Image src={m.shot.src} alt={m.evidence.alt} width={m.shot.w} height={m.shot.h} sizes="(min-width: 1024px) 66vw, 100vw" quality={85} className="h-auto w-full" />
-        </span>
-      </Zoom>
-      <div>
-        <p className="text-[15px] font-semibold text-accent-deep">{m.eyebrow}</p>
-        <h3 className="mt-2 font-head text-[clamp(32px,3.3vw,50px)] leading-[0.99]">{keepHyphens(m.headline)}</h3>
-        <dl className="mt-6 border-t border-ink">
-          {m.kpis.map((k) => (
-            <div key={k.label} className="flex items-baseline justify-between gap-4 border-b border-line py-3">
-              <dt className="text-[16px] text-mute">{k.label}</dt>
-              <dd className="text-[26px] font-bold tracking-[-0.03em]">{k.value}</dd>
-            </div>
-          ))}
-        </dl>
-        <p className="mt-3 text-[14px] leading-[1.5] text-mute">{m.caption}</p>
-        <MissingSlot id="makuake-role" className="mt-4">Scope of work and campaign URL to be added.</MissingSlot>
+    <article id="makuake" data-anchor>
+      <p className="text-[15px] font-semibold text-accent-deep">{c.eyebrow}</p>
+      <h3 className="mt-2 max-w-[15em] font-head text-[clamp(34px,4.4vw,68px)] leading-[0.98]">{keepHyphens(c.headline)}</h3>
+      <p className="t-lead mt-4 max-w-[38em] text-mute">{c.sub}</p>
+      <CrowdfundingResult className="mt-8 md:mt-10" />
+      <h4 className="t-h3 mt-9 md:mt-10">What we ran</h4>
+      <ul className="mt-5 grid border-t-2 border-ink md:grid-cols-3 md:gap-10">
+        {c.ran.map((r) => (
+          <li key={r.title} className="border-b border-line py-5 md:border-b-0">
+            <p className="text-[19px] font-bold leading-[1.2] tracking-[-0.02em]">{r.title}</p>
+            <p className="mt-2 text-[16px] leading-[1.45] text-mute">{r.body}</p>
+          </li>
+        ))}
+      </ul>
+      <TextLink href={casePath('translation-earbuds')} id="read_translation-earbuds" placement="selected_work" className="mt-3">Read the Makuake case</TextLink>
+
+      <div className="mt-10 grid gap-6 border-t border-ink pt-8 md:mt-12 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:items-center md:gap-10">
+        <Zoom item={m.evidence} label="View the original campaign page">
+          <span className="block overflow-hidden bg-ink">
+            <Image src={m.shot.src} alt={m.evidence.alt} width={m.shot.w} height={m.shot.h} sizes="(min-width: 768px) 42vw, 100vw" quality={85} className="h-auto w-full" />
+          </span>
+        </Zoom>
+        <div>
+          <p className="text-[15px] font-semibold text-accent-deep">Another Makuake campaign</p>
+          <h4 className="t-h3 mt-2">{keepHyphens(m.headline)}</h4>
+          <dl className="mt-4 flex flex-wrap gap-x-10 gap-y-3">
+            {m.kpis.map((k) => (
+              <div key={k.label}>
+                <dt className="text-[15px] text-mute">{k.label}</dt>
+                <dd className="text-[22px] font-bold tracking-[-0.03em]">{k.value}</dd>
+              </div>
+            ))}
+          </dl>
+          <p className="mt-3 text-[14px] leading-[1.5] text-mute">{m.caption}</p>
+          <MissingSlot id="makuake-role" className="mt-4">Scope of work and campaign URL to be added.</MissingSlot>
+        </div>
       </div>
     </article>
   )
 }
 
-// 配信した広告の実物が届くまでの見え方：プレビューは仮素材、公開版は数字だけの面
-function CreatorAdsVisual({ className }: { className: string }) {
-  if (!PREVIEW)
-    return (
-      <div className={`flex flex-col justify-end bg-ink p-5 text-white md:p-6 ${className}`}>
-        <p className="t-num text-[clamp(64px,6vw,92px)]">50M+</p>
-        <p className="mt-3 text-[17px] font-semibold">views on creator posts</p>
-      </div>
-    )
-  return (
-    <div className={`relative flex gap-1.5 bg-sand ${className}`}>
-      {[1, 2, 3].map((n) => (
-        <div key={n} className="relative flex-1 overflow-hidden"><Image src={`/placeholders/video-${n}.webp`} alt="" fill sizes="16vw" className="object-cover" /></div>
-      ))}
-      <span className="absolute left-2 top-2"><PlaceholderTag /></span>
-    </div>
-  )
-}
-
-const slots: Record<string, string> = {
-  cyspera: 'Waiting for 3 to 5 creator posts and post insights.',
-  'power-station': 'Waiting for 3 to 5 real ad videos and the ad account screen.',
-  'translation-earbuds': 'Waiting for the campaign screen and real product images.',
-}
-function CaseCard({ c }: { c: CaseStudy }) {
+// ほかの4件：ブランド名は出さず、数字と担当した内容だけを見せる
+function CaseCard({ c, dark }: { c: CaseStudy; dark: boolean }) {
   const k = c.card!
-  const show = !k.held || PREVIEW
   return (
-    <li className="flex flex-col">
-      <TrackedAnchor href={casePath(c.slug)} ctaId={`work_${c.slug}`} ctaText={k.title} placement="selected_work" className="block">
-        {c.slug === 'power-station' ? <CreatorAdsVisual className="aspect-[4/3]" /> : <CaseVisual visual={c.visual} className="aspect-[4/3]" sizes="(min-width: 1024px) 32vw, 100vw" />}
+    <li id={c.slug} data-anchor className="flex flex-col">
+      <TrackedAnchor href={casePath(c.slug)} ctaId={`work_${c.slug}`} ctaText={k.title} placement="selected_work" className="flex md:min-h-[400px] lg:min-h-[420px]">
+        <Figures items={c.stats} dark={dark} card className="w-full" />
       </TrackedAnchor>
-      <p className="mt-4 text-[15px] font-semibold text-accent-deep">{k.title}</p>
-      {show ? (
-        <h3 className="mt-3">
-          <span className="t-num block text-[clamp(52px,4.6vw,72px)]">{k.value}</span>
-          <span className="mt-3 block text-[19px] font-semibold leading-[1.2] tracking-[-0.02em]">{keepHyphens(k.result)}</span>
-        </h3>
-      ) : (
-        <h3 className="mt-2 max-w-[13em] font-head text-[clamp(27px,2.3vw,34px)] leading-[1.04]">{keepHyphens(k.plain!)}</h3>
-      )}
-      {k.held && PREVIEW && <p className="mt-3"><PlaceholderTag>Figure not shown in the public version</PlaceholderTag></p>}
-      <p className="mt-4 text-[15px] font-semibold">What we delivered</p>
+      <p className="mt-5 text-[15px] font-semibold text-accent-deep">{k.title}</p>
+      <h3 className="mt-2 max-w-[16em] font-head text-[clamp(27px,2.5vw,38px)] leading-[1.04]">{keepHyphens(k.headline)}</h3>
+      <p className="mt-4 text-[15px] font-semibold">What we did</p>
       <ul className="mt-1 text-[16px] leading-[1.5] text-mute">
         {k.delivered.map((t) => <li key={t}>{keepHyphens(t)}</li>)}
       </ul>
-      {k.note && <p className="mt-2 text-[14px] leading-[1.45] text-mute">{k.note}</p>}
       <TextLink href={casePath(c.slug)} id={`read_${c.slug}`} placement="selected_work" className="mt-2 self-start">Read the case</TextLink>
-      <MissingSlot id={c.slug} className="mt-3">{slots[c.slug]}</MissingSlot>
     </li>
   )
 }
@@ -160,8 +146,8 @@ export default function SelectedWork() {
         <div className="mt-9 space-y-16 md:mt-12 md:space-y-24">
           <LuxoraFeature />
           <MakuakeFeature />
-          <ul className="grid gap-12 border-t-2 border-ink pt-8 md:pt-10 lg:grid-cols-3 lg:gap-8">
-            {lpCases.filter((c) => c.slug !== 'luxora').map((c) => <CaseCard key={c.slug} c={c} />)}
+          <ul className="grid gap-x-8 gap-y-14 border-t-2 border-ink pt-8 md:pt-10 md:grid-cols-2">
+            {lpCases.filter((c) => c.card).map((c, i) => <CaseCard key={c.slug} c={c} dark={i % 4 === 0 || i % 4 === 3} />)}
           </ul>
         </div>
       </div>

@@ -60,19 +60,19 @@ export const showreel = null as Video | null
 export const founderVideo = null as Video | null
 
 // ---- 実績（数字の元データ）
-export type Result = { value: string; title: string; detail: string; caseSlug: string; note?: string }
+export type Result = { value: string; title: string; detail: string; caseSlug: string }
 export const results: Result[] = [
   { value: '10×', title: 'Monthly e-commerce revenue', detail: 'From ¥3M to ¥30M per month in 12 months.', caseSlug: 'luxora' },
-  { value: '¥32.4M', title: 'Crowdfunding pre-sales', detail: 'AI translation earbuds in Japan. About $210K.', caseSlug: 'translation-earbuds' },
-  { value: '28%', title: 'Lower cost per acquisition', detail: 'Creator-led paid advertising.', caseSlug: 'power-station' },
-  { value: '10,000+', title: 'Skincare units sold', detail: 'Cyspera, within three months of launch.', caseSlug: 'cyspera', note: 'Sold through the Luxora store, so this overlaps with the first result.' },
+  { value: '¥32.4M', title: 'Raised on Makuake', detail: 'AI translation earbuds. 108× the funding goal, about $210K.', caseSlug: 'translation-earbuds' },
+  { value: '100M+', title: 'Views on 7 Instagram Reels', detail: 'K-beauty brand. #3 overall on Qoo10 Japan.', caseSlug: 'k-beauty-viral-reels' },
+  { value: '28%', title: 'Lower cost per acquisition', detail: 'Portable power station. Creator videos run as paid ads.', caseSlug: 'power-station' },
 ]
 
 // 英語トップの最初に出す3つの数字
 export const keyResults = [
   { id: 'sales', value: '10×', title: 'Monthly sales growth in one year', href: `${LP_PATH}#luxora` },
-  { id: 'cvr', value: '4.66×', title: 'Online store conversion rate', href: `${LP_PATH}#luxora` },
-  { id: 'makuake', value: '¥3.32M', title: 'Raised in Makuake pre-orders', href: `${LP_PATH}#makuake` },
+  { id: 'makuake', value: '¥32.4M', title: 'Raised on Makuake, 108× the goal', href: `${LP_PATH}#makuake` },
+  { id: 'views', value: '100M+', title: 'Views on 7 Instagram Reels', href: `${LP_PATH}#k-beauty-viral-reels` },
 ]
 
 // ---- Luxora（主役の事例）。10倍は代表提供の丸め値。数字だけを出し、推移は描かない
@@ -93,7 +93,24 @@ export const luxora = {
   bottom: 'The strategy covered the whole customer journey, not just advertising.',
 }
 
-// ---- Makuake：ゲーム機型モバイルバッテリー。AI 翻訳イヤホンとは別の案件。担当範囲と URL は未確認なので書かない
+// ---- Makuake の主役：AI 翻訳イヤホン（代表提供の資料の数字）。商品名・ブランド名・アカウント名・リンクは出さない（代表の指示）
+export const crowdfunding = {
+  eyebrow: 'AI hardware launch / AI translation earbuds',
+  headline: '¥32.4M raised on Makuake: 108×\u00a0the funding goal.',
+  sub: 'Makuake is Japan’s leading crowdfunding platform for new products.',
+  kpis: [
+    { value: '¥32.4M', label: 'raised on Makuake (about $210K)' },
+    { value: '108×', label: 'the funding goal' },
+    { value: '630', label: 'backers' },
+  ],
+  ran: [
+    { title: 'Makuake launch', body: 'Japan pre-sale campaign, end to end.' },
+    { title: 'Japanese Instagram', body: '400+ posts, 5,100+ followers.' },
+    { title: 'Localized store', body: 'The brand’s online store in Japanese.' },
+  ],
+}
+
+// ---- もう1件の Makuake：ゲーム機型モバイルバッテリー。上とは別の案件。担当範囲と URL は未確認なので書かない
 export const makuake = {
   eyebrow: 'Japan market entry / Consumer electronics',
   headline: '¥3.32M in pre-orders on Makuake.',
@@ -103,7 +120,7 @@ export const makuake = {
     { label: 'Funding goal', value: '¥100,000' },
   ],
   shot: { src: `${EV}makuake-gaming-power-bank.webp`, w: 1500, h: 583 },
-  caption: 'Actual Makuake campaign result for a gaming power bank. Completed campaign. Makuake is a Japanese crowdfunding platform.',
+  caption: 'Actual Makuake campaign result for a gaming power bank. Completed campaign.',
   evidence: {
     id: 'makuake', title: 'Gaming power bank: Makuake campaign', src: `${EV}makuake-gaming-power-bank-full.webp`, w: 1533, h: 700,
     alt: 'Completed Makuake campaign page in Japanese for a gaming power bank: ¥3,319,800 raised from 361 supporters, 3,319% of the goal',
@@ -123,15 +140,13 @@ const reel = (n: number, w: number, h: number, href: string | undefined, alt: st
   key: `reel-${n}`, title: 'Japanese creator campaign', category: 'Beauty & Skincare', img: `/images/japan-ninja/web/reel-${n}.webp`, w, h, alt, cleared: true, href,
 })
 export const work: Work[] = [
-  { key: 'texture', title: 'Product page creative', category: 'Beauty & Skincare', img: IMG('ad-texture'), w: 1000, h: 999, alt: 'Japanese product page creative for Cyspera: a close-up of cream on a woman’s cheek', cleared: true },
+  // ブランド名が写っている画像は使わない（Luxora だけ可。2026-12-25 代表の指示）
+  { key: 'ads', title: 'Ads shot and run by our team', category: 'Paid social ads', img: IMG('ads-in-house'), w: 1249, h: 510, alt: 'Japanese video ads made in-house for a personal gym, career services, a ramen shop, a beauty clinic and a dance school', cleared: true },
+  { key: 'ads-crop', title: 'Ads shot and run by our team', category: 'Paid social ads', img: IMG('ads-in-house-crop'), w: 752, h: 470, alt: 'Japanese video ads made in-house for a personal gym, career services, a ramen shop and a beauty clinic', cleared: true },
   { key: 'store-list', title: 'Online store', category: 'E-commerce', img: IMG('luxora-store-home'), w: 1673, h: 940, alt: 'Luxora online store design with the headline Doctor-Developed Skincare above a row of skincare products', cleared: true },
-  { key: 'store', title: 'E-commerce localization', category: 'Premium Skincare', img: IMG('store-product'), w: 1600, h: 1000, alt: 'Japanese product page for Cyspera on the Luxora online store, with subscription plans and pricing in yen', cleared: true, href: 'https://www.luxora.shop/products/cyspera-dark-spot-treatment' },
-  { key: 'mobile', title: 'Mobile product page', category: 'Premium Skincare', img: IMG('store-mobile'), w: 640, h: 1313, alt: 'The same Japanese product page on a phone', cleared: true },
-  { key: 'catalog', title: 'Online store', category: 'Beauty & Skincare', img: IMG('store-catalog'), w: 1600, h: 1000, alt: 'Product listing page of the Luxora online store in Japanese, with customer ratings', cleared: true, href: 'https://www.luxora.shop/collections/doctorscosme' },
-  { key: 'ad-portrait', title: 'Paid social creative', category: 'Beauty & Skincare', img: IMG('ad-portrait'), w: 800, h: 1200, alt: 'Vertical Japanese ad creative for Cyspera with price and call to action', cleared: true },
-  { key: 'ad-howto', title: 'Product education creative', category: 'Beauty & Skincare', img: IMG('ad-howto'), w: 640, h: 640, alt: 'Japanese creative explaining the three-step routine for Cyspera', cleared: true },
-  // reel-1 と reel-3 は元の投稿（DNFf_7izDul / DPe9jWiD1Tf）が見られなくなっているため、リンクも再生も付けない（2026-12-20 確認）
-  reel(2, 487, 781, 'https://www.instagram.com/reel/DTsDTtzk0-q/', 'A Japanese creator talking about a skincare product in an Instagram Reel with Japanese captions'),
+  { key: 'texture', title: 'Product page image', category: 'Beauty & Skincare', img: IMG('ad-texture'), w: 1000, h: 999, alt: 'Japanese product page image for the Luxora store: a close-up of cream on a woman’s cheek', cleared: true },
+  // reel-1 と reel-3 は元の投稿（DNFf_7izDul / DPe9jWiD1Tf）が見られなくなっているため、リンクも再生も付けない（2026-12-20 確認）。reel-2 は投稿先でブランド名が分かるため、リンクを付けない
+  reel(2, 487, 781, undefined, 'A Japanese creator talking about a skincare product in an Instagram Reel with Japanese captions'),
   reel(1, 327, 531, undefined, 'A Japanese creator showing how to apply a skincare product in an Instagram Reel'),
   reel(3, 495, 805, undefined, 'A Japanese creator speaking to camera outdoors in an Instagram Reel'),
 ]
@@ -153,11 +168,11 @@ export const challenges = {
 }
 
 // ---- 事例（LP・一覧・詳細ページで共通）
-export type Visual = 'revenue' | 'goal' | 'cpa' | 'product' | 'none'
+export type Visual = 'revenue' | 'goal' | 'cpa' | 'figures' | 'none'
 export type CaseStudy = {
   slug: string
   num?: string // LP に出す番号。なければ一覧ページだけ
-  card?: { title: string; value: string; result: string; delivered: string[]; note?: string; held?: boolean; plain?: string } // LP の実績欄。held：公開版では数字の代わりに plain を出す
+  card?: { title: string; headline: string; delivered: string[] } // LP の実績欄。大きな数字は stats の1つ目を使う
   name: string
   category: string
   origin?: string
@@ -180,12 +195,12 @@ const S = {
   ecom: { label: 'E-commerce & conversion', href: `${SERVICES_PATH}/japanese-localization` },
   paid: { label: 'Paid media', href: `${SERVICES_PATH}/japan-ads-management` },
   creators: { label: 'Creator & influencer marketing', href: INFLUENCER_PATH },
+  social: { label: 'Social media management', href: `${SERVICES_PATH}#social` },
   launch: { label: 'Press, PR & crowdfunding', href: `${SERVICES_PATH}/japan-pr-crowdfunding` },
 }
 export const cases: CaseStudy[] = [
   {
     slug: 'luxora', num: '01',
-    card: { title: 'Luxora', value: '10×', result: 'monthly sales', delivered: [] },
     name: 'Luxora', category: 'E-commerce / Beauty',
     headline: 'From ¥3M to ¥30M in monthly e-commerce revenue.',
     stats: [{ value: '10×', label: 'monthly sales, ¥3M to ¥30M in 12 months' }, { value: '4.66×', label: 'conversion rate, 0.65% to 3.03%' }],
@@ -203,16 +218,16 @@ export const cases: CaseStudy[] = [
       { title: 'LINE and email', body: 'Sent campaigns by customer segment to bring buyers back.' },
     ],
     role: 'Faise worked on the store, messaging, advertising and retention together, from acquisition through purchase.',
-    related: 'Cyspera, our skincare launch case, is sold through this store. The two results overlap and should not be added together.',
+    related: 'Some sales are counted in more than one of our case studies, so the results should not be added together.',
     services: [S.ecom, S.paid, S.creators], visual: 'revenue', workKeys: [],
     links: [{ label: 'Visit luxora.shop', href: 'https://www.luxora.shop/' }],
   },
   {
-    slug: 'power-station', num: '04',
-    card: { title: 'Creator-led advertising, consumer electronics', value: '28%', result: 'lower cost per acquisition', held: true, plain: 'Creator videos, run as paid ads.', delivered: ['Casting of 100+ Japanese creators', 'Paid social ads from the best videos'] },
+    slug: 'power-station', num: '03',
+    card: { title: 'Portable power station', headline: '100+ creators. 50M+ total views. 28% lower CPA.', delivered: ['Influencer casting: 100+ Japanese creators showing it in everyday life', 'Ad operations: top creator videos run as paid social ads'] },
     name: 'Portable power station', category: 'Consumer Electronics', origin: 'Mainland China',
-    headline: 'How Japanese creator content reduced acquisition costs by 28%.',
-    stats: [{ value: '100+', label: 'creators' }, { value: '50M+', label: 'total views' }, { value: '28%', label: 'lower CPA' }],
+    headline: '100+ creators. 50M+ total views. 28% lower CPA.',
+    stats: [{ value: '50M+', label: 'total views' }, { value: '38.1M', label: 'views on a single Reel' }, { value: '100+', label: 'Japanese creators cast' }, { value: '−28%', label: 'CPA compared with previous ads' }],
     summary: 'We cast Japanese creators who showed the product in everyday life, then turned their strongest videos into paid social ads.',
     meta: { title: 'Case Study: Portable Power Station, 100+ Japanese Creators and 28% Lower CPA | Faise Japan', description: 'How a portable power station brand used Japanese influencer marketing: 100+ creators, 50M+ total views, a 38.1M-view Reel, and creator videos run as ads that cut CPA by 28%.' },
     context: 'A portable power station brand from mainland China, advertising in Japan. The client is confidential.',
@@ -227,32 +242,88 @@ export const cases: CaseStudy[] = [
   },
   {
     slug: 'translation-earbuds', num: '02',
-    card: { title: 'AI translation earbuds, consumer electronics', value: '¥32.4M', result: 'in crowdfunding pre-sales', delivered: ['Crowdfunding pre-sale support', 'Japanese Instagram account', 'Store localization'] },
     name: 'AI translation earbuds', category: 'AI Hardware', origin: 'Mainland China',
-    headline: '¥32.4M in Japanese crowdfunding pre-sales.',
+    headline: '¥32.4M raised on Makuake: 108×\u00a0the funding goal.',
     stats: [{ value: '108×', label: 'the funding goal' }, { value: '630', label: 'backers' }, { value: '$210K', label: 'approx. in USD' }],
-    summary: 'We supported the Japan launch across three channels at once: a crowdfunding pre-sale, a Japanese Instagram account and a localized store.',
-    meta: { title: 'Case Study: AI Translation Earbuds Raised ¥32.4M in a Japanese Crowdfunding Pre-Sale | Faise Japan', description: 'How a gadget brand from mainland China launched AI translation earbuds in Japan: a crowdfunding pre-sale that raised ¥32.4M from 630 backers (108× the goal), a Japanese Instagram account and a localized store.' },
+    summary: 'We ran the Japan launch across three channels at once: a Makuake pre-sale, a Japanese Instagram account and a localized store.',
+    meta: { title: 'Makuake Case Study: AI Translation Earbuds Raised ¥32.4M, 108× the Goal | Faise Japan', description: 'How a gadget brand from mainland China launched AI translation earbuds in Japan: a Makuake crowdfunding pre-sale that raised ¥32.4M from 630 backers (108× the goal), a Japanese Instagram account and a localized store.' },
     context: 'A hardware brand from mainland China launching AI translation earbuds in Japan. The client is confidential.',
     challenge: 'Introduce a new kind of product to Japanese buyers, across several channels at the same time.',
-    strategy: 'Open with a pre-sale on a Japanese crowdfunding platform, supported by a Japanese Instagram account and a localized store.',
+    strategy: 'Open with a pre-sale on Makuake, Japan’s leading crowdfunding platform for new products, supported by a Japanese Instagram account and a localized store.',
     executed: [
-      { title: 'Crowdfunding pre-sale', body: 'Supported the Japan pre-sale campaign, which drew 630 backers.' },
+      { title: 'Makuake launch', body: 'Ran the Japan pre-sale campaign end to end. It drew 630 backers.' },
       { title: 'Instagram', body: 'Ran the brand’s Japanese account, with 400+ posts and 5,100+ followers.' },
       { title: 'Store localization', body: 'Localized the brand’s Japanese online store.' },
     ],
-    role: 'Faise supported the pre-sale, ran the Japanese Instagram account and localized the store.',
+    role: 'Faise ran the Makuake pre-sale end to end, ran the Japanese Instagram account and localized the store.',
     services: [S.launch, S.ecom], visual: 'goal', workKeys: [],
   },
   {
-    slug: 'cyspera', num: '03',
-    card: { title: 'Cyspera, skincare from Switzerland', value: '10,000+', result: 'units sold within three months of launch', held: true, plain: 'One team for the whole Japan launch.', delivered: ['Positioning and Japanese store', 'Ads and creator casting', 'Shipping to customers in Japan'], note: 'Sold through the Luxora store, so this overlaps with the Luxora result.' },
-    name: 'Cyspera by scientis', category: 'Skincare', origin: 'Switzerland',
+    slug: 'k-beauty-viral-reels', num: '04',
+    card: { title: 'K-beauty brand, viral marketing', headline: '100M+ views. #3 overall on Qoo10 Japan.', delivered: ['Ambassador casting: one entertainment creator', 'Content planning across 7 Instagram Reels'] },
+    name: 'K-beauty brand', category: 'Beauty / Viral marketing', origin: 'South Korea',
+    headline: '100M+ views. #3 overall on Qoo10 Japan.',
+    stats: [{ value: '100M+', label: 'total views across 7 Instagram Reels' }, { value: '#3', label: 'overall ranking on Qoo10 Japan' }, { value: '22.8M', label: 'views on a single Reel' }, { value: '7', label: 'Reels by one ambassador creator' }],
+    summary: 'We cast an entertainment creator, not a beauty specialist, as the brand’s ambassador in Japan, and planned a series of seven Instagram Reels.',
+    meta: { title: 'Case Study: K-Beauty Brand, 100M+ Views in Japan from 7 Instagram Reels | Faise Japan', description: 'How a K-beauty brand reached 100M+ views in Japan with one ambassador creator and 7 Instagram Reels, and ranked #3 overall on Qoo10 Japan. Casting and content planning by Faise Japan.' },
+    context: 'A Korean beauty brand selling in Japan, including on the marketplace Qoo10. The client is confidential.',
+    challenge: 'Get Japanese viewers to notice a beauty product without a standard review.',
+    strategy: 'Lead with entertainment. Pick a creator people already watch for fun, and let the product be learned while the story is being enjoyed.',
+    executed: [
+      { title: 'Creator selection', body: 'We cast an entertainment creator, not a beauty specialist, as the ambassador.' },
+      { title: 'Attention-grabbing hook', body: 'The first second pairs an odd visual with a cliffhanger line, so viewers keep watching.' },
+      { title: 'Unexpected demonstration', body: 'Not a standard review: the Reel talks about using the product on body skin, a use viewers didn’t expect.' },
+      { title: 'Entertainment-led communication', body: 'The creator’s humor carries the message.' },
+      { title: 'Repeated exposure', body: 'One creator across 7 Reels gave the audience many chances to meet the product.' },
+    ],
+    role: 'Faise handled ambassador casting and content planning.',
+    services: [S.creators], visual: 'figures', workKeys: [],
+  },
+  {
+    slug: 'makeup-creator-collaboration', num: '05',
+    card: { title: 'Korean makeup brand, brand building', headline: 'A Japanese creator advised on a new lip line.', delivered: ['Influencer casting for the brand’s promotions', 'Creator-led product collaboration', 'Japanese Instagram management'] },
+    name: 'Korean makeup brand', category: 'Beauty / Brand building', origin: 'South Korea',
+    headline: 'Beyond influencer marketing: a Japanese creator advised on a new lip line.',
+    stats: [{ value: '38K', label: 'followers on the Japanese Instagram account we manage' }, { value: '13K', label: 'likes on the creator collaboration Reel' }],
+    summary: 'We brought a Japanese creator into the brand and product conversation, and we run the brand’s official Japanese Instagram account.',
+    meta: { title: 'Case Study: Korean Makeup Brand, Creator-Led Product Collaboration in Japan | Faise Japan', description: 'How a Korean makeup brand worked with a Japanese creator as an advisor on a new lip line, with influencer casting and a 38K-follower Japanese Instagram account managed by Faise Japan.' },
+    context: 'A Korean makeup brand building its presence in Japan. The client is confidential.',
+    challenge: 'Go beyond influencer marketing, and bring Japanese creators into the brand and product conversation.',
+    strategy: 'Involve a Japanese creator in a new product as an advisor, and run the brand’s official Instagram account in Japan.',
+    executed: [
+      { title: 'Influencer casting', body: 'Selected Japanese creators for the brand’s promotions.' },
+      { title: 'Creator-led product collaboration', body: 'A Japanese creator gave input on a new lip line as an advisor. The brand developed the product; we brought the creator into the conversation.' },
+      { title: 'Japanese Instagram management', body: 'We run the brand’s official Instagram account in Japan.' },
+    ],
+    role: 'Faise handled creator casting, connected the creator with the brand, and runs the Japanese Instagram account.',
+    services: [S.creators, S.social], visual: 'figures', workKeys: [],
+  },
+  {
+    slug: 'seoul-clinic-japanese-patients', num: '06',
+    card: { title: 'Beauty clinic in Seoul, customer acquisition', headline: 'From 5–6 to 21 Japanese patients.', delivered: ['Japanese Instagram management', '5–7 Japanese creators visiting every month', 'Treatment stories told in Japanese'] },
+    name: 'Beauty clinic in Seoul', category: 'Beauty / Customer acquisition', origin: 'South Korea',
+    headline: 'From 5–6 to 21 Japanese patients.',
+    stats: [{ value: '21', label: 'Japanese patients, up from 5–6 (about 4×)' }, { value: '20K', label: 'followers on the clinic’s Japanese Instagram account' }, { value: '5–7', label: 'creator visits per month' }],
+    summary: 'We combine Japanese social media management with ongoing creator partnerships to bring Japanese patients to a clinic in Seoul.',
+    meta: { title: 'Case Study: Seoul Beauty Clinic, from 5–6 to 21 Japanese Patients | Faise Japan', description: 'How a beauty clinic in Seoul grew from 5–6 to 21 Japanese patients with a Japanese Instagram account and 5–7 Japanese creator visits every month, run by Faise Japan.' },
+    context: 'A beauty clinic in Seoul that treats visitors from Japan. The client is confidential.',
+    challenge: 'Bring more patients from Japan to a clinic in another country.',
+    strategy: 'Combine a Japanese Instagram account with ongoing creator partnerships, so people in Japan hear about the clinic in their own language.',
+    executed: [
+      { title: 'Japanese Instagram', body: 'We run the clinic’s Japanese account.' },
+      { title: 'Monthly creator casting', body: '5–7 Japanese creators visit the clinic every month.' },
+      { title: 'Treatment stories', body: 'Creators share their own experience in Japanese.' },
+    ],
+    role: 'Faise runs the Japanese Instagram account and casts the creators every month.',
+    services: [S.creators, S.social], visual: 'figures', workKeys: [],
+  },
+  {
+    slug: 'skincare-launch', name: 'Swiss skincare brand', category: 'Skincare', origin: 'Switzerland',
     headline: '10,000+ skincare units sold in Japan within three months.',
     stats: [{ value: '10,000+', label: 'units sold' }, { value: '3', label: 'months from launch' }],
     summary: 'We led the Japan launch of a Swiss skincare brand, from positioning and product pages to ads, creators and shipping.',
-    meta: { title: 'Case Study: Cyspera Sold 10,000+ Units in Japan in Three Months | Faise Japan', description: 'How Faise led the Japan launch of Cyspera by scientis: localization, a Japanese online store, in-house ads, Japanese influencers and fulfillment. 10,000+ units sold within three months.' },
-    context: 'Cyspera is a skincare brand from the Swiss company scientis.',
+    meta: { title: 'Case Study: Swiss Skincare Brand Sold 10,000+ Units in Japan in Three Months | Faise Japan', description: 'How Faise led the Japan launch of a Swiss skincare brand: localization, a Japanese online store, in-house ads, Japanese influencers and fulfillment. 10,000+ units sold within three months.' },
+    context: 'A skincare brand from Switzerland launching in Japan. The client is confidential.',
     challenge: 'Bring a Swiss skincare brand to Japanese consumers, with a message and product information written for them.',
     strategy: 'Run positioning, store, advertising and creators as one launch, with one team.',
     executed: [
@@ -263,9 +334,8 @@ export const cases: CaseStudy[] = [
       { title: 'Fulfillment', body: 'Managed shipping to customers in Japan for this launch.' },
     ],
     role: 'Faise led the launch in Japan across positioning, store, advertising, creators and shipping.',
-    related: 'Cyspera is sold through the Luxora store, so this result overlaps with the Luxora case. The two should not be added together.',
-    services: [S.ecom, S.creators, S.paid], visual: 'product', workKeys: ['store', 'ad-portrait', 'reel-1', 'texture', 'reel-2', 'ad-howto'],
-    links: [{ label: 'See the product page', href: 'https://www.luxora.shop/products/cyspera-dark-spot-treatment' }],
+    related: 'Some sales are counted in more than one of our case studies, so the results should not be added together.',
+    services: [S.ecom, S.creators, S.paid], visual: 'figures', workKeys: ['reel-2', 'reel-1', 'reel-3'],
   },
   {
     slug: 'ergonomic-chair', name: 'Ergonomic chair', category: 'Lifestyle', origin: 'Hong Kong',
@@ -289,7 +359,7 @@ export const cases: CaseStudy[] = [
 ]
 export const caseBySlug = (slug: string) => cases.find((c) => c.slug === slug)
 export const casePath = (slug: string) => `${CASES_PATH}/${slug}`
-// 事例一覧の順番：LP に出す4件（番号順）→ ほか
+// 事例一覧の順番：LP に出す6件（番号順、営業資料と同じ並び）→ ほか
 export const orderedCases = () => [...lpCases, ...cases.filter((c) => !c.num)]
 export const lpCases = cases.filter((c) => c.num).sort((a, b) => a.num!.localeCompare(b.num!))
 
@@ -303,11 +373,11 @@ export const founder = {
     'Today, I work directly with international founders and marketing teams to help them understand Japanese consumers, make better growth decisions, and execute locally.',
     'When you work with Faise, you have a direct line to me and a dedicated team in Tokyo.',
   ],
-  facts: ['Former Sony', 'Former Katana', 'Seven years living in the United States', 'Founder & CEO of Faise Inc.', '40+ clients supported'],
+  facts: ['Former Sony', 'Former Katana', 'Seven years living in the United States', 'Founder & CEO of Faise Inc.', '40+ brands supported'],
   career: [
     { period: '2025 – now', org: 'Faise Inc.', role: 'Founder & CEO' },
-    { period: '2023 – 2025', org: 'Katana Inc.', role: 'Marketing lead, including Immersive Fort Tokyo' },
-    { period: '2021 – 2023', org: 'Sony', role: 'Sales and in-store marketing' },
+    { period: '2023 – 2025', org: 'Katana Inc.', role: 'Executive Director of Marketing. Led the launch of Immersive Fort Tokyo' },
+    { period: '2021 – 2023', org: 'Sony', role: 'New business marketing, sales and retail marketing' },
   ],
 }
 // 前職の実績。Faise のクライアント実績ではないことを必ず併記する
@@ -320,19 +390,18 @@ export const founderExperience = {
     { value: '800+', label: 'influencers' },
     { value: '100M+', label: 'video views' },
   ],
-  media: 'Covered by international media, including Bloomberg.',
+  media: 'Covered by Bloomberg, South China Morning Post and The Japan Times.',
 }
 
 // ---- 提供内容
 export type Capability = { num: string; id: string; title: string; body: string; href: string; result?: { text: string; href: string } }
-const held = <T,>(v: T) => (PREVIEW ? v : undefined)
 export const capabilities: Capability[] = [
   { num: '01', id: 'strategy', title: 'Japan Growth Strategy', body: 'Market positioning, competitor research, channel selection, and growth planning.', href: `${SERVICES_PATH}#strategy` },
   { num: '02', id: 'creators', title: 'Creator & Influencer Marketing', body: 'Creator sourcing, casting, negotiation, campaign management, and content licensing coordination.', href: INFLUENCER_PATH, result: { text: '50M+ views', href: casePath('power-station') } },
-  { num: '03', id: 'paid-media', title: 'Paid Media', body: 'Meta, Google, TikTok, and performance optimization based on the agreed channel scope.', href: `${SERVICES_PATH}/japan-ads-management`, result: held({ text: '28% lower CPA', href: casePath('power-station') }) },
-  { num: '04', id: 'creative', title: 'Creative Production', body: 'Japanese-first concepts, short-form video, UGC, photography, and advertising creatives.', href: `${SERVICES_PATH}/japan-ads-management`, result: held({ text: '10,000+ units sold', href: casePath('cyspera') }) },
+  { num: '03', id: 'paid-media', title: 'Paid Media', body: 'Meta, Google, TikTok, and performance optimization based on the agreed channel scope.', href: `${SERVICES_PATH}/japan-ads-management`, result: { text: '28% lower CPA', href: casePath('power-station') } },
+  { num: '04', id: 'creative', title: 'Creative Production', body: 'Japanese-first concepts, short-form video, UGC, photography, and advertising creatives.', href: `${SERVICES_PATH}/japan-ads-management`, result: { text: '100M+ views on 7 Reels', href: casePath('k-beauty-viral-reels') } },
   { num: '05', id: 'ecommerce', title: 'E-commerce & Conversion', body: 'Product pages, landing pages, localization, and conversion rate optimization.', href: `${SERVICES_PATH}/japanese-localization`, result: { text: '10× monthly sales, 4.66× conversion', href: casePath('luxora') } },
-  { num: '06', id: 'social', title: 'Social Media Management', body: 'Content strategy, production, publishing, and performance reporting.', href: `${SERVICES_PATH}#social`, result: { text: '400+ posts for one brand', href: casePath('ergonomic-chair') } },
+  { num: '06', id: 'social', title: 'Social Media Management', body: 'Content strategy, production, publishing, and performance reporting.', href: `${SERVICES_PATH}#social`, result: { text: '38K followers on one brand’s Japanese account', href: casePath('makeup-creator-collaboration') } },
 ]
 
 export const model = {
@@ -433,7 +502,7 @@ export const company = [
 
 // ---- 確認待ちの項目（画面には出さない。確認できたら上のデータへ反映する）
 // 1. Luxora：¥3M→¥30M の起点の月
-// 2. Luxora と Cyspera：Cyspera 10,000 個のうち Luxora 経由の割合
+// 2. Luxora とスキンケアの日本展開の事例：10,000 個のうち Luxora 経由の割合
 // 3. 40+：代表紹介は依頼（2026-12-20）どおり「40+ clients supported」。ほかのページは公開済みの「40+ product launches」のまま。数え方の定義は未確認
 // 4. インフルエンサー：5,000+ はネットワークの人数。依頼文の「500名以上」は実際に起用した人数か
 // 5. Seoul Aesthetic Clinic：依頼文は月 6→32件・売上2.5倍、営業資料は 5–6→21人・約4倍。一致しないため未掲載

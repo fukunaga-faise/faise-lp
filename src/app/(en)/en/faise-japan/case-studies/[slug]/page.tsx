@@ -1,6 +1,8 @@
 import Image from 'next/image'
 import { notFound } from 'next/navigation'
 import CaseVisual from '@/components/tokyo/CaseVisual'
+import CrowdfundingResult from '@/components/tokyo/CrowdfundingResult'
+import Figures from '@/components/tokyo/Figures'
 import PageEvent from '@/components/tokyo/PageEvent'
 import SubPage, { Block, LinkRows, Stats, Steps, caseLinks, subPageMetadata } from '@/components/tokyo/SubPage'
 import { Button, TextLink, wrap } from '@/components/tokyo/ui'
@@ -22,7 +24,7 @@ export default function Page({ params }: { params: { slug: string } }) {
   const c = caseBySlug(params.slug)
   if (!c) notFound()
   const url = `${SITE_URL}${casePath(c.slug)}`
-  const ld = [{ '@type': 'Article', '@id': `${url}#article`, headline: c.headline, description: c.meta.description, url, mainEntityOfPage: url, inLanguage: 'en', dateModified: '2026-12-20', author: { '@id': ORG_ID }, publisher: { '@id': ORG_ID } }]
+  const ld = [{ '@type': 'Article', '@id': `${url}#article`, headline: c.headline, description: c.meta.description, url, mainEntityOfPage: url, inLanguage: 'en', dateModified: '2026-12-25', author: { '@id': ORG_ID }, publisher: { '@id': ORG_ID } }]
   const creative = c.workKeys.map(workItem).filter((w) => w !== undefined)
   return (
     <SubPage
@@ -39,13 +41,18 @@ export default function Page({ params }: { params: { slug: string } }) {
       <PageEvent event="case_study_view" id={c.slug} />
       {c.visual !== 'none' && (
         <div className={`${wrap} pt-10 md:pt-16`}>
-          <CaseVisual visual={c.visual} className={c.visual === 'product' ? 'aspect-square md:aspect-[4/3]' : c.visual === 'revenue' ? '' : 'aspect-[4/3] md:aspect-[16/9]'} />
+          {c.visual === 'goal' ? <CrowdfundingResult /> : c.visual === 'figures' ? <Figures items={c.stats} dark /> : <CaseVisual visual={c.visual} className={c.visual === 'revenue' ? '' : 'aspect-[4/3] md:aspect-[16/9]'} />}
         </div>
       )}
-      <Block title="Results">
-        <Stats items={c.stats} />
-        {c.related && <p className="mt-8 max-w-[40em] text-[16px] text-mute">{c.related}</p>}
-      </Block>
+      {/* 上の大きな数字がそのまま結果の事例では繰り返さない */}
+      {c.visual === 'goal' || c.visual === 'figures' ? (
+        <div className={`${wrap} pb-14 pt-6 md:pb-24`}>{c.related && <p className="max-w-[40em] text-[16px] text-mute">{c.related}</p>}</div>
+      ) : (
+        <Block title="Results">
+          <Stats items={c.stats} />
+          {c.related && <p className="mt-8 max-w-[40em] text-[16px] text-mute">{c.related}</p>}
+        </Block>
+      )}
       <section className="bg-paper py-14 md:py-24">
         <div className={`${wrap} grid gap-10 lg:grid-cols-3 lg:gap-12`}>
           {[

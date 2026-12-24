@@ -46,17 +46,14 @@ export function GuideFigure({ img, caption, priority = false }: { img: GuideImag
   )
 }
 
-// 事例：Cyspera（scientis）。LP と同じ事実だけを表示する
+// 事例：スイスのスキンケアブランド（ブランド名・商品写真は出さない）。LP と同じ事実だけを表示する
 export function CaseStudyBlock() {
   return (
-    <div className="mt-8 flex gap-6 border-y border-line py-7 md:gap-8">
-      <Image src="/images/japan-ninja/web/case-cyspera.webp" alt="Cyspera Intensive Pigment Corrector by scientis" width={302} height={800} className="h-auto w-[64px] shrink-0 self-center md:w-[76px]" />
-      <div>
-        <p className="text-[15px] text-mute">Case study: Cyspera by scientis, Switzerland</p>
-        <p className="mt-2 text-[22px] font-head leading-[1.25] !tracking-[-0.02em]">10,000+ skincare units sold within three months of launch in Japan</p>
-        <p className="mt-2 text-[16px] leading-[1.6] text-mute">Localization, the Japanese online store, ad creatives and campaigns, creators and fulfillment.</p>
-        <Link href={casePath('cyspera')} className="mt-3 inline-block text-[16px] font-medium text-accent underline underline-offset-4">Read the case study</Link>
-      </div>
+    <div className="mt-8 border-y border-line py-7">
+      <p className="text-[15px] text-mute">Case study: Swiss skincare brand</p>
+      <p className="mt-2 text-[22px] font-head leading-[1.25] !tracking-[-0.02em]">10,000+ skincare units sold within three months of launch in Japan</p>
+      <p className="mt-2 text-[16px] leading-[1.6] text-mute">Localization, the Japanese online store, ad creatives and campaigns, creators and fulfillment.</p>
+      <Link href={casePath('skincare-launch')} className="mt-3 inline-block text-[16px] font-medium text-accent underline underline-offset-4">Read the case study</Link>
     </div>
   )
 }

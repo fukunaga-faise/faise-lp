@@ -1,4 +1,5 @@
 import CaseVisual from '@/components/tokyo/CaseVisual'
+import Figures from '@/components/tokyo/Figures'
 import SubPage, { subPageMetadata } from '@/components/tokyo/SubPage'
 import { TextLink, keepHyphens, wrap } from '@/components/tokyo/ui'
 import { casePath, orderedCases } from '@/lib/faise-tokyo'
@@ -14,13 +15,13 @@ export default function Page() {
   const url = `${SITE_URL}${pages.cases.path}`
   const ld = [{ '@type': 'ItemList', '@id': `${url}#cases`, name: pages.cases.h1, itemListElement: cases.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.headline, url: `${SITE_URL}${casePath(c.slug)}` })) }]
   return (
-    <SubPage page={pages.cases} pageType="CollectionPage" ld={ld} lead="We have supported more than 40 product launches in Japan. These are the results we can share. Some clients ask us to keep their names confidential, so we describe the product instead.">
+    <SubPage page={pages.cases} pageType="CollectionPage" ld={ld} lead="We have supported more than 40 product launches in Japan. These are the results we can share. Most client names are kept confidential, so we describe the product instead.">
       <section className="bg-white py-14 md:py-24">
         <div className={`${wrap} space-y-16 md:space-y-24`}>
           {cases.map((c) => (
             <article key={c.slug} className="grid gap-8 lg:grid-cols-12 lg:gap-12">
-              {c.visual !== 'none' && <CaseVisual visual={c.visual} className={`lg:col-span-7 ${c.visual === 'product' ? 'aspect-square lg:aspect-[5/4]' : c.visual === 'revenue' ? 'lg:self-center' : 'aspect-[4/3] lg:aspect-[3/2]'}`} sizes="(min-width: 1024px) 58vw, 100vw" />}
-              <div className={c.visual === 'none' ? 'border-t-2 border-ink pt-8 lg:col-span-12' : 'lg:col-span-5 lg:self-end'}>
+              {c.visual === 'figures' ? <Figures items={c.stats} dark className="lg:col-span-7" /> : c.visual !== 'none' && <CaseVisual visual={c.visual} className={`lg:col-span-7 ${c.visual === 'revenue' || c.visual === 'goal' ? 'lg:self-center' : 'aspect-[4/3] lg:aspect-[3/2]'}`} sizes="(min-width: 1024px) 58vw, 100vw" />}
+              <div className={c.visual === 'none' ? 'border-t-2 border-ink pt-8 lg:col-span-12' : 'lg:col-span-5 lg:self-center'}>
                 <p className="text-[15px] text-mute">
                   {c.name}, {c.category}
                   {c.origin ? `. Brand from ${c.origin}` : ''}

@@ -1,6 +1,7 @@
 import Image from 'next/image'
-import { IMG, workItem, type Visual } from '@/lib/faise-tokyo'
+import type { Visual } from '@/lib/faise-tokyo'
 import { photos, type Photo } from '@/lib/tokyo-photos'
+import CrowdfundingResult from './CrowdfundingResult'
 
 // 写真を枠いっぱいに敷く
 export function PhotoFill({ p, sizes, priority = false, decorative = false }: { p: Photo; sizes: string; priority?: boolean; decorative?: boolean }) {
@@ -18,7 +19,7 @@ function Illustrative({ p, sizes, className }: { p: Photo; sizes: string; classN
   )
 }
 export default function CaseVisual({ visual, className = '', sizes = '100vw' }: { visual: Visual; className?: string; sizes?: string }) {
-  if (visual === 'goal') return <Illustrative p={photos.gadget} sizes={sizes} className={className} />
+  if (visual === 'goal') return <CrowdfundingResult compact className={className} />
   if (visual === 'cpa') return <Illustrative p={photos.power} sizes={sizes} className={className} />
   // Luxora：代表から受け取った店舗の画像。横長のまま全体を見せる（枠の縦横比は使わない）
   if (visual === 'revenue')
@@ -27,20 +28,5 @@ export default function CaseVisual({ visual, className = '', sizes = '100vw' }: 
         <Image src="/images/tokyo/luxora-store-home.webp" alt="Luxora online store design with the headline Doctor-Developed Skincare above a row of skincare products" width={1673} height={940} sizes={sizes} className="h-auto w-full" />
       </div>
     )
-  if (visual === 'product') {
-    const page = workItem('mobile')
-    return (
-      <div className={`flex overflow-hidden bg-sand ${className}`}>
-        <div className="relative flex-1">
-          <Image src={IMG('product-cyspera')} alt="Cyspera Intensive Pigment Corrector by scientis, 50 g tube" fill sizes="40vw" className="object-cover" />
-        </div>
-        {page && (
-          <div className="relative flex-1">
-            <Image src={page.img} alt={page.alt} fill sizes={sizes} className="object-cover object-top" />
-          </div>
-        )}
-      </div>
-    )
-  }
   return null
 }

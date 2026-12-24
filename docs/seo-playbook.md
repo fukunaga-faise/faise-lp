@@ -17,7 +17,7 @@ At least one inquiry from an overseas brand every two days, through the contact 
    - P3 Choosing a marketing agency / partner in Japan (agency vs country manager, what to ask, how fees work)
    - P4 Localization & Japanese consumers (consumer behavior, PR, customer support, product-category launch guides)
 3. **Put the exact search phrase in the title and h1.** The first sentence of the body, and of each FAQ answer, gives the answer directly. Use h2 sections.
-4. **Add something other sites don't have.** Use Faise's own published experience: Luxora, Cyspera, the anonymized cases, 5,000+ creators, 9M+ combined followers, the genres. Never invent anything.
+4. **Add something other sites don't have.** Use Faise's own published experience: Luxora, the anonymized cases, 5,000+ creators, 9M+ combined followers, the genres. Never invent anything.
 5. **Every article ends by pointing to the next step**: the contact form ("contact us", /en/faise-japan#book; do not offer a 15-minute call or a free growth review, both were retired on 2026-12-24) or /en/faise-japan/services.
 6. **No thin mass content.** One genuinely useful page beats several thin ones (Google's scaled-content-abuse policy).
 7. **Be transparent about who, how and why.** The guide footer says AI-assisted, checked against official sources and our own work, written for overseas brands.
@@ -51,7 +51,7 @@ Based on an X article on AI-search site structure (a 3-page site rebuilt into ~2
   - /en/faise-japan/services/{japanese-localization, japan-pr-crowdfunding, japan-ads-management, amazon-japan-rakuten}
   - Data lives in src/lib/tokyo-pages.ts. exclusive-distribution-japan was retired and redirects (301) to /services.
 - Cases, one page each:
-  - /en/faise-japan/case-studies/{luxora, cyspera, translation-earbuds, power-station, ergonomic-chair}
+  - /en/faise-japan/case-studies/{luxora, translation-earbuds, power-station, k-beauty-viral-reels, makeup-creator-collaboration, seoul-clinic-japanese-patients, skincare-launch, ergonomic-chair}
   - Add a new case only when the user provides the facts.
 - People and trust pages:
   - /en/faise-japan/founder, for searches like "Haruto Fukunaga" and "Faise CEO".
@@ -69,8 +69,8 @@ Based on an X article on AI-search site structure (a 3-page site rebuilt into ~2
 ## Rules (always)
 - Only facts already published on the site. Never invent numbers, case studies, logos or testimonials.
 - No client company names, product brand names, logos or creator handles.
-  - Platform names like Makuake count too; write "a Japanese crowdfunding platform".
-  - Only Cyspera (scientis) and Luxora may be named.
+  - Makuake may be named (the user approved it on 2026-12-24). Never name the earbuds product, its brand, its Instagram handle or its store.
+  - Luxora is the only client or product brand that may be named on the English site (user decision, 2026-12-25). Describe every other case by category and country. Never link to a page or post that reveals the brand.
   - The anonymized cases already on the site (category, country, what Faise did, results) may be reused exactly as published.
 - Usable facts: 5,000+ Japanese influencers in the network; 9M+ combined followers; genres beauty, gadgets, travel, fashion, cooking, food, lifestyle, parenting, sports; 40+ product launches in Japan.
 - Prices are public now. Use only the ones in src/lib/faise-tokyo.ts, with "Media spend and creator fees are quoted separately." Never offer a revenue share.

@@ -168,7 +168,7 @@ function FounderSection() {
 const visuals: Record<string, { photo?: Photo; work?: string; pos?: string }> = {
   strategy: { photo: photos.desk },
   creators: { photo: photos.creator },
-  'paid-media': { work: 'ad-howto' },
+  'paid-media': { work: 'ads-crop' },
   creative: { photo: photos.crew },
   ecommerce: { work: 'store-list', pos: 'object-center sm:object-left' },
   social: { photo: photos.social },
