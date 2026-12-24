@@ -51,7 +51,7 @@ function TileImage({ t }: { t: WorkTile }) {
         })}
       </div>
     )
-  return <CasePhoto slug={t.slug} sizes={sizes} className={box} note="Illustrative image" />
+  return <CasePhoto slug={t.slug} sizes={sizes} className={box} note={null} />
 }
 
 const cta = 'inline-flex min-h-[44px] items-center gap-1.5 text-[16px] font-semibold underline decoration-ink/35 decoration-1 underline-offset-[6px] after:absolute after:inset-0 group-hover:text-accent-deep group-hover:decoration-accent'

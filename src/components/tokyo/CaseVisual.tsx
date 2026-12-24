@@ -9,12 +9,13 @@ export function PhotoFill({ p, sizes, priority = false, decorative = false }: { 
 }
 
 // 事例の写真。実際の店舗画面・商品・投稿があるものは実物を使う。
-// クライアント名が非公開で実物を出せない事例はイメージ写真を使い、顧客の商品だと誤解されないよう注記を画像の上に必ず出す。
-function Illustrative({ p, sizes, className, note = 'Illustrative image. Client is confidential.' }: { p: Photo; sizes: string; className: string; note?: string }) {
+// クライアント名が非公開で実物を出せない事例はイメージ写真を使い、顧客の商品だと誤解されないよう注記を画像の上に出す。
+// トップのカードだけは代表の指示（2026-12-24）で注記なし（note={null}）。事例ページと実績一覧の注記は残す。
+function Illustrative({ p, sizes, className, note = 'Illustrative image. Client is confidential.' }: { p: Photo; sizes: string; className: string; note?: string | null }) {
   return (
     <figure className={`relative overflow-hidden bg-sand ${className}`}>
       <PhotoFill p={p} sizes={sizes} />
-      <figcaption className="absolute bottom-0 left-0 bg-ink/80 px-3 py-1.5 text-[13px] text-white">{note}</figcaption>
+      {note && <figcaption className="absolute bottom-0 left-0 bg-ink/80 px-3 py-1.5 text-[13px] text-white">{note}</figcaption>}
     </figure>
   )
 }
@@ -32,7 +33,7 @@ function ClinicPhoto({ sizes, className }: { sizes: string; className: string })
 }
 
 // 数字の事例に添える写真。実物があるのは Rappoel Clinic とゲーム機型バッテリーだけで、ほかは注記付きのイメージ
-export function CasePhoto({ slug, sizes, className, note }: { slug: string; sizes: string; className: string; note?: string }) {
+export function CasePhoto({ slug, sizes, className, note }: { slug: string; sizes: string; className: string; note?: string | null }) {
   if (slug === 'seoul-clinic-japanese-patients') return <ClinicPhoto sizes={sizes} className={className} />
   // 実際の Makuake 画面の、商品が写っている左側
   if (slug === 'gaming-power-bank') return <div className={`relative overflow-hidden bg-ink ${className}`}><Image src={makuake.shot.src} alt={makuake.evidence.alt} fill sizes="(min-width: 1024px) 60vw, 180vw" quality={85} className="object-cover object-left" /></div>

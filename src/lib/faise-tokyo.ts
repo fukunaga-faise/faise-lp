@@ -369,7 +369,7 @@ export const orderedCases = () => [...lpCases, ...cases.filter((c) => !c.num)]
 export const lpCases = cases.filter((c) => c.num).sort((a, b) => a.num!.localeCompare(b.num!))
 
 // ---- LP の実績欄（Luxora の下に並べる8件）。数字と内容は上の事例データと同じもの。image は写真の種類：
-// 'posts' は実際のクリエイター投稿、指定なしは CasePhoto（Rappoel と Makuake の画面は実物、ほかは注記付きのイメージ）
+// 'posts' は実際のクリエイター投稿、指定なしは CasePhoto（Rappoel と Makuake の画面は実物、ほかはイメージ。トップでは注記なし）
 export type WorkTile = { slug: string; id: string; name: string; headline: string; body: string; kpi: { value: string; label: string }; image?: 'posts' }
 export const workTiles: WorkTile[] = [
   { slug: 'translation-earbuds', id: 'makuake', name: 'AI translation earbuds', headline: '108×\u00a0the funding goal on Makuake.', body: 'An unknown gadget brand needs proof before Japan will buy. We opened with a Makuake pre-sale, ran a Japanese Instagram account beside it, and localized the store so demand had somewhere to go after the campaign.', kpi: { value: '¥32.4M', label: 'raised from 630 backers' } },
