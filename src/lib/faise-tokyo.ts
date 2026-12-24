@@ -167,10 +167,11 @@ export const challenges = {
 }
 
 // ---- 事例（LP・一覧・詳細ページで共通）
-export type Visual = 'revenue' | 'goal' | 'cpa' | 'figures' | 'none'
+export type Visual = 'revenue' | 'goal' | 'figures' | 'none'
 export type CaseStudy = {
   slug: string
   num?: string // LP に出す番号。なければ一覧ページだけ
+  compare?: { label: string; pct: number }[] // 数字の横に置く比較の棒（以前を100とした割合）
   card?: { title: string; headline: string; delivered: string[] } // LP の実績欄。大きな数字は stats の1つ目を使う
   name: string
   category: string
@@ -223,12 +224,13 @@ export const cases: CaseStudy[] = [
   },
   {
     slug: 'power-station', num: '03',
-    card: { title: 'Portable power station', headline: '100+ creators. 50M+ total views. 28% lower CPA.', delivered: ['Influencer casting: 100+ Japanese creators showing it in everyday life', 'Ad operations: top creator videos run as paid social ads'] },
+    card: { title: 'Portable power station', headline: '28% lower CPA with creator-led ads.', delivered: ['Influencer casting: 100+ Japanese creators showing it in everyday life', 'Ad operations: top creator videos run as paid social ads'] },
     name: 'Portable power station', category: 'Consumer Electronics', origin: 'Mainland China',
-    headline: '100+ creators. 50M+ total views. 28% lower CPA.',
-    stats: [{ value: '50M+', label: 'total views' }, { value: '38.1M', label: 'views on a single Reel' }, { value: '100+', label: 'Japanese creators cast' }, { value: '−28%', label: 'CPA compared with previous ads' }],
+    headline: '28% lower CPA with creator-led ads.',
+    stats: [{ value: '−28%', label: 'cost per acquisition (CPA)' }, { value: '50M+', label: 'total views' }, { value: '38.1M', label: 'views on a single Reel' }, { value: '100+', label: 'Japanese creators cast' }],
+    compare: [{ label: 'Previous ads', pct: 100 }, { label: 'Creator-led ads', pct: 72 }],
     summary: 'We cast Japanese creators who showed the product in everyday life, then turned their strongest videos into paid social ads.',
-    meta: { title: 'Case Study: Portable Power Station, 100+ Japanese Creators and 28% Lower CPA | Faise Japan', description: 'How a portable power station brand used Japanese influencer marketing: 100+ creators, 50M+ total views, a 38.1M-view Reel, and creator videos run as ads that cut CPA by 28%.' },
+    meta: { title: 'Case Study: 28% Lower CPA in Japan with Creator-Led Ads, Portable Power Station | Faise Japan', description: 'How a portable power station brand cut CPA by 28% in Japan: 100+ Japanese creators, 50M+ total views, a 38.1M-view Reel, and the best creator videos run as paid social ads.' },
     context: 'A portable power station brand from mainland China, advertising in Japan. The client is confidential.',
     challenge: 'Show a technical product in everyday Japanese life, and improve on the brand’s existing ads.',
     strategy: 'Let creators show the product in use first. Then put media behind the best of those videos.',
@@ -237,7 +239,7 @@ export const cases: CaseStudy[] = [
       { title: 'Creator-led ads', body: 'Ran the best creator videos as paid social ads. CPA came in 28% below the brand’s previous ads.' },
     ],
     role: 'Faise handled creator casting and ad operations in Japan.',
-    services: [S.creators, S.paid], visual: 'cpa', workKeys: [],
+    services: [S.creators, S.paid], visual: 'figures', workKeys: [],
   },
   {
     slug: 'translation-earbuds', num: '02',

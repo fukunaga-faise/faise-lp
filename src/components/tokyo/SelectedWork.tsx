@@ -122,7 +122,7 @@ function CaseCard({ c, dark }: { c: CaseStudy; dark: boolean }) {
     <li id={c.slug} data-anchor className="flex flex-col">
       <TrackedAnchor href={casePath(c.slug)} ctaId={`work_${c.slug}`} ctaText={k.title} placement="selected_work" className="flex flex-col">
         <Illustrative p={casePhotos[c.slug]} sizes="(min-width: 768px) 50vw, 100vw" className="aspect-[3/2] w-full" />
-        <Figures items={c.stats} dark={dark} card className="w-full md:min-h-[330px]" />
+        <Figures items={c.stats} compare={c.compare} dark={dark} card className="w-full md:min-h-[330px]" />
       </TrackedAnchor>
       <p className="mt-5 text-[15px] font-semibold text-accent-deep">{k.title}</p>
       <h3 className="mt-2 max-w-[16em] font-head text-[clamp(27px,2.5vw,38px)] leading-[1.04]">{keepHyphens(k.headline)}</h3>

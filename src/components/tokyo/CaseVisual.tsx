@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import type { Visual } from '@/lib/faise-tokyo'
-import { photos, type Photo } from '@/lib/tokyo-photos'
+import type { Photo } from '@/lib/tokyo-photos'
 import CrowdfundingResult from './CrowdfundingResult'
 
 // 写真を枠いっぱいに敷く
@@ -20,7 +20,6 @@ export function Illustrative({ p, sizes, className }: { p: Photo; sizes: string;
 }
 export default function CaseVisual({ visual, className = '', sizes = '100vw' }: { visual: Visual; className?: string; sizes?: string }) {
   if (visual === 'goal') return <CrowdfundingResult compact className={className} />
-  if (visual === 'cpa') return <Illustrative p={photos.casePower} sizes={sizes} className={className} />
   // Luxora：代表から受け取った店舗の画像。横長のまま全体を見せる（枠の縦横比は使わない）
   if (visual === 'revenue')
     return (

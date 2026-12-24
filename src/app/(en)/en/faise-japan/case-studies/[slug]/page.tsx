@@ -44,7 +44,7 @@ export default function Page({ params }: { params: { slug: string } }) {
         <div className={`${wrap} pt-10 md:pt-16`}>
           {c.visual === 'goal' ? <CrowdfundingResult /> : c.visual === 'figures' ? <div className="lg:grid lg:grid-cols-2">
               <Illustrative p={casePhotos[c.slug]} sizes="(min-width: 1024px) 50vw, 100vw" className="aspect-[3/2] lg:order-2 lg:aspect-auto" />
-              <Figures items={c.stats} dark split />
+              <Figures items={c.stats} compare={c.compare} dark split />
             </div> : <CaseVisual visual={c.visual} className={c.visual === 'revenue' ? '' : 'aspect-[4/3] md:aspect-[16/9]'} />}
         </div>
       )}
