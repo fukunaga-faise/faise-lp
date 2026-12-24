@@ -1,9 +1,8 @@
 import Image from 'next/image'
 import TrackedAnchor from '@/components/TrackedAnchor'
-import { CASES_PATH, caseBySlug, casePath, luxora, makuake, workItem, workTiles, type WorkTile } from '@/lib/faise-tokyo'
+import { CASES_PATH, caseBySlug, casePath, luxora, workItem, workTiles, type WorkTile } from '@/lib/faise-tokyo'
 import { CasePhoto } from './CaseVisual'
 import { Button, Head, TextLink, keepHyphens, pad, wrap } from './ui'
-import Zoom from './Zoom'
 
 // 実績。Luxora を左40%・写真60%で大きく見せ、その下に残り8件を4列で並べる（スマホは1列）。
 // 数字は src/lib/faise-tokyo.ts だけに置く。
@@ -52,10 +51,7 @@ function TileImage({ t }: { t: WorkTile }) {
         })}
       </div>
     )
-  // 実際の Makuake 画面の、商品が写っている左側
-  if (t.image === 'campaign')
-    return <div className={`relative overflow-hidden bg-ink ${box}`}><Image src={makuake.shot.src} alt={makuake.evidence.alt} fill sizes="(min-width: 1024px) 45vw, (min-width: 640px) 90vw, 180vw" quality={85} className="object-cover object-left" /></div>
-  return <CasePhoto slug={t.slug!} sizes={sizes} className={box} note="Illustrative image" />
+  return <CasePhoto slug={t.slug} sizes={sizes} className={box} note="Illustrative image" />
 }
 
 const cta = 'inline-flex min-h-[44px] items-center gap-1.5 text-[16px] font-semibold underline decoration-ink/35 decoration-1 underline-offset-[6px] after:absolute after:inset-0 group-hover:text-accent-deep group-hover:decoration-accent'
@@ -67,21 +63,15 @@ function Tile({ t }: { t: WorkTile }) {
       <TileImage t={t} />
       <p className="mt-4 text-[15px] font-semibold leading-[1.3]">{t.name}</p>
       <h4 className="order-1 mt-4 font-head text-[25px] leading-[1.08] sm:order-none sm:mt-2 sm:text-[clamp(21px,1.75vw,27px)]">{keepHyphens(t.headline)}</h4>
-      <p className="order-1 mt-2 max-w-[32em] text-[16px] leading-[1.45] text-mute sm:order-none">{keepHyphens(t.body)}</p>
+      <p className="order-1 mt-2 max-w-[32em] text-[16px] leading-[1.5] text-mute sm:order-none sm:text-[15px]">{keepHyphens(t.body)}</p>
       <div className="mt-3 sm:mt-6">
         <p className="t-num text-[clamp(60px,19vw,84px)] text-accent sm:text-[clamp(46px,4.5vw,70px)]">{t.kpi.value}</p>
         <p className="mt-2.5 text-[15px] leading-[1.35] text-mute">{t.kpi.label}</p>
       </div>
       <div className="order-1 mt-2 sm:order-none sm:mt-3">
-        {t.slug ? (
-          <TrackedAnchor href={casePath(t.slug)} ctaId={`work_${t.slug}`} ctaText={t.name} placement="selected_work" className={cta}>
-            <span>View case<span className="sr-only">: {t.name}</span></span> <span aria-hidden="true">↗</span>
-          </TrackedAnchor>
-        ) : (
-          <Zoom item={makuake.evidence} label={null}>
-            <span className={cta}>View campaign <span aria-hidden="true">↗</span></span>
-          </Zoom>
-        )}
+        <TrackedAnchor href={casePath(t.slug)} ctaId={`work_${t.slug}`} ctaText={t.name} placement="selected_work" className={cta}>
+          <span>View case<span className="sr-only">: {t.name}</span></span> <span aria-hidden="true">↗</span>
+        </TrackedAnchor>
       </div>
     </li>
   )

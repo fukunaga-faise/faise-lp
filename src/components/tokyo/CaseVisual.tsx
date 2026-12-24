@@ -1,5 +1,5 @@
 import Image from 'next/image'
-import type { Visual } from '@/lib/faise-tokyo'
+import { makuake, type Visual } from '@/lib/faise-tokyo'
 import { casePhotos, type Photo } from '@/lib/tokyo-photos'
 import CrowdfundingResult from './CrowdfundingResult'
 
@@ -31,9 +31,11 @@ function ClinicPhoto({ sizes, className }: { sizes: string; className: string })
   )
 }
 
-// 数字の事例に添える写真。実物があるのは Rappoel Clinic だけで、ほかは注記付きのイメージ
+// 数字の事例に添える写真。実物があるのは Rappoel Clinic とゲーム機型バッテリーだけで、ほかは注記付きのイメージ
 export function CasePhoto({ slug, sizes, className, note }: { slug: string; sizes: string; className: string; note?: string }) {
   if (slug === 'seoul-clinic-japanese-patients') return <ClinicPhoto sizes={sizes} className={className} />
+  // 実際の Makuake 画面の、商品が写っている左側
+  if (slug === 'gaming-power-bank') return <div className={`relative overflow-hidden bg-ink ${className}`}><Image src={makuake.shot.src} alt={makuake.evidence.alt} fill sizes="(min-width: 1024px) 60vw, 180vw" quality={85} className="object-cover object-left" /></div>
   return <Illustrative p={casePhotos[slug]} sizes={sizes} className={className} note={note} />
 }
 export default function CaseVisual({ visual, className = '', sizes = '100vw' }: { visual: Visual; className?: string; sizes?: string }) {

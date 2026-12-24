@@ -2,6 +2,7 @@ import CaseVisual, { CasePhoto } from '@/components/tokyo/CaseVisual'
 import Figures from '@/components/tokyo/Figures'
 import SubPage, { subPageMetadata } from '@/components/tokyo/SubPage'
 import { TextLink, keepHyphens, wrap } from '@/components/tokyo/ui'
+import { caseDepth } from '@/lib/case-depth'
 import { casePath, orderedCases } from '@/lib/faise-tokyo'
 import { pages } from '@/lib/tokyo-pages'
 import { SITE_URL } from '@/lib/site'
@@ -28,6 +29,11 @@ export default function Page() {
                 </p>
                 <h2 className="mt-3 max-w-[16em] text-[clamp(32px,3.7vw,58px)] font-head leading-[0.98]">{keepHyphens(c.headline)}</h2>
                 <p className="mt-5 max-w-[36em] text-[17px] leading-[1.6] text-mute">{c.summary}</p>
+                <div className="mt-6 max-w-[36em] border-t border-line pt-5">
+                  <p className="text-[15px] font-semibold text-accent-deep">What you can take from it</p>
+                  <p className="mt-1.5 text-[18px] font-bold leading-[1.3] tracking-[-0.02em]">{caseDepth[c.slug].lessons[0].title}</p>
+                  <p className="mt-1.5 text-[16px] leading-[1.55] text-mute">{caseDepth[c.slug].lessons[0].body}</p>
+                </div>
                 {c.related && <p className="mt-4 max-w-[36em] text-[15px] leading-[1.55] text-mute">{c.related}</p>}
                 <TextLink href={casePath(c.slug)} id={`case_${c.slug}`} placement="cases_index" className="mt-6">
                   Read the case study

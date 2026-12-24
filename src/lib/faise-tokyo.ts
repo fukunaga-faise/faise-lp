@@ -345,7 +345,20 @@ export const cases: CaseStudy[] = [
       { title: 'Ads', body: 'Planned and ran Meta and Google ads.' },
     ],
     role: 'Faise ran all five areas.',
-    services: [S.ecom, S.creators, S.paid], visual: 'none', workKeys: [],
+    services: [S.ecom, S.creators, S.paid], visual: 'figures', workKeys: [],
+  },
+  // 担当範囲は未確認なので executed と role は空にしてある（ページにも出ない）。確認できたら書き足す
+  {
+    slug: 'gaming-power-bank', name: 'Gaming power bank', category: 'Consumer Electronics',
+    headline: '¥3.32M in pre-orders on Makuake: 3,319% of the goal.',
+    stats: [{ value: '¥3.32M', label: 'in pre-orders on Makuake' }, { value: '361', label: 'supporters' }, { value: '3,319%', label: 'of the ¥100,000 goal' }],
+    summary: 'A power bank that is also a retro game console found 361 paying supporters in Japan before general sale. Here is what the campaign shows, and what other gadget brands can use.',
+    meta: { title: 'Makuake Case Study: Gaming Power Bank, ¥3.32M in Pre-Orders | Faise Japan', description: 'What a completed Makuake campaign for a gaming power bank shows: ¥3,319,800 from 361 supporters, 3,319% of the goal, and lessons for overseas gadget brands launching in Japan.' },
+    context: 'A power bank with a built-in screen, buttons and 100 retro games, launched in Japan on Makuake. The campaign is completed.',
+    challenge: 'Stand out in a category where almost every product looks the same and competes on price.',
+    strategy: 'Launch where people look for new things, and lead with the one idea nobody else has.',
+    executed: [], role: '',
+    services: [S.launch, S.paid], visual: 'figures', workKeys: [],
   },
 ]
 export const caseBySlug = (slug: string) => cases.find((c) => c.slug === slug)
@@ -355,17 +368,17 @@ export const orderedCases = () => [...lpCases, ...cases.filter((c) => !c.num)]
 export const lpCases = cases.filter((c) => c.num).sort((a, b) => a.num!.localeCompare(b.num!))
 
 // ---- LP の実績欄（Luxora の下に並べる8件）。数字と内容は上の事例データと同じもの。image は写真の種類：
-// 'posts' は実際のクリエイター投稿、'campaign' は実際の Makuake 画面、指定なしは CasePhoto（Rappoel は実物、ほかは注記付きのイメージ）
-export type WorkTile = { slug?: string; id: string; name: string; headline: string; body: string; kpi: { value: string; label: string }; image?: 'posts' | 'campaign' }
+// 'posts' は実際のクリエイター投稿、指定なしは CasePhoto（Rappoel と Makuake の画面は実物、ほかは注記付きのイメージ）
+export type WorkTile = { slug: string; id: string; name: string; headline: string; body: string; kpi: { value: string; label: string }; image?: 'posts' }
 export const workTiles: WorkTile[] = [
-  { slug: 'translation-earbuds', id: 'makuake', name: 'AI translation earbuds', headline: '108×\u00a0the funding goal on Makuake.', body: 'Makuake pre-sale, Japanese Instagram and a localized store.', kpi: { value: '¥32.4M', label: 'raised from 630 backers' } },
-  { slug: 'power-station', id: 'power-station', name: 'Portable power station', headline: '28% lower CPA with creator-led ads.', body: '100+ Japanese creators cast. Their best videos ran as paid ads.', kpi: { value: '−28%', label: 'CPA compared with previous ads' } },
-  { slug: 'k-beauty-viral-reels', id: 'k-beauty-viral-reels', name: 'K-beauty brand', headline: '#3 overall on Qoo10 Japan.', body: 'One entertainment creator cast as ambassador for a series of Reels.', kpi: { value: '100M+', label: 'views on 7 Instagram Reels' } },
-  { slug: 'makeup-creator-collaboration', id: 'makeup-creator-collaboration', name: 'Korean makeup brand', headline: 'A Japanese creator advised on a new lip line.', body: 'Influencer casting, product collaboration and Instagram management.', kpi: { value: '38K', label: 'followers on the Japanese account we manage' } },
-  { slug: 'seoul-clinic-japanese-patients', id: 'seoul-clinic-japanese-patients', name: 'Rappoel Clinic, Seoul', headline: 'From 5–6 to 21 Japanese patients.', body: 'Japanese Instagram management and 5–7 creator visits every month.', kpi: { value: '~4×', label: 'Japanese patients' } },
-  { slug: 'skincare-launch', id: 'skincare-launch', name: 'Swiss skincare brand', headline: 'A full Japan launch, run by one team.', body: 'Positioning, online store, ads, creators and shipping.', kpi: { value: '10,000+', label: 'units sold within three months' }, image: 'posts' },
-  { id: 'gaming-power-bank', name: 'Gaming power bank', headline: '3,319% of the funding goal on Makuake.', body: 'Completed Makuake campaign with a ¥100,000 goal.', kpi: { value: '¥3.32M', label: 'in pre-orders from 361 supporters' }, image: 'campaign' },
-  { slug: 'ergonomic-chair', id: 'ergonomic-chair', name: 'Ergonomic chair', headline: 'Store, social, creators and ads from one team.', body: 'Japanese store, Instagram, X, LINE, and Meta and Google ads.', kpi: { value: '100+', label: 'Japanese creators cast' } },
+  { slug: 'translation-earbuds', id: 'makuake', name: 'AI translation earbuds', headline: '108×\u00a0the funding goal on Makuake.', body: 'An unknown gadget brand needs proof before Japan will buy. We opened with a Makuake pre-sale, ran a Japanese Instagram account beside it, and localized the store so demand had somewhere to go after the campaign.', kpi: { value: '¥32.4M', label: 'raised from 630 backers' } },
+  { slug: 'power-station', id: 'power-station', name: 'Portable power station', headline: '28% lower CPA with creator-led ads.', body: 'Watt-hours don’t sell to first-time buyers. Real situations do. We cast 100+ creators to show the product from car camping to home backup, then put ad budget only behind the videos that performed best.', kpi: { value: '−28%', label: 'CPA compared with previous ads' } },
+  { slug: 'k-beauty-viral-reels', id: 'k-beauty-viral-reels', name: 'K-beauty brand', headline: '#3 overall on Qoo10 Japan.', body: 'Beauty feeds are full of the same review. We cast an entertainer instead of a beauty specialist and planned seven Reels around humor and suspense, so viewers met the product while enjoying a story.', kpi: { value: '100M+', label: 'views on 7 Instagram Reels' } },
+  { slug: 'makeup-creator-collaboration', id: 'makeup-creator-collaboration', name: 'Korean makeup brand', headline: 'A Japanese creator advised on a new lip line.', body: 'We brought a Japanese creator into the conversation while the product could still change. The creator advised on the new lip line, and the story continues on the brand’s Japanese account, which we run.', kpi: { value: '38K', label: 'followers on the Japanese account we manage' } },
+  { slug: 'seoul-clinic-japanese-patients', id: 'seoul-clinic-japanese-patients', name: 'Rappoel Clinic, Seoul', headline: 'From 5–6 to 21 Japanese patients.', body: 'Patients from Japan often worry about language and aftercare before they book. We run the clinic’s Japanese Instagram and send 5–7 creators every month, so there is always a recent first-hand visit to read.', kpi: { value: '~4×', label: 'Japanese patients' } },
+  { slug: 'skincare-launch', id: 'skincare-launch', name: 'Swiss skincare brand', headline: 'A full Japan launch, run by one team.', body: 'European skincare has a good image in Japan, but shoppers still need it explained. We handled positioning, store, ads, creators and shipping together, so every touchpoint told the same story.', kpi: { value: '10,000+', label: 'units sold within three months' }, image: 'posts' },
+  { slug: 'gaming-power-bank', id: 'gaming-power-bank', name: 'Gaming power bank', headline: '3,319% of the funding goal on Makuake.', body: 'Power banks compete on price. This one is also a retro game console, an idea people understand at a glance. The case looks at why that works on Makuake, and what other gadget brands can copy.', kpi: { value: '¥3.32M', label: 'in pre-orders from 361 supporters' } },
+  { slug: 'ergonomic-chair', id: 'ergonomic-chair', name: 'Ergonomic chair', headline: 'Store, social, creators and ads from one team.', body: 'Nobody can sit in a chair online, so buyers research for weeks. We opened the store, Instagram, X, LINE, creators and ads as one plan, so the brand had an answer wherever people looked.', kpi: { value: '100+', label: 'Japanese creators cast' } },
 ]
 
 // ---- 創業者

@@ -4,9 +4,11 @@ import CaseVisual, { CasePhoto } from '@/components/tokyo/CaseVisual'
 import CrowdfundingResult from '@/components/tokyo/CrowdfundingResult'
 import Figures from '@/components/tokyo/Figures'
 import PageEvent from '@/components/tokyo/PageEvent'
-import SubPage, { Block, LinkRows, Stats, Steps, caseLinks, subPageMetadata } from '@/components/tokyo/SubPage'
+import SubPage, { Block, Lines, LinkRows, Stats, Steps, caseLinks, subPageMetadata } from '@/components/tokyo/SubPage'
 import { Button, TextLink, wrap } from '@/components/tokyo/ui'
-import { BOOK_HREF, CASES_PATH, CTA, caseBySlug, casePath, cases, workItem, type CaseStudy } from '@/lib/faise-tokyo'
+import Zoom from '@/components/tokyo/Zoom'
+import { caseDepth } from '@/lib/case-depth'
+import { BOOK_HREF, CASES_PATH, CTA, GUIDES_PATH, caseBySlug, casePath, cases, makuake, workItem, type CaseStudy } from '@/lib/faise-tokyo'
 import type { PageMeta } from '@/lib/tokyo-pages'
 import { ORG_ID, SITE_URL } from '@/lib/site'
 
@@ -24,7 +26,8 @@ export default function Page({ params }: { params: { slug: string } }) {
   const c = caseBySlug(params.slug)
   if (!c) notFound()
   const url = `${SITE_URL}${casePath(c.slug)}`
-  const ld = [{ '@type': 'Article', '@id': `${url}#article`, headline: c.headline, description: c.meta.description, url, mainEntityOfPage: url, inLanguage: 'en', dateModified: '2026-12-25', author: { '@id': ORG_ID }, publisher: { '@id': ORG_ID } }]
+  const ld = [{ '@type': 'Article', '@id': `${url}#article`, headline: c.headline, description: c.meta.description, url, mainEntityOfPage: url, inLanguage: 'en', dateModified: '2026-12-24', author: { '@id': ORG_ID }, publisher: { '@id': ORG_ID } }]
+  const d = caseDepth[c.slug]
   const creative = c.workKeys.map(workItem).filter((w) => w !== undefined)
   return (
     <SubPage
@@ -61,7 +64,7 @@ export default function Page({ params }: { params: { slug: string } }) {
           {[
             { h: 'Business context', t: c.context },
             { h: 'The challenge', t: c.challenge },
-            { h: 'Our strategy', t: c.strategy },
+            { h: c.role ? 'Our strategy' : 'The approach', t: c.strategy },
           ].map((x) => (
             <div key={x.h} className="border-t-2 border-ink pt-5">
               <h2 className="t-h3">{x.h}</h2>
@@ -70,8 +73,34 @@ export default function Page({ params }: { params: { slug: string } }) {
           ))}
         </div>
       </section>
-      <Block title="What we executed">
-        <Steps items={c.executed} />
+      <Block title="The situation in Japan">
+        <div className="max-w-[40em] space-y-5 text-[18px] leading-[1.65]">
+          {d.background.map((t) => <p key={t}>{t}</p>)}
+        </div>
+      </Block>
+      <Block title="Why this approach suits Japan" tint>
+        <Steps items={d.why} />
+      </Block>
+      {c.executed.length > 0 && (
+        <Block title="What we executed">
+          <Steps items={c.executed} />
+        </Block>
+      )}
+      <Block title="How to read the numbers" tint={c.executed.length > 0}>
+        <dl className="grid gap-x-10 gap-y-10 border-t-2 border-ink pt-7 sm:grid-cols-2">
+          {d.numbers.map((n) => (
+            <div key={n.title} className="flex flex-col">
+              <dt className="order-2 mt-4 text-[19px] font-bold leading-[1.25] tracking-[-0.02em] text-ink">{n.title}</dt>
+              <dd className="order-1 font-head text-[clamp(34px,3.4vw,50px)] leading-none text-accent-deep">{n.value}</dd>
+              <dd className="order-3 mt-2 text-[16px] leading-[1.6] text-mute">{n.body}</dd>
+            </div>
+          ))}
+        </dl>
+        {c.slug === 'gaming-power-bank' && (
+          <Zoom item={makuake.evidence} label="View the original campaign page" className="mt-10">
+            <Image src={makuake.shot.src} alt={makuake.evidence.alt} width={makuake.shot.w} height={makuake.shot.h} sizes="(min-width: 1024px) 62vw, 100vw" quality={85} className="h-auto w-full" />
+          </Zoom>
+        )}
       </Block>
       {creative.length > 0 && (
         <section className="bg-paper py-14 md:py-24">
@@ -88,16 +117,34 @@ export default function Page({ params }: { params: { slug: string } }) {
           </div>
         </section>
       )}
-      <Block title="Faise’s role">
-        <p className="t-lead max-w-[38em]">{c.role}</p>
+      <Block title="What you can use for your brand" tint={c.executed.length === 0}>
+        <Steps items={d.lessons} />
+      </Block>
+      <section className="border-t border-line bg-white py-14 md:py-24">
+        <div className={`${wrap} grid gap-12 md:grid-cols-2 md:gap-10`}>
+          <div>
+            <h2 className="t-h3 mb-5">This approach is a good fit if</h2>
+            <Lines items={d.fit} />
+          </div>
+          <div>
+            <h2 className="t-h3 mb-5">Consider something else if</h2>
+            <Lines items={d.notFit} />
+          </div>
+        </div>
+      </section>
+      <Block title={c.role ? 'Faise’s role' : 'Related services'} tint>
+        {c.role && <p className="t-lead max-w-[38em]">{c.role}</p>}
         {c.links?.map((l) => (
           <TextLink key={l.href} href={l.href} id="case_external" placement="case" className="mt-5">
             {l.label}
           </TextLink>
         ))}
-        <div className="mt-10">
+        <div className={c.role ? 'mt-10' : ''}>
           <LinkRows items={c.services.map((s) => ({ title: s.label, body: 'How this service works', href: s.href }))} />
         </div>
+      </Block>
+      <Block title="Read next">
+        <LinkRows items={d.guides.map((g) => ({ title: g.title, body: 'Guide', href: `${GUIDES_PATH}/${g.slug}` }))} />
       </Block>
       <section className="on-dark bg-accent py-16 text-white md:py-24">
         <div className={`${wrap} flex flex-col items-start gap-8 md:flex-row md:items-end md:justify-between`}>
