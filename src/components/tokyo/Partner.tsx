@@ -1,17 +1,16 @@
 import type { ReactNode } from 'react'
-import TrackedAnchor from '@/components/TrackedAnchor'
-import { CTA, LP_PATH, keyResults, partner } from '@/lib/faise-tokyo'
+import { CTA, LP_PATH, partner } from '@/lib/faise-tokyo'
 import { stepPhotos } from '@/lib/tokyo-photos'
 import { PhotoFill } from './CaseVisual'
 import { MissingSlot } from './Placeholder'
 import { Button, keepHyphens, wrap } from './ui'
 
-// ヒーロー直下：Faise が何者か（メッセージ）→ どう支援するか（3ステップ）→ 成果（数字）。
+// ヒーロー直下：Faise が何者か（メッセージ）→ どう支援するか（3ステップ）。成果の数字は下の Case Studies だけに出す。
 // 文言と数字は faise-tokyo.ts、写真は tokyo-photos.ts の stepPhotos を差し替える。
 const icons: Record<string, ReactNode> = {
-  understand: <><circle cx="14" cy="14" r="9.5" /><path d="m21 21 8 8" /></>,
-  connect: <><circle cx="16" cy="11" r="4.5" /><path d="M7.5 27v-1.5a8.5 8.5 0 0 1 17 0V27M8.5 14.5a3.5 3.5 0 1 1 1-6.6M23.5 14.5a3.5 3.5 0 1 0-1-6.6M1.5 24v-.5a6 6 0 0 1 4.5-5.8M30.5 24v-.5a6 6 0 0 0-4.5-5.8" /></>,
-  scale: <path d="M4 28v-6h5v6zM13.5 28V15h5v13zM23 28V5h5v23z" />,
+  strategy: <><circle cx="14" cy="14" r="10" /><path d="m21.5 21.5 7.5 7.5M9.5 17.5v-3M14 17.5v-7M18.5 17.5V13" /></>,
+  creators: <><circle cx="16" cy="11" r="4.5" /><path d="M7.5 27v-1.5a8.5 8.5 0 0 1 17 0V27M8.5 14.5a3.5 3.5 0 1 1 1-6.6M23.5 14.5a3.5 3.5 0 1 0-1-6.6M1.5 24v-.5a6 6 0 0 1 4.5-5.8M30.5 24v-.5a6 6 0 0 0-4.5-5.8" /></>,
+  growth: <><path d="M2.5 4.5h4l4 16h14l4-11.5H7.8" /><circle cx="12.5" cy="26" r="2.2" /><circle cx="22.5" cy="26" r="2.2" /></>,
 }
 
 export default function Partner() {
@@ -35,35 +34,23 @@ export default function Partner() {
           </div>
         </div>
 
-        <ol className="mt-10 divide-y divide-line border-t border-ink md:mt-12 lg:grid lg:grid-cols-3 lg:divide-x lg:divide-y-0 lg:py-7">
+        {/* PC は3列、それ以外は縦並び。どちらも左が文章、右が斜めに切り抜いた写真 */}
+        <ol id="results" data-anchor aria-label="How we help" className="mt-10 divide-y divide-line border-y border-ink md:mt-12 lg:grid lg:grid-cols-[1fr_1.075fr_1fr] lg:divide-x lg:divide-y-0 lg:py-9">
           {partner.steps.map((s, i) => (
-            <li key={s.id} className={`flex items-center gap-3 py-4 md:gap-8 lg:items-stretch lg:gap-2 lg:py-0 ${i ? 'lg:pl-7' : ''} ${i < 2 ? 'lg:pr-7' : ''}`}>
-              <div className="relative z-10 flex min-w-0 flex-1 items-center gap-3 md:gap-8 lg:flex-col lg:items-start lg:gap-6 lg:pt-2">
-                <svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" strokeWidth="1.75" className="h-8 w-8 shrink-0 text-accent md:h-11 md:w-11">{icons[s.id]}</svg>
-                <div className="min-w-0">
-                  <h3 className="text-[18px] font-bold leading-[1.15] tracking-[-0.03em] md:text-[26px] lg:text-[clamp(20px,1.55vw,23px)] min-[1360px]:whitespace-nowrap">
-                    <span className="text-accent-deep">{`0${i + 1}.`}</span> {s.title}
-                  </h3>
-                  <p className="mt-1 text-[15px] leading-[1.35] text-mute md:text-[17px] lg:mt-2 lg:text-[16px]">{keepHyphens(s.body)}</p>
-                </div>
+            <li key={s.id} className={`flex items-stretch gap-3 py-6 md:gap-10 md:py-8 lg:gap-3 lg:py-0 xl:gap-4 ${i ? 'lg:pl-6 xl:pl-8' : ''} ${i < 2 ? 'lg:pr-6 xl:pr-8' : ''}`}>
+              <div className="min-w-0 flex-1 md:self-center lg:self-start lg:pt-1">
+                <svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" className="h-9 w-9 text-accent md:h-12 md:w-12">{icons[s.id]}</svg>
+                <h3 className="mt-3 text-[20px] font-bold leading-[1.15] tracking-[-0.035em] md:mt-5 md:text-[30px] lg:min-h-[3.45em] lg:text-[clamp(20px,1.64vw,24px)] min-[1360px]:min-h-[2.3em]">
+                  <span className="text-accent">{`0${i + 1}.`}</span> {s.title}
+                </h3>
+                <p className="mt-2 text-[15px] leading-[1.45] text-mute md:mt-3 md:max-w-[30em] md:text-[17px] lg:text-[15px] xl:text-[16px]">{keepHyphens(s.body)}</p>
               </div>
-              <div className="relative hidden h-[80px] w-[72px] shrink-0 overflow-hidden bg-sand [clip-path:polygon(36%_0,100%_0,100%_100%,0_100%)] min-[360px]:block md:h-[120px] md:w-[180px] lg:h-[176px] lg:w-[clamp(104px,11vw,164px)]">
-                <PhotoFill p={stepPhotos[s.id]} sizes="(min-width: 768px) 320px, 160px" />
+              <div className="relative min-h-[190px] w-[32%] max-w-[150px] shrink-0 overflow-hidden bg-sand [clip-path:polygon(30%_0,100%_0,100%_100%,0_100%)] md:h-[260px] md:w-[270px] md:max-w-none lg:h-auto lg:min-h-[320px] lg:w-[41%]">
+                <PhotoFill p={stepPhotos[s.id]} sizes="(min-width: 1024px) 16vw, (min-width: 768px) 270px, 150px" />
               </div>
             </li>
           ))}
         </ol>
-
-        <ul id="results" data-anchor aria-label="Key results" className="divide-y divide-line border-y border-ink md:grid md:grid-cols-[1fr_1.15fr_1.15fr] md:divide-x md:divide-y-0 lg:grid-cols-3">
-          {keyResults.map((r, i) => (
-            <li key={r.id}>
-              <TrackedAnchor href={r.href} ctaId={`result_${r.id}`} ctaText={r.title} placement="results" className={`group flex items-center gap-3 py-4 md:h-full md:flex-col md:items-start md:gap-2 md:py-6 md:pr-3 min-[1360px]:flex-row min-[1360px]:items-center min-[1360px]:gap-5 ${i ? 'md:pl-6 lg:pl-7' : ''}`}>
-                <span className="t-num w-[3.4em] shrink-0 text-[clamp(35px,11.3vw,50px)] group-hover:text-accent-deep md:w-auto md:text-[clamp(46px,4.4vw,66px)]">{r.value}</span>
-                <span className="max-w-[9.6em] text-[15px] font-semibold leading-[1.25] tracking-[-0.015em] md:max-w-none md:text-[16px] min-[1360px]:max-w-[9.5em]">{keepHyphens(r.title)}</span>
-              </TrackedAnchor>
-            </li>
-          ))}
-        </ul>
         <MissingSlot id="client-logos" className="mt-5">Client logos appear here once each brand has approved the use of its logo.</MissingSlot>
       </div>
     </section>

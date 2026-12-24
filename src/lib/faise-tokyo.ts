@@ -53,9 +53,9 @@ export const partner = {
   h2: ['Global brands.', 'Local expertise.', 'Real growth.'],
   body: 'We help global brands enter, grow and win in Japan. From market strategy and localization to influencer marketing, creative production, paid media and e-commerce, we turn local insights into measurable business results.',
   steps: [
-    { id: 'understand', title: 'Understand Japan', body: 'Market research & growth strategy' },
-    { id: 'connect', title: 'Connect Locally', body: 'Creators, content & localization' },
-    { id: 'scale', title: 'Scale Your Business', body: 'Paid media, e-commerce & optimization' },
+    { id: 'strategy', title: 'Market Entry Strategy', body: 'Identify the right opportunities in Japan through market research, competitive analysis, positioning and go-to-market strategy.' },
+    { id: 'creators', title: 'Influencer & Content Marketing', body: 'Build local demand through Japanese creators, localized content, creative production and social media marketing.' },
+    { id: 'growth', title: 'Launch & Growth Execution', body: 'Turn awareness into sales through paid media, e-commerce and continuous performance optimization.' },
   ],
 }
 
@@ -71,13 +71,6 @@ export const results: Result[] = [
   { value: '¥32.4M', title: 'Raised on Makuake', detail: 'AI translation earbuds. 108× the funding goal, about $210K.', caseSlug: 'translation-earbuds' },
   { value: '100M+', title: 'Views on 7 Instagram Reels', detail: 'K-beauty brand. #3 overall on Qoo10 Japan.', caseSlug: 'k-beauty-viral-reels' },
   { value: '28%', title: 'Lower cost per acquisition', detail: 'Portable power station. Creator videos run as paid ads.', caseSlug: 'power-station' },
-]
-
-// 英語トップの最初に出す3つの数字
-export const keyResults = [
-  { id: 'sales', value: '10×', title: 'Monthly sales growth in one year', href: `${LP_PATH}#luxora` },
-  { id: 'makuake', value: '¥32.4M', title: 'Raised on Makuake, 108× the goal', href: `${LP_PATH}#makuake` },
-  { id: 'views', value: '100M+', title: 'Views on 7 Instagram Reels', href: `${LP_PATH}#k-beauty-viral-reels` },
 ]
 
 // ---- Luxora（主役の事例）。10倍は代表提供の丸め値。数字だけを出し、推移は描かない

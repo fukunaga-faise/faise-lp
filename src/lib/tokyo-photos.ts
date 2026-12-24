@@ -30,9 +30,9 @@ export const situationPhotos: Record<string, Photo> = {
   'k-beauty-viral-reels': photos.creator,
 }
 
-// ヒーロー直下の3ステップ。斜めに切り抜いて小さく出すので、src と pos だけ変えれば差し替えられる
+// ヒーロー直下の3ステップ（カラー）。左を斜めに切り抜いて縦長に出すので、主役は中央から右に置く
 export const stepPhotos: Record<string, Photo> = {
-  understand: { ...photos.tower, pos: 'object-[93%_50%]' },
-  connect: { ...photos.creator, pos: 'object-[70%_30%] grayscale' },
-  scale: { ...photos.paid, pos: 'object-[14%_50%] grayscale' },
+  strategy: { src: P('step-strategy'), alt: 'Tokyo Tower lit up over the city at dusk', pos: 'object-[74%_30%]' },
+  creators: { src: P('step-creators'), alt: 'A Japanese creator holding a cream jar while filming a product review', pos: 'object-[62%_50%]' },
+  growth: { src: P('step-growth'), alt: 'An online store open on a laptop beside a tablet showing a rising sales chart', pos: 'object-[80%_50%]' },
 }
