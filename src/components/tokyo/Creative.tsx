@@ -40,18 +40,15 @@ export function CreatorNetwork() {
   )
 }
 
-// ---- 制作物：縦型の広告が斜めに流れる壁の上に、見出しの札を1枚置く
+// ---- 制作物：見出しは上に置き、その下で縦型の広告だけを何も重ねずに流す
 export function CreativePortfolio() {
   return (
-    <section id="gallery" className={`bg-ink py-44 ${backdropHost}`}>
-      <CreativeWall />
-      <div className={wrap}>
-        <div className="mx-auto max-w-[640px] bg-white p-7 text-ink md:p-12">
-          <Head jp="制作">Creative that feels native to Japan.</Head>
-          <p className="t-lead mt-4 text-mute">We build content around local consumer behavior, not just translated global assets.</p>
-          <p className="mt-5 border-t border-line pt-4 text-[16px] leading-[1.5]">Short Japanese video ads for beauty, food, travel, fitness, fashion and services.</p>
-        </div>
+    <section id="gallery" className="on-dark bg-ink pt-16 text-white md:pt-24">
+      <div className={`${wrap} grid gap-5 md:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] md:items-end md:gap-12`}>
+        <Head jp="制作" light>Creative that feels native to Japan.</Head>
+        <p className="t-lead max-w-[30em] text-white/80">We build content around local consumer behavior, not just translated global assets. Short video ads for beauty, food, travel, fitness, fashion and services.</p>
       </div>
+      <CreativeWall />
     </section>
   )
 }
