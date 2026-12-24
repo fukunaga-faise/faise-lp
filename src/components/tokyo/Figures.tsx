@@ -18,7 +18,7 @@ export default function Figures({ items, compare, dark = false, card = false, sp
               <div key={b.label}>
                 <dt className={`text-[15px] leading-[1.35] ${sub}`}>{b.label}</dt>
                 <dd className="mt-1">
-                  <span className="sr-only">CPA index {b.pct}</span>
+                  <span className="sr-only">{b.pct} on a scale of 100</span>
                   <span aria-hidden="true" className={`block h-4 ${i ? (dark ? 'bg-accent' : 'bg-accent-deep') : dark ? 'bg-white/45' : 'bg-ink/45'}`} style={{ width: `${b.pct}%` }} />
                 </dd>
               </div>

@@ -171,7 +171,7 @@ export type Visual = 'revenue' | 'goal' | 'figures' | 'none'
 export type CaseStudy = {
   slug: string
   num?: string // LP に出す番号。なければ一覧ページだけ
-  compare?: { label: string; pct: number }[] // 数字の横に置く比較の棒（以前を100とした割合）
+  compare?: { label: string; pct: number }[] // 数字の横に置く比較の棒（長いほうを100とした割合）
   card?: { title: string; headline: string; delivered: string[] } // LP の実績欄。大きな数字は stats の1つ目を使う
   name: string
   category: string
@@ -301,12 +301,13 @@ export const cases: CaseStudy[] = [
   },
   {
     slug: 'seoul-clinic-japanese-patients', num: '06',
-    card: { title: 'Rappoel Clinic, Seoul', headline: 'From 5–6 to 21 Japanese patients.', delivered: ['Japanese Instagram management', '5–7 Japanese creators visiting every month', 'Treatment stories told in Japanese'] },
+    card: { title: 'Rappoel Clinic, Seoul', headline: 'Japanese patients up about 4×.', delivered: ['Japanese Instagram management', '5–7 Japanese creators visiting every month', 'Treatment stories told in Japanese'] },
     name: 'Rappoel Clinic, Seoul', category: 'Beauty / Customer acquisition', origin: 'South Korea',
-    headline: 'From 5–6 to 21 Japanese patients.',
-    stats: [{ value: '21', label: 'Japanese patients, up from 5–6 (about 4×)' }, { value: '20K', label: 'followers on the clinic’s Japanese Instagram account' }, { value: '5–7', label: 'creator visits per month' }],
+    headline: 'Japanese patients up about 4×.',
+    compare: [{ label: 'Before: 5–6 patients', pct: 26 }, { label: 'After: 21 patients', pct: 100 }],
+    stats: [{ value: '~4×', label: 'Japanese patients' }, { value: '20K', label: 'followers on the clinic’s Japanese Instagram account' }, { value: '5–7', label: 'creator visits per month' }],
     summary: 'We combine Japanese social media management with ongoing creator partnerships to bring Japanese patients to Rappoel Clinic in Seoul.',
-    meta: { title: 'Case Study: Rappoel Clinic, Seoul, from 5–6 to 21 Japanese Patients | Faise Japan', description: 'How Rappoel Clinic, a beauty clinic in Seoul, grew from 5–6 to 21 Japanese patients with a Japanese Instagram account and 5–7 Japanese creator visits every month, run by Faise Japan.' },
+    meta: { title: 'Case Study: Rappoel Clinic, Seoul, About 4× the Japanese Patients | Faise Japan', description: 'How Rappoel Clinic, a beauty clinic in Seoul, grew from 5–6 to 21 Japanese patients with a Japanese Instagram account and 5–7 Japanese creator visits every month, run by Faise Japan.' },
     context: 'Rappoel Clinic is a beauty clinic in Seoul that treats visitors from Japan.',
     challenge: 'Bring more patients from Japan to a clinic in another country.',
     strategy: 'Combine a Japanese Instagram account with ongoing creator partnerships, so people in Japan hear about the clinic in their own language.',

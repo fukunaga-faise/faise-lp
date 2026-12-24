@@ -19,12 +19,12 @@ function Illustrative({ p, sizes, className }: { p: Photo; sizes: string; classN
   )
 }
 // Rappoel Clinic：代表から受け取った院内の写真とクリエイターの投稿（2026-12-24、院名の掲載許可あり）。
-// 投稿は加工せず、院内写真の右側に重ねる。左の看板とロゴは隠さない。
+// 投稿は加工せず、院内写真の右側に重ねる。ロゴの右端は写真の幅の約50%なので、投稿は幅36%で固定して看板とロゴを隠さない。
 function ClinicPhoto({ sizes, className }: { sizes: string; className: string }) {
   return (
     <div className={`relative overflow-hidden bg-sand ${className}`}>
       <Image src="/images/tokyo/rappoel-clinic.webp" alt="The lobby of Rappoel Clinic in Seoul, with the clinic’s name and logo on the wall" fill sizes={sizes} className="object-cover object-[0%_46%]" />
-      <div className="absolute inset-y-[7%] right-[5%] lg:max-xl:inset-y-[17%] lg:max-xl:right-[4%] aspect-[345/483] border-[3px] border-white bg-white shadow-[0_10px_30px_rgba(0,0,0,.35)] md:border-4">
+      <div className="absolute right-[5%] top-1/2 w-[36%] -translate-y-1/2 aspect-[345/483] border-[3px] border-white bg-white shadow-[0_10px_30px_rgba(0,0,0,.35)] md:border-4">
         <Image src="/images/tokyo/rappoel-post.webp" alt="A Japanese creator’s video about visiting the clinic, with captions in Japanese" fill sizes="345px" quality={90} className="object-cover" />
       </div>
     </div>
