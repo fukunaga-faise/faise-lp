@@ -3655,7 +3655,7 @@ export const japanGuides: Guide[] = [
         body: [
           'When an overseas brand launches in Japan, the first instinct is often to translate the existing English storefront, keep the same product photography and run the same performance ads. That saves time in week one, but it creates quiet friction on every screen that follows.',
           'Japanese consumers are generally careful, comparison-oriented buyers. Before ordering from an unfamiliar overseas brand, they check whether the Japanese reads naturally, whether the price already includes consumption tax, who handles returns in Japan and whether real Japanese users have posted about the product.',
-          'If any of those signals are missing, shoppers rarely complain — they simply leave the page. **Good localization removes that unspoken doubt** before a buyer has to ask. For the broader launch sequence around channel selection and partners, see [How to enter the Japanese market](/en/faise-japan/guide/japan-market-entry).',
+          'If any of those signals are missing, shoppers rarely complain — they simply leave the page. **Good localization removes that unspoken doubt** before a buyer has to ask. For the broader launch sequence around channel selection and partners, see [How to enter the Japanese market](/en/faise-japan/guide/japan-market-entry). To understand how shoppers decide before they buy, see [Japanese consumer behavior for overseas brands](/en/faise-japan/guide/japanese-consumer-behavior-overseas-brands).',
         ],
         facts: {
           caption: 'Three Japan baseline rules and market facts to plan around',
@@ -4433,7 +4433,7 @@ export const japanGuides: Guide[] = [
       {
         h2: '4. Returns, defects and warranty: say it plainly',
         body: [
-          'Shoppers in Japan compare options carefully and read product pages closely before buying. A page that explains returns, defects and warranty in clear Japanese reduces hesitation and reduces repeat questions. State what can be returned, within what time, who pays for shipping, and how a defect is handled. Keep the wording the same on every channel.',
+          'Shoppers in Japan compare options carefully and read product pages closely before buying. A page that explains returns, defects and warranty in clear Japanese reduces hesitation and reduces repeat questions. State what can be returned, within what time, who pays for shipping, and how a defect is handled. Keep the wording the same on every channel. For the wider picture of how shoppers decide, see [Japanese consumer behavior for overseas brands](/en/faise-japan/guide/japanese-consumer-behavior-overseas-brands).',
           'For gadgets, add the practical details people look for: what is in the box, compatible devices and the support contact. If your product needs certification before sale, see our guide to [PSE and Giteki certification basics](/en/faise-japan/guide/pse-giteki-japan).',
         ],
         callout: {
@@ -5557,6 +5557,132 @@ export const japanGuides: Guide[] = [
       { q: 'How can I check the quality of an agency’s Japanese?', a: 'Ask for a sample of Japanese copy the firm wrote and have a Japanese-speaking colleague or contact read it. Look for natural wording and claims that follow advertising rules, not only correct grammar.' },
       { q: 'Should I choose a foreign-run agency or a Japanese agency?', a: 'Either can work. Ask each who covers the other language, who does the Japanese writing, and who stays your day-to-day contact. The test is the full workflow, not the nationality of the owner.' },
       { q: 'How do I start with Faise Japan?', a: 'Request a free Japan growth review or a 15-minute call with Haruto on the Faise Japan page. We reply within 2 business days.' },
+    ],
+  },
+  {
+    slug: 'japanese-consumer-behavior-overseas-brands',
+    title: 'Japanese Consumer Behavior: How Shoppers Decide to Buy an Overseas Brand',
+    h1: 'Japanese consumer behavior: how shoppers decide to buy an overseas brand',
+    description:
+      'How do Japanese consumers decide to buy from an overseas brand? The checks shoppers make before ordering, why reviews, price display, packaging and support matter, how discovery and purchase are separate steps, and what to prepare before launch.',
+    lead:
+      'Japanese shoppers tend to be careful, comparison-oriented buyers: before ordering from an unfamiliar overseas brand, they check whether the Japanese reads naturally, whether the price already includes tax, who handles returns, and whether real Japanese users have posted about the product. This guide from Faise Japan, a Tokyo-based marketing agency for overseas consumer brands, turns that behavior into a plan: the steps from first sight to purchase, the signals that build trust, and what to prepare before launch. It draws on our own launch work and on case facts already published in our guides, and it describes patterns, not rules that hold for every shopper or category.',
+    summary: [
+      '**Discovery and purchase are separate steps.** People often see a product on Instagram or a creator’s video, then check reviews, the product page and a marketplace before they buy.',
+      '**Shoppers rarely complain; they leave.** A missing yen price with tax, unclear returns or stiff Japanese copy ends the visit without any message to you.',
+      '**Reviews, packaging and small details matter.** Anker’s Japan team treated strict Japanese reviews as a to-do list, including packaging problems such as a crushed box.',
+      '**Prepare the page, the checkout and the support before spending on awareness.** Then use Japanese creators and ads to send interested people to a page that is ready.',
+    ],
+    published: '2026-12-24',
+    updated: '2026-12-24',
+    cover: { type: 'typographic' },
+    sections: [
+      {
+        h2: '1. The short answer: Japanese shoppers check first, then buy',
+        body: [
+          'Japanese consumers are generally careful, comparison-oriented buyers, so an overseas brand wins by removing doubt rather than by being louder. Before they order from a brand they do not know, shoppers look for signs that the brand is real, that the product is as described, and that someone in Japan will answer if something goes wrong.',
+          'That is why the same product can sell well in one country and stall in Japan with an identical ad budget. The product is not the problem. The page, the proof and the after-sales promise around it do not yet answer the questions a Japanese shopper silently asks.',
+        ],
+      },
+      {
+        h2: '2. From first sight to purchase: the path usually has several stops',
+        body: [
+          'Instagram is still a place for discovery, not the whole sales journey. People see a product there, then check reviews, product pages and marketplaces before they buy. Plan for each stop, because a weak one loses the shopper that the earlier ones won.',
+        ],
+        table: {
+          caption: 'The shopper’s path and what to prepare at each stop',
+          head: ['Stop', 'What the shopper is asking', 'What to prepare'],
+          rows: [
+            ['See it', 'What is this, and is it for someone like me?', 'Japanese creator content and ads that show the product in daily life, with the right label on every paid post'],
+            ['Check it', 'Do real Japanese people use it?', 'Reviews, creator posts and a Japanese account that looks active and consistent'],
+            ['Read the page', 'Is it clear, complete and priced fairly?', 'Natural Japanese copy, metric specs, box contents, yen price including tax, exact shipping fees'],
+            ['Trust the seller', 'Who handles returns and problems?', 'Seller disclosures, a clear return and warranty policy, a Japanese contact point'],
+            ['Pay', 'Can I pay the way I usually do?', 'Familiar payment options; Japan’s cashless payment ratio was 58.0% in 2025, with credit cards 82.7% of cashless payments (METI)'],
+            ['Use and share', 'Was it as described?', 'Packaging, manual and product quality that match the page, plus a way to hear complaints'],
+          ],
+        },
+      },
+      {
+        h2: '3. Why shoppers rarely complain and simply leave',
+        body: [
+          'When something feels off, such as a price shown without tax, stiff Japanese or no word on returns, shoppers rarely write to ask. They close the tab. You see this only as a lower conversion rate, which is easy to blame on the ad.',
+          'So treat the product page as the first piece of customer service. Our [guide to localizing your brand for Japan](/en/faise-japan/guide/localize-brand-japan) lists what to fix: rewriting rather than translating, deeper product pages, tax-inclusive prices, seller disclosures and local visuals.',
+        ],
+      },
+      {
+        h2: '4. Reviews and small details carry weight',
+        body: [
+          'Reviews are where the doubt gets settled. Nikkei xTrend reports that Anker’s Japan team tracks the share of reviews at three stars or below against four stars and above on each Amazon product page, and that its Japan lead said ratings can drop for reasons unrelated to quality, such as a crushed box. It is one brand’s experience, but it shows how closely Japanese reviewers read the details. Our [Anker case study](/en/faise-japan/guide/anker-japan-success-case) has the full account.',
+          'For a new overseas brand the practical point is to get the first real reviews on the page where people buy, not to chase a number. Never offer rewards for reviews; it breaks marketplace rules and damages trust. See [Amazon Japan vs Rakuten](/en/faise-japan/guide/amazon-japan-vs-rakuten-for-overseas-brands) for where to collect them.',
+        ],
+      },
+      {
+        h2: '5. Trust signals, in the order shoppers look for them',
+        body: ['These are the signals we check first on a product page before we spend on traffic:'],
+        ordered: true,
+        list: [
+          'Japanese that reads naturally, written by a native speaker, with calm and specific claims instead of loud superlatives.',
+          'A price in yen that includes consumption tax, and shipping fees stated exactly.',
+          'Real Japanese users: reviews, creator posts, photos taken in Japanese settings.',
+          'A named seller with the required disclosures, a visible return and warranty policy, and a Japanese contact point. See [customer support in Japan for overseas brands](/en/faise-japan/guide/customer-support-japan-overseas-brands).',
+          'Packaging and manuals that match the page and are written in Japanese.',
+        ],
+      },
+      {
+        h2: '6. Social proof works, but only when it is labeled and real',
+        body: [
+          'Japanese creators bring reach and trust, and their content can then work on your account, in ads and on product pages. Content from creators you pay or supply must be labeled as an ad. Since October 1, 2023, advertising that hides the fact that it is advertising violates Japan’s Act against Unjustifiable Premiums and Misleading Representations, and the advertiser is the regulated party. Read our [disclosure rules guide](/en/faise-japan/guide/influencer-disclosure-rules-japan), and use [how to find influencers in Japan](/en/faise-japan/guide/find-influencers-in-japan-for-brands) to choose creators whose audience fits your product.',
+        ],
+      },
+      {
+        h2: '7. Give people something to try, photograph or choose',
+        body: [
+          'Two public cases show the same idea from different sides. Yogibo put its stress on where Japanese consumers would first experience the product and where they would buy it, and grew awareness spending in step with distribution. Kleiner Feigling’s colorful 20 ml miniature bottles and wide range of flavors gave people something to photograph and choose between. Both are described in our guides on [Yogibo](/en/faise-japan/guide/yogibo-japan-success-case) and [Kleiner Feigling](/en/faise-japan/guide/kleiner-feigling-japan-success-case), based on public sources.',
+          'For your own launch, ask: where will a Japanese shopper first touch the product, and what would they want to show a friend?',
+        ],
+      },
+      {
+        h2: '8. A pre-launch check you can run this week',
+        body: ['Open your Japanese product page on a phone and answer these. Any “no” is the first thing to fix:'],
+        checklist: {
+          title: 'Japanese shopper check',
+          items: [
+            'A native Japanese speaker confirms the copy reads naturally, not translated.',
+            'The yen price shows tax and the shipping fee is exact.',
+            'Specs are in metric units and the box contents are listed.',
+            'Return, warranty and the seller’s details are visible without searching.',
+            'There is at least one place where real Japanese users have said something about the product.',
+            'Someone reads support messages and reviews every week and can change the page or the product.',
+          ],
+        },
+      },
+      {
+        h2: '9. How Faise Japan helps',
+        body: [
+          'Faise Japan rewrites product pages in Japanese, casts creators from a network of more than 5,000 Japanese influencers with 9M+ combined followers, runs ads and marketplaces, and reports to you in English. You keep the product, inventory and sales channels. For Cyspera by scientis, we led the Japan launch and sold more than 10,000 units within three months of launch.',
+          'Want to know how your product page reads to a Japanese shopper? Send us the page with the form below for a free Japan growth review.',
+        ],
+        caseStudy: true,
+      },
+      {
+        h2: 'Sources',
+        body: [
+          'The facts above come from our own guides and the sources below, as checked in December 2026. Patterns of consumer behavior are generalizations and vary by category and shopper.',
+        ],
+        list: [
+          'METI (Japan), 2025 cashless payment ratio (March 2026): https://www.meti.go.jp/press/2025/03/20260331006/20260331006.html',
+          'Consumer Affairs Agency (Japan), Stealth marketing is a violation of the Act against Unjustifiable Premiums and Misleading Representations from October 1, 2023 (Japanese): https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing',
+          'Nikkei xTrend on Anker Japan’s review tracking, as summarized in our Anker case study: https://www.faise-inc.com/en/faise-japan/guide/anker-japan-success-case',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'How do Japanese consumers decide to buy from an overseas brand?', a: 'They tend to check before they buy: whether the Japanese reads naturally, whether the price includes tax, who handles returns, and whether real Japanese users have posted about the product. Discovery on social media is usually followed by checks on reviews, the product page and a marketplace.' },
+      { q: 'Why do Japanese shoppers leave a page without writing to the seller?', a: 'When something feels unclear, such as a price without tax, stiff Japanese or no return policy, shoppers rarely ask. They leave, and you see it only as a lower conversion rate. Fixing the page is the first piece of customer service.' },
+      { q: 'How important are reviews in Japan?', a: 'Very. Nikkei xTrend reports that Anker’s Japan team tracks the share of reviews at three stars or below on each Amazon page, and ratings can drop for reasons such as a crushed box. Get real reviews on the page where people buy, and never offer rewards for them.' },
+      { q: 'Do Japanese consumers use credit cards online?', a: 'Yes. Japan’s cashless payment ratio was 58.0% in 2025, and credit cards made up 82.7% of cashless payments, according to METI. Offer the payment options your category’s shoppers expect.' },
+      { q: 'Do sponsored influencer posts need a label in Japan?', a: 'Yes. Since October 1, 2023, advertising that hides the fact that it is advertising violates Japan’s Act against Unjustifiable Premiums and Misleading Representations. The advertiser is the regulated party, so put the label in the brief.' },
+      { q: 'Can Faise Japan check how our product page reads to a Japanese shopper?', a: 'Yes. Send us the page and we reply with how it reads to a Japanese shopper and what we would change first. Request a free Japan growth review at faise-inc.com/en/faise-japan#video-review.' },
     ],
   },
   {
