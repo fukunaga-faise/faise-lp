@@ -65,3 +65,9 @@
 - Internal links added from japan-market-entry-agency and marketing-agency-vs-country-manager-japan. OG PNG added, public/llms.txt updated.
 - tsc/build passed; pushed to master (5dbd976); Vercel deployment READY (verified via connector).
 - Backlog: P4 next (consumer behavior / product-category launch guides); P1 influencer examples, TikTok; P2 budget thinking; CTR check of influencer guide (2–4 weeks); Type D for 'japanese tips for content creators'; Type B FAQPage entries; link PR guide from marketing-in-japan. Update playbook: creators 5,000+.
+
+## 2026-12-24 (JST, Thu) — P4, Type A: new guide (scheduled run)
+- Added /en/faise-japan/guide/japanese-consumer-behavior-overseas-brands ("Japanese consumer behavior: how shoppers decide to buy an overseas brand"), P4. Shopper path table, why shoppers leave silently, reviews, trust signals, labeled social proof, pre-launch check, FAQ (6), CTA via caseStudy block. Only facts already on the site (Anker, Yogibo, Kleiner, METI cashless ratio, disclosure rule); no prices, no names beyond existing guide links.
+- Internal links added from localize-brand-japan and customer-support-japan-overseas-brands. OG PNG added, public/llms.txt updated.
+- tsc/build passed; pushed to master (45bdc7c); Vercel deployment READY (verified via connector).
+- Backlog: P1 next (influencer marketing examples, TikTok); P2 budget thinking; P3 comparison; P4 product-category launch guides (e.g. gadgets, food); CTR check of influencer guide; Type D for 'japanese tips for content creators'; Type B FAQPage entries; link PR guide from marketing-in-japan. Update playbook: creators 5,000+.
