@@ -94,25 +94,25 @@ export const caseDepth: Record<string, CaseDepth> = {
   },
   'k-beauty-viral-reels': {
     background: [
-      'Korean beauty is one of the most crowded categories in Japan. New products arrive all the time, and most are introduced the same way: a beauty creator, a clean background, a before and after. Viewers have learned to scroll past it.',
-      'Qoo10 is one of the main places young shoppers in Japan buy Korean cosmetics. Its rankings are public and widely watched, so attention on social media and position on the marketplace can feed each other.',
+      'Korean beauty is one of the most crowded categories in Japan, and new brands arrive all the time. A brand nobody has heard of starts with nothing to lean on: no searches for its name, no reviews, no reason to be chosen over the product beside it.',
+      'Single sponsored posts rarely change that. Viewers see a different face each time and forget the name. On Qoo10, where many young shoppers buy Korean cosmetics, rankings are public, so a brand that gets attention and sales at the same moment becomes visible to even more people.',
     ],
     why: [
-      { title: 'An entertainer reaches people who skip beauty content', body: 'A beauty creator speaks to people who already follow beauty. An entertainment creator reaches a wider audience, including people who would never search for a review.' },
-      { title: 'A story keeps people until the product appears', body: 'If the first second raises a question, people stay for the answer. The product can then arrive as part of the story and not as an interruption.' },
-      { title: 'Repetition builds memory', body: 'One post is easy to forget. Seven Reels with the same person let the audience connect that face, that joke and that product.' },
+      { title: 'An ambassador gives an unknown brand a face', body: 'People in Japan are careful with names they don’t know. A person they already enjoy watching, appearing for the brand again and again, gives them something familiar to start from.' },
+      { title: 'Casting and content work as a set', body: 'Appointing an ambassador is only an announcement if nothing follows. When the series is planned at the same time as the casting, each post builds on the one before.' },
+      { title: 'Concentrated attention helps a brand launch fast', body: 'Seven Reels with one person put the brand in front of the same audience many times. That is how awareness can build in a short time and not slowly over years.' },
     ],
     numbers: [
       { value: '14M+', title: 'Average views per Reel', body: '100M+ views across 7 Reels. The best one reached 22.8M, less than a quarter of the total. The result came from the series, not from one lucky video.' },
-      { value: '1 creator', title: 'Behind all 7 Reels', body: 'The usual advice is to spread a budget over many people. For a product that needs to be remembered, one well-chosen person seen many times can do more.' },
+      { value: '1 creator', title: 'Behind all 7 Reels', body: 'The usual advice is to spread a budget over many people. For a brand nobody knows yet, one well-chosen person seen many times can do more.' },
     ],
     lessons: [
-      { title: 'Choose by audience and humor, not by category', body: 'Ask whose audience you want and how that person makes them react. “Beauty creator” is a label, not a strategy.' },
-      { title: 'Write the first second first', body: 'Before you discuss product points, agree on the opening image and line. If the first second fails, nothing after it is seen.' },
-      { title: 'Have stock and a store page ready', body: 'Attention from a Reel peaks quickly. Your marketplace page, price and inventory should be in place before the first post, not after it takes off.' },
+      { title: 'Plan the content before you sign the ambassador', body: 'Decide what the person will do in the first posts, and what comes after. If you can’t describe the series, it is too early to choose the face.' },
+      { title: 'Choose by fit and audience, not by category', body: 'Here the ambassador was an entertainment creator, not a beauty specialist. Ask whose audience you want and how that person makes them react.' },
+      { title: 'Have stock and a store page ready', body: 'When awareness rises quickly, people look for the product at once. Your marketplace page, price and inventory should be in place before the first post.' },
     ],
-    fit: ['You are in a crowded category where every post looks the same', 'Your product has a surprising use or a simple visual', 'You are comfortable with humor around your brand'],
-    notFit: ['Your brand needs a serious, clinical tone', 'You need precise product claims in every post'],
+    fit: ['Your brand is unknown in Japan and you want to launch fast', 'You can commit to one person and a series, not a single post', 'You are in a crowded category where every post looks the same'],
+    notFit: ['You want to test many creators with a small budget first', 'You need precise product claims in every post'],
     guides: [
       { slug: 'korean-cosme-japan-success-case', title: 'How Korean cosmetics grew in Japan' },
       { slug: 'launch-beauty-brand-japan', title: 'Launching a beauty brand in Japan' },

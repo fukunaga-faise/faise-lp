@@ -23,7 +23,18 @@ export function CreatorNetwork() {
             <TextLink href={INFLUENCER_PATH} id="creators_more" placement="creators" className="mt-3">How creator campaigns work</TextLink>
           </div>
         </div>
-        <ul className="mt-9 grid grid-cols-2 gap-2.5 md:mt-12 md:grid-cols-3 md:gap-4 lg:grid-cols-4">
+        {/* ネットワークの規模。数字は influencer.stats（5,000+ と 9M+）だけを使う */}
+        <dl className="mt-9 flex flex-wrap items-end gap-x-12 gap-y-8 border-t-2 border-ink pt-7 md:mt-12 md:gap-x-12 lg:gap-x-20 md:pt-9">
+          {influencer.stats.slice(0, 2).map((s, i) => (
+            <div key={s.label} className={i ? '' : 'sm:flex sm:items-end sm:gap-6 md:gap-5 lg:gap-6'}>
+              <dt className="sr-only">{s.label}</dt>
+              <dd className={`t-num ${i ? 'text-[clamp(44px,5vw,76px)]' : 'text-[clamp(68px,22.5vw,120px)] text-accent md:text-[clamp(84px,11.5vw,184px)]'}`}>{s.value}</dd>
+              <dd aria-hidden="true" className={`leading-[1.25] ${i ? 'mt-3 text-[16px] text-mute' : 'mt-6 max-w-[11em] text-[20px] font-bold tracking-[-0.02em] sm:mt-0 md:text-[24px]'}`}>{i ? s.label : 'Japanese creators in our network'}</dd>
+            </div>
+          ))}
+        </dl>
+        <p className="mt-10 text-[16px] font-semibold md:mt-12">A few of the creators we work with</p>
+        <ul className="mt-4 grid grid-cols-2 gap-2.5 md:grid-cols-3 md:gap-4 lg:grid-cols-4">
           {creators.map(([followers, field], i) => (
             <li key={followers} className="flex flex-col gap-3 border border-line bg-white p-4 sm:flex-row sm:items-center sm:gap-4 md:px-5 md:py-5 xl:gap-6">
               <Image src={`/images/tokyo/creators/v2-${String(i + 1).padStart(2, '0')}.webp`} alt="" width={240} height={240} sizes="120px" quality={90} className="h-[84px] w-[84px] shrink-0 rounded-full object-cover xl:h-[112px] xl:w-[112px]" />

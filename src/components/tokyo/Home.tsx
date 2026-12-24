@@ -181,8 +181,9 @@ function ServicesSection() {
 // ---- 日本進出の流れ：試す → 出す → 売る → 広げる
 function MarketEntry() {
   return (
-    <section id="market-entry" className={`bg-white pb-[46vw] pt-16 md:pb-[31vw] md:pt-24 ${backdropHost}`}>
-      <Backdrop name="tokyo" sizes="100vw" className="-bottom-[3vw] right-0 w-[150%] opacity-60 md:-bottom-[4vw] md:w-full" />
+    <section id="market-entry" className={`border-b border-line bg-white pb-[34vw] pt-16 md:pb-[20vw] md:pt-24 lg:pb-[17.5vw] ${backdropHost}`}>
+      {/* 街並みは絵のある範囲だけに切ってあり、本文のすぐ下に置く。下の余白（pb）は絵の高さに合わせる */}
+      <Image src="/images/tokyo/backdrop/tokyo-skyline.webp" alt="" aria-hidden="true" width={1600} height={377} sizes="(min-width: 768px) 100vw, 150vw" quality={60} className="pointer-events-none absolute bottom-0 right-0 -z-10 h-auto w-[150%] max-w-none select-none opacity-60 md:w-full" />
       <div className={wrap}>
         <Head jp="日本進出">{entry.h2}</Head>
         <ol className="mt-8 grid border-t-2 border-ink md:mt-10 md:grid-cols-2 md:gap-x-10 lg:grid-cols-4 lg:gap-x-8">
@@ -194,7 +195,8 @@ function MarketEntry() {
             </li>
           ))}
         </ol>
-        <p className="mt-3 max-w-[52em] text-[15px] leading-[1.55] text-mute">{entry.note}</p>
+        {/* 左の五重塔の先端と重ならないよう、PC では2列目から始める */}
+        <p className="mt-3 max-w-[52em] text-[15px] leading-[1.55] text-mute lg:ml-[calc(25%+8px)] lg:max-w-[40em]">{entry.note}</p>
       </div>
     </section>
   )
