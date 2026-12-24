@@ -18,8 +18,8 @@ function Featured() {
         <h3 className="mt-1.5 font-head text-[clamp(34px,3vw,46px)] leading-none">Luxora</h3>
         <p className="mt-2 text-[15px] text-mute">{l.eyebrow}</p>
       </div>
-      <div className="relative -mx-5 mt-6 aspect-[4/3] isolate overflow-hidden bg-sand md:mx-0 md:aspect-[16/9] lg:col-start-2 lg:row-span-5 lg:row-start-1 lg:mt-0 lg:aspect-auto lg:min-h-[620px]">
-        <Image src="/images/tokyo/luxora-store-home.webp" alt="The Luxora online store, with the headline Doctor-Developed Skincare above a row of skincare products" fill sizes="(min-width: 1024px) 60vw, 100vw" quality={85} className="object-cover object-[5%_50%] mix-blend-multiply" />
+      <div className="relative -mx-5 mt-6 aspect-[1673/940] isolate overflow-hidden bg-sand md:mx-0 lg:col-start-2 lg:row-span-5 lg:row-start-1 lg:mt-0 lg:self-center">
+        <Image src="/images/tokyo/luxora-store-home.webp" alt="The Luxora online store, with the headline Doctor-Developed Skincare above a row of skincare products" fill sizes="(min-width: 1024px) 60vw, 100vw" quality={85} className="object-cover mix-blend-multiply" />
       </div>
       <p className="mt-7 font-head text-[clamp(32px,3.5vw,54px)] leading-[1] [text-wrap:balance] lg:col-start-1 lg:row-start-2">{keepHyphens(l.headline)}</p>
       <dl className="mt-8 grid grid-cols-[minmax(0,3fr)_minmax(0,4fr)] gap-x-4 lg:col-start-1 lg:row-start-4 lg:mt-10 lg:gap-x-6">
