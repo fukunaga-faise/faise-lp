@@ -51,7 +51,7 @@ Based on an X article on AI-search site structure (a 3-page site rebuilt into ~2
   - /en/faise-japan/services/{japanese-localization, japan-pr-crowdfunding, japan-ads-management, amazon-japan-rakuten}
   - Data lives in src/lib/tokyo-pages.ts. exclusive-distribution-japan was retired and redirects (301) to /services.
 - Cases, one page each:
-  - /en/faise-japan/case-studies/{luxora, translation-earbuds, power-station, k-beauty-viral-reels, makeup-creator-collaboration, seoul-clinic-japanese-patients, skincare-launch, ergonomic-chair, gaming-power-bank}
+  - /en/faise-japan/case-studies/{luxora, translation-earbuds, power-station, k-beauty-viral-reels, makeup-creator-collaboration, seoul-clinic-japanese-patients, skincare-launch, gaming-power-bank}
   - Add a new case only when the user provides the facts.
 - People and trust pages:
   - /en/faise-japan/founder, for searches like "Haruto Fukunaga" and "Faise CEO".

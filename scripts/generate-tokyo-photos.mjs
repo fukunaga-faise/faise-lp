@@ -22,11 +22,9 @@ const images = [
   // ここから下はカラー
   ['scene-creator', L, 'An adult Japanese woman in her thirties in a sage green shirt recording a skincare review at home, holding a small glass bottle beside her cheek, seen past the smartphone and ring light that film her, plants and warm wood in the room.' + COLOR],
   ['scene-crew', L, 'Behind the scenes of a beauty commercial in a Tokyo studio with a pale pink backdrop: camera operator and cinema camera in the foreground, an adult Japanese model in a cream knit top touching her cheek, large softbox.' + COLOR],
-  ['case-chair', L, 'A plain black mesh ergonomic office chair with headrest, three-quarter view, standing at a wooden desk in a bright compact Tokyo home office, city rooftops through the window, a small plant, nobody in the room. The whole chair is visible and centred.' + COLOR],
   ['scene-power', L, 'Car camping in the Japanese countryside at dusk: an adult man seen from behind films two friends laughing beside a compact car with its tailgate open, warm string lights, cedar forest and blue mist. No electronic product visible except the phone he films with.' + COLOR],
   ['scene-gadget', L, 'Two adult travellers, one Japanese and one European, talking and laughing at the counter of a small Tokyo coffee shop, the European traveller wearing a tiny wireless earbud that is only just visible, warm evening light, street bokeh behind.' + COLOR],
   // 実績カード用。実際の顧客の商品・クリエイター・院内ではなく、サイトでは必ず Illustrative image と注記する
-  ['case-reel', L, 'An adult Japanese comedian in his thirties in a bright yellow t-shirt recording a funny video at home, exaggerated surprised expression, a big swirl of white body cream on his forearm, a smartphone on a tripod films him in the foreground, colourful living room, playful mood.' + COLOR],
   ['case-lip', L, 'Close-up of a creative meeting table in Tokyo: two adult women, faces cropped above the lips or out of focus, comparing lipstick colour swatches painted on the back of a hand and on white paper, several plain unlabelled lip tints in rose, coral and red lying open between them, soft daylight.' + COLOR],
 ]
 const out = process.env.PHOTO_OUT || path.resolve(import.meta.dirname, '..', 'public', 'images', 'tokyo', 'photo')

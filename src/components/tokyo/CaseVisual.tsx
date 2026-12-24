@@ -32,9 +32,11 @@ function ClinicPhoto({ sizes, className }: { sizes: string; className: string })
   )
 }
 
-// 数字の事例に添える写真。実物があるのは Rappoel Clinic とゲーム機型バッテリーだけで、ほかは注記付きのイメージ
+// 数字の事例に添える写真。実物があるのは Rappoel Clinic・スキンケア・ゲーム機型バッテリーだけで、ほかは注記付きのイメージ
 export function CasePhoto({ slug, sizes, className, note }: { slug: string; sizes: string; className: string; note?: string | null }) {
   if (slug === 'seoul-clinic-japanese-patients') return <ClinicPhoto sizes={sizes} className={className} />
+  // 実際の商品写真（代表から受け取ったもの、2026-12-24）。白い背景を枠の色になじませる
+  if (slug === 'skincare-launch') return <div className={`relative isolate overflow-hidden bg-sand ${className}`}><Image src="/images/tokyo/swiss-skincare.webp" alt="The skincare cream from the launch, in a white tube" fill sizes={sizes} quality={90} className="object-contain p-[2%] mix-blend-multiply" /></div>
   // 実際の Makuake 画面の、商品が写っている左側
   if (slug === 'gaming-power-bank') return <div className={`relative overflow-hidden bg-ink ${className}`}><Image src={makuake.shot.src} alt={makuake.evidence.alt} fill sizes="(min-width: 1024px) 60vw, 180vw" quality={85} className="object-cover object-left" /></div>
   return <Illustrative p={casePhotos[slug]} sizes={sizes} className={className} note={note} />

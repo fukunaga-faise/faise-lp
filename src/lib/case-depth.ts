@@ -223,30 +223,4 @@ export const caseDepth: Record<string, CaseDepth> = {
       { slug: 'pse-giteki-japan', title: 'PSE and Giteki: certification for electronics' },
     ],
   },
-  'ergonomic-chair': {
-    background: [
-      'A chair is a big decision in a Japanese home. Rooms are small, delivery and assembly matter, and most people want to sit in it before they pay. An online brand from overseas has to replace that test with information.',
-      'It also takes time. People compare for weeks, across search, Instagram, X and reviews. A brand that is missing from one of those places can drop off the list without ever knowing it.',
-    ],
-    why: [
-      { title: 'Each channel answers a different question', body: 'Instagram shows how the chair looks in a room. X shows what people say about it. Creators show how it feels after a day of work. LINE lets an interested person ask. The store has to close the sale.' },
-      { title: 'Creators can stand in for a showroom', body: 'A viewer can’t sit in the chair, but they can watch someone of a similar height set it up, adjust it and work in it. More creators means more body types, rooms and jobs.' },
-      { title: 'Ads work better when the rest is ready', body: 'Someone who clicks an ad will often look up the brand before buying. If they find an active account and real people using the product, the click is worth more.' },
-    ],
-    numbers: [
-      { value: '5 areas', title: 'One plan', body: 'Store, Instagram, X and LINE, creators, and ads. With one team, a question that keeps coming up on LINE can become an Instagram post and then a line on the product page.' },
-      { value: '400+', title: 'Instagram posts', body: 'For a product people research for weeks, a deep account works like a catalogue. This case is about the scope of a launch. We don’t publish sales figures for it.' },
-    ],
-    lessons: [
-      { title: 'Give measurements in Japanese terms', body: 'List width, depth and seat height in centimeters, say which desk heights it suits, and show it in a small room. Size is often the first reason people hesitate.' },
-      { title: 'Explain delivery and assembly before checkout', body: 'Say how large the box is, how long assembly takes and how returns work. For furniture, silence on these points costs sales.' },
-      { title: 'Open channels only if you can keep them alive', body: 'An account that stops after ten posts looks worse than no account. If you can’t staff five channels, start with the store and one social account.' },
-    ],
-    fit: ['You sell a considered purchase that people research for weeks', 'You need to open several channels at once', 'You want one team to coordinate them'],
-    notFit: ['You want to test demand with a small budget first. A pre-sale may suit you better', 'You can’t ship large items to homes in Japan yet'],
-    guides: [
-      { slug: 'japanese-consumer-behavior-overseas-brands', title: 'How Japanese consumers decide what to buy' },
-      { slug: 'yogibo-japan-success-case', title: 'How Yogibo grew in Japan' },
-    ],
-  },
 }

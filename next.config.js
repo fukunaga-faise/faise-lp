@@ -42,6 +42,8 @@ const nextConfig = {
     }))
     const renamed = [
       // 2026-12-25 ブランド名を出さない URL へ変更
+      // 2026-12-24 掲載をやめた事例
+      { source: '/en/faise-japan/case-studies/ergonomic-chair', destination: '/en/faise-japan/case-studies', statusCode: 301 },
       { source: '/en/faise-japan/case-studies/cyspera', destination: '/en/faise-japan/case-studies/skincare-launch', statusCode: 301 },
       // 独占販売のサービスは終了（2026-12）
       { source: '/en/launch-ninja/services/exclusive-distribution-japan', destination: '/en/faise-japan/services', statusCode: 301 },

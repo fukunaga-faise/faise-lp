@@ -319,7 +319,7 @@ export const cases: CaseStudy[] = [
     stats: [{ value: '10,000+', label: 'units sold' }, { value: '3', label: 'months from launch' }],
     summary: 'We led the Japan launch of a Swiss skincare brand, from positioning and product pages to ads, creators and shipping.',
     meta: { title: 'Case Study: Swiss Skincare Brand Sold 10,000+ Units in Japan in Three Months | Faise Japan', description: 'How Faise led the Japan launch of a Swiss skincare brand: localization, a Japanese online store, in-house ads, Japanese influencers and fulfillment. 10,000+ units sold within three months.' },
-    context: 'A skincare brand from Switzerland launching in Japan. The client is confidential.',
+    context: 'A skincare brand from Switzerland launching in Japan.',
     challenge: 'Bring a Swiss skincare brand to Japanese consumers, with a message and product information written for them.',
     strategy: 'Run positioning, store, advertising and creators as one launch, with one team.',
     executed: [
@@ -332,25 +332,6 @@ export const cases: CaseStudy[] = [
     role: 'Faise led the launch in Japan across positioning, store, advertising, creators and shipping.',
     related: 'Some sales are counted in more than one of our case studies, so the results should not be added together.',
     services: [S.ecom, S.creators, S.paid], visual: 'figures', workKeys: ['reel-2', 'reel-1', 'reel-3'],
-  },
-  {
-    slug: 'ergonomic-chair', name: 'Ergonomic chair', category: 'Lifestyle', origin: 'Hong Kong',
-    headline: 'One team for the store, social, creators and ads.',
-    stats: [{ value: '5', label: 'areas, one team' }, { value: '100+', label: 'creators' }, { value: '400+', label: 'Instagram posts' }],
-    summary: 'We supported a lifestyle brand’s Japan launch across five areas, from its Japanese store to ads.',
-    meta: { title: 'Case Study: Launching an Ergonomic Chair in Japan, from Store to Ads | Faise Japan', description: 'How a lifestyle brand from Hong Kong launched an ergonomic chair in Japan with one team: a Japanese online store, Instagram, X and LINE, 100+ creators, and Meta and Google ads.' },
-    context: 'A lifestyle brand from Hong Kong launching an ergonomic chair in Japan. The client is confidential.',
-    challenge: 'Open every customer-facing channel in Japan for one launch.',
-    strategy: 'Run the store, social accounts, creators and ads from one team.',
-    executed: [
-      { title: 'Japanese online store', body: 'Launched the brand’s Japanese store.' },
-      { title: 'Instagram', body: 'Ran the Japanese account, publishing 400+ posts.' },
-      { title: 'X and LINE', body: 'Ran both accounts in Japan.' },
-      { title: 'Creators', body: 'Cast 100+ Japanese creators to introduce the chair.' },
-      { title: 'Ads', body: 'Planned and ran Meta and Google ads.' },
-    ],
-    role: 'Faise ran all five areas.',
-    services: [S.ecom, S.creators, S.paid], visual: 'figures', workKeys: [],
   },
   // 担当は Makuake での売り方など（2026-12-24 確認）。商品の企画はしていないので、そう読める書き方をしない
   {
@@ -373,18 +354,16 @@ export const casePath = (slug: string) => `${CASES_PATH}/${slug}`
 export const orderedCases = () => [...lpCases, ...cases.filter((c) => !c.num)]
 export const lpCases = cases.filter((c) => c.num).sort((a, b) => a.num!.localeCompare(b.num!))
 
-// ---- LP の実績欄（Luxora の下に並べる8件）。数字と内容は上の事例データと同じもの。image は写真の種類：
-// 'posts' は実際のクリエイター投稿、指定なしは CasePhoto（Rappoel と Makuake の画面は実物、ほかはイメージ。トップでは注記なし）
-export type WorkTile = { slug: string; id: string; name: string; headline: string; body: string; kpi: { value: string; label: string }; image?: 'posts' }
+// ---- LP の実績欄（Luxora の下に並べる7件）。数字と内容は上の事例データと同じもの。写真は CasePhoto（Rappoel・スキンケア・Makuake の画面は実物、ほかはイメージ。トップでは注記なし）
+export type WorkTile = { slug: string; id: string; name: string; headline: string; body: string; kpi: { value: string; label: string } }
 export const workTiles: WorkTile[] = [
   { slug: 'translation-earbuds', id: 'makuake', name: 'AI translation earbuds', headline: '108×\u00a0the funding goal on Makuake.', body: 'An unknown gadget brand needs proof before Japan will buy. We opened with a Makuake pre-sale, ran a Japanese Instagram account beside it, and localized the store so demand had somewhere to go after the campaign.', kpi: { value: '¥32.4M', label: 'raised from 630 backers' } },
   { slug: 'power-station', id: 'power-station', name: 'Portable power station', headline: '28% lower CPA with creator-led ads.', body: 'Watt-hours don’t sell to first-time buyers. Real situations do. We cast 100+ creators to show the product from car camping to home backup, then put ad budget only behind the videos that performed best.', kpi: { value: '−28%', label: 'CPA compared with previous ads' } },
   { slug: 'k-beauty-viral-reels', id: 'k-beauty-viral-reels', name: 'K-beauty brand', headline: '#3 overall on Qoo10 Japan.', body: 'Beauty feeds are full of the same review. We cast an entertainer instead of a beauty specialist and planned seven Reels around humor and suspense, so viewers met the product while enjoying a story.', kpi: { value: '100M+', label: 'views on 7 Instagram Reels' } },
   { slug: 'makeup-creator-collaboration', id: 'makeup-creator-collaboration', name: 'Korean makeup brand', headline: 'A Japanese creator advised on a new lip line.', body: 'We brought a Japanese creator into the conversation while the product could still change. The creator advised on the new lip line, and the story continues on the brand’s Japanese account, which we run.', kpi: { value: '38K', label: 'followers on the Japanese account we manage' } },
   { slug: 'seoul-clinic-japanese-patients', id: 'seoul-clinic-japanese-patients', name: 'Rappoel Clinic, Seoul', headline: 'From 5–6 to 21 Japanese patients.', body: 'Patients from Japan often worry about language and aftercare before they book. We run the clinic’s Japanese Instagram and send 5–7 creators every month, so there is always a recent first-hand visit to read.', kpi: { value: '~4×', label: 'Japanese patients' } },
-  { slug: 'skincare-launch', id: 'skincare-launch', name: 'Swiss skincare brand', headline: 'A full Japan launch, run by one team.', body: 'European skincare has a good image in Japan, but shoppers still need it explained. We handled positioning, store, ads, creators and shipping together, so every touchpoint told the same story.', kpi: { value: '10,000+', label: 'units sold within three months' }, image: 'posts' },
+  { slug: 'skincare-launch', id: 'skincare-launch', name: 'Swiss skincare brand', headline: 'A full Japan launch, run by one team.', body: 'European skincare has a good image in Japan, but shoppers still need it explained. We handled positioning, store, ads, creators and shipping together, so every touchpoint told the same story.', kpi: { value: '10,000+', label: 'units sold within three months' } },
   { slug: 'gaming-power-bank', id: 'gaming-power-bank', name: 'Gaming power bank', headline: '3,319% of the funding goal on Makuake.', body: 'Power banks compete on price. This one is also a retro game console, an idea people understand at a glance. We worked on how to sell it on Makuake, where being new is the reason people look.', kpi: { value: '¥3.32M', label: 'in pre-orders from 361 supporters' } },
-  { slug: 'ergonomic-chair', id: 'ergonomic-chair', name: 'Ergonomic chair', headline: 'Store, social, creators and ads from one team.', body: 'Nobody can sit in a chair online, so buyers research for weeks. We opened the store, Instagram, X, LINE, creators and ads as one plan, so the brand had an answer wherever people looked.', kpi: { value: '100+', label: 'Japanese creators cast' } },
 ]
 
 // ---- 創業者
