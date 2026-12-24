@@ -10,7 +10,8 @@ export const photos = {
   shop: { src: P('shop'), alt: 'Shoppers walking down a tree-lined street in Tokyo', pos: 'object-[60%_60%]' },
   board: { src: P('board'), alt: 'Two people studying a wall of printed skincare layouts held with red tape', pos: 'object-[50%_35%]' },
   // サービスと利用シーン：カラー
-  desk: { src: P('scene-desk'), alt: 'Two people planning a campaign over colour prints in a Tokyo office', pos: 'object-[50%_40%]' },
+  // 代表から受け取った画像（2026-12-24）。根拠のない「+300%」は消してある
+  desk: { src: '/images/tokyo/growth-strategy.webp', alt: 'A team discussing a Japan growth strategy on a screen in a Tokyo office with a view of Tokyo Tower', pos: 'object-[38%_50%] sm:object-center' },
   creator: { src: P('scene-creator'), alt: 'A creator filming a skincare video with a phone and ring light', pos: 'object-[50%_30%]' },
   crew: { src: P('scene-crew'), alt: 'A film crew shooting a skincare commercial against a pink backdrop', pos: 'object-[70%_40%]' },
   // 代表から受け取った画像（2026-12-24）。根拠のない数字（フォロワー数・+132%）と認証バッジは消してある
