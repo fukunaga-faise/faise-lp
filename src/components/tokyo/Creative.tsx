@@ -2,6 +2,7 @@ import { INFLUENCER_PATH, workItem, type Work } from '@/lib/faise-tokyo'
 import { PREVIEW } from '@/lib/preview'
 import { influencer } from '@/lib/tokyo-pages'
 import Backdrop, { backdropHost } from './Backdrop'
+import CreativeWall from './CreativeWall'
 import Gallery, { type Tile } from './Gallery'
 import { MissingSlot } from './Placeholder'
 import { Head, TextLink, pad, wrap } from './ui'
@@ -39,31 +40,18 @@ export function CreatorNetwork() {
   )
 }
 
-// ---- 制作物：種類ごとに成果物の幅を見せる。縦型は縦のまま、画面はスマホ表示を中心に
-const CATS = { photo: 'Product photography & brand films', ads: 'Paid social ad creative', pages: 'Landing pages & e-commerce', ugc: 'UGC & creator videos', social: 'Social media content', loc: 'Japanese localization' }
+// ---- 制作物：縦型の広告が斜めに流れる壁の上に、見出しの札を1枚置く
 export function CreativePortfolio() {
-  const H = 'h-[400px] md:h-[560px]'
-  const tiles: Tile[] = [
-    ...real('ads', 'h-[240px] md:h-[420px] aspect-[1249/510]', 'Japanese video ads', CATS.ads),
-    ...real('store-list', 'h-[240px] md:h-[420px] aspect-[1673/940]', 'Online store', CATS.pages),
-    ...(PREVIEW
-      ? [
-          { work: ph('video-2', CATS.ugc, 242, 430), box: `${H} aspect-[9/16]` },
-          { work: ph('video-3', CATS.social, 233, 414), box: `${H} aspect-[9/16]` },
-          { work: ph('banner-1', CATS.photo, 431, 160), box: 'h-[130px] md:h-[210px] aspect-[431/160]' },
-          { work: ph('banner-2', CATS.photo, 404, 160), box: 'h-[130px] md:h-[210px] aspect-[404/160]' },
-        ]
-      : []),
-  ]
   return (
-    <section id="gallery" className={`on-dark bg-ink py-16 text-white md:py-24 ${backdropHost}`}>
-      <Backdrop name="alley-light" className="-right-[30%] -top-[6%] w-[130%] opacity-20 md:right-0 md:-top-[12%] md:w-[58%] md:opacity-35" />
+    <section id="gallery" className={`bg-ink py-44 ${backdropHost}`}>
+      <CreativeWall />
       <div className={wrap}>
-        <Head jp="制作" light className="max-w-[12em]">Creative that feels native to Japan.</Head>
-        <p className="t-lead mt-4 max-w-[38em] text-white/80">We build content around local consumer behavior, not just translated global assets.</p>
-        <MissingSlot id="localization-compare" dark className="mt-6 max-w-[52em]">A side-by-side of the global original and the Japanese version appears here once a real pair is supplied.</MissingSlot>
+        <div className="mx-auto max-w-[640px] bg-white p-7 text-ink md:p-12">
+          <Head jp="制作">Creative that feels native to Japan.</Head>
+          <p className="t-lead mt-4 text-mute">We build content around local consumer behavior, not just translated global assets.</p>
+          <p className="mt-5 border-t border-line pt-4 text-[16px] leading-[1.5]">Short Japanese video ads for beauty, food, travel, fitness, fashion and services.</p>
+        </div>
       </div>
-      <Gallery tiles={tiles} label="Ads and store pages made for Japan" />
     </section>
   )
 }
