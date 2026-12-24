@@ -164,12 +164,12 @@ function FounderSection() {
   )
 }
 
-// ---- 提供内容：カラー写真つきの3列×2段。広告と EC は実際の制作物、ほかは仕事の場面のイメージ写真
+// ---- 提供内容：カラー写真つきの3列×2段。クリエイティブと EC は実際の制作物、ほかは仕事の場面のイメージ写真
 const visuals: Record<string, { photo?: Photo; work?: string; pos?: string }> = {
   strategy: { photo: photos.desk },
   creators: { photo: photos.creator },
-  'paid-media': { work: 'ads-crop' },
-  creative: { photo: photos.crew },
+  'paid-media': { photo: photos.paid },
+  creative: { work: 'ads-crop' },
   ecommerce: { work: 'store-list', pos: 'object-center sm:object-left' },
   social: { photo: photos.social },
 }

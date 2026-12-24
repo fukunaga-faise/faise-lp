@@ -13,6 +13,8 @@ export const photos = {
   // 代表から受け取った画像（2026-12-24）。根拠のない「+300%」は消してある
   desk: { src: '/images/tokyo/growth-strategy.webp', alt: 'A team discussing a Japan growth strategy on a screen in a Tokyo office with a view of Tokyo Tower', pos: 'object-[38%_50%] sm:object-center' },
   creator: { src: P('scene-creator'), alt: 'A creator filming a skincare video with a phone and ring light', pos: 'object-[50%_30%]' },
+  // 代表から受け取った画像（2026-12-24）。実績の CPA −28% だけ残し、根拠のない数字（金額・ROAS・件数・配分％）は消してある
+  paid: { src: '/images/tokyo/paid-media.webp', alt: 'Illustration of a paid media dashboard on a laptop, next to phones showing Instagram, TikTok and YouTube ads', pos: 'object-[4%_50%] sm:object-center' },
   crew: { src: P('scene-crew'), alt: 'A film crew shooting a skincare commercial against a pink backdrop', pos: 'object-[70%_40%]' },
   // 代表から受け取った画像（2026-12-24）。根拠のない数字（フォロワー数・+132%）と認証バッジは消してある
   social: { src: '/images/tokyo/social-luxora.webp', alt: 'Illustration of a Luxora social media profile on a phone, next to Instagram, TikTok, YouTube and X icons', pos: 'object-[33%_50%] sm:object-center' },
