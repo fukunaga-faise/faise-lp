@@ -277,25 +277,7 @@ export const cases: CaseStudy[] = [
     services: [S.creators], visual: 'figures', workKeys: [],
   },
   {
-    slug: 'makeup-creator-collaboration', num: '05',
-    name: 'Korean makeup brand', category: 'Beauty / Brand building', origin: 'South Korea',
-    headline: 'Beyond influencer marketing: a Japanese creator advised on a new lip line.',
-    stats: [{ value: '38K', label: 'followers on the Japanese Instagram account we manage' }, { value: '13K', label: 'likes on the creator collaboration Reel' }],
-    summary: 'We brought a Japanese creator into the brand and product conversation, and we run the brand’s official Japanese Instagram account.',
-    meta: { title: 'Case Study: Korean Makeup Brand, Creator-Led Product Collaboration in Japan | Faise Japan', description: 'How a Korean makeup brand worked with a Japanese creator as an advisor on a new lip line, with influencer casting and a 38K-follower Japanese Instagram account managed by Faise Japan.' },
-    context: 'A Korean makeup brand building its presence in Japan. The client is confidential.',
-    challenge: 'Go beyond influencer marketing, and bring Japanese creators into the brand and product conversation.',
-    strategy: 'Involve a Japanese creator in a new product as an advisor, and run the brand’s official Instagram account in Japan.',
-    executed: [
-      { title: 'Influencer casting', body: 'Selected Japanese creators for the brand’s promotions.' },
-      { title: 'Creator-led product collaboration', body: 'A Japanese creator gave input on a new lip line as an advisor. The brand developed the product; we brought the creator into the conversation.' },
-      { title: 'Japanese Instagram management', body: 'We run the brand’s official Instagram account in Japan.' },
-    ],
-    role: 'Faise handled creator casting, connected the creator with the brand, and runs the Japanese Instagram account.',
-    services: [S.creators, S.social], visual: 'figures', workKeys: [],
-  },
-  {
-    slug: 'seoul-clinic-japanese-patients', num: '06',
+    slug: 'seoul-clinic-japanese-patients', num: '05',
     name: 'Rappoel Clinic, Seoul', category: 'Beauty / Customer acquisition', origin: 'South Korea',
     headline: 'Japanese patients up about 4×.',
     compare: [{ label: 'Before: 5–6 patients', pct: 26 }, { label: 'After: 21 patients', pct: 100 }],
@@ -314,13 +296,13 @@ export const cases: CaseStudy[] = [
     services: [S.creators, S.social], visual: 'figures', workKeys: [],
   },
   {
-    slug: 'skincare-launch', name: 'Swiss skincare brand', category: 'Skincare', origin: 'Switzerland',
-    headline: '10,000+ skincare units sold in Japan within three months.',
-    stats: [{ value: '10,000+', label: 'units sold' }, { value: '3', label: 'months from launch' }],
-    summary: 'We led the Japan launch of a Swiss skincare brand, from positioning and product pages to ads, creators and shipping.',
-    meta: { title: 'Case Study: Swiss Skincare Brand Sold 10,000+ Units in Japan in Three Months | Faise Japan', description: 'How Faise led the Japan launch of a Swiss skincare brand: localization, a Japanese online store, in-house ads, Japanese influencers and fulfillment. 10,000+ units sold within three months.' },
-    context: 'A skincare brand from Switzerland launching in Japan.',
-    challenge: 'Bring a Swiss skincare brand to Japanese consumers, with a message and product information written for them.',
+    slug: 'skincare-launch', name: 'Cyspera', category: 'Skincare', origin: 'Switzerland',
+    headline: '10,000+ skincare units sold in Japan within six months.',
+    stats: [{ value: '10,000+', label: 'units sold' }, { value: '6', label: 'months from launch' }],
+    summary: 'We led the Japan launch of Cyspera, a Swiss skincare brand, from positioning and product pages to ads, creators and shipping.',
+    meta: { title: 'Case Study: Cyspera Sold 10,000+ Units in Japan in Six Months | Faise Japan', description: 'How Faise led the Japan launch of Cyspera, a Swiss skincare brand: localization, a Japanese online store, in-house ads, Japanese influencers and fulfillment. 10,000+ units sold within six months.' },
+    context: 'Cyspera is a skincare brand from Switzerland. This was its launch in Japan.',
+    challenge: 'Bring Cyspera to Japanese consumers, with a message and product information written for them.',
     strategy: 'Run positioning, store, advertising and creators as one launch, with one team.',
     executed: [
       { title: 'Localization and positioning', body: 'Adapted the brand message and product information for Japanese consumers.' },
@@ -350,19 +332,18 @@ export const cases: CaseStudy[] = [
 ]
 export const caseBySlug = (slug: string) => cases.find((c) => c.slug === slug)
 export const casePath = (slug: string) => `${CASES_PATH}/${slug}`
-// 事例一覧の順番：LP に出す6件（番号順、営業資料と同じ並び）→ ほか
+// 事例一覧の順番：LP に出す5件（番号順、営業資料と同じ並び）→ ほか
 export const orderedCases = () => [...lpCases, ...cases.filter((c) => !c.num)]
 export const lpCases = cases.filter((c) => c.num).sort((a, b) => a.num!.localeCompare(b.num!))
 
-// ---- LP の実績欄（Luxora の下に並べる7件）。数字と内容は上の事例データと同じもの。写真は CasePhoto（Rappoel・スキンケア・Makuake の画面は実物、ほかはイメージ。トップでは注記なし）
+// ---- LP の実績欄（Luxora の下に並べる6件）。数字と内容は上の事例データと同じもの。写真は CasePhoto（Rappoel・スキンケア・Makuake の画面は実物、ほかはイメージ。トップでは注記なし）
 export type WorkTile = { slug: string; id: string; name: string; headline: string; body: string; kpi: { value: string; label: string } }
 export const workTiles: WorkTile[] = [
   { slug: 'translation-earbuds', id: 'makuake', name: 'AI translation earbuds', headline: '108×\u00a0the funding goal on Makuake.', body: 'An unknown gadget brand needs proof before Japan will buy. We opened with a Makuake pre-sale, ran a Japanese Instagram account beside it, and localized the store so demand had somewhere to go after the campaign.', kpi: { value: '¥32.4M', label: 'raised from 630 backers' } },
   { slug: 'power-station', id: 'power-station', name: 'Portable power station', headline: '28% lower CPA with creator-led ads.', body: 'Watt-hours don’t sell to first-time buyers. Real situations do. We cast 100+ creators to show the product from car camping to home backup, then put ad budget only behind the videos that performed best.', kpi: { value: '−28%', label: 'CPA compared with previous ads' } },
   { slug: 'k-beauty-viral-reels', id: 'k-beauty-viral-reels', name: 'K-beauty brand', headline: '#3 overall on Qoo10 Japan.', body: 'Beauty feeds are full of the same review. We cast an entertainer instead of a beauty specialist and planned seven Reels around humor and suspense, so viewers met the product while enjoying a story.', kpi: { value: '100M+', label: 'views on 7 Instagram Reels' } },
-  { slug: 'makeup-creator-collaboration', id: 'makeup-creator-collaboration', name: 'Korean makeup brand', headline: 'A Japanese creator advised on a new lip line.', body: 'We brought a Japanese creator into the conversation while the product could still change. The creator advised on the new lip line, and the story continues on the brand’s Japanese account, which we run.', kpi: { value: '38K', label: 'followers on the Japanese account we manage' } },
   { slug: 'seoul-clinic-japanese-patients', id: 'seoul-clinic-japanese-patients', name: 'Rappoel Clinic, Seoul', headline: 'From 5–6 to 21 Japanese patients.', body: 'Patients from Japan often worry about language and aftercare before they book. We run the clinic’s Japanese Instagram and send 5–7 creators every month, so there is always a recent first-hand visit to read.', kpi: { value: '~4×', label: 'Japanese patients' } },
-  { slug: 'skincare-launch', id: 'skincare-launch', name: 'Swiss skincare brand', headline: 'A full Japan launch, run by one team.', body: 'European skincare has a good image in Japan, but shoppers still need it explained. We handled positioning, store, ads, creators and shipping together, so every touchpoint told the same story.', kpi: { value: '10,000+', label: 'units sold within three months' } },
+  { slug: 'skincare-launch', id: 'skincare-launch', name: 'Cyspera, Swiss skincare', headline: 'A full Japan launch, run by one team.', body: 'European skincare has a good image in Japan, but shoppers still need it explained. We handled positioning, store, ads, creators and shipping together, so every touchpoint told the same story.', kpi: { value: '10,000+', label: 'units sold within six months' } },
   { slug: 'gaming-power-bank', id: 'gaming-power-bank', name: 'Gaming power bank', headline: '3,319% of the funding goal on Makuake.', body: 'Power banks compete on price. This one is also a retro game console, an idea people understand at a glance. We worked on how to sell it on Makuake, where being new is the reason people look.', kpi: { value: '¥3.32M', label: 'in pre-orders from 361 supporters' } },
 ]
 
@@ -404,7 +385,7 @@ export const capabilities: Capability[] = [
   { num: '03', id: 'paid-media', title: 'Paid Media', body: 'Meta, Google, TikTok, and performance optimization based on the agreed channel scope.', href: `${SERVICES_PATH}/japan-ads-management`, result: { text: '28% lower CPA', href: casePath('power-station') } },
   { num: '04', id: 'creative', title: 'Creative Production', body: 'Japanese-first concepts, short-form video, UGC, photography, and advertising creatives.', href: `${SERVICES_PATH}/japan-ads-management`, result: { text: '100M+ views on 7 Reels', href: casePath('k-beauty-viral-reels') } },
   { num: '05', id: 'ecommerce', title: 'Localization & Conversion', body: 'Product pages, landing pages, localization, and conversion rate optimization.', href: `${SERVICES_PATH}/japanese-localization`, result: { text: '10× monthly sales, 4.66× conversion', href: casePath('luxora') } },
-  { num: '06', id: 'social', title: 'Social Media Management', body: 'Content strategy, production, publishing, and performance reporting.', href: `${SERVICES_PATH}#social`, result: { text: '38K followers for a Korean makeup brand', href: casePath('makeup-creator-collaboration') } },
+  { num: '06', id: 'social', title: 'Social Media Management', body: 'Content strategy, production, publishing, and performance reporting.', href: `${SERVICES_PATH}#social` },
 ]
 
 export const model = {

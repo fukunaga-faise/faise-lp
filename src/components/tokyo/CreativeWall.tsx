@@ -2,10 +2,10 @@
 
 import { useEffect, useRef, useState } from 'react'
 
-// 縦型の広告が斜めの列で流れ続ける。広告が見やすいよう、上に文字や暗い膜を重ねない。素材は代表から受け取った録画と営業資料から切り出した静止画（2026-12-24、掲載許可ありと代表が確認）。
+// 縦型の画像が斜めの列で流れ続ける。見やすいよう、上に文字や暗い膜を重ねない。画像は代表から受け取った10枚（2026-12-24）を切り分けたもので、イメージ（実際の制作物とは書かない）。
 // 飾りとして読み上げは省き、内容は横の文章で伝える。画面の外では止まり、動きを減らす設定の人には止めて見せる。
-const ads = ['gym', 'beach', 'career', 'lock', 'ramen', 'outfit', 'clinic', 'night-ride', 'dance', 'toast', 'mirror', 'office', 'skincare', 'bike-parts', 'dinner', 'studio', 'selfie', 'tool', 'lesson', 'hands']
-const rows = [0, 6, 13, 3].map((n) => [...ads.slice(n), ...ads.slice(0, n)])
+const shots = ['skincare', 'hotpot', 'earbuds', 'beach', 'clinic', 'cafe', 'camping', 'lights', 'unboxing', 'outfit']
+const rows = [0, 3, 6, 9].map((n) => [...shots.slice(n), ...shots.slice(0, n)])
 
 export default function CreativeWall() {
   const box = useRef<HTMLDivElement>(null)
@@ -25,11 +25,11 @@ export default function CreativeWall() {
             <div
               key={r}
               className="faise-anim flex w-max"
-              style={{ animation: `${r % 2 ? 'faiseMarqueeR' : 'faiseMarqueeL'} ${r % 2 ? 110 : 95}s linear infinite`, animationPlayState: seen && !paused ? 'running' : 'paused' }}
+              style={{ animation: `${r % 2 ? 'faiseMarqueeR' : 'faiseMarqueeL'} ${r % 2 ? 130 : 115}s linear infinite`, animationPlayState: seen && !paused ? 'running' : 'paused' }}
             >
-              {[...row, ...row].map((a, i) => (
+              {[...row, ...row, ...row, ...row].map((a, i) => (
                 // eslint-disable-next-line @next/next/no-img-element
-                <img key={i} src={`/images/tokyo/reel/${a}.webp`} alt="" width={360} height={640} loading="lazy" decoding="async" className="mr-3 aspect-[9/16] w-[132px] max-w-none shrink-0 rounded-[10px] object-cover md:mr-4 md:w-[180px]" />
+                <img key={i} src={`/images/tokyo/creative/${a}.webp`} alt="" width={420} height={600} loading="lazy" decoding="async" className="mr-3 aspect-[7/10] w-[152px] max-w-none shrink-0 rounded-[10px] object-cover md:mr-4 md:w-[214px]" />
               ))}
             </div>
           ))}
@@ -41,7 +41,7 @@ export default function CreativeWall() {
         onClick={() => setPaused((p) => !p)}
         className="absolute bottom-4 right-4 inline-flex min-h-[44px] items-center bg-ink px-4 text-[15px] font-semibold text-white hover:bg-accent-deep motion-reduce:hidden md:bottom-6 md:right-6"
       >
-        {paused ? 'Play' : 'Pause'}<span className="sr-only"> the moving ads</span>
+        {paused ? 'Play' : 'Pause'}<span className="sr-only"> the moving images</span>
       </button>
     </div>
   )

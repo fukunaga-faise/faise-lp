@@ -95,7 +95,7 @@ export function Footer() {
           ))}
         </div>
         <div className="mt-10 flex flex-col gap-3 border-t border-white/20 pt-6 text-[14px] text-white/65 md:flex-row md:justify-between">
-          <p>Faise Japan is a brand of Faise Inc. (株式会社Faise), 4-18-25 Oi, Shinagawa-ku, Tokyo 140-0014, Japan. Scene photos are illustrative. Store pages, ads and creator posts are real work.</p>
+          <p>Faise Japan is a brand of Faise Inc. (株式会社Faise), 4-18-25 Oi, Shinagawa-ku, Tokyo 140-0014, Japan. Scene photos and the moving images on the home page are illustrative. Store pages, ads and creator posts shown in our case studies are real work.</p>
           <p className="flex gap-6">
             <Link href={`${LP_PATH}/privacy`} className="hover:text-white">Privacy</Link>
             <span>© {copyrightYear()} Faise Inc.</span>

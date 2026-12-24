@@ -119,32 +119,6 @@ export const caseDepth: Record<string, CaseDepth> = {
       { slug: 'influencer-disclosure-rules-japan', title: 'Disclosure rules for sponsored posts in Japan' },
     ],
   },
-  'makeup-creator-collaboration': {
-    background: [
-      'Lip color is personal, and preferences differ by market. A shade that sells well in Seoul can look too strong or too cool to someone in Tokyo. Brands often learn this after the product has shipped, when all that is left to change is the advertising.',
-      'Japanese makeup fans also know the difference between a creator who was paid to hold a product and one who had a say in it. The second is a story they want to follow.',
-    ],
-    why: [
-      { title: 'Advice before launch is worth more than praise after it', body: 'A creator hears every day what their followers like and what they complain about. Bringing that knowledge in while the product can still change is a different kind of value from a sponsored post.' },
-      { title: 'The process becomes the content', body: 'In the collaboration Reel, the creator talks about advising on three shades, visiting the head office in Korea and testing many prototypes. A finished product shot can’t tell that story.' },
-      { title: 'The brand account keeps the conversation going', body: 'A collaboration creates a peak of interest. An official account in Japanese gives people somewhere to go next, ask questions and see the following launch.' },
-    ],
-    numbers: [
-      { value: '13K', title: 'Likes on the collaboration Reel', body: 'A like is a small action, but a deliberate one. For content about how a lipstick was made, it shows that people care about the process and not only the discount.' },
-      { value: '38K', title: 'Followers on the Japanese account', body: 'These are people the brand can reach in Japanese at the next launch without paying for each view. A one-off campaign doesn’t leave that behind.' },
-    ],
-    lessons: [
-      { title: 'Bring the creator in while something can still change', body: 'If the formula, shade and packaging are final, call it a promotion. If they are not, you have the start of a real collaboration.' },
-      { title: 'Be exact about the creator’s role', body: 'Advisor, co-developer and ambassador mean different things. Agree on the word, use it everywhere, and don’t claim more than what happened. Here the brand developed the product, and the creator advised.' },
-      { title: 'Film from the first meeting', body: 'Prototypes, rejected shades and first reactions can’t be recreated later. Get permission to record early, even if you use only a few seconds.' },
-    ],
-    fit: ['You are developing or adapting a product for Japan', 'You want a relationship with a creator, not a single post', 'You can share some of your development process'],
-    notFit: ['Your product is final and you need reach next week', 'Your head office can’t approve outside input on products'],
-    guides: [
-      { slug: 'japanese-instagram-marketing-overseas-brands', title: 'Instagram marketing in Japan' },
-      { slug: 'korean-cosme-japan-success-case', title: 'How Korean cosmetics grew in Japan' },
-    ],
-  },
   'seoul-clinic-japanese-patients': {
     background: [
       'Seoul is a short flight from Japan, and many people combine a clinic visit with a weekend trip. Interest is not the problem. The problem is worry: will anyone speak Japanese, will the doctor understand what I want, and who do I ask if something feels wrong afterwards?',
@@ -182,7 +156,7 @@ export const caseDepth: Record<string, CaseDepth> = {
       { title: 'Delivery is part of the brand', body: 'Buyers in Japan expect fast, careful delivery and clear tracking. For a new brand, the parcel is the first physical contact, so shipping belongs in the launch plan.' },
     ],
     numbers: [
-      { value: '3,300+', title: 'Units a month, on average', body: '10,000+ units within three months. For a brand new to the market, that means the store, stock and shipping had to work from the first weeks.' },
+      { value: '1,600+', title: 'Units a month, on average', body: '10,000+ units within six months. For a brand new to the market, that means the store, stock and shipping had to work from the first weeks.' },
       { value: '5 areas', title: 'Moving at the same time', body: 'Positioning, store, ads, creators and shipping. Any one of them can hold back the other four, which is why we treat a launch as one project.' },
     ],
     lessons: [

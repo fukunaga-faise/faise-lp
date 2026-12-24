@@ -22,7 +22,6 @@ export const photos = {
   gadget: { src: P('scene-gadget'), alt: 'Two travellers talking at a small coffee shop in Tokyo', pos: 'object-[60%_40%]' },
   // 実績カード用のイメージ（実際の商品・クリエイター・院内ではない）
   casePower: { src: '/images/tokyo/power-station.webp', alt: 'A portable power station on a wooden table at a lakeside campsite at sunset', pos: 'object-[45%_55%]' } /* 代表から受け取った画像（2026-12-24） */,
-  caseLip: { src: P('case-lip'), alt: 'Two people comparing lip color swatches at a meeting table', pos: 'object-center' },
 } satisfies Record<string, Photo>
 
 // 事例のスラッグ → 写真
@@ -31,7 +30,6 @@ export const casePhotos: Record<string, Photo> = {
   'power-station': photos.casePower,
   // 代表から受け取った画像（2026-12-24）。資料にない数字（表示回数・クリック・CVR・いいね数）とグラフを消し、管理画面には実績の2つの数字だけ入れてある
   'k-beauty-viral-reels': { src: '/images/tokyo/qoo10-campaign.webp', alt: 'Illustration of a K-beauty campaign on Qoo10 Japan: the marketplace on a laptop, a skincare Reel on a phone and a street screen', pos: 'object-[30%_50%]' },
-  'makeup-creator-collaboration': photos.caseLip,
 }
 
 // ヒーロー直下の3ステップ。斜めに切り抜いて小さく出すので、src と pos だけ変えれば差し替えられる

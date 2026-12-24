@@ -25,7 +25,6 @@ const images = [
   ['scene-power', L, 'Car camping in the Japanese countryside at dusk: an adult man seen from behind films two friends laughing beside a compact car with its tailgate open, warm string lights, cedar forest and blue mist. No electronic product visible except the phone he films with.' + COLOR],
   ['scene-gadget', L, 'Two adult travellers, one Japanese and one European, talking and laughing at the counter of a small Tokyo coffee shop, the European traveller wearing a tiny wireless earbud that is only just visible, warm evening light, street bokeh behind.' + COLOR],
   // 実績カード用。実際の顧客の商品・クリエイター・院内ではなく、サイトでは必ず Illustrative image と注記する
-  ['case-lip', L, 'Close-up of a creative meeting table in Tokyo: two adult women, faces cropped above the lips or out of focus, comparing lipstick colour swatches painted on the back of a hand and on white paper, several plain unlabelled lip tints in rose, coral and red lying open between them, soft daylight.' + COLOR],
 ]
 const out = process.env.PHOTO_OUT || path.resolve(import.meta.dirname, '..', 'public', 'images', 'tokyo', 'photo')
 await mkdir(out, { recursive: true })
