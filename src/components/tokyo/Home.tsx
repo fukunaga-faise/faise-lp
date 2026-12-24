@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Image, { getImageProps } from 'next/image'
 import {
   AGENCY_PATH, BOOK_HREF, BRAND, BRAND_LINE, CTA, IMG, LP_PATH,
-  capabilities, entry, faq, final, founder, founderExperience, founderVideo, hero, keyResults, lpMeta, phases,
+  capabilities, entry, faq, final, founder, founderExperience, founderVideo, hero, keyResults, lpMeta,
   plans, ways, workItem, type Work,
 } from '@/lib/faise-tokyo'
 import { FOUNDER_ID, FOUNDER_LINKEDIN_URL, ORG_ID, SITE_URL } from '@/lib/site'
@@ -227,36 +227,13 @@ function MarketEntry() {
   )
 }
 
-// ---- 90日：数字と見出しで読ませ、作業は1文にまとめる
-function ProcessSection() {
-  return (
-    <section id="first-90-days" className={`on-dark bg-ink py-16 text-white md:py-24 ${backdropHost}`}>
-      <Backdrop name="waves-light" sizes="100vw" className="bottom-0 left-0 w-[220%] opacity-[.16] md:w-full md:opacity-20" />
-      <div className={wrap}>
-        <h2 className="t-h2">Your first 90 days</h2>
-        <ol className="mt-9 grid gap-9 md:mt-12 md:grid-cols-3 md:gap-10">
-          {phases.map((p, i) => (
-            <li key={p.days} className="grid grid-cols-[112px_1fr] gap-x-4 md:block">
-              <p aria-hidden="true" className={`t-num text-[clamp(72px,10vw,148px)] ${i === 2 ? 'text-accent' : ''}`}>{(i + 1) * 30}</p>
-              <div>
-                <p className="text-[15px] text-white/70 md:mt-5">{p.days}</p>
-                <h3 className="t-h3 mt-0.5">{p.title}</h3>
-                <p className="mt-2 max-w-[26em] text-[16px] leading-[1.5] text-white/80">{p.items.map((t, n) => (n && !/^[A-Z]{2}/.test(t) ? t.charAt(0).toLowerCase() + t.slice(1) : t)).join(', ')}.</p>
-              </div>
-            </li>
-          ))}
-        </ol>
-      </div>
-    </section>
-  )
-}
-
 // ---- 契約の形：写真と文章の一覧。金額は出さない（目安は FAQ の1問だけ）
 export function WaysSection() {
   return (
     <section id="how-we-work" className={`bg-white ${pad} ${backdropHost}`}>
       <Backdrop name="pine" className="right-0 top-0 w-[110%] opacity-20 md:w-[62%] md:opacity-30" />
       <span id="pricing" data-anchor aria-hidden="true" />
+      <span id="first-90-days" data-anchor aria-hidden="true" />
       <div className={`${wrap} grid gap-8 lg:grid-cols-12 lg:gap-14`}>
         <div className="relative h-[260px] overflow-hidden sm:h-[420px] lg:col-span-5 lg:h-auto">
           <PhotoFill p={photos.board} sizes="(min-width: 1024px) 40vw, 100vw" />
@@ -367,7 +344,6 @@ export default function Home() {
         <CreativePortfolio />
         <MarketEntry />
         <ServicesSection />
-        <ProcessSection />
         <WaysSection />
         <FounderSection />
         <FaqSection />

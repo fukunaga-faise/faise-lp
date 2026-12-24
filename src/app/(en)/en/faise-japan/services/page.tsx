@@ -1,7 +1,7 @@
-import SubPage, { Block, LinkRows, Steps, subPageMetadata } from '@/components/tokyo/SubPage'
+import SubPage, { Block, LinkRows, subPageMetadata } from '@/components/tokyo/SubPage'
 import { ServiceVisual, WaysSection } from '@/components/tokyo/Home'
 import { TextLink, wrap } from '@/components/tokyo/ui'
-import { capabilities, phases, plans } from '@/lib/faise-tokyo'
+import { capabilities, plans } from '@/lib/faise-tokyo'
 import { pages, serviceLinks } from '@/lib/tokyo-pages'
 import { ORG_ID, SITE_URL } from '@/lib/site'
 
@@ -46,9 +46,6 @@ export default function Page() {
           </ul>
         </div>
       </section>
-      <Block title="Your first 90 days" tint>
-        <Steps items={phases.map((p) => ({ title: `${p.days}: ${p.title}`, body: `${p.items.join('. ')}.` }))} />
-      </Block>
       <WaysSection />
       <Block title="Each service in detail" tint>
         <LinkRows items={serviceLinks} />

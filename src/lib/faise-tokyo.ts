@@ -424,12 +424,6 @@ export const entry = {
   note: 'A pre-sale tests demand. It doesn’t guarantee later sales. Import, certification and logistics stay with you or a specialist partner.',
 }
 
-export const phases = [
-  { days: 'Days 1–30', title: 'Diagnose & Launch', items: ['Audit existing performance', 'Review customer insights and competitors', 'Set measurable KPIs', 'Develop Japanese creative concepts', 'Launch initial tests'] },
-  { days: 'Days 31–60', title: 'Test & Optimize', items: ['Evaluate creative performance', 'Activate relevant creators', 'Improve product pages', 'Optimize paid acquisition', 'Identify promising audiences'] },
-  { days: 'Days 61–90', title: 'Scale What Works', items: ['Increase investment in validated campaigns', 'Expand successful creative formats', 'Review acquisition economics', 'Build the next 90-day growth roadmap'] },
-]
-
 // ---- 契約の形。金額はサイトのどこにも書かない（2026-12-24 に FAQ の目安も削除）
 // aliases は以前のプラン名のリンク（#sprint など）を壊さないための別名
 export type Plan = { id: string; name: string; badge?: string; forWho: string; services?: string[]; includes: { label?: string; title: string; body: string }[]; cta: string; aliases: string[] }
