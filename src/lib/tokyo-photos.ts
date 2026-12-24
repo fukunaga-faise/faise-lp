@@ -24,10 +24,13 @@ export const photos = {
   casePower: { src: '/images/tokyo/power-station.webp', alt: 'A portable power station on a wooden table at a lakeside campsite at sunset', pos: 'object-[45%_55%]' } /* 代表から受け取った画像（2026-12-24） */,
   caseReel: { src: P('case-reel'), alt: 'A man making a surprised face while filming a funny body cream video at home', pos: 'object-[50%_35%]' },
   caseLip: { src: P('case-lip'), alt: 'Two people comparing lip color swatches at a meeting table', pos: 'object-center' },
+  caseChair: { src: P('case-chair'), alt: 'A black mesh ergonomic chair at a desk in a bright Tokyo home office', pos: 'object-center' },
 } satisfies Record<string, Photo>
 
 // 事例のスラッグ → 写真
 export const casePhotos: Record<string, Photo> = {
+  'translation-earbuds': { src: '/images/tokyo/ai-earbuds.webp', alt: 'Black wireless earbuds in an open charging case, next to a phone showing real-time translation in Japanese', pos: 'object-[28%_50%]' },
+  'ergonomic-chair': photos.caseChair,
   'power-station': photos.casePower,
   'k-beauty-viral-reels': photos.caseReel,
   'makeup-creator-collaboration': photos.caseLip,

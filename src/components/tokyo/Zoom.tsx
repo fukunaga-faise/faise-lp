@@ -7,7 +7,7 @@ import { trackCtaClick } from '@/lib/analytics'
 // 実績の画面写真（掲載してよいものだけ）：押すと加工していない原本を全画面で開く。日本語の画面なので、主要な数字の英訳を横に添える。
 export type Evidence = { id: string; title: string; src: string; alt: string; w: number; h: number; labels: { k: string; v: string }[]; note?: string }
 
-export default function Zoom({ item, children, label = 'View the original', className = '' }: { item: Evidence; children: ReactNode; label?: string; className?: string }) {
+export default function Zoom({ item, children, label = 'View the original', className = '' }: { item: Evidence; children: ReactNode; label?: string | null; className?: string }) {
   const dialog = useRef<HTMLDialogElement>(null)
   return (
     <>
@@ -22,9 +22,11 @@ export default function Zoom({ item, children, label = 'View the original', clas
         }}
       >
         {children}
-        <span className="mt-2 inline-flex min-h-[44px] items-center gap-2 text-[15px] font-semibold underline decoration-ink/35 underline-offset-[6px] group-hover:text-accent-deep group-hover:decoration-accent">
-          {label} <span aria-hidden="true">+</span>
-        </span>
+        {label && (
+          <span className="mt-2 inline-flex min-h-[44px] items-center gap-2 text-[15px] font-semibold underline decoration-ink/35 underline-offset-[6px] group-hover:text-accent-deep group-hover:decoration-accent">
+            {label} <span aria-hidden="true">+</span>
+          </span>
+        )}
       </button>
       <dialog
         ref={dialog}

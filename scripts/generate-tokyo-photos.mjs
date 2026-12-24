@@ -22,6 +22,7 @@ const images = [
   // ここから下はカラー
   ['scene-creator', L, 'An adult Japanese woman in her thirties in a sage green shirt recording a skincare review at home, holding a small glass bottle beside her cheek, seen past the smartphone and ring light that film her, plants and warm wood in the room.' + COLOR],
   ['scene-crew', L, 'Behind the scenes of a beauty commercial in a Tokyo studio with a pale pink backdrop: camera operator and cinema camera in the foreground, an adult Japanese model in a cream knit top touching her cheek, large softbox.' + COLOR],
+  ['case-chair', L, 'A plain black mesh ergonomic office chair with headrest, three-quarter view, standing at a wooden desk in a bright compact Tokyo home office, city rooftops through the window, a small plant, nobody in the room. The whole chair is visible and centred.' + COLOR],
   ['scene-power', L, 'Car camping in the Japanese countryside at dusk: an adult man seen from behind films two friends laughing beside a compact car with its tailgate open, warm string lights, cedar forest and blue mist. No electronic product visible except the phone he films with.' + COLOR],
   ['scene-gadget', L, 'Two adult travellers, one Japanese and one European, talking and laughing at the counter of a small Tokyo coffee shop, the European traveller wearing a tiny wireless earbud that is only just visible, warm evening light, street bokeh behind.' + COLOR],
   // 実績カード用。実際の顧客の商品・クリエイター・院内ではなく、サイトでは必ず Illustrative image と注記する

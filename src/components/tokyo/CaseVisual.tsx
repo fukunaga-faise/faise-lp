@@ -10,11 +10,11 @@ export function PhotoFill({ p, sizes, priority = false, decorative = false }: { 
 
 // 事例の写真。実際の店舗画面・商品・投稿があるものは実物を使う。
 // クライアント名が非公開で実物を出せない事例はイメージ写真を使い、顧客の商品だと誤解されないよう注記を画像の上に必ず出す。
-function Illustrative({ p, sizes, className }: { p: Photo; sizes: string; className: string }) {
+function Illustrative({ p, sizes, className, note = 'Illustrative image. Client is confidential.' }: { p: Photo; sizes: string; className: string; note?: string }) {
   return (
     <figure className={`relative overflow-hidden bg-sand ${className}`}>
       <PhotoFill p={p} sizes={sizes} />
-      <figcaption className="absolute bottom-0 left-0 bg-ink/80 px-3 py-1.5 text-[13px] text-white">Illustrative image. Client is confidential.</figcaption>
+      <figcaption className="absolute bottom-0 left-0 bg-ink/80 px-3 py-1.5 text-[13px] text-white">{note}</figcaption>
     </figure>
   )
 }
@@ -32,9 +32,9 @@ function ClinicPhoto({ sizes, className }: { sizes: string; className: string })
 }
 
 // 数字の事例に添える写真。実物があるのは Rappoel Clinic だけで、ほかは注記付きのイメージ
-export function CasePhoto({ slug, sizes, className }: { slug: string; sizes: string; className: string }) {
+export function CasePhoto({ slug, sizes, className, note }: { slug: string; sizes: string; className: string; note?: string }) {
   if (slug === 'seoul-clinic-japanese-patients') return <ClinicPhoto sizes={sizes} className={className} />
-  return <Illustrative p={casePhotos[slug]} sizes={sizes} className={className} />
+  return <Illustrative p={casePhotos[slug]} sizes={sizes} className={className} note={note} />
 }
 export default function CaseVisual({ visual, className = '', sizes = '100vw' }: { visual: Visual; className?: string; sizes?: string }) {
   if (visual === 'goal') return <CrowdfundingResult compact className={className} />

@@ -80,17 +80,11 @@ const EV = '/images/evidence/'
 export const luxora = {
   eyebrow: 'E-commerce growth / Beauty',
   headline: 'From ¥3M to ¥30M in monthly sales in one year.',
-  sub: 'A full-funnel growth strategy for Luxora, a Japanese skincare and cosmetics store, combining acquisition, conversion and customer retention.',
+  sub: 'We rebuilt the store and its path to purchase, ran Meta ads and influencer casting, and brought buyers back with segmented LINE and email campaigns.',
   kpis: [
     { value: '10×', label: 'Monthly sales growth', before: '¥3M', after: '¥30M', ratio: 3 / 30, note: 'In 12 months. Rounded figures.' },
     { value: '4.66×', label: 'Online store conversion rate', before: '0.65%', after: '3.03%', ratio: 0.65 / 3.03, note: 'Share of visits that end in a purchase, up 2.38 points.' },
   ],
-  delivered: [
-    { title: 'Acquire customers', items: ['Meta advertising', 'Influencer casting'] },
-    { title: 'Convert more visitors', items: ['Website optimization', 'Product strategy', 'Shopify upsell and cross-sell journeys'] },
-    { title: 'Drive repeat purchases', items: ['Segmented LINE and email campaigns'] },
-  ],
-  bottom: 'The strategy covered the whole customer journey, not just advertising.',
 }
 
 // ---- Makuake の主役：AI 翻訳イヤホン（代表提供の資料の数字）。商品名・ブランド名・アカウント名・リンクは出さない（代表の指示）
@@ -172,7 +166,6 @@ export type CaseStudy = {
   slug: string
   num?: string // LP に出す番号。なければ一覧ページだけ
   compare?: { label: string; pct: number }[] // 数字の横に置く比較の棒（長いほうを100とした割合）
-  card?: { title: string; headline: string; delivered: string[] } // LP の実績欄。大きな数字は stats の1つ目を使う
   name: string
   category: string
   origin?: string
@@ -192,7 +185,7 @@ export type CaseStudy = {
   links?: { label: string; href: string }[]
 }
 const S = {
-  ecom: { label: 'E-commerce & conversion', href: `${SERVICES_PATH}/japanese-localization` },
+  ecom: { label: 'Localization & conversion', href: `${SERVICES_PATH}/japanese-localization` },
   paid: { label: 'Paid media', href: `${SERVICES_PATH}/japan-ads-management` },
   creators: { label: 'Creator & influencer marketing', href: INFLUENCER_PATH },
   social: { label: 'Social media management', href: `${SERVICES_PATH}#social` },
@@ -224,7 +217,6 @@ export const cases: CaseStudy[] = [
   },
   {
     slug: 'power-station', num: '03',
-    card: { title: 'Portable power station', headline: '28% lower CPA with creator-led ads.', delivered: ['Influencer casting: 100+ Japanese creators showing it in everyday life', 'Ad operations: top creator videos run as paid social ads'] },
     name: 'Portable power station', category: 'Consumer Electronics', origin: 'Mainland China',
     headline: '28% lower CPA with creator-led ads.',
     stats: [{ value: '−28%', label: 'cost per acquisition (CPA)' }, { value: '50M+', label: 'total views' }, { value: '38.1M', label: 'views on a single Reel' }, { value: '100+', label: 'Japanese creators cast' }],
@@ -261,7 +253,6 @@ export const cases: CaseStudy[] = [
   },
   {
     slug: 'k-beauty-viral-reels', num: '04',
-    card: { title: 'K-beauty brand, viral marketing', headline: '100M+ views. #3 overall on Qoo10 Japan.', delivered: ['Ambassador casting: one entertainment creator', 'Content planning across 7 Instagram Reels'] },
     name: 'K-beauty brand', category: 'Beauty / Viral marketing', origin: 'South Korea',
     headline: '100M+ views. #3 overall on Qoo10 Japan.',
     stats: [{ value: '100M+', label: 'total views across 7 Instagram Reels' }, { value: '#3', label: 'overall ranking on Qoo10 Japan' }, { value: '22.8M', label: 'views on a single Reel' }, { value: '7', label: 'Reels by one ambassador creator' }],
@@ -282,7 +273,6 @@ export const cases: CaseStudy[] = [
   },
   {
     slug: 'makeup-creator-collaboration', num: '05',
-    card: { title: 'Korean makeup brand, brand building', headline: 'A Japanese creator advised on a new lip line.', delivered: ['Influencer casting for the brand’s promotions', 'Creator-led product collaboration', 'Japanese Instagram management'] },
     name: 'Korean makeup brand', category: 'Beauty / Brand building', origin: 'South Korea',
     headline: 'Beyond influencer marketing: a Japanese creator advised on a new lip line.',
     stats: [{ value: '38K', label: 'followers on the Japanese Instagram account we manage' }, { value: '13K', label: 'likes on the creator collaboration Reel' }],
@@ -301,7 +291,6 @@ export const cases: CaseStudy[] = [
   },
   {
     slug: 'seoul-clinic-japanese-patients', num: '06',
-    card: { title: 'Rappoel Clinic, Seoul', headline: 'Japanese patients up about 4×.', delivered: ['Japanese Instagram management', '5–7 Japanese creators visiting every month', 'Treatment stories told in Japanese'] },
     name: 'Rappoel Clinic, Seoul', category: 'Beauty / Customer acquisition', origin: 'South Korea',
     headline: 'Japanese patients up about 4×.',
     compare: [{ label: 'Before: 5–6 patients', pct: 26 }, { label: 'After: 21 patients', pct: 100 }],
@@ -365,6 +354,20 @@ export const casePath = (slug: string) => `${CASES_PATH}/${slug}`
 export const orderedCases = () => [...lpCases, ...cases.filter((c) => !c.num)]
 export const lpCases = cases.filter((c) => c.num).sort((a, b) => a.num!.localeCompare(b.num!))
 
+// ---- LP の実績欄（Luxora の下に並べる8件）。数字と内容は上の事例データと同じもの。image は写真の種類：
+// 'posts' は実際のクリエイター投稿、'campaign' は実際の Makuake 画面、指定なしは CasePhoto（Rappoel は実物、ほかは注記付きのイメージ）
+export type WorkTile = { slug?: string; id: string; name: string; headline: string; body: string; kpi: { value: string; label: string }; image?: 'posts' | 'campaign' }
+export const workTiles: WorkTile[] = [
+  { slug: 'translation-earbuds', id: 'makuake', name: 'AI translation earbuds', headline: '108×\u00a0the funding goal on Makuake.', body: 'Makuake pre-sale, Japanese Instagram and a localized store.', kpi: { value: '¥32.4M', label: 'raised from 630 backers' } },
+  { slug: 'power-station', id: 'power-station', name: 'Portable power station', headline: '28% lower CPA with creator-led ads.', body: '100+ Japanese creators cast. Their best videos ran as paid ads.', kpi: { value: '−28%', label: 'CPA compared with previous ads' } },
+  { slug: 'k-beauty-viral-reels', id: 'k-beauty-viral-reels', name: 'K-beauty brand', headline: '#3 overall on Qoo10 Japan.', body: 'One entertainment creator cast as ambassador for a series of Reels.', kpi: { value: '100M+', label: 'views on 7 Instagram Reels' } },
+  { slug: 'makeup-creator-collaboration', id: 'makeup-creator-collaboration', name: 'Korean makeup brand', headline: 'A Japanese creator advised on a new lip line.', body: 'Influencer casting, product collaboration and Instagram management.', kpi: { value: '38K', label: 'followers on the Japanese account we manage' } },
+  { slug: 'seoul-clinic-japanese-patients', id: 'seoul-clinic-japanese-patients', name: 'Rappoel Clinic, Seoul', headline: 'From 5–6 to 21 Japanese patients.', body: 'Japanese Instagram management and 5–7 creator visits every month.', kpi: { value: '~4×', label: 'Japanese patients' } },
+  { slug: 'skincare-launch', id: 'skincare-launch', name: 'Swiss skincare brand', headline: 'A full Japan launch, run by one team.', body: 'Positioning, online store, ads, creators and shipping.', kpi: { value: '10,000+', label: 'units sold within three months' }, image: 'posts' },
+  { id: 'gaming-power-bank', name: 'Gaming power bank', headline: '3,319% of the funding goal on Makuake.', body: 'Completed Makuake campaign with a ¥100,000 goal.', kpi: { value: '¥3.32M', label: 'in pre-orders from 361 supporters' }, image: 'campaign' },
+  { slug: 'ergonomic-chair', id: 'ergonomic-chair', name: 'Ergonomic chair', headline: 'Store, social, creators and ads from one team.', body: 'Japanese store, Instagram, X, LINE, and Meta and Google ads.', kpi: { value: '100+', label: 'Japanese creators cast' } },
+]
+
 // ---- 創業者
 export const founder = {
   name: 'Haruto Fukunaga',
@@ -402,7 +405,7 @@ export const capabilities: Capability[] = [
   { num: '02', id: 'creators', title: 'Creator & Influencer Marketing', body: 'Creator sourcing, casting, negotiation, campaign management, and content licensing coordination.', href: INFLUENCER_PATH, result: { text: '50M+ views', href: casePath('power-station') } },
   { num: '03', id: 'paid-media', title: 'Paid Media', body: 'Meta, Google, TikTok, and performance optimization based on the agreed channel scope.', href: `${SERVICES_PATH}/japan-ads-management`, result: { text: '28% lower CPA', href: casePath('power-station') } },
   { num: '04', id: 'creative', title: 'Creative Production', body: 'Japanese-first concepts, short-form video, UGC, photography, and advertising creatives.', href: `${SERVICES_PATH}/japan-ads-management`, result: { text: '100M+ views on 7 Reels', href: casePath('k-beauty-viral-reels') } },
-  { num: '05', id: 'ecommerce', title: 'E-commerce & Conversion', body: 'Product pages, landing pages, localization, and conversion rate optimization.', href: `${SERVICES_PATH}/japanese-localization`, result: { text: '10× monthly sales, 4.66× conversion', href: casePath('luxora') } },
+  { num: '05', id: 'ecommerce', title: 'Localization & Conversion', body: 'Product pages, landing pages, localization, and conversion rate optimization.', href: `${SERVICES_PATH}/japanese-localization`, result: { text: '10× monthly sales, 4.66× conversion', href: casePath('luxora') } },
   { num: '06', id: 'social', title: 'Social Media Management', body: 'Content strategy, production, publishing, and performance reporting.', href: `${SERVICES_PATH}#social`, result: { text: '38K followers for a Korean makeup brand', href: casePath('makeup-creator-collaboration') } },
 ]
 
