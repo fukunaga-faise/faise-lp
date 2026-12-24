@@ -347,17 +347,18 @@ export const cases: CaseStudy[] = [
     role: 'Faise ran all five areas.',
     services: [S.ecom, S.creators, S.paid], visual: 'figures', workKeys: [],
   },
-  // 担当範囲は未確認なので executed と role は空にしてある（ページにも出ない）。確認できたら書き足す
+  // 担当は Makuake での売り方など（2026-12-24 確認）。商品の企画はしていないので、そう読める書き方をしない
   {
     slug: 'gaming-power-bank', name: 'Gaming power bank', category: 'Consumer Electronics',
     headline: '¥3.32M in pre-orders on Makuake: 3,319% of the goal.',
     stats: [{ value: '¥3.32M', label: 'in pre-orders on Makuake' }, { value: '361', label: 'supporters' }, { value: '3,319%', label: 'of the ¥100,000 goal' }],
-    summary: 'A power bank that is also a retro game console found 361 paying supporters in Japan before general sale. Here is what the campaign shows, and what other gadget brands can use.',
+    summary: 'A power bank that is also a retro game console found 361 paying supporters in Japan before general sale. We worked on how to sell it on Makuake.',
     meta: { title: 'Makuake Case Study: Gaming Power Bank, ¥3.32M in Pre-Orders | Faise Japan', description: 'What a completed Makuake campaign for a gaming power bank shows: ¥3,319,800 from 361 supporters, 3,319% of the goal, and lessons for overseas gadget brands launching in Japan.' },
     context: 'A power bank with a built-in screen, buttons and 100 retro games, launched in Japan on Makuake. The campaign is completed.',
     challenge: 'Stand out in a category where almost every product looks the same and competes on price.',
-    strategy: 'Launch where people look for new things, and lead with the one idea nobody else has.',
-    executed: [], role: '',
+    strategy: 'Launch where people look for new things, and lead with the one idea that sets the product apart.',
+    executed: [{ title: 'Selling on Makuake', body: 'Worked on how to present and sell the product to Makuake’s audience.' }],
+    role: 'Faise worked on how the product was sold on Makuake. We did not plan the product itself.',
     services: [S.launch, S.paid], visual: 'figures', workKeys: [],
   },
 ]
@@ -377,7 +378,7 @@ export const workTiles: WorkTile[] = [
   { slug: 'makeup-creator-collaboration', id: 'makeup-creator-collaboration', name: 'Korean makeup brand', headline: 'A Japanese creator advised on a new lip line.', body: 'We brought a Japanese creator into the conversation while the product could still change. The creator advised on the new lip line, and the story continues on the brand’s Japanese account, which we run.', kpi: { value: '38K', label: 'followers on the Japanese account we manage' } },
   { slug: 'seoul-clinic-japanese-patients', id: 'seoul-clinic-japanese-patients', name: 'Rappoel Clinic, Seoul', headline: 'From 5–6 to 21 Japanese patients.', body: 'Patients from Japan often worry about language and aftercare before they book. We run the clinic’s Japanese Instagram and send 5–7 creators every month, so there is always a recent first-hand visit to read.', kpi: { value: '~4×', label: 'Japanese patients' } },
   { slug: 'skincare-launch', id: 'skincare-launch', name: 'Swiss skincare brand', headline: 'A full Japan launch, run by one team.', body: 'European skincare has a good image in Japan, but shoppers still need it explained. We handled positioning, store, ads, creators and shipping together, so every touchpoint told the same story.', kpi: { value: '10,000+', label: 'units sold within three months' }, image: 'posts' },
-  { slug: 'gaming-power-bank', id: 'gaming-power-bank', name: 'Gaming power bank', headline: '3,319% of the funding goal on Makuake.', body: 'Power banks compete on price. This one is also a retro game console, an idea people understand at a glance. The case looks at why that works on Makuake, and what other gadget brands can copy.', kpi: { value: '¥3.32M', label: 'in pre-orders from 361 supporters' } },
+  { slug: 'gaming-power-bank', id: 'gaming-power-bank', name: 'Gaming power bank', headline: '3,319% of the funding goal on Makuake.', body: 'Power banks compete on price. This one is also a retro game console, an idea people understand at a glance. We worked on how to sell it on Makuake, where being new is the reason people look.', kpi: { value: '¥3.32M', label: 'in pre-orders from 361 supporters' } },
   { slug: 'ergonomic-chair', id: 'ergonomic-chair', name: 'Ergonomic chair', headline: 'Store, social, creators and ads from one team.', body: 'Nobody can sit in a chair online, so buyers research for weeks. We opened the store, Instagram, X, LINE, creators and ads as one plan, so the brand had an answer wherever people looked.', kpi: { value: '100+', label: 'Japanese creators cast' } },
 ]
 
