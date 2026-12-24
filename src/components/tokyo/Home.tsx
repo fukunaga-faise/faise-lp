@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
 import Image, { getImageProps } from 'next/image'
 import {
-  AGENCY_PATH, BOOK_HREF, BRAND, BRAND_LINE, CTA, IMG, LP_PATH,
-  capabilities, entry, faq, final, founder, founderExperience, founderVideo, hero, keyResults, lpMeta,
+  AGENCY_PATH, BOOK_HREF, BRAND, BRAND_LINE, IMG, LP_PATH,
+  capabilities, entry, faq, final, founder, founderExperience, founderVideo, lpMeta,
   plans, ways, workItem, type Work,
 } from '@/lib/faise-tokyo'
 import { FOUNDER_ID, FOUNDER_LINKEDIN_URL, ORG_ID, SITE_URL } from '@/lib/site'
@@ -15,7 +15,8 @@ import { CreativePortfolio, CreatorNetwork } from './Creative'
 import Header from './Header'
 import Inquiry from './Inquiry'
 import { Button, FaqRows, Footer, Head, TextLink, keepHyphens, pad, wrap } from './ui'
-import { MissingSlot, PlaceholderTag } from './Placeholder'
+import { PlaceholderTag } from './Placeholder'
+import Partner from './Partner'
 import SelectedWork from './SelectedWork'
 import VideoPlayer from './VideoPlayer'
 
@@ -88,34 +89,6 @@ function HeroSection() {
             <span className="block">Grow your</span> <span className="block">brand in</span> <span className="block">Japan.</span>
           </h1>
         </div>
-      </div>
-      <div className={`${wrap} flex flex-col gap-5 py-5 md:flex-row md:items-center md:justify-between md:gap-10`}>
-        <p className="max-w-[36em] text-[18px] font-semibold leading-[1.35] tracking-[-0.018em] lg:text-[20px]">{keepHyphens(hero.sub)}</p>
-        <div className="flex shrink-0 flex-col gap-3 sm:flex-row md:flex-col lg:flex-row">
-          <Button id="hero_book" placement="hero" lpEvent="hero_book_call_click" tone="ink" arrow>{CTA.bookHero}</Button>
-          <Button id="hero_work" placement="hero" href={`${LP_PATH}#work`} tone="outline">{CTA.explore}</Button>
-        </div>
-      </div>
-    </section>
-  )
-}
-
-// ---- 主な成果：黒い数字だけの帯
-function KeyResults() {
-  return (
-    <section id="results" aria-label="Key results" className="bg-white">
-      <div className={wrap}>
-        <ul className="divide-y divide-ink border-y border-ink md:grid md:grid-cols-[1fr_1.1fr_1.25fr] md:divide-x md:divide-y-0">
-          {keyResults.map((r, i) => (
-            <li key={r.id}>
-              <TrackedAnchor href={r.href} ctaId={`result_${r.id}`} ctaText={r.title} placement="results" className={`group flex items-center gap-4 py-5 md:h-full md:flex-col md:items-start md:gap-2 md:py-7 md:pr-3 min-[1360px]:flex-row min-[1360px]:items-center min-[1360px]:gap-5 ${i ? 'md:pl-6 lg:pl-8' : ''}`}>
-                <span className="t-num text-[clamp(44px,13.6vw,53px)] md:text-[clamp(52px,5.4vw,84px)] group-hover:text-accent-deep">{r.value}</span>
-                <span className="max-w-[9em] text-[16px] font-semibold leading-[1.2] tracking-[-0.015em] md:max-w-none md:text-[17px] min-[1360px]:max-w-[9em]">{keepHyphens(r.title)}</span>
-              </TrackedAnchor>
-            </li>
-          ))}
-        </ul>
-        <MissingSlot id="client-logos" className="mt-5">Client logos appear here once each brand has approved the use of its logo.</MissingSlot>
       </div>
     </section>
   )
@@ -338,7 +311,7 @@ export default function Home() {
       <Header />
       <main id="main" className="bg-paper text-ink">
         <HeroSection />
-        <KeyResults />
+        <Partner />
         <SelectedWork />
         <CreatorNetwork />
         <CreativePortfolio />

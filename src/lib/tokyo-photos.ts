@@ -36,3 +36,10 @@ export const casePhotos: Record<string, Photo> = {
   'makeup-creator-collaboration': photos.caseLip,
   'skincare-launch': photos.crew,
 }
+
+// ヒーロー直下の3ステップ。斜めに切り抜いて小さく出すので、src と pos だけ変えれば差し替えられる
+export const stepPhotos: Record<string, Photo> = {
+  understand: { ...photos.tower, pos: 'object-[93%_50%]' },
+  connect: { ...photos.creator, pos: 'object-[70%_30%] grayscale' },
+  scale: { ...photos.paid, pos: 'object-[14%_50%] grayscale' },
+}

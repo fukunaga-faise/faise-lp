@@ -47,11 +47,16 @@ export const nav = [
   { label: 'Insights', href: GUIDES_PATH },
 ]
 
-export const hero = {
-  eyebrow: 'Tokyo-based · Founder-led · English-speaking',
-  h1: ['Grow your brand', 'in Japan.'],
-  sub: 'We help global consumer brands launch, localize and scale in Japan through creators, content, paid media and e-commerce.',
-  trust: 'Founded by a former Sony and Katana marketer.',
+// ヒーロー直下のメッセージと3ステップ（代表の指定文、2026-12-24）。ヒーローの見出しは Home.tsx の HeroSection
+export const partner = {
+  eyebrow: 'Your local partner in Japan',
+  h2: ['Global brands.', 'Local expertise.', 'Real growth.'],
+  body: 'We help global brands enter, grow and win in Japan. From market strategy and localization to influencer marketing, creative production, paid media and e-commerce, we turn local insights into measurable business results.',
+  steps: [
+    { id: 'understand', title: 'Understand Japan', body: 'Market research & growth strategy' },
+    { id: 'connect', title: 'Connect Locally', body: 'Creators, content & localization' },
+    { id: 'scale', title: 'Scale Your Business', body: 'Paid media, e-commerce & optimization' },
+  ],
 }
 
 // 動画は用意できたら入れるだけで表示される（null の間は何も出さない）
