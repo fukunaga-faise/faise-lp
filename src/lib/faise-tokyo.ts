@@ -140,7 +140,7 @@ const reel = (n: number, w: number, h: number, href: string | undefined, alt: st
   key: `reel-${n}`, title: 'Japanese creator campaign', category: 'Beauty & Skincare', img: `/images/japan-ninja/web/reel-${n}.webp`, w, h, alt, cleared: true, href,
 })
 export const work: Work[] = [
-  // ブランド名が写っている画像は使わない（Luxora だけ可。2026-12-25 代表の指示）
+  // ブランド名が写っている画像は使わない（Luxora と Rappoel Clinic だけ可。2026-12-25 代表の指示）
   { key: 'ads', title: 'Japanese video ads', category: 'Paid social ads', img: IMG('ads-in-house'), w: 1249, h: 510, alt: 'Japanese video ads for a personal gym, career services, a ramen shop, a beauty clinic and a dance school', cleared: true },
   { key: 'ads-crop', title: 'Japanese video ads', category: 'Paid social ads', img: IMG('ads-in-house-crop'), w: 752, h: 470, alt: 'Japanese video ads for a personal gym, career services, a ramen shop and a beauty clinic', cleared: true },
   { key: 'store-list', title: 'Online store', category: 'E-commerce', img: IMG('luxora-store-home'), w: 1673, h: 940, alt: 'Luxora online store design with the headline Doctor-Developed Skincare above a row of skincare products', cleared: true },
@@ -301,13 +301,13 @@ export const cases: CaseStudy[] = [
   },
   {
     slug: 'seoul-clinic-japanese-patients', num: '06',
-    card: { title: 'Beauty clinic in Seoul, customer acquisition', headline: 'From 5–6 to 21 Japanese patients.', delivered: ['Japanese Instagram management', '5–7 Japanese creators visiting every month', 'Treatment stories told in Japanese'] },
-    name: 'Beauty clinic in Seoul', category: 'Beauty / Customer acquisition', origin: 'South Korea',
+    card: { title: 'Rappoel Clinic, Seoul', headline: 'From 5–6 to 21 Japanese patients.', delivered: ['Japanese Instagram management', '5–7 Japanese creators visiting every month', 'Treatment stories told in Japanese'] },
+    name: 'Rappoel Clinic, Seoul', category: 'Beauty / Customer acquisition', origin: 'South Korea',
     headline: 'From 5–6 to 21 Japanese patients.',
     stats: [{ value: '21', label: 'Japanese patients, up from 5–6 (about 4×)' }, { value: '20K', label: 'followers on the clinic’s Japanese Instagram account' }, { value: '5–7', label: 'creator visits per month' }],
-    summary: 'We combine Japanese social media management with ongoing creator partnerships to bring Japanese patients to a clinic in Seoul.',
-    meta: { title: 'Case Study: Seoul Beauty Clinic, from 5–6 to 21 Japanese Patients | Faise Japan', description: 'How a beauty clinic in Seoul grew from 5–6 to 21 Japanese patients with a Japanese Instagram account and 5–7 Japanese creator visits every month, run by Faise Japan.' },
-    context: 'A beauty clinic in Seoul that treats visitors from Japan. The client is confidential.',
+    summary: 'We combine Japanese social media management with ongoing creator partnerships to bring Japanese patients to Rappoel Clinic in Seoul.',
+    meta: { title: 'Case Study: Rappoel Clinic, Seoul, from 5–6 to 21 Japanese Patients | Faise Japan', description: 'How Rappoel Clinic, a beauty clinic in Seoul, grew from 5–6 to 21 Japanese patients with a Japanese Instagram account and 5–7 Japanese creator visits every month, run by Faise Japan.' },
+    context: 'Rappoel Clinic is a beauty clinic in Seoul that treats visitors from Japan.',
     challenge: 'Bring more patients from Japan to a clinic in another country.',
     strategy: 'Combine a Japanese Instagram account with ongoing creator partnerships, so people in Japan hear about the clinic in their own language.',
     executed: [

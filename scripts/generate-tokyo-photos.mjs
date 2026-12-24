@@ -29,7 +29,6 @@ const images = [
   // 実績カード用。実際の顧客の商品・クリエイター・院内ではなく、サイトでは必ず Illustrative image と注記する
   ['case-reel', L, 'An adult Japanese comedian in his thirties in a bright yellow t-shirt recording a funny video at home, exaggerated surprised expression, a big swirl of white body cream on his forearm, a smartphone on a tripod films him in the foreground, colourful living room, playful mood.' + COLOR],
   ['case-lip', L, 'Close-up of a creative meeting table in Tokyo: two adult women, faces cropped above the lips or out of focus, comparing lipstick colour swatches painted on the back of a hand and on white paper, several plain unlabelled lip tints in rose, coral and red lying open between them, soft daylight.' + COLOR],
-  ['case-clinic', L, 'Bright modern beauty clinic lounge with pale stone, curved sofa and flowers, a city view of Seoul with Namsan tower softly out of focus through the window: an adult Japanese woman in casual clothes films a short video of herself with a smartphone while a clinic staff member in a plain beige uniform smiles in the background. No treatment, no needles, no medical claims.' + COLOR.replace('contemporary Tokyo', 'contemporary Seoul')],
 ]
 const out = process.env.PHOTO_OUT || path.resolve(import.meta.dirname, '..', 'public', 'images', 'tokyo', 'photo')
 await mkdir(out, { recursive: true })

@@ -2,10 +2,9 @@ import Image from 'next/image'
 import TrackedAnchor from '@/components/TrackedAnchor'
 import { CASES_PATH, casePath, crowdfunding, lpCases, luxora, makuake, type CaseStudy } from '@/lib/faise-tokyo'
 import Backdrop, { backdropHost } from './Backdrop'
-import CaseVisual, { Illustrative } from './CaseVisual'
+import CaseVisual, { CasePhoto } from './CaseVisual'
 import CrowdfundingResult from './CrowdfundingResult'
 import Figures from './Figures'
-import { casePhotos } from '@/lib/tokyo-photos'
 import { MissingSlot } from './Placeholder'
 import { Head, TextLink, keepHyphens, pad, wrap } from './ui'
 import Zoom from './Zoom'
@@ -121,7 +120,7 @@ function CaseCard({ c, dark }: { c: CaseStudy; dark: boolean }) {
   return (
     <li id={c.slug} data-anchor className="flex flex-col">
       <TrackedAnchor href={casePath(c.slug)} ctaId={`work_${c.slug}`} ctaText={k.title} placement="selected_work" className="flex flex-col">
-        <Illustrative p={casePhotos[c.slug]} sizes="(min-width: 768px) 50vw, 100vw" className="aspect-[3/2] w-full" />
+        <CasePhoto slug={c.slug} sizes="(min-width: 768px) 50vw, 100vw" className="aspect-[3/2] w-full" />
         <Figures items={c.stats} compare={c.compare} dark={dark} card className="w-full md:min-h-[330px]" />
       </TrackedAnchor>
       <p className="mt-5 text-[15px] font-semibold text-accent-deep">{k.title}</p>

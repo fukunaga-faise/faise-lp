@@ -70,7 +70,7 @@ Based on an X article on AI-search site structure (a 3-page site rebuilt into ~2
 - Only facts already published on the site. Never invent numbers, case studies, logos or testimonials.
 - No client company names, product brand names, logos or creator handles.
   - Makuake may be named (the user approved it on 2026-12-24). Never name the earbuds product, its brand, its Instagram handle or its store.
-  - Luxora is the only client or product brand that may be named on the English site (user decision, 2026-12-25). Describe every other case by category and country. Never link to a page or post that reveals the brand.
+  - Luxora and Rappoel Clinic are the only client or product brands that may be named on the English site (user decision, 2026-12-24). Describe every other case by category and country. Never link to a page or post that reveals the brand.
   - The anonymized cases already on the site (category, country, what Faise did, results) may be reused exactly as published.
 - Usable facts: 5,000+ Japanese influencers in the network; 9M+ combined followers; genres beauty, gadgets, travel, fashion, cooking, food, lifestyle, parenting, sports; 40+ product launches in Japan.
 - Prices are public now. Use only the ones in src/lib/faise-tokyo.ts, with "Media spend and creator fees are quoted separately." Never offer a revenue share.

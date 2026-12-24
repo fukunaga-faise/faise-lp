@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import type { Visual } from '@/lib/faise-tokyo'
-import type { Photo } from '@/lib/tokyo-photos'
+import { casePhotos, type Photo } from '@/lib/tokyo-photos'
 import CrowdfundingResult from './CrowdfundingResult'
 
 // 写真を枠いっぱいに敷く
@@ -10,13 +10,31 @@ export function PhotoFill({ p, sizes, priority = false, decorative = false }: { 
 
 // 事例の写真。実際の店舗画面・商品・投稿があるものは実物を使う。
 // クライアント名が非公開で実物を出せない事例はイメージ写真を使い、顧客の商品だと誤解されないよう注記を画像の上に必ず出す。
-export function Illustrative({ p, sizes, className }: { p: Photo; sizes: string; className: string }) {
+function Illustrative({ p, sizes, className }: { p: Photo; sizes: string; className: string }) {
   return (
     <figure className={`relative overflow-hidden bg-sand ${className}`}>
       <PhotoFill p={p} sizes={sizes} />
       <figcaption className="absolute bottom-0 left-0 bg-ink/80 px-3 py-1.5 text-[13px] text-white">Illustrative image. Client is confidential.</figcaption>
     </figure>
   )
+}
+// Rappoel Clinic：代表から受け取った院内の写真とクリエイターの投稿（2026-12-24、院名の掲載許可あり）。
+// 投稿は加工せず、院内写真の右側に重ねる。左の看板とロゴは隠さない。
+function ClinicPhoto({ sizes, className }: { sizes: string; className: string }) {
+  return (
+    <div className={`relative overflow-hidden bg-sand ${className}`}>
+      <Image src="/images/tokyo/rappoel-clinic.webp" alt="The lobby of Rappoel Clinic in Seoul, with the clinic’s name and logo on the wall" fill sizes={sizes} className="object-cover object-[0%_46%]" />
+      <div className="absolute inset-y-[7%] right-[5%] lg:max-xl:inset-y-[17%] lg:max-xl:right-[4%] aspect-[345/483] border-[3px] border-white bg-white shadow-[0_10px_30px_rgba(0,0,0,.35)] md:border-4">
+        <Image src="/images/tokyo/rappoel-post.webp" alt="A Japanese creator’s video about visiting the clinic, with captions in Japanese" fill sizes="345px" quality={90} className="object-cover" />
+      </div>
+    </div>
+  )
+}
+
+// 数字の事例に添える写真。実物があるのは Rappoel Clinic だけで、ほかは注記付きのイメージ
+export function CasePhoto({ slug, sizes, className }: { slug: string; sizes: string; className: string }) {
+  if (slug === 'seoul-clinic-japanese-patients') return <ClinicPhoto sizes={sizes} className={className} />
+  return <Illustrative p={casePhotos[slug]} sizes={sizes} className={className} />
 }
 export default function CaseVisual({ visual, className = '', sizes = '100vw' }: { visual: Visual; className?: string; sizes?: string }) {
   if (visual === 'goal') return <CrowdfundingResult compact className={className} />
