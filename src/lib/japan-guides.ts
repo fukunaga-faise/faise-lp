@@ -5834,6 +5834,269 @@ export const japanGuides: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'ecoflow-japan-success-case',
+    title: 'How EcoFlow Won in Japan: Lessons for Overseas Brands',
+    h1: 'How EcoFlow won in Japan: crowdfunding-to-retail case study and lessons for overseas brands',
+    description:
+      'EcoFlow entered Japan in 2019 through a record-setting ¥280M+ Makuake campaign and grew into roughly a 30% share of Japan’s portable power station market. Faise Japan breaks down five reusable Japan launch lessons from public press releases and interviews.',
+    lead:
+      'Walk through the electronics floor of a Yodobashi Camera or Bic Camera in Tokyo today and portable power stations sit beside everyday home appliances. Seven years ago, the category barely existed for ordinary Japanese households. In this case study from Faise Japan (formerly LAUNCH NINJA by Faise), we trace how Shenzhen-founded hardware brand EcoFlow entered Japan via Makuake crowdfunding in November 2019, broke funding records three times, expanded into national retail, and reached roughly a 30% share of Japan’s portable power station market—and distill five practical lessons overseas brands can apply to their own Japan launch. (Note: Faise Inc. has no relationship, involvement, or affiliation with EcoFlow Technology or EcoFlow Technology Japan Inc.)',
+    summary: [
+      'EcoFlow entered Japan in **November 2019** using **Makuake** as test marketing: **EFDELTA** raised **¥280M+**, **RIVER 600** surpassed **¥500M** in 2020, and **DELTA Pro** hit **¥100M in under 6 hours** in 2021.',
+      'From day one, EcoFlow paired crowdfunding with **EcoFlow Technology Japan Inc.** and an **authorized dealer program**, then scaled into **electronics retailers, home centers, e-commerce, and corporate sales**—sustaining nearly annual double-digit growth (2020–2024) and reaching **~30% share** in Japan.',
+      'Five reusable lessons stand out: **use crowdfunding as a launchpad (not a one-off)**, **build local support before retail**, **follow shifting Japanese use cases**, **adapt hardware for Japanese homes**, and **invest in public-sector trust**.',
+    ],
+    summaryVariant: 'cards',
+    closing: {
+      title: 'Key takeaways',
+      items: [
+        'Crowdfunding as market proof — Makuake validates demand, generates Japanese reviews, and gives retail buyers concrete sales evidence',
+        'Local support from day one — Setting up official Japan after-sales service and authorized dealer terms early removes the biggest friction for high-ticket hardware',
+        'Evolving use-case positioning — Moving from outdoor camping to disaster preparedness (bousai) and everyday electricity savings steadily expands the addressable audience',
+        'Physical localization — Compact form factors and features tuned to Japanese household appliances matter in smaller Japanese living spaces',
+        'Long-term credibility — Municipal disaster-relief agreements and candid local investment build trust that paid ads alone cannot buy',
+      ],
+    },
+    published: '2026-12-24',
+    updated: '2026-12-24',
+    cover: { type: 'typographic' },
+    thumbnail: {
+      src: '/images/guide/en/thumbs/ecoflow-japan-success-case.jpg',
+      alt: 'Two camping tents pitched on a grassy hillside at sunrise with morning mist over a distant forest',
+      credit: 'Photo: Đỗ Minh Hà Tuấn / Pexels',
+      sourceLabel: 'Pexels',
+      sourceUrl: 'https://www.pexels.com/photo/serene-sunrise-camping-near-misty-forest-29709715/',
+    },
+    sections: [
+      {
+        h2: '1. EcoFlow in Japan by the numbers: from crowdfunding test to ~30% market share',
+        body: [
+          '**Short answer: EcoFlow used three consecutive record-breaking Makuake campaigns between 2019 and 2021 to prove Japanese demand, then converted that momentum into nationwide e-commerce, mass retail, and roughly a 30% share of Japan’s portable power station market.**',
+          'Founded in Shenzhen in 2017 by former DJI engineers, EcoFlow Technology entered Japan in November 2019 with no local brand recognition. Rather than waiting years for traditional distribution, the company launched its flagship **EFDELTA** portable power station on Japanese crowdfunding platform **Makuake** specifically as a test-marketing campaign.',
+          'The response reshaped the platform’s leaderboard. According to Makuake and EcoFlow press releases, EFDELTA passed ¥58 million in five days, crossed ¥170 million by late December 2019, and closed above **¥280 million**—Makuake’s highest total at the time. A year later, the **RIVER 600 series** topped **¥500 million** to break the record again, and in July 2021 **DELTA Pro** reached **¥100 million within six hours**, setting Makuake’s fastest ¥100 million milestone.',
+          'Crucially, EcoFlow did not stay a crowdfunding-only brand. In an April 2026 Business Insider Japan Brand Studio interview, Japan Country Manager Paul Liu stated that after establishing a dedicated Japan organization in 2020 and expanding across online marketplaces, electronics mass retailers, home centers, and corporate channels, EcoFlow maintained **nearly annual double-digit growth from 2020 to 2024** and grew to roughly **30% of Japan’s portable power station market**.',
+        ],
+        facts: {
+          caption: 'EcoFlow in Japan (publicly reported figures)',
+          items: [
+            {
+              value: '¥280M+',
+              label: 'EFDELTA first Makuake campaign total (Nov 2019 – Jan 2020), then an all-time Makuake record',
+              source: 'Makuake (Jul 2021)',
+              href: 'https://www.makuake.co.jp/2330/',
+            },
+            {
+              value: '¥500M+',
+              label: 'RIVER 600 series Makuake total (launched Aug 2020), setting a second all-time Makuake record',
+              source: 'Makuake (Jul 2021)',
+              href: 'https://www.makuake.co.jp/2330/',
+            },
+            {
+              value: 'Under 6 hrs',
+              label: 'Time for DELTA Pro to pass ¥100M on Makuake (Jul 2021), fastest in platform history at the time',
+              source: 'EcoFlow / PR TIMES (Jul 2021)',
+              href: 'https://prtimes.jp/main/html/rd/p/000000018.000050601.html',
+            },
+            {
+              value: '~30%',
+              label: 'Reported share of Japan’s portable power station market after nearly annual double-digit growth (2020–2024)',
+              source: 'Business Insider Japan Brand Studio (Apr 2026)',
+              href: 'https://www.businessinsider.jp/article/2604-ecoflow-technology-japan-portable-power-station/',
+            },
+          ],
+        },
+      },
+      {
+        h2: '2. The launch timeline: how EcoFlow sequenced Japan from 2019 to 2026',
+        body: [
+          '**Short answer: EcoFlow followed a disciplined sequence—test demand on Makuake with local after-sales support ready, roll into general e-commerce and electronics retail within months, localize hardware, and deepen public-sector and corporate trust.**',
+          'Many overseas hardware brands treat Japanese crowdfunding as an isolated cash-flow event and stall once rewards ship. EcoFlow’s public press releases show a very different playbook: **every crowdfunding launch was wired directly into local support, dealer recruitment, and general retail**.',
+          'When EFDELTA went live on Makuake on November 15, 2019, EcoFlow Technology Japan simultaneously announced an **authorized dealer and retailer program** and promised that Makuake backers would receive the same official after-sales support as general retail buyers. Three months after the campaign closed, EcoFlow opened general pre-orders across its Japanese website, electronics mass retailers, and online shops.',
+        ],
+        steps: [
+          {
+            title: 'Nov 2019 — Makuake debut + Japan dealer program',
+            text: 'Launched EFDELTA (1,260Wh, 1,600W output, ~2-hour recharge) on Makuake as test marketing. Passed ¥58M in 5 days aided by Japanese YouTuber reviews, while EcoFlow Technology Japan launched its authorized dealer program and official local support.',
+          },
+          {
+            title: 'Apr–Jun 2020 — Transition to general retail & EC',
+            text: 'After closing EFDELTA above ¥280M on Makuake, opened general pre-orders in April 2020 and began general sales in June across its official Japanese site, electronics retailers, and online shops.',
+          },
+          {
+            title: 'Aug 2020 – Jul 2021 — Repeat Makuake hits for new tiers',
+            text: 'Used Makuake again to launch modular RIVER 600 (¥500M+) and home-backup DELTA Pro (¥100M in under 6 hours), expanding awareness from campers to serious home-backup buyers.',
+          },
+          {
+            title: '2022–2024 — Battery shift, retail scale, and bousai wave',
+            text: 'Introduced LFP (lithium iron phosphate) portable power stations in Japan in 2022 for longer cycle life, expanded across electronics stores, home centers, and B2B, and met surging disaster-preparedness demand after the January 2024 Noto Peninsula earthquake.',
+          },
+          {
+            title: 'Dec 2024 – Apr 2026 — Municipal agreements and everyday energy',
+            text: 'Signed a disaster-equipment lending agreement with Koto City, Tokyo (Dec 2024). By its 7th anniversary in Japan (Apr 2026), positioned products around everyday power-saving home infrastructure while investing across branding, product, service, and channels.',
+          },
+        ],
+        table: {
+          caption: 'EcoFlow’s three milestone Makuake campaigns in Japan (public releases)',
+          head: ['Launch', 'Product', 'Key Japanese positioning', 'Publicly reported result'],
+          rows: [
+            ['Nov 2019', 'EFDELTA', '1,260Wh capacity, 1,600W output, ~2-hour fast recharge; camping & outage backup', '¥280M+ (Makuake all-time record at the time)'],
+            ['Aug 2020', 'RIVER 600 series', 'Modular, lighter portable power for outdoor and flexible home use', '¥500M+ (second Makuake all-time record)'],
+            ['Jul 2021', 'DELTA Pro', 'High-capacity portable home battery, expandable with extra batteries & EV-station charging', '¥50M in 30 min; ¥100M in under 6 hrs (fastest ¥100M then)'],
+          ],
+        },
+        image: {
+          src: '/images/guide/en/ecoflow-japan-success-case-1.jpg',
+          alt: 'Two compact orange portable solar charging panels resting outdoors in natural sunlight',
+          caption: 'Early Japanese adoption centered on outdoor and off-grid power before broadening into household disaster readiness.',
+          creditText: 'Photo: Nothing Ahead / Pexels',
+          creditUrl: 'https://www.pexels.com/photo/portable-solar-panels-on-dried-earth-surface-38601664/',
+        },
+      },
+      {
+        h2: '3. How EcoFlow rode three waves of Japanese demand',
+        body: [
+          '**Short answer: Rather than locking itself into a single hobby niche, EcoFlow widened its Japanese messaging across three consecutive waves—outdoor camping, disaster preparedness (bousai), and everyday household electricity savings.**',
+          'In the Business Insider Japan Brand Studio interview (April 2026), Paul Liu explained that when EcoFlow entered Japan, demand was driven primarily by **outdoor leisure and car camping**, which boomed during the pandemic as consumers looked for socially distanced activities. Early backer comments on Makuake reflected both sides of the pitch: running a hair dryer at a campsite alongside peace of mind for all-electric homes during typhoons.',
+          'The decisive shift came after the **January 2024 Noto Peninsula earthquake**. Disaster preparedness had always been a secondary reason to buy, but heightened public awareness triggered a sharp jump in bousai demand. According to Liu, the buyer demographic broadened well beyond middle-aged and older male gadget and camping enthusiasts to include **women, younger households, and corporate backup buyers**.',
+          'By 2026, EcoFlow began framing portable power stations as **everyday home energy and power-saving infrastructure**—giving Japanese households a reason to use the unit daily rather than leaving it in a closet waiting for an outage.',
+        ],
+        flow: {
+          caption: 'How EcoFlow’s Japanese demand narrative expanded over time',
+          items: [
+            { title: '1. Outdoor & camping', text: 'Pandemic camping & van-life boom; early YouTuber reviews and Makuake enthusiasts' },
+            { title: '2. Disaster readiness (bousai)', text: 'Post-2024 Noto earthquake surge; wider adoption by families, women, younger buyers, and companies' },
+            { title: '3. Everyday home energy', text: 'Compact units positioned for daily electricity savings and household energy resilience' },
+          ],
+        },
+        quote:
+          'Winning a niche in Japan gets your first ¥100 million; connecting your product to an everyday Japanese anxiety or habit is what builds a nationwide category.',
+      },
+      {
+        h2: '4. Product localization, trust, and what EcoFlow says is still unfinished',
+        body: [
+          '**Short answer: EcoFlow adapted its hardware for smaller Japanese homes and high-wattage household appliances, built institutional trust through municipal disaster agreements, and still openly acknowledges that Japan requires deeper localization.**',
+          'Western portable power stations are often engineered for large suburban garages, RVs, and pickup trucks. As Paul Liu noted in April 2026, **Japanese living spaces are typically much smaller than US homes**, so bulky hardware faces immediate pushback. EcoFlow gathered direct feedback from Japanese users and introduced more compact models suited to apartments and tight storage spaces.',
+          'Technical features were also framed around concrete Japanese household realities. EcoFlow brought **LFP (lithium iron phosphate) batteries** to Japan in 2022 for longer lifespan and fast recharging, and highlighted its proprietary **X-Boost** algorithm—explaining in plain terms that even a compact 500W-rated unit like the DELTA 3 1000 Air can run 800W appliances such as a hair dryer or rice cooker during a blackout.',
+          'To reinforce trust beyond consumer ads, EcoFlow invested in public-sector credibility. In **December 2024**, EcoFlow Technology Japan signed a formal **disaster-equipment lending agreement with Koto City, Tokyo** under its "EcoFlow Power For All" CSR program, aligning the brand with local community resilience.',
+          'Just as instructive is EcoFlow’s own candor. At its 7th-anniversary Japan briefing covered by ITmedia PC USER in April 2026, EcoFlow Japan’s sales leadership stated that despite global strength, the company **had not yet achieved an unassailable #1 position in Japan** and still needed deeper localization and patent work—committing to expand investment across four pillars: **branding, product, service, and sales channels**.',
+        ],
+        image: {
+          src: '/images/guide/en/ecoflow-japan-success-case-2.jpg',
+          alt: 'Bright modern minimalist apartment living room with clean neutral furniture and natural daylight',
+          caption: 'In compact Japanese homes, footprint, weight, and everyday usefulness determine whether a hardware product moves past early adopters.',
+          creditText: 'Photo: Lisa Anna / Pexels',
+          creditUrl: 'https://www.pexels.com/photo/interior-of-a-modern-minimalist-apartment-19889118/',
+        },
+      },
+      {
+        h2: '5. Five reusable lessons for overseas hardware and consumer brands',
+        body: [
+          '**Short answer: You do not need EcoFlow’s R&D budget to apply the same Japan market entry architecture—validate with crowdfunding and creators, lock in Japanese after-sales trust early, and build retail proof step by step.**',
+          'Whether you sell consumer electronics, smart-home gadgets, outdoor gear, or high-ticket lifestyle products, five lessons from EcoFlow’s Japan trajectory transfer directly to an overseas brand’s launch plan.',
+        ],
+        lessons: {
+          caption: 'Five Japan market entry lessons from EcoFlow',
+          items: [
+            {
+              title: '1. Treat Makuake as a retail proof engine, not a one-off sale',
+              text: 'EcoFlow used Makuake to measure demand, collect public Japanese buyer comments, and create headline numbers that made electronics retailers and distributors take notice.',
+            },
+            {
+              title: '2. Pair crowdfunding with Japanese creator demos',
+              text: 'EcoFlow’s November 2019 press release specifically credited Japanese YouTuber reviews for accelerating early backer growth. High-ticket hardware needs hands-on Japanese video proof, not just translated spec sheets.',
+            },
+            {
+              title: '3. Solve after-sales support before pitching stores',
+              text: 'Japanese buyers and retail chains hesitate on overseas electronics if warranty and repair paths look unclear. Offering official Japanese support to Makuake backers from day one removes a major trust barrier.',
+            },
+            {
+              title: '4. Localize around Japanese living spaces and daily appliances',
+              text: 'Translate specs into Japanese life: does it fit in a Tokyo closet, and will it run a rice cooker or hair dryer in a blackout? Concrete household scenarios outperform raw technical jargon.',
+            },
+            {
+              title: '5. Plan for a multi-year channel and category climb',
+              text: 'Even after seven years and ~30% market share, EcoFlow still invests simultaneously in branding, product, service, and retail channels. Expect Japan to reward steady compounding rather than a single launch spike.',
+            },
+          ],
+        },
+        checklist: {
+          title: 'Pre-launch checklist for overseas hardware & gadget brands entering Japan',
+          items: [
+            'Verify mandatory Japanese safety and wireless compliance early (PSE for AC/battery products, Giteki for Bluetooth/Wi-Fi).',
+            'Decide whether a Makuake pre-sale fits your product to build initial Japanese reviews, PR hooks, and retail proof.',
+            'Line up hands-on Japanese YouTube, Instagram, and TikTok creators before your campaign or marketplace launch goes live.',
+            'Publish a clear Japanese-language warranty, return, and customer support flow before driving paid traffic.',
+            'Translate product benefits into Japanese household scenarios (apartment footprint, quiet operation, disaster backup, or daily savings).',
+          ],
+        },
+        callout: {
+          kind: 'tip',
+          title: 'Related guides for hardware and crowdfunding launches in Japan',
+          text: 'Planning a gadget or electronics launch? Read our guides on [launching on Makuake as an overseas brand](/en/faise-japan/guide/makuake-japan-launch), [PSE and Giteki certification in Japan](/en/faise-japan/guide/pse-giteki-japan), and [selling on Amazon Japan as an overseas brand](/en/faise-japan/guide/sell-on-amazon-japan).',
+        },
+      },
+      {
+        h2: '6. How Faise Japan can help you run a similar Japan launch',
+        body: [
+          '**Short answer: You do not need to build a full Tokyo subsidiary before proving demand. Faise Japan acts as your local marketing team in Tokyo—handling Japanese crowdfunding PR, creator campaigns, paid media, localization, and e-commerce growth while you keep full control of your product and channels.**',
+          '[Faise Japan](/en/faise-japan) is a founder-led marketing partner in Tokyo for overseas consumer brands, led by founder Haruto Fukunaga (former Executive Director of Marketing at Katana for Immersive Fort Tokyo, ex-Sony). We do not buy inventory or lock brands into exclusive distributor agreements; instead, we run the Japanese marketing engine that turns a great product into local demand.',
+          'Our hands-on work in Japan includes hardware, gadgets, and crowdfunding launches—such as a [portable power station creator campaign](/en/faise-japan/case-studies/power-station) that coordinated **100+ Japanese creators, generated 50M+ views, and lowered CPA by 28%**, an [AI translation earbuds crowdfunding pre-sale](/en/faise-japan/case-studies/translation-earbuds) that raised **¥32.4M from 630 backers**, and the [Cyspera (scientis) skincare launch](/en/faise-japan/case-studies/cyspera) that sold **10,000+ units within three months**.',
+          'There are three ways overseas brands work with us:',
+        ],
+        list: [
+          '**Japan Growth Sprint (one-time project):** Scoped for a Makuake pre-sale, creator seeding wave, localization sprint, or launch campaign.',
+          '**Japan Growth Team (ongoing partnership):** From $6,000/month (initial 3-month engagement; media spend and creator fees quoted separately) covering strategy, Japanese creators, paid ads, and Amazon Japan / Rakuten / D2C growth.',
+          '**Strategic Partnership:** Custom scope for multi-product brands or overseas agencies needing a Tokyo execution arm.',
+        ],
+        callout: {
+          kind: 'point',
+          title: 'Start with a free 15-minute Japan growth review',
+          text: 'Share your product and current Japan status on our [Faise Japan page](/en/faise-japan#book). We will review your category positioning, Makuake vs. marketplace timing, and creator angle, and reply within 2 business days.',
+        },
+      },
+      {
+        h2: '7. Sources and photo credits',
+        body: [
+          'All facts and figures in this article are drawn from publicly available Japanese press releases and media interviews:',
+        ],
+        list: [
+          'Makuake, Inc. press release (Dec 26, 2019): [Portable power station EFDELTA sets Makuake all-time funding record](https://www.makuake.co.jp/1289/)',
+          'Makuake, Inc. press release (Jul 21, 2021): [EcoFlow DELTA Pro sets fastest ¥100M record in 6 hours on Makuake; cites EFDELTA ¥280M+ and RIVER 600 ¥500M+](https://www.makuake.co.jp/2330/)',
+          'EcoFlow Technology Japan Inc. / PR TIMES (Nov 21, 2019): [EFDELTA Japan debut on Makuake, ¥58M in 5 days, YouTuber reviews, and authorized dealer program](https://prtimes.jp/main/html/rd/p/000000002.000050601.html)',
+          'EcoFlow Technology Japan Inc. / PR TIMES (Apr 23, 2020): [EFDELTA general retail and EC pre-orders following ¥280M+ crowdfunding](https://prtimes.jp/main/html/rd/p/000000005.000050601.html)',
+          'EcoFlow Technology Japan Inc. / PR TIMES (Oct 26, 2020): [RIVER 600 series surpasses ¥400M on Makuake](https://prtimes.jp/main/html/rd/p/000000008.000050601.html)',
+          'EcoFlow Technology Japan Inc. / PR TIMES (Jul 21, 2021): [EcoFlow DELTA Pro breaks ¥100M in under 6 hours on Makuake](https://prtimes.jp/main/html/rd/p/000000018.000050601.html)',
+          'EcoFlow Technology Japan Inc. / PR TIMES (Dec 23, 2024): [Disaster-equipment lending agreement with Koto City, Tokyo](https://prtimes.jp/main/html/rd/p/000000151.000050601.html)',
+          'Business Insider Japan Brand Studio (Apr 23, 2026): [Interview with EcoFlow Japan Country Manager Paul Liu on market share, bousai shift, LFP, X-Boost, and compact localization](https://www.businessinsider.jp/article/2604-ecoflow-technology-japan-portable-power-station/)',
+          'ITmedia PC USER (Apr 1, 2026): [EcoFlow Japan 7th-anniversary briefing on local positioning and four growth pillars](https://www.itmedia.co.jp/pcuser/articles/2604/01/news072.html)',
+          'Photos (all Pexels License, free for commercial use): Thumbnail by [Đỗ Minh Hà Tuấn / Pexels](https://www.pexels.com/photo/serene-sunrise-camping-near-misty-forest-29709715/); Body 1 by [Nothing Ahead / Pexels](https://www.pexels.com/photo/portable-solar-panels-on-dried-earth-surface-38601664/); Body 2 by [Lisa Anna / Pexels](https://www.pexels.com/photo/interior-of-a-modern-minimalist-apartment-19889118/).',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'How did EcoFlow first enter the Japanese market?',
+        a: 'EcoFlow entered Japan in November 2019 by launching its EFDELTA portable power station on Japanese crowdfunding platform Makuake as a test-marketing campaign. It raised over ¥280 million while EcoFlow Technology Japan simultaneously launched an authorized dealer program and local after-sales support.',
+      },
+      {
+        q: 'Why did Makuake work so well for EcoFlow in Japan?',
+        a: 'Makuake attracts Japanese early adopters willing to pre-order innovative hardware, and EcoFlow paired its campaigns with hands-on Japanese YouTuber reviews and clear local warranty support. The record totals—¥280M+ for EFDELTA, ¥500M+ for RIVER 600, and ¥100M in under 6 hours for DELTA Pro—created strong social proof for later retail and e-commerce expansion.',
+      },
+      {
+        q: 'What changed EcoFlow’s customer base in Japan after 2024?',
+        a: 'According to Japan Country Manager Paul Liu in an April 2026 Business Insider Japan Brand Studio interview, disaster-preparedness (bousai) demand surged after the January 2024 Noto Peninsula earthquake. That expanded buyers beyond middle-aged and older male outdoor and gadget enthusiasts to include women, younger households, and corporate backup buyers.',
+      },
+      {
+        q: 'Do overseas hardware brands need certifications before selling electronics in Japan?',
+        a: 'Yes. Products with AC power, rechargeable lithium-ion batteries, or wireless modules typically require Japanese compliance such as PSE (Electrical Appliances and Materials Safety Act) and Giteki (technical conformity for Bluetooth/Wi-Fi). Always confirm exact requirements with a qualified compliance specialist before shipping inventory.',
+      },
+      {
+        q: 'Was Faise Japan involved in EcoFlow’s Japan launch?',
+        a: 'No. Faise Inc. has no relationship, involvement, or affiliation with EcoFlow Technology or EcoFlow Technology Japan Inc. This article is an independent analysis based solely on public press releases and media interviews. If you are an overseas brand planning your own Japan launch, you can book a 15-minute review with Haruto on the Faise Japan page.',
+      },
+    ],
+  },
 ]
 
 export const japanGuideBySlug = (slug: string) => japanGuides.find((g) => g.slug === slug)
