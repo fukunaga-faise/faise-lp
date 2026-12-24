@@ -141,10 +141,9 @@ const reel = (n: number, w: number, h: number, href: string | undefined, alt: st
 })
 export const work: Work[] = [
   // ブランド名が写っている画像は使わない（Luxora だけ可。2026-12-25 代表の指示）
-  { key: 'ads', title: 'Ads shot and run by our team', category: 'Paid social ads', img: IMG('ads-in-house'), w: 1249, h: 510, alt: 'Japanese video ads made in-house for a personal gym, career services, a ramen shop, a beauty clinic and a dance school', cleared: true },
-  { key: 'ads-crop', title: 'Ads shot and run by our team', category: 'Paid social ads', img: IMG('ads-in-house-crop'), w: 752, h: 470, alt: 'Japanese video ads made in-house for a personal gym, career services, a ramen shop and a beauty clinic', cleared: true },
+  { key: 'ads', title: 'Japanese video ads', category: 'Paid social ads', img: IMG('ads-in-house'), w: 1249, h: 510, alt: 'Japanese video ads for a personal gym, career services, a ramen shop, a beauty clinic and a dance school', cleared: true },
+  { key: 'ads-crop', title: 'Japanese video ads', category: 'Paid social ads', img: IMG('ads-in-house-crop'), w: 752, h: 470, alt: 'Japanese video ads for a personal gym, career services, a ramen shop and a beauty clinic', cleared: true },
   { key: 'store-list', title: 'Online store', category: 'E-commerce', img: IMG('luxora-store-home'), w: 1673, h: 940, alt: 'Luxora online store design with the headline Doctor-Developed Skincare above a row of skincare products', cleared: true },
-  { key: 'texture', title: 'Product page image', category: 'Beauty & Skincare', img: IMG('ad-texture'), w: 1000, h: 999, alt: 'Japanese product page image for the Luxora store: a close-up of cream on a woman’s cheek', cleared: true },
   // reel-1 と reel-3 は元の投稿（DNFf_7izDul / DPe9jWiD1Tf）が見られなくなっているため、リンクも再生も付けない（2026-12-20 確認）。reel-2 は投稿先でブランド名が分かるため、リンクを付けない
   reel(2, 487, 781, undefined, 'A Japanese creator talking about a skincare product in an Instagram Reel with Japanese captions'),
   reel(1, 327, 531, undefined, 'A Japanese creator showing how to apply a skincare product in an Instagram Reel'),
