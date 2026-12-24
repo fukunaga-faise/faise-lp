@@ -28,7 +28,7 @@ export default function Page() {
         <Steps items={phases.map((p) => ({ title: `${p.days}: ${p.title}`, body: `${p.items.join('. ')}.` }))} />
       </Block>
       <Block title="Ways to work with us" tint>
-        <Steps items={plans.map((p) => ({ title: p.name, body: `${p.forWho} ${p.includes.join('. ')}.` }))} />
+        <Steps items={plans.map((p) => ({ title: p.name, body: `${p.forWho} ${p.includes.map((t) => `${t.label ? `${t.label}, ${t.title.toLowerCase()}` : t.title}: ${t.body.replace(/\.$/, '')}.`).join(' ')}` }))} />
         <p className="mt-5 text-[15px] text-mute">{ways.note}</p>
       </Block>
       <Block title="Results">

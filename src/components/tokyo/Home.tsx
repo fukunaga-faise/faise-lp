@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Image, { getImageProps } from 'next/image'
 import {
-  AGENCY_PATH, BOOK_HREF, BRAND, BRAND_LINE, CTA, IMG, LP_PATH, VIDEO_HREF,
+  AGENCY_PATH, BOOK_HREF, BRAND, BRAND_LINE, CTA, IMG, LP_PATH,
   capabilities, entry, faq, final, founder, founderExperience, founderVideo, hero, keyResults, lpMeta, phases,
   plans, ways, workItem, type Work,
 } from '@/lib/faise-tokyo'
@@ -266,17 +266,22 @@ export function WaysSection() {
           <ol className="mt-7 border-t-2 border-ink">
             {plans.map((p, i) => (
               <li key={p.id} id={p.id} data-anchor className="relative grid gap-x-8 border-b border-ink py-6 sm:grid-cols-[1fr_1.1fr] md:py-7">
-                {p.alias && <span id={p.alias} data-anchor aria-hidden="true" className="absolute top-0" />}
+                {p.aliases.map((a) => <span key={a} id={a} data-anchor aria-hidden="true" className="absolute top-0" />)}
                 <div>
                   <h3 className="font-head text-[clamp(26px,2.3vw,34px)] leading-[1.02]">
                     <span className="mr-3 text-accent-deep">{pad2(i + 1)}</span>{p.name}
                   </h3>
-                  <p className="mt-2 max-w-[22em] text-[17px] leading-[1.45] text-mute">{p.forWho}</p>
+                  {p.badge && <p className="mt-3 inline-block border border-ink px-2.5 py-1 text-[14px] font-semibold leading-none">{p.badge}</p>}
+                  <p className="mt-3 max-w-[22em] text-[17px] leading-[1.45] text-mute">{p.forWho}</p>
+                  {p.services && <p className="mt-3 max-w-[22em] text-[16px] leading-[1.45]"><span className="text-mute">Included: </span>{p.services.join(', ')}</p>}
                 </div>
                 <div className="mt-3 sm:mt-0">
-                  <ul className="space-y-1 text-[16px] leading-[1.45]">
+                  <ul className="space-y-3 text-[16px] leading-[1.45]">
                     {p.includes.map((t) => (
-                      <li key={t}>{keepHyphens(t)}</li>
+                      <li key={t.title}>
+                        <p className="font-semibold">{t.label && <span className="mr-2 text-accent-deep">{t.label}</span>}{t.title}</p>
+                        <p className="text-mute">{keepHyphens(t.body)}</p>
+                      </li>
                     ))}
                   </ul>
                   <TrackedAnchor href={BOOK_HREF} ctaId={`plan_${p.id}`} ctaText={p.cta} placement="ways" lpEvent="pricing_cta_click" plan={p.name} className="mt-2 inline-flex min-h-[44px] items-center gap-2 text-[17px] font-semibold tracking-[-0.02em] text-accent-deep underline decoration-accent/40 underline-offset-[6px] hover:decoration-accent">{p.cta} <span aria-hidden="true">↗</span></TrackedAnchor>
@@ -339,8 +344,6 @@ export function FinalCta() {
                 <span className="block text-white/80">You’ll talk to Haruto, in English.</span>
               </p>
             </div>
-            <p className="mt-7 text-[16px] text-white/80">Not ready for a call?</p>
-            <TextLink href={VIDEO_HREF} id="video_review" placement="final" lpEvent="video_review_request" light>{CTA.review}</TextLink>
           </div>
         </div>
         <div className="form-panel bg-paper p-5 text-ink sm:p-8 md:p-11">

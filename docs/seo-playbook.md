@@ -7,7 +7,7 @@
 Read this before every daily run. It holds the method, the rules and the targets. docs/seo-daily-log.md holds what has been done.
 
 ## Goal
-At least one inquiry from an overseas brand every two days, through a booked call or the forms at /en/faise-japan#book and #video-review.
+At least one inquiry from an overseas brand every two days, through the contact form at /en/faise-japan#book.
 
 ## Method (adopted 2026-12-14; based on Google's official guidance)
 1. **Answer the questions of people who don't know Faise yet.** Searches containing "Faise" are already won. Growth comes from non-brand questions such as "influencer marketing in japan", "how to enter the japan ecommerce market" and "marketing agencies japan".
@@ -18,7 +18,7 @@ At least one inquiry from an overseas brand every two days, through a booked cal
    - P4 Localization & Japanese consumers (consumer behavior, PR, customer support, product-category launch guides)
 3. **Put the exact search phrase in the title and h1.** The first sentence of the body, and of each FAQ answer, gives the answer directly. Use h2 sections.
 4. **Add something other sites don't have.** Use Faise's own published experience: Luxora, Cyspera, the anonymized cases, 5,000+ creators, 9M+ combined followers, the genres. Never invent anything.
-5. **Every article ends by pointing to the next step**: the free Japan growth review (/en/faise-japan#video-review), a 15-minute call (/en/faise-japan#book) or /en/faise-japan/services.
+5. **Every article ends by pointing to the next step**: the contact form ("contact us", /en/faise-japan#book; do not offer a 15-minute call or a free growth review, both were retired on 2026-12-24) or /en/faise-japan/services.
 6. **No thin mass content.** One genuinely useful page beats several thin ones (Google's scaled-content-abuse policy).
 7. **Be transparent about who, how and why.** The guide footer says AI-assisted, checked against official sources and our own work, written for overseas brands.
 8. **Monthly CTR review.** When a page has many impressions and a low CTR, rewrite the title and description to match the queries it actually gets. Look at those queries in Search Console, filtered by page.
@@ -57,7 +57,7 @@ Based on an X article on AI-search site structure (a 3-page site rebuilt into ~2
   - /en/faise-japan/founder, for searches like "Haruto Fukunaga" and "Faise CEO".
   - /en/faise-japan/reviews, for searches like "Faise reviews". It holds verifiable facts only, with no ratings or testimonials.
 - Two entry points:
-  - 15-minute call or free Japan growth review (contact).
+  - Contact form (contact).
   - Agencies: /en/agency-partners (custom quotes, no price table).
   - 3-minute overview: /en/faise-japan/overview, plus the PDF at public/downloads/faise-japan-overview.pdf.
   - The PDF is a print of the /en/faise-japan/overview page (Chrome, A4, backgrounds on). Print it again when that page changes.
@@ -81,4 +81,4 @@ Based on an X article on AI-search site structure (a 3-page site rebuilt into ~2
 - After adding a guide, run `node scripts/render-guide-covers.mjs` (it makes only missing covers and reads the h1 from the data).
 - No new dependencies. Never print secrets. Never post to or register on external sites.
 
-**Prices (2026-12-20):** show our price only as the answer to a "how much" FAQ: ongoing partnerships from $6,000 per month with an initial three-month engagement, projects scoped separately. Never write $4,000 or $10,000, and never put our price in headings or tables. Link "ways to work" to /en/faise-japan#how-we-work.
+**Prices (2026-12-20):** show our price only as the answer to a "how much" FAQ: ongoing partnerships from $6,000 per month with an initial three-month engagement, projects scoped separately. Never write $4,000 or $10,000, and never put our price in headings or tables. Link "ways to work" to /en/faise-japan#how-we-work. The two ways are the "3-Month Japan Growth Plan" and "Project-based requests" (since 2026-12-24); do not use the old names Japan Growth Sprint, Japan Growth Team or Strategic Partnership.

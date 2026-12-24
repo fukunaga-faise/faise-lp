@@ -6,7 +6,7 @@ import { contactContext, trackFormOpen, trackFormStart, trackGenerateLead, track
 import { LAST_CTA_KEY } from '@/components/TrackedAnchor'
 import { LP_PATH } from '@/lib/faise-tokyo'
 
-// 英語サイトの問い合わせフォーム（通話・無料レビュー・代理店・記事）を、項目の定義だけ変えて1つの部品で作る。
+// 英語サイトの問い合わせフォーム（ご相談・代理店・記事・資料請求）を、項目の定義だけ変えて1つの部品で作る。
 // 送信先は既存の /api/contact（Resend で通知）。ハニーポット・二重送信の防止・入力保持・流入元の送付は以前のフォームから引き継ぐ。
 // GA4 には個人情報を送らない。完了イベント（done）と generate_lead は、送信に成功したときに1回だけ送る。
 export type Field = {
@@ -19,7 +19,6 @@ export type Field = {
   hint?: string
   autoComplete?: string
   half?: boolean
-  more?: boolean // 任意の項目。「Add details」にたたんでおく
 }
 export type FormDef = {
   id: 'growth_call' | 'video_review' | 'agency_partner' | 'article_scan' | 'overview_pdf'
@@ -32,28 +31,22 @@ export type FormDef = {
 const FULL_NAME: Field = { name: 'name', label: 'Full name', type: 'text', required: true, autoComplete: 'name', half: true }
 const EMAIL: Field = { name: 'email', label: 'Work email', type: 'email', required: true, autoComplete: 'email', placeholder: 'name@brand.com', half: true }
 
-// 必須は3項目だけ。任意の3項目はたたんでおき、書きたい人だけが開く
-const DETAILS: Field[] = [
-  { name: 'selling', label: 'Where are you in Japan today?', type: 'select', more: true, options: ['Selling, and we want to grow faster', 'Selling, but only a little', 'Not yet, planning to launch', 'We are an agency'] },
-  { name: 'budget', label: 'Monthly marketing budget for Japan', type: 'select', more: true, hint: 'Your total for Japan, including ads, creators and outside partners.', options: ['Under $5,000', '$5,000–$15,000', '$15,000–$30,000', '$30,000–$100,000', '$100,000+', 'Still exploring'] },
-  { name: 'challenge', label: 'Current challenges', type: 'textarea', more: true },
+// ご相談フォーム：名前・メール・相談内容だけが必須。id は以前の「通話の申し込み」のまま（GA4 と毎日の件数集計を途切れさせないため）
+const CONSULT: Field[] = [
+  { ...FULL_NAME, label: 'Name' },
+  EMAIL,
+  { name: 'website', label: 'Company website', type: 'url', autoComplete: 'url', placeholder: 'brand.com' },
+  { name: 'challenge', label: 'How can we help?', type: 'textarea', required: true, placeholder: 'Tell us about your brand and what you’d like to do in Japan.' },
 ]
-export const callForm: FormDef = {
+export const contactForm: FormDef = {
   id: 'growth_call',
-  submit: 'Request my 15-minute call',
+  submit: 'Send message',
   done: 'contact_form_submit',
-  thanks: { title: 'Thank you. Your request is in.', body: 'Haruto will reply by email within 2 business days with times for your 15-minute call.' },
-  fields: [{ ...FULL_NAME, label: 'Name' }, EMAIL, { name: 'website', label: 'Company website or product URL', type: 'url', required: true, autoComplete: 'url', placeholder: 'brand.com' }, ...DETAILS],
+  thanks: { title: 'Thank you. We have your message.', body: 'Haruto will reply by email within 2 business days.' },
+  fields: CONSULT,
 }
-// 無料の Japan Growth Review。id とイベント名は以前の「動画レビュー」のまま（GA4 の計測を途切れさせないため）
-export const videoForm: FormDef = {
-  id: 'video_review',
-  submit: 'Get my free growth review',
-  done: 'video_review_submit',
-  thanks: { title: 'Thank you. We have your product.', body: 'We’ll look at it through the eyes of a Japanese shopper and reply by email within 2 business days.' },
-  fields: [{ ...FULL_NAME, label: 'Name' }, EMAIL, { name: 'website', label: 'Company website or product URL', type: 'url', required: true, autoComplete: 'url', placeholder: 'brand.com/product' }, ...DETAILS],
-}
-export const articleForm: FormDef = { ...videoForm, id: 'article_scan', fields: videoForm.fields.filter((f) => f.name !== 'selling' && f.name !== 'budget') }
+// 英語ガイドの末尾に置く同じフォーム。どの記事から来たかを分けて数える
+export const articleForm: FormDef = { ...contactForm, id: 'article_scan', done: 'video_review_submit' }
 export const overviewForm: FormDef = {
   id: 'overview_pdf',
   submit: 'Get the PDF',
@@ -179,7 +172,6 @@ export default function LeadForm({ def, extra = {}, labelledBy }: { def: FormDef
     )
   }
 
-  const more = def.fields.filter((f) => f.more)
   const row = (f: Field) => {
     const msg = errs[f.name]
     const props = {
@@ -201,7 +193,7 @@ export default function LeadForm({ def, extra = {}, labelledBy }: { def: FormDef
           {f.label} {!f.required && <span className="font-normal text-mute">(optional)</span>}
         </label>
         {f.type === 'textarea' ? (
-          <textarea {...props} rows={3} placeholder={f.placeholder} className={`${box} resize-y`} />
+          <textarea {...props} rows={5} placeholder={f.placeholder} className={`${box} resize-y`} />
         ) : f.type === 'select' ? (
           <select {...props} className={`${box} tokyo-select appearance-none pr-12`}>
             <option value="">Choose one</option>
@@ -232,16 +224,7 @@ export default function LeadForm({ def, extra = {}, labelledBy }: { def: FormDef
       aria-labelledby={labelledBy}
       className="grid grid-cols-1 gap-x-5 gap-y-6 text-left sm:grid-cols-2"
     >
-      {def.fields.filter((f) => !f.more).map(row)}
-      {more.length > 0 && (
-        <details className="group sm:col-span-2">
-          <summary className="inline-flex min-h-[44px] cursor-pointer list-none items-center gap-2 text-[15px] font-medium underline decoration-ink/35 underline-offset-[6px] hover:decoration-accent [&::-webkit-details-marker]:hidden">
-            Add details (optional)
-            <span aria-hidden="true" className="group-open:rotate-45">+</span>
-          </summary>
-          <div className="mt-4 grid grid-cols-1 gap-x-5 gap-y-6">{more.map(row)}</div>
-        </details>
-      )}
+      {def.fields.map(row)}
       {/* ハニーポット：画面にも読み上げにも出さない */}
       <div aria-hidden="true" className="absolute -left-[9999px] h-px w-px overflow-hidden">
         <label htmlFor={key('hp')}>Leave this field empty</label>

@@ -2,7 +2,6 @@
 // 方針：公開済みの事実と代表から提供された数字だけを書く（創作しない）。未確認の情報は OPEN_ITEMS に書き、画面には出さない。
 // 前職（Sony・Katana）の実績は founderExperience だけに置き、Faise の実績（results / cases）とは混ぜない。
 
-import { BOOKING_URL } from './booking'
 import { PREVIEW } from './preview'
 
 export const BRAND = 'Faise Japan'
@@ -15,19 +14,15 @@ export const SERVICES_PATH = `${LP_PATH}/services`
 export const INFLUENCER_PATH = `${LP_PATH}/influencer-marketing`
 export const GUIDES_PATH = `${LP_PATH}/guide`
 
-// 問い合わせの行き先。#scan は旧サイト・記事・メールからのリンクを壊さないために残している別名
+// 問い合わせの行き先。#scan と #video-review は、以前のリンクを壊さないために残している別名（同じフォームが開く）
 export const BOOK_HREF = `${LP_PATH}#book`
-export const VIDEO_HREF = `${LP_PATH}#video-review`
 export const WAYS_HREF = `${LP_PATH}#how-we-work` // #pricing は以前のリンク用の別名として残す
 
-// 予約カレンダー（NEXT_PUBLIC_BOOKING_URL）がない間は、その場で予約が確定すると誤解されないよう Request と書く
-const VERB = BOOKING_URL ? 'Book' : 'Request'
 export const CTA = {
-  book: `${VERB} a 15-minute call`,
-  bookShort: `${VERB} a call`,
+  book: 'Contact us',
+  bookShort: 'Contact us',
   bookHero: 'Talk to our Japan team',
   explore: 'Explore our work',
-  review: 'Get a free Japan growth review',
 }
 
 export const IMG = (name: string) => `/images/tokyo/${name}.webp`
@@ -154,7 +149,7 @@ export const challenges = {
     'Your global team needs someone who can execute locally.',
   ],
   close: 'We bring strategy, creative, and execution together in one Tokyo-based team.',
-  firstLaunch: { text: 'Planning your first launch in Japan?', link: 'Explore our Japan Growth Sprint', href: `${LP_PATH}#sprint` },
+  firstLaunch: { text: 'Planning your first launch in Japan?', link: 'See our 3-Month Japan Growth Plan', href: `${LP_PATH}#growth-plan` },
 }
 
 // ---- 事例（LP・一覧・詳細ページで共通）
@@ -367,22 +362,30 @@ export const phases = [
 ]
 
 // ---- 契約の形。金額は画面に出さず、目安は FAQ の1問（priceFaq）だけに書く
-export type Plan = { id: string; name: string; forWho: string; includes: string[]; cta: string; alias?: string }
+// aliases は以前のプラン名のリンク（#sprint など）を壊さないための別名
+export type Plan = { id: string; name: string; badge?: string; forWho: string; services?: string[]; includes: { label?: string; title: string; body: string }[]; cta: string; aliases: string[] }
 export const plans: Plan[] = [
   {
-    id: 'sprint', name: 'Japan Growth Sprint', forWho: 'For brands exploring or testing the Japanese market.',
-    includes: ['Market and competitor research', 'Localized creative testing', 'Initial campaign execution', 'Growth opportunity assessment'],
-    cta: 'Explore a Sprint',
+    id: 'growth-plan', aliases: ['growth-team', 'growth-lead', 'partnership'], name: '3-Month Japan Growth Plan', badge: 'Recommended',
+    forWho: 'One team runs your Japan launch end to end: creators, localization, PR and ads, planned together over three months.',
+    services: ['Influencer & Creators', 'Localization', 'Press & PR', 'Performance'],
+    includes: [
+      { label: 'Month 1', title: 'Set up', body: 'Market and competitor research. Japanese site and social accounts localized. Creators selected.' },
+      { label: 'Month 2', title: 'Launch', body: 'Creator posts go live. Social media running. Press release out.' },
+      { label: 'Month 3', title: 'Scale', body: 'Best creator content turned into ads. Weekly optimization and a full report.' },
+    ],
+    cta: 'Discuss the 3-month plan',
   },
   {
-    id: 'growth-team', name: 'Japan Growth Team', forWho: 'For brands ready to grow their sales in Japan.',
-    includes: ['Ongoing marketing strategy', 'Creator partnerships', 'Paid media and creative production', 'E-commerce optimization', 'English-language reporting'],
-    cta: 'Discuss your growth plan',
-  },
-  {
-    id: 'partnership', alias: 'growth-lead', name: 'Strategic Partnership', forWho: 'For brands and agencies seeking a long-term partner in Japan.',
-    includes: ['Dedicated senior marketing support', 'Integrated marketing campaigns', 'White-label agency partnerships', 'Customized execution'],
-    cta: 'Explore a partnership',
+    id: 'projects', aliases: ['sprint'], name: 'Project-based requests',
+    forWho: 'Need one thing done? Book a single service, scoped and quoted per project.',
+    includes: [
+      { title: 'Influencer & Creators', body: 'A casting campaign for one launch or season' },
+      { title: 'Localization', body: 'A Japanese website, product page or social account' },
+      { title: 'Press & PR', body: 'A press release or a crowdfunding launch' },
+      { title: 'Performance', body: 'Ad creatives shot in-house, or ad management' },
+    ],
+    cta: 'Request a project',
   },
 ]
 export const ways = { h2: 'Ways to work with us.', note: 'We confirm the scope and cost in a written proposal before you commit.' }
@@ -401,15 +404,15 @@ export const faq = [
   { q: 'Can you work with our existing Shopify or Amazon Japan store?', a: 'Yes. We can start with the store you already have. We review its traffic, pages and ads first, then decide with you what to fix before spending more on acquisition.' },
   { q: 'Do we need to speak Japanese?', a: 'No. Calls, messages and reports are in English. The work itself, from creator briefs to product pages, is done in Japanese.' },
   { q: 'Who will manage our account?', a: 'Haruto Fukunaga, our founder, leads your strategy and is your direct contact. A team in Tokyo handles creators, creative, media and e-commerce.' },
-  { q: 'How much does it cost to work with Faise?', a: 'Our pricing depends on your goals, market readiness, and the scope of work. We offer one-time projects, monthly growth partnerships, and customized engagements for brands and agencies. Our ongoing growth partnerships start at $6,000 per month with an initial three-month engagement. Individual projects are scoped separately. Media spend, creator fees and other external costs are quoted separately.' },
+  { q: 'How much does it cost to work with Faise?', a: 'Our pricing depends on your goals, market readiness, and the scope of work. We offer a 3-Month Japan Growth Plan and project-based requests. Our ongoing growth partnerships start at $6,000 per month with an initial three-month engagement. Individual projects are scoped separately. Media spend, creator fees and other external costs are quoted separately.' },
   { q: 'Are creator fees and advertising costs included?', a: 'No. They are quoted separately, along with product samples, shipping and substantial production costs, so you can see what goes to us and what goes into the market.' },
-  { q: 'Can we start with a one-time project?', a: 'Yes. The Japan Growth Sprint is a one-time project for brands exploring or testing Japan. It isn’t a requirement: if you already know you want ongoing growth, you can start with a monthly partnership.' },
+  { q: 'Can we start with a one-time project?', a: 'Yes. You can book a single service, such as a creator campaign, a Japanese product page, a press release or ad management. Each project is scoped and quoted on its own.' },
   { q: 'How soon can we launch our first campaign?', a: 'We plan the first tests within the first 30 days. Timing depends on account access, product samples, approvals and any product claims that need checking.' },
   { q: 'Do you support beauty and skincare brands?', a: 'Yes, it is one of our main categories. We write with Japanese advertising rules in mind, but we are not a law firm. Product classification and claims should be confirmed with a qualified specialist.' },
   { q: 'Can you work as a white-label partner?', a: 'Yes. We work behind international agencies on creator campaigns, localized creative and paid media in Japan. Agency work is quoted per project.' },
   { q: 'How do you measure performance?', a: 'We set KPIs with you in the first month, such as revenue, cost per acquisition, conversion rate and return on ad spend. We report views and followers too, as supporting numbers.' },
   { q: 'What happens after the first three months?', a: 'We review the results together and plan the next 90 days. You can continue or change the scope. Renewal terms are written in your proposal.' },
-  { q: 'We have no sales in Japan yet. Can we still talk?', a: 'Yes. Is there demand, what should we say, where should we sell: those questions come before the first sale. The Japan Growth Sprint is made for that stage.' },
+  { q: 'We have no sales in Japan yet. Can we still talk?', a: 'Yes. Is there demand, what should we say, where should we sell: those questions come before the first sale. The 3-Month Japan Growth Plan starts with that research, or you can begin with a single project.' },
   { q: 'Can you help with a Makuake campaign only?', a: 'Yes, we can discuss it as a one-time project. We’ll look at your product and timing first, then agree the scope in writing. No one can guarantee a funding result.' },
   { q: 'What do you handle, and what stays with us?', a: 'We handle strategy, localization, creators, ad creative, paid media, e-commerce improvement and social media in Japan. Inventory, pricing decisions, import, certification and customer support stay with you. If you need help there, we can discuss external partners.' },
 ]
