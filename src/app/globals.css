@@ -204,7 +204,6 @@ body {
 .rail[data-dragging], .rail[data-dragging] * { cursor: grabbing; user-select: none; }
 .rail > ul { position: relative; display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% + var(--g) - var(--gap) * var(--n)) / (var(--n) + 0.15)); gap: 0 var(--gap); }
 .rail > ul > li { scroll-snap-align: start; }
-.rail-small .rail { --n: 2; }
-@media (min-width: 640px) { .rail { --n: 2; --gap: 20px; } .rail-small .rail { --n: 3; --gap: 16px; } }
+@media (min-width: 640px) { .rail { --n: 2; --gap: 20px; } }
 @media (min-width: 768px) { .rail { --g: 40px; } }
-@media (min-width: 1024px) { .rail { --n: 3; --gap: 24px; } .rail-small .rail { --n: 5; --gap: 16px; } }
+@media (min-width: 1024px) { .rail { --n: 3; --gap: 24px; } }

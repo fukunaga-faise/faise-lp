@@ -4,7 +4,6 @@ import { INFLUENCER_PATH, casePath } from '@/lib/faise-tokyo'
 import { influencer } from '@/lib/tokyo-pages'
 import Backdrop, { backdropHost } from './Backdrop'
 import CreativeWall from './CreativeWall'
-import Rail from './Rail'
 import { TextLink, wrap } from './ui'
 
 // ---- クリエイター：代表から受け取った一覧（2026-12-24）。アカウント名・氏名は出さない。動画も出さない。アイコンは同日に受け取ったイメージ画像（本人の写真ではないので注記する）
@@ -41,18 +40,17 @@ export function CreatorNetwork() {
             </div>
           ))}
         </dl>
-        <Rail label="Creators in our network" count={creators.length} className="rail-small mt-10 md:mt-12" heading={<p className="max-w-[34em] text-[16px] leading-[1.5] text-mute">{influencer.categories}</p>}>
+        {/* 人数の厚みを見せたいので、枠もスクロールも付けず12人を一度に並べる（PC 6列×2段、スマホ 3列×4段） */}
+        <ul aria-label="Creators in our network" className="mt-10 grid grid-cols-3 gap-x-3 gap-y-7 sm:grid-cols-4 md:mt-12 md:gap-x-6 md:gap-y-9 lg:grid-cols-6">
           {creators.map(([followers, field], i) => (
-            <li key={followers} className="flex flex-col items-start gap-3 border border-line bg-white p-4 md:p-5">
-              <Image src={`/images/tokyo/creators/v2-${String(i + 1).padStart(2, '0')}.webp`} alt="" width={240} height={240} sizes="120px" quality={90} className="h-[84px] w-[84px] shrink-0 rounded-full object-cover xl:h-[112px] xl:w-[112px]" />
-              <div>
-                <p className="font-head text-[clamp(28px,2.8vw,42px)] leading-none">{followers}</p>
-                <p className="mt-1 text-[15px] leading-[1.3] text-mute">followers</p>
-                <p className="mt-1 text-[16px] font-semibold leading-[1.3] text-accent-deep">{field}</p>
-              </div>
+            <li key={followers} className="text-center">
+              <Image src={`/images/tokyo/creators/v2-${String(i + 1).padStart(2, '0')}.webp`} alt="" width={240} height={240} sizes="(min-width: 640px) 176px, 30vw" quality={90} className="mx-auto aspect-square w-full max-w-[176px] rounded-full object-cover" />
+              <p className="mt-3 font-head text-[clamp(26px,2.6vw,38px)] leading-none md:mt-4">{followers}</p>
+              <p className="mt-1.5 text-[15px] leading-[1.3] text-mute"><span className="sr-only">followers, </span><span className="font-semibold text-accent-deep">{field}</span></p>
             </li>
           ))}
-        </Rail>
+        </ul>
+        <p className="mt-9 text-[16px] leading-[1.5] text-mute md:mt-10">Follower counts of 12 creators in our network. {influencer.categories}</p>
       </div>
 
       {/* 制作物：黒い帯の左に見出しと成果、右に縦型の画像を流す（スマホは上下）。画像は代表から受け取ったイメージ */}

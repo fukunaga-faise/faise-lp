@@ -34,9 +34,11 @@ export default function SelectedWork() {
         <Rail label="Case studies" count={workTiles.length} heading={<Head jp="実績">Case studies</Head>} link={<TextLink href={CASES_PATH} id="work_all" placement="work">{ALL}</TextLink>}>
           {workTiles.map((t) => <Card key={t.id} t={t} />)}
           <li className="row-span-6 grid">
-            <TrackedAnchor href={CASES_PATH} ctaId="work_all_card" ctaText={ALL} placement="selected_work" className="on-dark flex flex-col justify-between bg-ink p-6 text-white transition-colors hover:bg-accent-deep md:p-8">
-              <span className="font-head text-[clamp(30px,3vw,44px)] leading-none">{ALL}</span>
-              <span aria-hidden="true" className="text-[36px] leading-none">→</span>
+            {/* 文字だけのリンク。カードの高さの中央に置き、余白も含めてどこを押しても開く */}
+            <TrackedAnchor href={CASES_PATH} ctaId="work_all_card" ctaText={ALL} placement="selected_work" className="group flex items-center md:pl-6">
+              <span className="font-head text-[clamp(30px,2.9vw,42px)] leading-[1.08] transition-colors group-hover:text-accent-deep">
+                View all <span className="block">case studies <span aria-hidden="true" className="inline-block text-accent transition-transform group-hover:translate-x-2 motion-reduce:transition-none">→</span></span>
+              </span>
             </TrackedAnchor>
           </li>
         </Rail>
