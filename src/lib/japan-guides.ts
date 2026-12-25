@@ -642,7 +642,7 @@ export const japanGuides: Guide[] = [
         body: [
           'Faise Japan is a Tokyo-based marketing agency for overseas consumer brands in gadgets, lifestyle and beauty. We were not part of Anker’s story, but three of its themes are our daily work: choosing where to launch first, building Japanese reviews and word of mouth, and turning Japanese feedback into better messaging.',
           'We run your marketing in Japan, and you keep the product, inventory and sales channels. That covers localization, Japanese creators, ads, and [Amazon Japan and Rakuten](/en/faise-japan/services/amazon-japan-rakuten). If you need help with logistics, import or certification, we can discuss external partners.',
-          'Our network includes more than 5,000 Japanese influencers with over 9 million followers combined. For a portable power station brand, we cast 100+ creators who showed the product in everyday Japanese life, reaching 50M+ views. For [Cyspera, a Swiss skincare brand](/en/faise-japan/case-studies/skincare-launch), we sold more than 10,000 units within six months of launch. Those are past results, not guarantees. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and from Katana, where he led marketing for the Immersive Fort Tokyo theme park.',
+          'Our network includes more than 5,000 Japanese influencers with over 90 million followers combined. For a portable power station brand, we cast 100+ creators who showed the product in everyday Japanese life, reaching 50M+ views. For [Cyspera, a Swiss skincare brand](/en/faise-japan/case-studies/skincare-launch), we sold more than 10,000 units within six months of launch. Those are past results, not guarantees. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and from Katana, where he led marketing for the Immersive Fort Tokyo theme park.',
           'If you are planning a Japan launch, [contact us](/en/faise-japan#book). Tell us about your product and your plans, and we will reply within 2 business days. You can also read our other case studies on [Yogibo](/en/faise-japan/guide/yogibo-japan-success-case) and [Kleiner Feigling](/en/faise-japan/guide/kleiner-feigling-japan-success-case).',
         ],
       },
@@ -3773,7 +3773,7 @@ export const japanGuides: Guide[] = [
         photos: [{ key: 'strategyMeeting' }],
         body: [
           'Faise Japan is a Tokyo-based marketing agency that helps overseas consumer brands in beauty, skincare, gadgets, home appliances, fashion, and lifestyle enter and grow in Japan. You keep your product, inventory, and sales channels; we act as your Tokyo marketing team — handling strategy, localization, Japanese creator campaigns, paid ads, and [Amazon Japan and Rakuten](/en/faise-japan/services/amazon-japan-rakuten) growth. We do not act as an exclusive distributor or buy wholesale inventory, and for customs, ACP, or regulatory filings we coordinate alongside your external specialist partners.',
-          'Our creator network spans more than 5,000 Japanese influencers with over 9 million combined followers. For a portable power station brand, we cast 100+ Japanese creators showing the product in everyday life, reaching 50M+ views; for [Cyspera, a Swiss skincare brand](/en/faise-japan/case-studies/skincare-launch), we sold more than 10,000 units within six months of launch. Those are past results, not guarantees. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and from Katana, where he led marketing for the Immersive Fort Tokyo theme park.',
+          'Our creator network spans more than 5,000 Japanese influencers with over 90 million combined followers. For a portable power station brand, we cast 100+ Japanese creators showing the product in everyday life, reaching 50M+ views; for [Cyspera, a Swiss skincare brand](/en/faise-japan/case-studies/skincare-launch), we sold more than 10,000 units within six months of launch. Those are past results, not guarantees. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and from Katana, where he led marketing for the Immersive Fort Tokyo theme park.',
           'If you are preparing to launch or improve your sales on Amazon.co.jp, [contact us](/en/faise-japan#book). Share your product and target timeline, and we will reply within 2 business days. You can also explore our [brand localization guide](/en/faise-japan/guide/localize-brand-japan) and [how to enter the Japanese market](/en/faise-japan/guide/japan-market-entry).',
         ],
       },
@@ -4352,7 +4352,7 @@ export const japanGuides: Guide[] = [
         photos: [{ key: 'caseEarbuds' }],
         body: [
           'Faise Japan is a Tokyo-based marketing agency that helps overseas consumer brands in gadgets, lifestyle and beauty enter and grow in Japan. You keep your product, inventory and sales channels; we run your Japan marketing — localization, Japanese creator campaigns, paid ads, and [Amazon Japan and Rakuten](/en/faise-japan/services/amazon-japan-rakuten) growth. We do not act as an exclusive distributor or buy wholesale inventory, and for PSE, Giteki and import procedures we can coordinate with external specialist partners while preparing your Japanese launch assets in parallel.',
-          'Our creator network spans more than 5,000 Japanese influencers with over 9 million combined followers. For a portable power station brand, we cast 100+ Japanese creators showing the product in everyday life, reaching 50M+ views; for [Cyspera, a Swiss skincare brand](/en/faise-japan/case-studies/skincare-launch), we sold more than 10,000 units within six months of launch. Those are past results, not guarantees. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and from Katana, where he led marketing for the Immersive Fort Tokyo theme park.',
+          'Our creator network spans more than 5,000 Japanese influencers with over 90 million combined followers. For a portable power station brand, we cast 100+ Japanese creators showing the product in everyday life, reaching 50M+ views; for [Cyspera, a Swiss skincare brand](/en/faise-japan/case-studies/skincare-launch), we sold more than 10,000 units within six months of launch. Those are past results, not guarantees. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and from Katana, where he led marketing for the Immersive Fort Tokyo theme park.',
           'If you are preparing a hardware launch in Japan, [contact us](/en/faise-japan#book). Share your product and target timeline, and we will reply within 2 business days. You can also explore our [Anker Japan case study](/en/faise-japan/guide/anker-japan-success-case) and our [Japan market entry cost guide](/en/faise-japan/guide/japan-market-entry-cost).',
         ],
       },
@@ -4497,7 +4497,7 @@ export const japanGuides: Guide[] = [
         h2: '7. How Faise Japan helps',
         gist: 'We run your marketing in Japan from Tokyo: localization, creators, ads and marketplaces. You keep the product, the stock and the sales channels, and you talk to us in English.',
         body: [
-          'Faise Japan is a Tokyo-based marketing team for overseas brands. One bilingual team handles Japanese creators, localization, PR and crowdfunding, paid media, and Amazon, Rakuten and online store marketing. We run your marketing in Japan, and you keep the product, inventory and sales channels. If you need help with logistics, import or certification, we can discuss external partners. In our network are more than 5,000 Japanese influencers with 9M+ combined followers, and we have supported 40+ product launches in Japan.',
+          'Faise Japan is a Tokyo-based marketing team for overseas brands. One bilingual team handles Japanese creators, localization, PR and crowdfunding, paid media, and Amazon, Rakuten and online store marketing. We run your marketing in Japan, and you keep the product, inventory and sales channels. If you need help with logistics, import or certification, we can discuss external partners. In our network are more than 5,000 Japanese influencers with 90M+ combined followers, and we have supported 40+ product launches in Japan.',
           'For Cyspera, a Swiss skincare brand, we led the Japan launch, covering localization, the Japanese online store, ads, influencers and delivery, and sold more than 10,000 units within six months of launch. If you are not sure which channel fits, [contact us](/en/faise-japan#book).',
         ],
         caseStudy: true,
@@ -4607,7 +4607,7 @@ export const japanGuides: Guide[] = [
         h2: '7. How Faise Japan fits',
         gist: 'We are a small Tokyo team that does this work every week, in Japanese for the market and in English for you. You keep the product, the stock and the sales channels.',
         body: [
-          'Faise Japan is a Tokyo-based marketing team for overseas brands. One bilingual team handles Japanese creators, localization, PR and crowdfunding, paid media, and Amazon, Rakuten and online store marketing. We run your marketing in Japan, and you keep the product, inventory and sales channels. If you need help with logistics, import or certification, we can discuss external partners. In our network are more than 5,000 Japanese influencers with 9M+ combined followers, and we have supported 40+ product launches in Japan.',
+          'Faise Japan is a Tokyo-based marketing team for overseas brands. One bilingual team handles Japanese creators, localization, PR and crowdfunding, paid media, and Amazon, Rakuten and online store marketing. We run your marketing in Japan, and you keep the product, inventory and sales channels. If you need help with logistics, import or certification, we can discuss external partners. In our network are more than 5,000 Japanese influencers with 90M+ combined followers, and we have supported 40+ product launches in Japan.',
           'For Cyspera, a Swiss skincare brand, we led the Japan launch, covering localization, the Japanese online store, ads, influencers and delivery, and sold more than 10,000 units within six months of launch. If you are weighing an agency against a hire, [ask us](/en/faise-japan#book) what we would do in your first 90 days. For how to compare agencies, see [Marketing agencies in Japan: how to choose](/en/faise-japan/guide/choose-marketing-agency-japan) and [what to look for in an English-speaking agency](/en/faise-japan/guide/english-speaking-marketing-agency-japan).',
         ],
         caseStudy: true,
@@ -4715,7 +4715,7 @@ export const japanGuides: Guide[] = [
         h2: '7. How Faise Japan fits',
         gist: 'We run your marketing in Japan from Tokyo: localization, creators, ads and marketplaces. You keep the product, the stock and the sales channels, and you talk to us in English.',
         body: [
-          'Faise Japan is a Tokyo-based marketing team for overseas brands. One bilingual team handles Japanese creators, localization, PR and crowdfunding, paid media, and Amazon, Rakuten and online store marketing. We run your marketing in Japan, and you keep the product, inventory and sales channels. If you need help with logistics, import or certification, we can discuss external partners. In our network are more than 5,000 Japanese influencers with 9M+ combined followers, and we have supported 40+ product launches in Japan.',
+          'Faise Japan is a Tokyo-based marketing team for overseas brands. One bilingual team handles Japanese creators, localization, PR and crowdfunding, paid media, and Amazon, Rakuten and online store marketing. We run your marketing in Japan, and you keep the product, inventory and sales channels. If you need help with logistics, import or certification, we can discuss external partners. In our network are more than 5,000 Japanese influencers with 90M+ combined followers, and we have supported 40+ product launches in Japan.',
           'Want a second opinion on your Japan setup? Send us your product with the form below, and we will reply within 2 business days.',
         ],
         caseStudy: true,
@@ -4845,7 +4845,7 @@ export const japanGuides: Guide[] = [
         h2: '7. How Faise Japan helps',
         gist: 'Our network has more than 5,000 Japanese influencers. We choose for audience fit, brief in Japanese, check the labels and report to you in English.',
         body: [
-          'Faise Japan is a Tokyo-based marketing agency for overseas brands. Our network includes more than 5,000 Japanese influencers with 9M+ combined followers across Instagram, TikTok, YouTube and X, and we have supported 40+ product launches in Japan. We choose creators for audience fit, brief them in Japanese, check content and ad labels, and report to you in English. You can hire us for influencer marketing alone or as part of a full launch. See also [how to choose a marketing agency in Japan](/en/faise-japan/guide/choose-marketing-agency-japan).',
+          'Faise Japan is a Tokyo-based marketing agency for overseas brands. Our network includes more than 5,000 Japanese influencers with 90M+ combined followers across Instagram, TikTok, YouTube and X, and we have supported 40+ product launches in Japan. We choose creators for audience fit, brief them in Japanese, check content and ad labels, and report to you in English. You can hire us for influencer marketing alone or as part of a full launch. See also [how to choose a marketing agency in Japan](/en/faise-japan/guide/choose-marketing-agency-japan).',
           'Want to discuss your product and the Japanese market? Send us a message with the form below.',
         ],
         caseStudy: true,
@@ -5532,7 +5532,7 @@ export const japanGuides: Guide[] = [
         h2: '7. How Faise Japan fits',
         gist: 'We find the angle, write and distribute the Japanese release and connect it to creators, ads and your store, from one bilingual team.',
         body: [
-          'Faise Japan is a Tokyo-based marketing agency for overseas brands. For PR we find the launch angle, write and distribute Japanese press releases, and, when it fits the product, run a crowdfunding pre-sale. The same bilingual team handles influencer marketing, website and social localization, performance marketing and Amazon, Rakuten and online store operations. In our network are more than 5,000 Japanese influencers with 9M+ combined followers, and we have supported 40+ product launches in Japan. See the [PR and crowdfunding service](/en/faise-japan/services/japan-pr-crowdfunding) for how it works.',
+          'Faise Japan is a Tokyo-based marketing agency for overseas brands. For PR we find the launch angle, write and distribute Japanese press releases, and, when it fits the product, run a crowdfunding pre-sale. The same bilingual team handles influencer marketing, website and social localization, performance marketing and Amazon, Rakuten and online store operations. In our network are more than 5,000 Japanese influencers with 90M+ combined followers, and we have supported 40+ product launches in Japan. See the [PR and crowdfunding service](/en/faise-japan/services/japan-pr-crowdfunding) for how it works.',
           'Want to discuss what to set up first for your product, and whether PR makes sense now? Send us a message with the form below.',
         ],
         caseStudy: true,
@@ -5642,7 +5642,7 @@ export const japanGuides: Guide[] = [
         gist: 'We write the label into every Japanese brief, check each post before and after it goes live, and report to you in English.',
         photos: [{ key: 'crew' }],
         body: [
-          'We brief creators in Japanese, write the label into every brief, check content and ad labels before and after posts go live, and report to you in English. Our network includes more than 5,000 Japanese influencers with 9M+ combined followers, and we have supported 40+ product launches in Japan, including a portable power station campaign with 100+ creators and 50M+ views. See [how to find influencers in Japan](/en/faise-japan/guide/find-influencers-in-japan-for-brands) for vetting, and [influencer marketing in Japan](/en/faise-japan/guide/influencer-marketing-japan) for costs, platforms and usage rights.',
+          'We brief creators in Japanese, write the label into every brief, check content and ad labels before and after posts go live, and report to you in English. Our network includes more than 5,000 Japanese influencers with 90M+ combined followers, and we have supported 40+ product launches in Japan, including a portable power station campaign with 100+ creators and 50M+ views. See [how to find influencers in Japan](/en/faise-japan/guide/find-influencers-in-japan-for-brands) for vetting, and [influencer marketing in Japan](/en/faise-japan/guide/influencer-marketing-japan) for costs, platforms and usage rights.',
           'Not sure whether your planned campaign meets the rule? Tell us about the plan with the form below.',
         ],
         caseStudy: true,
@@ -5766,7 +5766,7 @@ export const japanGuides: Guide[] = [
         h2: '8. How Faise Japan helps',
         gist: 'We write the Japanese listings, run Amazon and Rakuten, make the ads and cast the creators. You keep the product, the stock and the sales channels.',
         body: [
-          'Faise Japan writes Japanese listings, runs Amazon Japan and Rakuten, produces ad creatives, runs paid campaigns and casts Japanese creators from a network of more than 5,000 influencers with 9M+ combined followers. You keep the product, inventory and sales channels. For Cyspera, a Swiss skincare brand, we sold more than 10,000 units within six months of launch.',
+          'Faise Japan writes Japanese listings, runs Amazon Japan and Rakuten, produces ad creatives, runs paid campaigns and casts Japanese creators from a network of more than 5,000 influencers with 90M+ combined followers. You keep the product, inventory and sales channels. For Cyspera, a Swiss skincare brand, we sold more than 10,000 units within six months of launch.',
           'Not sure which marketplace fits your product? Tell us about the product with the form below.',
         ],
         caseStudy: true,
@@ -5886,7 +5886,7 @@ export const japanGuides: Guide[] = [
         h2: '7. How Faise Japan works with overseas brands',
         gist: 'Calls, messages and reports are in English. The work itself is done in Japanese. You don’t need a Japanese company or anyone who speaks Japanese.',
         body: [
-          'Faise Japan is a Tokyo-based, founder-led marketing team for overseas consumer brands. Calls, messages and reports are in English, and the work itself, from creator briefs to product pages, is done in Japanese. You do not need a Japanese subsidiary or a Japanese-speaking team. We have supported 40+ product launches in Japan and work with a network of more than 5,000 Japanese influencers with 9M+ combined followers. You keep the product, the inventory and the sales channels; we run the marketing. We are not a trading company and do not buy your stock.',
+          'Faise Japan is a Tokyo-based, founder-led marketing team for overseas consumer brands. Calls, messages and reports are in English, and the work itself, from creator briefs to product pages, is done in Japanese. You do not need a Japanese subsidiary or a Japanese-speaking team. We have supported 40+ product launches in Japan and work with a network of more than 5,000 Japanese influencers with 90M+ combined followers. You keep the product, the inventory and the sales channels; we run the marketing. We are not a trading company and do not buy your stock.',
           'If you want to see how we communicate before you commit, send us a message with the form below. We reply in English. For an overview of the team and how we work, see [Faise Japan](/en/faise-japan).',
         ],
         caseStudy: true,
@@ -6015,7 +6015,7 @@ export const japanGuides: Guide[] = [
         h2: '9. How Faise Japan helps',
         gist: 'We rewrite product pages in Japanese, cast creators, run ads and marketplaces, and report to you in English. You keep the product and the sales channels.',
         body: [
-          'Faise Japan rewrites product pages in Japanese, casts creators from a network of more than 5,000 Japanese influencers with 9M+ combined followers, runs ads and marketplaces, and reports to you in English. You keep the product, inventory and sales channels. For Cyspera, a Swiss skincare brand, we led the Japan launch and sold more than 10,000 units within six months of launch.',
+          'Faise Japan rewrites product pages in Japanese, casts creators from a network of more than 5,000 Japanese influencers with 90M+ combined followers, runs ads and marketplaces, and reports to you in English. You keep the product, inventory and sales channels. For Cyspera, a Swiss skincare brand, we led the Japan launch and sold more than 10,000 units within six months of launch.',
           'Want to know how your product page reads to a Japanese shopper? Tell us about the page with the form below.',
         ],
         caseStudy: true,
@@ -6144,7 +6144,7 @@ export const japanGuides: Guide[] = [
         gist: 'We cast the creators, brief them in Japanese, check the labels, put ads behind the best videos and report to you in English.',
         photos: [{ key: 'crew' }],
         body: [
-          'Faise Japan casts creators from a network of more than 5,000 Japanese influencers with 9M+ combined followers, briefs them in Japanese, checks ad labels and content, runs the paid media behind the best videos and reports to you in English. You keep the product, inventory and sales channels. Scope and cost are confirmed in a written proposal; media spend and creator fees are quoted separately.',
+          'Faise Japan casts creators from a network of more than 5,000 Japanese influencers with 90M+ combined followers, briefs them in Japanese, checks ad labels and content, runs the paid media behind the best videos and reports to you in English. You keep the product, inventory and sales channels. Scope and cost are confirmed in a written proposal; media spend and creator fees are quoted separately.',
           'Want to see which of these examples fits your product? Tell us about it with the form below.',
         ],
         caseStudy: true,

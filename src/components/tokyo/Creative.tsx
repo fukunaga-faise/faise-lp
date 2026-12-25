@@ -23,7 +23,7 @@ export function CreatorNetwork() {
             <TextLink href={INFLUENCER_PATH} id="creators_more" placement="creators" className="mt-3">How creator campaigns work</TextLink>
           </div>
         </div>
-        {/* ネットワークの規模。数字は influencer.stats（5,000+ と 9M+）だけを使う */}
+        {/* ネットワークの規模。数字は influencer.stats（5,000+ と 90M+）だけを使う */}
         <dl className="mt-9 flex flex-wrap items-end gap-x-12 gap-y-8 border-t-2 border-ink pt-7 md:mt-12 md:gap-x-12 lg:gap-x-20 md:pt-9">
           {influencer.stats.slice(0, 2).map((s, i) => (
             <div key={s.label} className={i ? '' : 'sm:flex sm:items-end sm:gap-6 md:gap-5 lg:gap-6'}>

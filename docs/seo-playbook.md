@@ -21,7 +21,7 @@ At least one inquiry from an overseas brand every two days, through the contact 
    - Brand case studies (`cases`) count towards the topic they teach.
    Before choosing a topic, count the guides per `goal` in src/lib/japan-guides.ts and pick one that is behind.
 3. **Put the exact search phrase in the title and h1.** The first sentence of the body, and of each FAQ answer, gives the answer directly. Use h2 sections.
-4. **Add something other sites don't have.** Use Faise's own published experience: Luxora, the anonymized cases, 5,000+ creators, 9M+ combined followers, the genres. Never invent anything.
+4. **Add something other sites don't have.** Use Faise's own published experience: Luxora, the anonymized cases, 5,000+ creators, 90M+ combined followers, the genres. Never invent anything.
 5. **Every article ends by pointing to the next step**: the contact form ("contact us", /en/faise-japan#book; do not offer a 15-minute call or a free growth review, both were retired on 2026-12-24) or /en/faise-japan/services.
 6. **No thin mass content.** One genuinely useful page beats several thin ones (Google's scaled-content-abuse policy).
 7. **Be transparent about who, how and why.** The guide footer says AI-assisted, checked against official sources and our own work, written for overseas brands.
@@ -173,7 +173,7 @@ Based on an X article on AI-search site structure (a 3-page site rebuilt into ~2
   - Makuake may be named (the user approved it on 2026-12-24). Never name the earbuds product, its brand, its Instagram handle or its store.
   - Luxora, Rappoel Clinic and Cyspera are the only client brands that may be named in guides (user decision, 2026-12-24). Describe every other case by category and country. Never link to a page or post that reveals the brand.
   - The anonymized cases already on the site (category, country, what Faise did, results) may be reused exactly as published.
-- Usable facts: 5,000+ Japanese influencers in the network; 9M+ combined followers; genres beauty, gadgets, travel, fashion, cooking, food, lifestyle, parenting, sports; 40+ product launches in Japan.
+- Usable facts: 5,000+ Japanese influencers in the network; 90M+ combined followers; genres beauty, gadgets, travel, fashion, cooking, food, lifestyle, parenting, sports; 40+ product launches in Japan.
 - Describe the network as "5,000+ Japanese creators".
 - Don't change designs, hero images, or the original copy and layout of existing pages. Add things, and improve meta, structured data, CTAs and internal links.
 - Keep SHOW_CREATOR_CONTENT = false in src/lib/japan-launch.ts. The creator posts and ad images in src/lib/faise-tokyo.ts were cleared for production by the user on 2026-12-19. Do not add any other influencer posts or images without permission, and never publish creator handles.
