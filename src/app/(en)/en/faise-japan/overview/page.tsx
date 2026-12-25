@@ -1,6 +1,6 @@
 import LeadForm, { overviewForm } from '@/components/tokyo/LeadForm'
 import SubPage, { Block, Lines, LinkRows, Stats, Steps, caseLinks, subPageMetadata } from '@/components/tokyo/SubPage'
-import { capabilities, challenges, founder, lpMeta, model, phases, plans, results, ways } from '@/lib/faise-tokyo'
+import { capabilities, challenges, founder, lpMeta, model, plans, results, ways } from '@/lib/faise-tokyo'
 import { pages } from '@/lib/tokyo-pages'
 
 // 3分でわかる資料（HTML 版）。「まだ相談するほどではない人」の入口。同じ内容の PDF は scripts/build-overview-pdf.mjs で作る
@@ -24,20 +24,17 @@ export default function Page() {
       <Block title={model.h2} tint>
         <p className="t-lead">{model.body}</p>
       </Block>
-      <Block title="Your first 90 days">
-        <Steps items={phases.map((p) => ({ title: `${p.days}: ${p.title}`, body: `${p.items.join('. ')}.` }))} />
-      </Block>
-      <Block title="Ways to work with us" tint>
+      <Block title="Ways to work with us">
         <Steps items={plans.map((p) => ({ title: p.name, body: `${p.forWho} ${p.includes.map((t) => `${t.label ? `${t.label}, ${t.title.toLowerCase()}` : t.title}: ${t.body.replace(/\.$/, '')}.`).join(' ')}` }))} />
         <p className="mt-5 text-[15px] text-mute">{ways.note}</p>
       </Block>
-      <Block title="Results">
+      <Block title="Results" tint>
         <Stats items={results.map((r) => ({ value: r.value, label: `${r.title}. ${r.detail}` }))} />
         <div className="mt-10">
           <LinkRows items={caseLinks()} />
         </div>
       </Block>
-      <Block title="Who runs it" tint>
+      <Block title="Who runs it">
         <p className="font-medium text-ink">
           {founder.name}, {founder.title}
         </p>

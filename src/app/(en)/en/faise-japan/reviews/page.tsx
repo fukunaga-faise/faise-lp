@@ -16,7 +16,7 @@ const faq = [
 const rows = [
   { t: 'Company registration', b: 'Look up Faise Inc. in the National Tax Agency’s corporate number registry.', l: 'Search the registry', h: 'https://www.houjin-bangou.nta.go.jp/en/' },
   { t: 'Our founder', b: 'Haruto Fukunaga’s career at Sony and Katana is public.', l: 'LinkedIn profile', h: FOUNDER_LINKEDIN_URL },
-  { t: 'A live store', b: 'Cyspera, our skincare launch case, is on sale in the Luxora online store.', l: 'Product page', h: 'https://www.luxora.shop/products/cyspera-dark-spot-treatment' },
+  { t: 'A live store', b: 'Luxora, our e-commerce growth case, is open to everyone.', l: 'Visit luxora.shop', h: 'https://www.luxora.shop/' },
   { t: 'Company page', b: 'Follow our updates on LinkedIn.', l: 'Faise on LinkedIn', h: COMPANY_LINKEDIN_URL },
   { t: 'Press releases', b: 'Our announcements on PR TIMES, in Japanese.', l: 'PR TIMES', h: PRTIMES_COMPANY_URL },
 ]

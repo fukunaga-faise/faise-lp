@@ -169,7 +169,8 @@ body {
 .t-num { letter-spacing: -0.06em; line-height: 0.86; font-weight: 900; }
 /* 英語トップのヒーロー：高さ（--hh）を基準に、赤い円と見出しの大きさを決める（どの画面でも見出しが円に収まる） */
 /* --d は赤い円の直径。円・見出しはすべて --d から決まる */
-.hero-stage { --hh: 125vw; --d: 74.5vw; --top: -14.1vw; height: var(--hh); }
+/* スマホ：下の帯（説明とボタン）が最初の画面に収まるよう、背の低い画面では写真を短くする */
+.hero-stage { --hh: max(92vw, min(125vw, calc(100svh - 272px))); --d: 74.5vw; --top: -14.1vw; height: var(--hh); }
 .hero-photo { object-position: 50% 0; }
 .hero-disc { width: var(--d); aspect-ratio: 1; left: -13.8vw; top: var(--top); background: #B50100; }
 .hero-title { font-family: var(--font-hero), 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif; font-weight: 900; font-stretch: 62%; line-height: 0.82; letter-spacing: -0.015em; word-spacing: 0.06em; font-size: calc(var(--d) * 0.205); padding-top: calc(var(--top) + var(--d) * 0.28); }
@@ -183,4 +184,14 @@ body {
 @media (min-width: 1481px) {
   .hero-stage { --side: calc((100vw - 1480px) / 2); --d: calc(var(--hh) * 1.04 + var(--side) * 0.8); --top: calc(var(--hh) * 0.94 - var(--d)); }
   .hero-disc { left: calc(var(--side) * -1 - var(--hh) * 0.09); }
+}
+
+/* スマホでも表のまま見せる、小さい表（英語ガイド） */
+.guide-table-compact caption { caption-side: top; text-align: left; }
+.guide-table-compact th,
+.guide-table-compact td { border: 1px solid #e4e1db; vertical-align: top; overflow-wrap: break-word; }
+@media (max-width: 639px) {
+  .guide-table-compact { font-size: 14px; line-height: 1.5; }
+  .guide-table-compact th,
+  .guide-table-compact td { padding: 0.6rem 0.65rem; }
 }

@@ -63,7 +63,22 @@ const heroPhoto: Record<string, Photo> = {
   '/en/agency-partners': photos.tower,
 }
 
-export default function SubPage({ page: p, lead, ld = [], pageType = 'WebPage', cta = true, heroExtra, children }: { page: PageMeta; lead?: string; ld?: Record<string, unknown>[]; pageType?: string; cta?: boolean; heroExtra?: ReactNode; children: ReactNode }) {
+// 事例ページの冒頭：左に見出し、右に画面の端まで届く大きな画像。画像は切らない
+function CaseHero({ crumbs, h1, lead, extra, media }: { crumbs: { name: string; path: string }[]; h1: string; lead?: string; extra?: ReactNode; media: ReactNode }) {
+  return (
+    <header className="bg-paper pt-[96px] lg:grid lg:grid-cols-12 lg:items-center lg:pt-[72px]">
+      <div className="px-5 pb-10 md:px-10 lg:col-span-5 lg:py-12 lg:pl-[max(40px,calc((100vw-1480px)/2+40px))] lg:pr-10">
+        <Breadcrumb items={crumbs} />
+        {extra}
+        <h1 className="mt-4 text-balance text-[clamp(40px,10.5vw,72px)] font-head leading-[0.98] lg:text-[clamp(42px,4.3vw,76px)]">{keepHyphens(h1)}</h1>
+        {lead && <p className="t-lead mt-6 max-w-[34em] text-[#3D3D3D]">{lead}</p>}
+      </div>
+      <div className="lg:col-span-7 lg:self-stretch">{media}</div>
+    </header>
+  )
+}
+
+export default function SubPage({ page: p, lead, ld = [], pageType = 'WebPage', cta = true, heroExtra, hero, children }: { page: PageMeta; lead?: string; ld?: Record<string, unknown>[]; pageType?: string; cta?: boolean; heroExtra?: ReactNode; hero?: ReactNode; children: ReactNode }) {
   const url = `${SITE_URL}${p.path}`
   const crumbs = [{ name: BRAND, path: LP_PATH }, ...(p.parent ? [p.parent] : []), { name: p.crumb, path: p.path }]
   const photo = heroPhoto[p.path]
@@ -80,7 +95,7 @@ export default function SubPage({ page: p, lead, ld = [], pageType = 'WebPage', 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(graph) }} />
       <Header />
       <main id="main" className="bg-white text-ink">
-        <header className={`bg-paper pt-[96px] md:pt-[128px] print:py-12 ${photo ? '' : 'pb-14 md:pb-20'}`}>
+        {hero ? <CaseHero crumbs={crumbs} h1={p.h1} lead={lead} extra={heroExtra} media={hero} /> : <header className={`bg-paper pt-[96px] md:pt-[128px] print:py-12 ${photo ? '' : 'pb-14 md:pb-20'}`}>
           <div className={wrap}>
             <Breadcrumb items={crumbs} />
             <h1 className="mt-7 max-w-[13em] text-balance text-[clamp(42px,6.6vw,104px)] font-head leading-[0.96]">{keepHyphens(p.h1)}</h1>
@@ -92,7 +107,7 @@ export default function SubPage({ page: p, lead, ld = [], pageType = 'WebPage', 
               </div>
             )}
           </div>
-        </header>
+        </header>}
         {children}
         {cta && (
           <div className="print:hidden">

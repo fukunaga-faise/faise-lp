@@ -1,8 +1,12 @@
+import type { ReactNode } from 'react'
+import { ChevronDown } from 'lucide-react'
+import { CreditText } from '@/components/guide/visuals'
+import { guidePhotoItem, type GuidePhotoKey } from '@/lib/guide-photos'
 import Image from 'next/image'
 import Link from 'next/link'
 import Header from '@/components/tokyo/Header'
 import { Breadcrumb } from '@/components/tokyo/SubPage'
-import { BOOK_HREF, BRAND, IMG, LP_PATH, casePath } from '@/lib/faise-tokyo'
+import { BOOK_HREF, BRAND, CTA, IMG, LP_PATH, casePath } from '@/lib/faise-tokyo'
 import { GUIDE_AUTHOR, GUIDE_BASE, guideImage, type GuideImageKey } from '@/lib/japan-guides'
 import { FOUNDER_LINKEDIN_URL } from '@/lib/site'
 
@@ -26,7 +30,7 @@ export function FitCheckBox() {
       <h2 className="text-[clamp(26px,3vw,40px)] font-head leading-[1.1]">Planning to sell in Japan?</h2>
       <p className="mt-4 max-w-[38em] text-[17px] leading-[1.6] text-white/90">Tell us about your brand and what you’d like to do. Our Tokyo team replies within 2 business days.</p>
       <div className="mt-7 flex flex-wrap gap-x-8 gap-y-3 text-[16px] font-medium">
-        <Link href={BOOK_HREF} className="underline underline-offset-[6px]">Contact us →</Link>
+        <Link href={BOOK_HREF} className="underline underline-offset-[6px]">{CTA.launch} →</Link>
         <Link href={LP_PATH} className="underline underline-offset-[6px]">See how Faise Japan works →</Link>
       </div>
     </div>
@@ -46,17 +50,14 @@ export function GuideFigure({ img, caption, priority = false }: { img: GuideImag
   )
 }
 
-// 事例：Cyspera（scientis）。LP と同じ事実だけを表示する
+// 事例：スイスのスキンケアブランド（ブランド名・商品写真は出さない）。LP と同じ事実だけを表示する
 export function CaseStudyBlock() {
   return (
-    <div className="mt-8 flex gap-6 border-y border-line py-7 md:gap-8">
-      <Image src="/images/japan-ninja/web/case-cyspera.webp" alt="Cyspera Intensive Pigment Corrector by scientis" width={302} height={800} className="h-auto w-[64px] shrink-0 self-center md:w-[76px]" />
-      <div>
-        <p className="text-[15px] text-mute">Case study: Cyspera by scientis, Switzerland</p>
-        <p className="mt-2 text-[22px] font-head leading-[1.25] !tracking-[-0.02em]">10,000+ skincare units sold within three months of launch in Japan</p>
-        <p className="mt-2 text-[16px] leading-[1.6] text-mute">Localization, the Japanese online store, ad creatives and campaigns, creators and fulfillment.</p>
-        <Link href={casePath('cyspera')} className="mt-3 inline-block text-[16px] font-medium text-accent underline underline-offset-4">Read the case study</Link>
-      </div>
+    <div className="mt-8 border-y border-line py-7">
+      <p className="text-[15px] text-mute">Case study: Cyspera, a Swiss skincare brand</p>
+      <p className="mt-2 text-[22px] font-head leading-[1.25] !tracking-[-0.02em]">10,000+ skincare units sold within six months of launch in Japan</p>
+      <p className="mt-2 text-[16px] leading-[1.6] text-mute">Localization, the Japanese online store, ad creatives and campaigns, creators and fulfillment.</p>
+      <Link href={casePath('skincare-launch')} className="mt-3 inline-block text-[16px] font-medium text-accent underline underline-offset-4">Read the case study</Link>
     </div>
   )
 }
@@ -81,5 +82,54 @@ export function AuthorBox() {
         </p>
       </div>
     </aside>
+  )
+}
+
+// 本文の写真。横長はそろえて 16:9、画面や広告の画像（full）と縦長は切らない。2枚なら PC では横に並べる
+export function SectionPhotos({ photos }: { photos?: { key: GuidePhotoKey; caption?: string }[] }) {
+  if (!photos?.length) return null
+  const two = photos.length > 1
+  return (
+    <div className={`mt-7 grid gap-x-4 gap-y-6 ${two ? 'sm:grid-cols-2' : ''}`}>
+      {photos.map(({ key, caption }) => {
+        const p = guidePhotoItem(key)
+        const links = [
+          ...(p.creditUrl ? [{ label: p.credit?.match(/Wikimedia Commons|Pexels|Pakutaso/)?.[0] ?? '', href: p.creditUrl }] : []),
+          ...(p.licenseUrl ? [{ label: p.credit?.match(/CC[ -][A-Z0-9][A-Z0-9.\- ]*[0-9](?: de)?|CC0/)?.[0] ?? '', href: p.licenseUrl }] : []),
+        ].filter((l) => l.label)
+        const sizes = two ? '(min-width: 640px) 352px, 100vw' : '(min-width: 1024px) 720px, 100vw'
+        return (
+          <figure key={key}>
+            {p.full && !two ? (
+              <Image src={p.src} alt={p.alt} width={p.w} height={p.h} sizes={sizes} className="h-auto w-full" />
+            ) : (
+              <div className={`relative overflow-hidden bg-paper ${two && !photos.some((x) => guidePhotoItem(x.key).full) ? 'aspect-[4/3]' : 'aspect-[16/9]'}`}>
+                <Image src={p.src} alt={p.alt} fill sizes={sizes} className={p.full ? 'object-contain' : 'object-cover'} />
+              </div>
+            )}
+            {(caption || p.credit) && (
+              <figcaption className="mt-2 text-[14px] leading-[1.55] text-[#444]">
+                {caption}
+                {p.credit && <span className="mt-0.5 block text-[12px] text-[#777]"><CreditText text={p.credit} links={links} /></span>}
+              </figcaption>
+            )}
+          </figure>
+        )
+      })}
+    </div>
+  )
+}
+
+// 詳しい説明を閉じておく枠。閉じていても HTML に入るので、検索エンジンと AI にも読まれる
+export function MoreDetails({ label, children }: { label: string; children: ReactNode }) {
+  return (
+    <details className="group mt-5">
+      <summary className="inline-flex min-h-[44px] cursor-pointer list-none items-center gap-1.5 text-[16px] font-medium text-beni underline decoration-beni/40 underline-offset-4 hover:decoration-beni [&::-webkit-details-marker]:hidden">
+        <span className="group-open:hidden">{label}</span>
+        <span className="hidden group-open:inline">Show less</span>
+        <ChevronDown size={18} strokeWidth={1.75} aria-hidden="true" className="transition-transform duration-300 group-open:rotate-180" />
+      </summary>
+      <div className="pb-2">{children}</div>
+    </details>
   )
 }

@@ -71,3 +71,24 @@
 - Internal links added from localize-brand-japan and customer-support-japan-overseas-brands. OG PNG added, public/llms.txt updated.
 - tsc/build passed; pushed to master (45bdc7c); Vercel deployment READY (verified via connector).
 - Backlog: P1 next (influencer marketing examples, TikTok); P2 budget thinking; P3 comparison; P4 product-category launch guides (e.g. gadgets, food); CTR check of influencer guide; Type D for 'japanese tips for content creators'; Type B FAQPage entries; link PR guide from marketing-in-japan. Update playbook: creators 5,000+.
+
+## 2026-12-25 (JST, Fri) — P1, Type A: new guide (scheduled run)
+- Added /en/faise-japan/guide/influencer-marketing-examples-japan ("Influencer marketing examples in Japan: 4 campaigns and what they show"), P1; targets "influencer marketing examples japan" (pos ~15). Comparison table of four published cases (power station, K-beauty, Rappoel Clinic, Cyspera/Luxora), common habits, rules, FAQ (6), CTA via caseStudy block. Only figures already on case pages; no prices.
+- Internal links added from influencer-disclosure-rules-japan and japanese-instagram-marketing-overseas-brands. OG PNG added, public/llms.txt updated.
+- tsc/build passed; pushed to master (74e1b8c); Vercel deployment READY (verified via connector).
+- Backlog: P2 next (budget thinking); P3 comparison ("marketing agency for overseas brands"); P4 product-category launch guides; P1 TikTok; CTR check of influencer guide; Type D for 'japanese tips for content creators'; Type B FAQPage entries; link PR guide from marketing-in-japan; link new examples guide from influencer-marketing-japan. Update playbook: creators 5,000+.
+
+## 2026-12-25 (JST, Fri) — three existing guides rewritten against the scorecard (manual session)
+Scores are our own judgment: Original /25, Buyer fit /20, Evidence /20, Usable /20, Clear /10, Next step /5.
+- marketing-in-japan: 48 → 84 (20, 16, 19, 17, 8, 4). Added platform use by age (government survey), the ad arithmetic behind a 0.65% → 3.03% conversion rate, a first move for each situation. Still a broad topic.
+- choose-marketing-agency-japan: 58 → 87 (23, 20, 16, 18, 6, 4). Added a test for case studies using our own results, who carries the legal risk, account ownership, a scoring sheet.
+- makuake-japan-launch: 53 → 88 (21, 17, 19, 18, 8, 5). Added the fee and payout example, two campaigns compared, project types, when not to use it.
+- New optional field `cta` in japan-guides.ts for a closing written per guide.
+- Every source was opened and read today. The METI and Makuake help pages refuse automated requests but open in a browser.
+- Next: check positions and inquiries for these three after 2027-01-22.
+
+## 2026-12-25 (JST, Fri) — all 33 guides made easier to read (manual session)
+- Text visible without opening anything: 79,073 → about 49,600 words over the 33 pages (-37%, including navigation and form text). Nothing was removed except three-line summaries that were shortened; the long explanations are behind "Read the details" and stay in the HTML.
+- Every guide now has a short lead, short section answers and at least three pictures in the body. 17 guides had none before.
+- Makuake guide: Makuake logo with an "independent guide" note, both published campaigns shown side by side.
+- New fields: `gist`, `photos`, `fold`, `note`, `logo`. New file: src/lib/guide-photos.ts.

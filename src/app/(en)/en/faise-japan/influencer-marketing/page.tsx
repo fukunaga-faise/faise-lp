@@ -50,8 +50,8 @@ export default function Page() {
       <Block title="Results and guides" tint>
         <LinkRows
           items={[
-            { title: 'Portable power station', body: '100+ creators, 50M+ views and 28% lower CPA.', href: casePath('power-station') },
-            { title: 'Cyspera by scientis', body: '10,000+ skincare units sold within three months.', href: casePath('cyspera') },
+            { title: 'K-beauty brand', body: 'From unknown in Japan to #3 on Qoo10, with one ambassador and a planned series of 7 Reels.', href: casePath('k-beauty-viral-reels') },
+            { title: 'Portable power station', body: '28% lower CPA, with 100+ creators and 50M+ views.', href: casePath('power-station') },
             { title: 'Influencer marketing in Japan: the guide', body: 'How it works and what to check before you start.', href: `${GUIDES_PATH}/influencer-marketing-japan` },
           ]}
         />

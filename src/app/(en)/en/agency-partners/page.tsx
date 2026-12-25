@@ -1,7 +1,7 @@
 import LeadForm, { agencyForm } from '@/components/tokyo/LeadForm'
 import SubPage, { Block, LinkRows, Lines, Steps, caseLinks, subPageMetadata } from '@/components/tokyo/SubPage'
 import { Button, wrap } from '@/components/tokyo/ui'
-import { agency } from '@/lib/faise-tokyo'
+import { CTA, agency } from '@/lib/faise-tokyo'
 import { pages } from '@/lib/tokyo-pages'
 import { ORG_ID, SITE_URL } from '@/lib/site'
 
@@ -21,7 +21,7 @@ export default function Page() {
       lead={agency.body}
       heroExtra={
         <Button href="#partner" id="agency_hero" placement="agency_page" lpEvent="agency_partner_click" className="mt-9">
-          Talk about a client project
+          {CTA.client}
         </Button>
       }
     >

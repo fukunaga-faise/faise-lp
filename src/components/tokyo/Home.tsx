@@ -1,9 +1,10 @@
+import type { CSSProperties } from 'react'
 import type { Metadata } from 'next'
 import Image, { getImageProps } from 'next/image'
 import {
   AGENCY_PATH, BOOK_HREF, BRAND, BRAND_LINE, CTA, IMG, LP_PATH,
-  capabilities, entry, faq, final, founder, founderExperience, founderVideo, hero, keyResults, lpMeta, phases,
-  plans, ways, workItem, type Work,
+  agencyTeaser, capabilities, clients, entry, faq, final, founder, founderExperience, founderVideo, hero, lpMeta,
+  plans, ways, why, workItem, type Work,
 } from '@/lib/faise-tokyo'
 import { FOUNDER_ID, FOUNDER_LINKEDIN_URL, ORG_ID, SITE_URL } from '@/lib/site'
 import TrackedAnchor from '@/components/TrackedAnchor'
@@ -15,7 +16,8 @@ import { CreativePortfolio, CreatorNetwork } from './Creative'
 import Header from './Header'
 import Inquiry from './Inquiry'
 import { Button, FaqRows, Footer, Head, TextLink, keepHyphens, pad, wrap } from './ui'
-import { MissingSlot, PlaceholderTag } from './Placeholder'
+import { PlaceholderTag } from './Placeholder'
+import Partner from './Partner'
 import SelectedWork from './SelectedWork'
 import VideoPlayer from './VideoPlayer'
 
@@ -89,33 +91,36 @@ function HeroSection() {
           </h1>
         </div>
       </div>
-      <div className={`${wrap} flex flex-col gap-5 py-5 md:flex-row md:items-center md:justify-between md:gap-10`}>
-        <p className="max-w-[36em] text-[18px] font-semibold leading-[1.35] tracking-[-0.018em] lg:text-[20px]">{keepHyphens(hero.sub)}</p>
-        <div className="flex shrink-0 flex-col gap-3 sm:flex-row md:flex-col lg:flex-row">
-          <Button id="hero_book" placement="hero" lpEvent="hero_book_call_click" tone="ink" arrow>{CTA.bookHero}</Button>
-          <Button id="hero_work" placement="hero" href={`${LP_PATH}#work`} tone="outline">{CTA.explore}</Button>
+      {/* 写真には重ねず、最初の画面に収まる黒い帯にする（高さは globals.css の .hero-stage と合わせてある） */}
+      <div className="on-dark bg-ink text-white">
+        <div className={`${wrap} flex flex-col gap-3.5 py-4 sm:min-h-[106px] sm:flex-row sm:items-center sm:justify-between sm:gap-8 sm:py-4`}>
+          <p className="text-[15px] leading-[1.4] tracking-[-0.01em] text-white/80 min-[380px]:text-[16px] md:text-[18px]">
+            <span className="block text-[17px] font-semibold min-[380px]:text-[19px] tracking-[-0.025em] text-white md:text-[23px]">{hero.lead}</span>
+            {keepHyphens(hero.sub)}
+          </p>
+          <Button id="hero_book" placement="hero" lpEvent="hero_book_call_click" arrow className="shrink-0">{CTA.consult}</Button>
         </div>
       </div>
     </section>
   )
 }
 
-// ---- 主な成果：黒い数字だけの帯
-function KeyResults() {
+// ---- クライアントのロゴ。端から端まで横に流れ続ける。同じ並びを4回つなげ、半分（2回分）進むと元の位置に重なるので、つなぎ目が見えない。
+// 読み上げは1回分だけ。カーソルを乗せると止まり、動きを減らす設定の人には止めて折り返して見せる
+function ClientLogos() {
   return (
-    <section id="results" aria-label="Key results" className="bg-white">
-      <div className={wrap}>
-        <ul className="divide-y divide-ink border-y border-ink md:grid md:grid-cols-[1fr_1.1fr_1.25fr] md:divide-x md:divide-y-0">
-          {keyResults.map((r, i) => (
-            <li key={r.id}>
-              <TrackedAnchor href={r.href} ctaId={`result_${r.id}`} ctaText={r.title} placement="results" className={`group flex items-center gap-4 py-5 md:h-full md:flex-col md:items-start md:gap-2 md:py-7 md:pr-3 min-[1360px]:flex-row min-[1360px]:items-center min-[1360px]:gap-5 ${i ? 'md:pl-6 lg:pl-8' : ''}`}>
-                <span className="t-num text-[clamp(44px,13.6vw,53px)] md:text-[clamp(52px,5.4vw,84px)] group-hover:text-accent-deep">{r.value}</span>
-                <span className="max-w-[9em] text-[16px] font-semibold leading-[1.2] tracking-[-0.015em] md:max-w-none md:text-[17px] min-[1360px]:max-w-[9em]">{keepHyphens(r.title)}</span>
-              </TrackedAnchor>
-            </li>
-          ))}
-        </ul>
-        <MissingSlot id="client-logos" className="mt-5">Client logos appear here once each brand has approved the use of its logo.</MissingSlot>
+    <section id="clients" aria-labelledby="clients-title" className="overflow-hidden border-b border-line bg-white py-7 md:py-9">
+      <h2 id="clients-title" className="text-center text-[15px] font-semibold leading-none">Our clients</h2>
+      <div className="faise-anim mt-6 flex w-max [animation:faiseMarqueeL_55s_linear_infinite] hover:[animation-play-state:paused] motion-reduce:w-auto">
+        {[0, 1, 2, 3].map((n) => (
+          <ul key={n} aria-hidden={n > 0 || undefined} className={`flex shrink-0 items-center ${n ? 'motion-reduce:hidden' : 'motion-reduce:w-full motion-reduce:flex-wrap motion-reduce:justify-center motion-reduce:gap-y-6'}`}>
+            {clients.map((c) => (
+              <li key={c.id} className="mx-[22px] w-[calc(var(--w)*0.82)] shrink-0 md:mx-9 md:w-[var(--w)]" style={{ '--w': `${c.w}px` } as CSSProperties}>
+                <Image src={`/images/tokyo/clients/${c.id}.webp`} alt={n ? '' : c.name} width={c.r[0]} height={c.r[1]} unoptimized loading="eager" className="h-auto w-full" />
+              </li>
+            ))}
+          </ul>
+        ))}
       </div>
     </section>
   )
@@ -148,7 +153,11 @@ function FounderSection() {
               <li key={f} className="border-b border-line py-2.5">{f}</li>
             ))}
           </ul>
-          <p className="mt-6 max-w-[36em] text-[17px] leading-[1.55] text-mute">{founder.body[1]}</p>
+          <ul className="mt-6 max-w-[38em] space-y-3 text-[17px] leading-[1.5]">
+            {founder.forYou.map((x) => (
+              <li key={x.title}><span className="font-semibold">{x.title}</span> <span className="text-mute">{keepHyphens(x.body)}</span></li>
+            ))}
+          </ul>
           {founderVideo && <VideoPlayer video={founderVideo} event="founder_video_play" className="mt-8 aspect-video" />}
           <div className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-3">
             <Button id="founder_book" placement="founder" lpEvent="founder_book_call_click" tone="ink" arrow>Talk to Haruto</Button>
@@ -164,12 +173,12 @@ function FounderSection() {
   )
 }
 
-// ---- 提供内容：カラー写真つきの3列×2段。広告と EC は実際の制作物、ほかは仕事の場面のイメージ写真
+// ---- 提供内容：カラー写真つきの3列×2段。クリエイティブと EC は実際の制作物、ほかは仕事の場面のイメージ写真
 const visuals: Record<string, { photo?: Photo; work?: string; pos?: string }> = {
   strategy: { photo: photos.desk },
   creators: { photo: photos.creator },
-  'paid-media': { work: 'ad-howto' },
-  creative: { photo: photos.crew },
+  'paid-media': { photo: photos.paid },
+  creative: { work: 'ads-crop' },
   ecommerce: { work: 'store-list', pos: 'object-center sm:object-left' },
   social: { photo: photos.social },
 }
@@ -200,6 +209,17 @@ function ServicesSection() {
             </li>
           ))}
         </ul>
+        <div id="why-faise" data-anchor className="mt-14 grid gap-5 border-t-2 border-ink pt-6 md:mt-20 lg:grid-cols-[1fr_3fr] lg:gap-10">
+          <h3 className="font-head text-[clamp(28px,2.8vw,42px)] leading-none">{why.h}</h3>
+          <ul className="grid gap-x-10 sm:grid-cols-2">
+            {why.items.map((x, i) => (
+              <li key={x.title} className={`border-line py-4 sm:py-5 ${i ? 'border-t' : ''} ${i < 2 ? 'sm:border-t-0 sm:pt-0' : ''}`}>
+                <p className="text-[18px] font-bold leading-[1.25] tracking-[-0.025em] md:text-[20px]">{x.title}</p>
+                <p className="mt-1.5 max-w-[32em] text-[16px] leading-[1.45] text-mute">{keepHyphens(x.body)}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
     </section>
   )
@@ -208,8 +228,9 @@ function ServicesSection() {
 // ---- 日本進出の流れ：試す → 出す → 売る → 広げる
 function MarketEntry() {
   return (
-    <section id="market-entry" className={`bg-white pb-[46vw] pt-16 md:pb-[31vw] md:pt-24 ${backdropHost}`}>
-      <Backdrop name="tokyo" sizes="100vw" className="-bottom-[3vw] right-0 w-[150%] opacity-60 md:-bottom-[4vw] md:w-full" />
+    <section id="market-entry" className={`border-b border-line bg-white pb-[34vw] pt-16 md:pb-[20vw] md:pt-24 lg:pb-[17.5vw] ${backdropHost}`}>
+      {/* 街並みは絵のある範囲だけに切ってあり、本文のすぐ下に置く。下の余白（pb）は絵の高さに合わせる */}
+      <Image src="/images/tokyo/backdrop/tokyo-skyline.webp" alt="" aria-hidden="true" width={1600} height={377} sizes="(min-width: 768px) 100vw, 150vw" quality={60} className="pointer-events-none absolute bottom-0 right-0 -z-10 h-auto w-[150%] max-w-none select-none opacity-60 md:w-full" />
       <div className={wrap}>
         <Head jp="日本進出">{entry.h2}</Head>
         <ol className="mt-8 grid border-t-2 border-ink md:mt-10 md:grid-cols-2 md:gap-x-10 lg:grid-cols-4 lg:gap-x-8">
@@ -221,31 +242,8 @@ function MarketEntry() {
             </li>
           ))}
         </ol>
-        <p className="mt-3 max-w-[52em] text-[15px] leading-[1.55] text-mute">{entry.note}</p>
-      </div>
-    </section>
-  )
-}
-
-// ---- 90日：数字と見出しで読ませ、作業は1文にまとめる
-function ProcessSection() {
-  return (
-    <section id="first-90-days" className={`on-dark bg-ink py-16 text-white md:py-24 ${backdropHost}`}>
-      <Backdrop name="waves-light" sizes="100vw" className="bottom-0 left-0 w-[220%] opacity-[.16] md:w-full md:opacity-20" />
-      <div className={wrap}>
-        <h2 className="t-h2">Your first 90 days</h2>
-        <ol className="mt-9 grid gap-9 md:mt-12 md:grid-cols-3 md:gap-10">
-          {phases.map((p, i) => (
-            <li key={p.days} className="grid grid-cols-[112px_1fr] gap-x-4 md:block">
-              <p aria-hidden="true" className={`t-num text-[clamp(72px,10vw,148px)] ${i === 2 ? 'text-accent' : ''}`}>{(i + 1) * 30}</p>
-              <div>
-                <p className="text-[15px] text-white/70 md:mt-5">{p.days}</p>
-                <h3 className="t-h3 mt-0.5">{p.title}</h3>
-                <p className="mt-2 max-w-[26em] text-[16px] leading-[1.5] text-white/80">{p.items.map((t, n) => (n && !/^[A-Z]{2}/.test(t) ? t.charAt(0).toLowerCase() + t.slice(1) : t)).join(', ')}.</p>
-              </div>
-            </li>
-          ))}
-        </ol>
+        {/* 左の五重塔の先端と重ならないよう、PC では2列目から始める */}
+        <p className="mt-3 max-w-[52em] text-[15px] leading-[1.55] text-mute lg:ml-[calc(25%+8px)] lg:max-w-[40em]">{entry.note}</p>
       </div>
     </section>
   )
@@ -257,6 +255,7 @@ export function WaysSection() {
     <section id="how-we-work" className={`bg-white ${pad} ${backdropHost}`}>
       <Backdrop name="pine" className="right-0 top-0 w-[110%] opacity-20 md:w-[62%] md:opacity-30" />
       <span id="pricing" data-anchor aria-hidden="true" />
+      <span id="first-90-days" data-anchor aria-hidden="true" />
       <div className={`${wrap} grid gap-8 lg:grid-cols-12 lg:gap-14`}>
         <div className="relative h-[260px] overflow-hidden sm:h-[420px] lg:col-span-5 lg:h-auto">
           <PhotoFill p={photos.board} sizes="(min-width: 1024px) 40vw, 100vw" />
@@ -290,7 +289,13 @@ export function WaysSection() {
             ))}
           </ol>
           <p className="mt-4 text-[15px] leading-[1.55] text-mute">{ways.note}</p>
-          <TextLink href={AGENCY_PATH} id="agency" placement="ways" lpEvent="agency_partner_click">For agencies: white-label partnerships</TextLink>
+          <div className="mt-8 flex flex-col items-start gap-5 bg-sand p-5 sm:flex-row sm:items-center sm:justify-between sm:gap-8 md:p-7">
+            <div>
+              <h3 className="text-[20px] font-bold leading-[1.15] tracking-[-0.025em] md:text-[23px]">{agencyTeaser.h}</h3>
+              <p className="mt-2 max-w-[28em] text-[16px] leading-[1.45] text-mute">{agencyTeaser.body}</p>
+            </div>
+            <Button href={AGENCY_PATH} id="agency" placement="ways" lpEvent="agency_partner_click" tone="outline" className="shrink-0">{agencyTeaser.cta}</Button>
+          </div>
         </div>
       </div>
     </section>
@@ -328,26 +333,28 @@ export function FinalCta() {
       <div className="absolute inset-x-0 top-0 h-[560px] overflow-hidden lg:h-full">
         {/* PC ではタワーが見出しとフォームの間に見えるよう、写真を左へずらす */}
         <div className="absolute inset-0 lg:-left-[55%] lg:right-auto lg:w-[125%] lg:[mask-image:linear-gradient(to_right,black_78%,transparent_98%)]"><PhotoFill p={photos.tower} sizes="125vw" /></div>
-        <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-ink via-ink/10 to-ink/30 lg:via-transparent" />
+        <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-ink via-ink/55 to-ink/50 lg:via-transparent lg:to-ink/30" />
         <div aria-hidden="true" className="absolute inset-y-0 left-0 hidden w-[46%] bg-gradient-to-r from-ink/85 via-ink/60 to-transparent lg:block" />
       </div>
-      <div className={`${wrap} relative grid gap-10 py-16 md:py-24 lg:grid-cols-[1fr_minmax(0,600px)] lg:gap-16`}>
-        <div className="flex flex-col lg:min-h-[560px]">
-          <h2 className="font-head text-[clamp(46px,6.2vw,96px)] leading-[0.97] tracking-[-0.02em]">{final.h2}</h2>
-          <p className="t-lead mt-7 max-w-[26em] text-white/90">{final.body}</p>
-          <div className="mt-10 lg:mt-auto">
-            <div className="flex items-center gap-5">
-              <Image src={IMG('founder-640')} alt={founder.name} width={88} height={110} className="h-[110px] w-[88px] object-cover" />
-              <p className="text-[16px] leading-[1.5]">
-                <span className="block font-medium">{founder.name}</span>
-                <span className="block text-white/80">{founder.title}</span>
-                <span className="block text-white/80">You’ll talk to Haruto, in English.</span>
-              </p>
-            </div>
-          </div>
+      <div className={`${wrap} relative grid gap-10 py-16 md:py-24 lg:grid-cols-[1fr_minmax(0,600px)] lg:grid-rows-[1fr_auto] lg:gap-x-16`}>
+        <div>
+          <h2 className="max-w-[8.8em] [text-wrap:balance] font-head text-[clamp(44px,4.8vw,78px)] leading-[0.97] tracking-[-0.02em]">{final.h2}</h2>
+          <p className="t-lead mt-7 max-w-[26em] text-white/90">{keepHyphens(final.body)}</p>
+          <p className="mt-8 text-[17px] font-semibold">{final.discussTitle}</p>
+          <ul className="mt-3 max-w-[27em] border-t border-white/40 text-[17px] leading-[1.4]">
+            {final.discuss.map((x) => <li key={x} className="border-b border-white/25 py-2.5">{x}</li>)}
+          </ul>
         </div>
-        <div className="form-panel bg-paper p-5 text-ink sm:p-8 md:p-11">
+        <div className="form-panel self-start bg-paper p-5 text-ink sm:p-8 md:p-11 lg:col-start-2 lg:row-span-2 lg:row-start-1">
           <Inquiry />
+        </div>
+        <div className="flex items-center gap-5 lg:col-start-1 lg:row-start-2">
+          <Image src={IMG('founder-640')} alt={founder.name} width={88} height={110} className="h-[110px] w-[88px] object-cover" />
+          <p className="text-[16px] leading-[1.5]">
+            <span className="block font-medium">{founder.name}</span>
+            <span className="block text-white/80">{founder.title}</span>
+            <span className="block text-white/80">You’ll talk to Haruto, in English.</span>
+          </p>
         </div>
       </div>
     </section>
@@ -361,13 +368,13 @@ export default function Home() {
       <Header />
       <main id="main" className="bg-paper text-ink">
         <HeroSection />
-        <KeyResults />
+        <ClientLogos />
+        <Partner />
         <SelectedWork />
         <CreatorNetwork />
         <CreativePortfolio />
         <MarketEntry />
         <ServicesSection />
-        <ProcessSection />
         <WaysSection />
         <FounderSection />
         <FaqSection />
