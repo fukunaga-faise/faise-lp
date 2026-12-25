@@ -1,11 +1,7 @@
 import type { CSSProperties } from 'react'
 import type { Metadata } from 'next'
 import Image, { getImageProps } from 'next/image'
-import {
-  AGENCY_PATH, BOOK_HREF, BRAND, BRAND_LINE, CTA, IMG, LP_PATH, SERVICES_PATH,
-  agencyTeaser, capabilities, clients, ENTRY_NOTE, faq, final, founder, founderExperience, founderVideo, hero, lpMeta,
-  plans, ways, workItem, type Work,
-} from '@/lib/faise-tokyo'
+import { BRANDS_SUPPORTED, AGENCY_PATH, BOOK_HREF, BRAND, BRAND_LINE, CTA, IMG, LP_PATH, SERVICES_PATH, agencyTeaser, capabilities, clients, ENTRY_NOTE, faq, final, founder, founderExperience, founderVideo, hero, lpMeta, plans, ways, workItem, type Work } from '@/lib/faise-tokyo'
 import { FOUNDER_ID, FOUNDER_LINKEDIN_URL, ORG_ID, SITE_URL } from '@/lib/site'
 import TrackedAnchor from '@/components/TrackedAnchor'
 import { photos, type Photo } from '@/lib/tokyo-photos'
@@ -111,7 +107,7 @@ function HeroSection() {
 function ClientLogos() {
   return (
     <section id="clients" aria-labelledby="clients-title" className="overflow-hidden border-b border-line bg-white py-7 md:py-9">
-      <h2 id="clients-title" className="text-center text-[15px] font-semibold leading-none">Our clients</h2>
+      <h2 id="clients-title" className="text-center text-[15px] font-semibold leading-none">Our clients <span className="font-normal text-mute">/ {BRANDS_SUPPORTED}</span></h2>
       <div className="faise-anim mt-6 flex w-max [animation:faiseMarqueeL_55s_linear_infinite] hover:[animation-play-state:paused] motion-reduce:w-auto">
         {[0, 1, 2, 3].map((n) => (
           <ul key={n} aria-hidden={n > 0 || undefined} className={`flex shrink-0 items-center ${n ? 'motion-reduce:hidden' : 'motion-reduce:w-full motion-reduce:flex-wrap motion-reduce:justify-center motion-reduce:gap-y-6'}`}>
@@ -144,30 +140,51 @@ function FounderSection() {
             </div>
           )}
         </div>
-        <div className="md:self-center">
-          <h2 className="t-h2 max-w-[9em]">{founder.h2}</h2>
+        <div>
+          <h2 className="font-head text-[clamp(36px,4vw,62px)] leading-[0.99]">{founder.h2.map((l) => <span key={l} className="block">{l} </span>)}</h2>
           <p className="mt-6">
             <span className="block font-head text-[24px] leading-none">{founder.name}</span>
+            <span className="mt-2 block text-[16px] leading-none text-mute">{founder.title}</span>
           </p>
-          <ul className="mt-5 border-t border-ink text-[18px] font-medium leading-[1.35] tracking-[-0.015em]">
-            {founder.facts.map((f) => (
-              <li key={f} className="border-b border-line py-2.5">{f}</li>
+          <ul className="mt-7 border-t-2 border-ink">
+            {founder.background.map((x) => (
+              <li key={x.name} className="grid gap-x-8 gap-y-2 border-b border-line py-4 sm:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] sm:items-center md:max-lg:grid-cols-1">
+                <h3 className="font-head text-[clamp(30px,2.9vw,42px)] leading-[0.95]">
+                  {x.name}
+                  {'sub' in x && <span className="mt-1.5 block text-[16px] font-semibold leading-[1.1] tracking-[-0.02em]">{x.sub}</span>}
+                </h3>
+                <p className="text-[16px] leading-[1.45] text-mute">{x.body}</p>
+              </li>
             ))}
           </ul>
-          <ul className="mt-6 max-w-[38em] space-y-3 text-[17px] leading-[1.5]">
-            {founder.forYou.map((x) => (
-              <li key={x.title}><span className="font-semibold">{x.title}</span> <span className="text-mute">{keepHyphens(x.body)}</span></li>
-            ))}
-          </ul>
+          <div className="mt-6 max-w-[38em] space-y-3 text-[17px] leading-[1.5]">
+            {founder.bio.map((t) => <p key={t}>{t}</p>)}
+            <p className="font-semibold">{founder.english}</p>
+          </div>
           {founderVideo && <VideoPlayer video={founderVideo} event="founder_video_play" className="mt-8 aspect-video" />}
-          <div className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-3">
+          <div className="mt-6 flex flex-wrap items-center gap-x-7 gap-y-3">
             <Button id="founder_book" placement="founder" lpEvent="founder_book_call_click" tone="ink" arrow>{CTA.contact}</Button>
+            <TextLink href={`${LP_PATH}/founder`} id="founder_profile" placement="founder">Founder profile</TextLink>
             <TextLink href={FOUNDER_LINKEDIN_URL} id="founder_linkedin" placement="founder">LinkedIn</TextLink>
           </div>
-          <div className="mt-8 border-l-4 border-line pl-5">
-            <p className="text-[15px] font-semibold">{founderExperience.label}: {founderExperience.title}</p>
-            <p className="mt-1 text-[15px] leading-[1.5] text-mute">{founderExperience.stats.map((x) => `${x.value} ${x.label}`).join(', ')}. {founderExperience.note}</p>
+        </div>
+      </div>
+      {/* 前職のプロジェクトの実績。Faise の実績は赤い数字なので、ここは黒にして見分けられるようにする */}
+      <div className={`${wrap} mt-10 md:mt-14`}>
+        <div className="grid gap-x-12 gap-y-6 border-t-2 border-ink pt-6 lg:grid-cols-12 lg:items-end">
+          <div className="lg:col-span-5">
+            <h3 className="font-head text-[22px] leading-[1.1] md:text-[26px]">Selected Career Highlights</h3>
+            <p className="mt-2 text-[16px] font-semibold">{founderExperience.title}, a Katana project</p>
+            <p className="mt-1 max-w-[30em] text-[15px] leading-[1.45] text-mute">{founderExperience.teamNote}</p>
           </div>
+          <dl className="grid grid-cols-[1.6fr_1fr_1fr] gap-x-4 sm:gap-x-8 lg:col-span-7">
+            {founderExperience.stats.map((x) => (
+              <div key={x.label} className="flex flex-col-reverse justify-end">
+                <dt className="mt-2 text-[14px] leading-[1.3] text-mute sm:text-[16px]">{x.label}</dt>
+                <dd className="t-num text-[clamp(25px,3.7vw,54px)]">{x.value}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
       </div>
     </section>

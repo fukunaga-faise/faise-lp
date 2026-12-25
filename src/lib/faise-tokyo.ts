@@ -79,6 +79,8 @@ export const partner = {
 // 動画は用意できたら入れるだけで表示される（null の間は何も出さない）
 export type Video = { src: string; poster: string; captions?: string; label: string }
 export const showreel = null as Video | null
+// 支援したブランドの数。代表個人の経歴ではなく会社の実績なので、ロゴの見出しに添える
+export const BRANDS_SUPPORTED = '40+ brands supported'
 export const founderVideo = null as Video | null
 
 // ---- 実績（数字の元データ）
@@ -353,19 +355,23 @@ export const testimonials: Testimonial[] = []
 export const founder = {
   name: 'Haruto Fukunaga',
   title: 'Founder & CEO, Faise Inc.',
-  h2: 'Meet your Japan growth lead.',
+  h2: ['Global perspective.', 'Japanese market expertise.'],
   body: [
     'I spent seven years growing up in the US before building my marketing career in Japan at Sony and Katana.',
     'Today, I work directly with international founders and marketing teams to help them understand Japanese consumers, make better growth decisions, and execute locally.',
     'When you work with Faise, you have a direct line to me and a dedicated team in Tokyo.',
   ],
-  facts: ['Former Sony', 'Former Katana', 'Seven years living in the United States', 'Founder & CEO of Faise Inc.', '40+ brands supported'],
-  // トップの代表紹介に出す、海外企業にとっての利点
-  forYou: [
-    { title: 'You talk to Haruto directly, in English.', body: 'No interpreter and no account layer in between.' },
-    { title: 'He knows consumers on both sides.', body: 'Seven years growing up in the US, then a marketing career in Japan.' },
-    { title: 'A Tokyo team carries out the plan.', body: 'Creators, creative, paid media and e-commerce, not advice alone.' },
+  // トップの代表紹介。文章は代表の指定文（2026-12-25）。社名・年数を大きく、説明を横に置く
+  background: [
+    { name: 'Sony', body: 'Marketing experience at a global technology and entertainment company.' },
+    { name: 'Katana', body: 'Marketing strategy and large-scale consumer campaigns at a Japanese marketing and business growth company.' },
+    { name: '7 Years', sub: 'in the United States', body: 'Raised across American and Japanese cultures, with bilingual communication skills and a global perspective.' },
   ],
+  bio: [
+    'Having experienced both American and Japanese cultures, Haruto founded Faise to bridge the gap between international brands and the Japanese market.',
+    'Today, he works alongside a dedicated local team to turn market insights into effective marketing strategies, creative campaigns and sustainable business growth.',
+  ],
+  english: 'You work with us directly in English.',
   career: [
     { period: '2025 – now', org: 'Faise Inc.', role: 'Founder & CEO' },
     { period: '2023 – 2025', org: 'Katana Inc.', role: 'Executive Director of Marketing. Led the launch of Immersive Fort Tokyo' },
@@ -377,6 +383,8 @@ export const founderExperience = {
   title: 'Immersive Fort Tokyo',
   label: 'Previous experience at Katana',
   note: 'Haruto’s work while employed at Katana Inc., not a Faise client result.',
+  // トップ用：チームの成果であり、本人単独でも Faise でもないことを書く
+  teamNote: 'Project results from Haruto’s time at Katana Inc., achieved by the whole project team. Not Faise client results.',
   stats: [
     { value: '500,000+', label: 'annual visitors' },
     { value: '800+', label: 'influencers' },
