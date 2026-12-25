@@ -3040,7 +3040,6 @@ export const japanGuides: Guide[] = [
             ['Channel', 'Built and ran the Japanese online store'],
             ['Scale', 'Produced the ad creatives in-house and ran the paid campaigns'],
             ['Proof', 'Cast Japanese influencers and planned and managed their content'],
-            ['Support', 'Managed shipping to customers in Japan'],
           ],
         },
       },
