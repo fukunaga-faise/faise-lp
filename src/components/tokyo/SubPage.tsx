@@ -78,14 +78,14 @@ function CaseHero({ crumbs, h1, lead, extra, media }: { crumbs: { name: string; 
   )
 }
 
-export default function SubPage({ page: p, lead, ld = [], pageType = 'WebPage', cta = true, heroExtra, hero, bookHref, children }: { bookHref?: string; page: PageMeta; lead?: string; ld?: Record<string, unknown>[]; pageType?: string; cta?: boolean; heroExtra?: ReactNode; hero?: ReactNode; children: ReactNode }) {
+export default function SubPage({ page: p, lead, ld = [], pageType = 'WebPage', cta = true, heroExtra, hero, bookHref, finalCopy, mainEntity, children }: { bookHref?: string; finalCopy?: { h2: string; body: string }; mainEntity?: string; page: PageMeta; lead?: string; ld?: Record<string, unknown>[]; pageType?: string; cta?: boolean; heroExtra?: ReactNode; hero?: ReactNode; children: ReactNode }) {
   const url = `${SITE_URL}${p.path}`
   const crumbs = [{ name: BRAND, path: LP_PATH }, ...(p.parent ? [p.parent] : []), { name: p.crumb, path: p.path }]
   const photo = heroPhoto[p.path]
   const graph = {
     '@context': 'https://schema.org',
     '@graph': [
-      { '@type': pageType, '@id': `${url}#webpage`, url, name: p.title, description: p.description, inLanguage: 'en', isPartOf: { '@id': `${SITE_URL}/#website` }, about: { '@id': `${SITE_URL}${LP_PATH}#service` }, publisher: { '@id': ORG_ID }, breadcrumb: { '@id': `${url}#breadcrumb` } },
+      { '@type': pageType, '@id': `${url}#webpage`, url, name: p.title, description: p.description, inLanguage: 'en', isPartOf: { '@id': `${SITE_URL}/#website` }, about: { '@id': `${SITE_URL}${LP_PATH}#service` }, publisher: { '@id': ORG_ID }, breadcrumb: { '@id': `${url}#breadcrumb` }, ...(mainEntity && { mainEntity: { '@id': mainEntity } }) },
       { '@type': 'BreadcrumbList', '@id': `${url}#breadcrumb`, itemListElement: [{ name: 'Faise Inc.', path: '' }, ...crumbs].map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: `${SITE_URL}${c.path}` })) },
       ...ld,
     ],
@@ -99,7 +99,7 @@ export default function SubPage({ page: p, lead, ld = [], pageType = 'WebPage', 
           <div className={wrap}>
             <Breadcrumb items={crumbs} />
             <h1 className="mt-7 max-w-[13em] text-balance text-[clamp(42px,6.6vw,104px)] font-head leading-[0.96]">{keepHyphens(p.h1)}</h1>
-            {lead && <p className="t-lead mt-7 max-w-[42em] text-[#3D3D3D]">{lead}</p>}
+            {lead && <p className="t-lead mt-7 max-w-[42em] text-[#3D3D3D]">{keepHyphens(lead)}</p>}
             {heroExtra}
             {photo && (
               <div className="relative mt-10 h-[240px] overflow-hidden sm:h-[380px] md:mt-14 lg:h-[520px] print:hidden">
@@ -111,7 +111,7 @@ export default function SubPage({ page: p, lead, ld = [], pageType = 'WebPage', 
         {children}
         {cta && (
           <div className="print:hidden">
-            <FinalCta />
+            <FinalCta copy={finalCopy} />
           </div>
         )}
       </main>

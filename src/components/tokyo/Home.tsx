@@ -294,7 +294,8 @@ function FaqSection() {
 }
 
 // 最終CTA（下層ページでも同じものを使う）。夜の東京タワーの上に見出し、右にフォーム。#scan は旧リンク用の別名
-export function FinalCta() {
+// copy：About だけ見出し・本文を変え、フォームへ進むボタンを付ける（スマホではフォームが下にあるため）
+export function FinalCta({ copy }: { copy?: { h2: string; body: string } }) {
   return (
     <section id="book" className="on-dark relative bg-ink text-white">
       <span id="scan" data-anchor aria-hidden="true" />
@@ -307,8 +308,9 @@ export function FinalCta() {
       </div>
       <div className={`${wrap} relative grid gap-10 py-16 md:py-24 lg:grid-cols-[1fr_minmax(0,600px)] lg:grid-rows-[1fr_auto] lg:gap-x-16`}>
         <div>
-          <h2 className="max-w-[8.8em] [text-wrap:balance] font-head text-[clamp(44px,4.8vw,78px)] leading-[0.97] tracking-[-0.02em]">{final.h2}</h2>
-          <p className="t-lead mt-7 max-w-[26em] text-white/90">{keepHyphens(final.body)}</p>
+          <h2 className="max-w-[8.8em] [text-wrap:balance] font-head text-[clamp(44px,4.8vw,78px)] leading-[0.97] tracking-[-0.02em]">{copy?.h2 ?? final.h2}</h2>
+          <p className="t-lead mt-7 max-w-[26em] text-white/90">{keepHyphens(copy?.body ?? final.body)}</p>
+          {copy && <Button href="#contact-form-title" id="final_cta" placement="final_cta" className="mt-7 w-full sm:w-auto" arrow>{CTA.strategy}</Button>}
           <p className="mt-8 text-[17px] font-semibold">{final.discussTitle}</p>
           <ul className="mt-3 max-w-[27em] border-t border-white/40 text-[17px] leading-[1.4]">
             {final.discuss.map((x) => <li key={x} className="border-b border-white/25 py-2.5">{x}</li>)}

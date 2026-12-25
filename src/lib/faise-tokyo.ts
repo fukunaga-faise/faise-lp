@@ -23,7 +23,7 @@ export const CTA = {
   contact: 'Get in Touch',
   send: 'Send Message', // フォームの送信ボタン
   client: 'Discuss Your Client Project', // 代理店ページ
-  strategy: 'Discuss Your Japan Strategy', // サービス一覧ページの冒頭（同じページのフォームへ進む）
+  strategy: 'Discuss Your Japan Strategy', // サービス一覧の冒頭と About の最後（同じページのフォームへ進む）
   explore: 'Explore our work',
 }
 
@@ -402,8 +402,7 @@ export const model = {
   h2: 'Keep control of your brand in Japan.',
   body: 'You own the product, inventory, and sales channels. We manage the marketing work that drives growth.',
   yours: ['Product development', 'Inventory', 'Pricing approval', 'Brand ownership', 'Sales channel ownership', 'Fulfillment and customer support'],
-  ours: ['Japan marketing strategy', 'Local creator partnerships', 'Creative production', 'Paid media optimization', 'E-commerce improvement', 'English-language reporting'],
-  note: 'Need help with logistics, import or certification? We can discuss external partners.',
+  ours: ['Japan marketing strategy', 'Creative production', 'Paid media optimization', 'Creator partnerships and social media', 'E-commerce improvement', 'English-language reporting'],
 }
 
 // ---- 日本進出の流れ。成果は保証しない。物流・認証・小売は請け負うと書かない

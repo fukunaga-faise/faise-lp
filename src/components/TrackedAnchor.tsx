@@ -38,7 +38,7 @@ export default function TrackedAnchor({ href, className, children, ctaId = 'cta'
     }
     trackCtaClick({ cta_id: ctaId, cta_text: text, page_path, placement })
     if (lpEvent) trackLpEvent(lpEvent, { cta_id: ctaId, placement })
-    if (/#(book|video-review|scan)$/.test(href)) {
+    if (/#(book|video-review|scan|contact-form-title)$/.test(href)) {
       try {
         sessionStorage.setItem(LAST_CTA_KEY, `${placement} / ${ctaId}`)
       } catch {}
