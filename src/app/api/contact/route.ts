@@ -83,7 +83,7 @@ function resolveFrom() {
 
 // 英語サイト（Faise Japan）の自動返信。フォームごとに「次に何が届くか」だけを変える
 const TOKYO_NEXT: Record<string, { subject: string; next: string }> = {
-  growth_call: { subject: 'We received your message', next: 'Thank you for contacting Faise Japan.\nHaruto will read your message and reply within 2 business days to arrange your introductory call.' },
+  growth_call: { subject: 'We received your message', next: 'Thank you for contacting Faise Japan.\nWe’ve received your message and will reply by email within 2 business days. If it’s a good fit, we’ll arrange a free 30-minute call in English.' },
   agency_partner: { subject: 'We received your message', next: 'Thank you for your interest in working with Faise Japan as an agency partner.\nHaruto will reply within 2 business days.' },
 }
 TOKYO_NEXT.video_review = TOKYO_NEXT.growth_call // 以前のフォーム（開いたままのページからの送信用）

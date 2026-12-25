@@ -40,9 +40,9 @@ const CONSULT: Field[] = [
 ]
 export const contactForm: FormDef = {
   id: 'growth_call',
-  submit: CTA.consult,
+  submit: CTA.send,
   done: 'contact_form_submit',
-  thanks: { title: 'Thank you. We have your message.', body: 'Haruto will reply by email within 2 business days to arrange your call.' },
+  thanks: { title: 'Thank you.', body: 'We’ve received your message and will reply by email within 2 business days.' },
   fields: CONSULT,
 }
 // 英語ガイドの末尾に置く同じフォーム。どの記事から来たかを分けて数える
@@ -241,7 +241,7 @@ export default function LeadForm({ def, extra = {}, labelledBy }: { def: FormDef
         </button>
         {(def.id === 'growth_call' || def.id === 'article_scan') && <p className="mt-4 text-[15px] font-semibold leading-[1.4]">{final.note}</p>}
         <p className="mt-2 text-[14px] leading-[1.6] text-mute">
-          {def.id === 'overview_pdf' ? 'We’ll also email you the link.' : 'We reply within 2 business days.'} See our{' '}
+          {def.id === 'overview_pdf' ? 'We’ll also email you the link. ' : def.id === 'agency_partner' ? 'We reply within 2 business days. ' : ''}See our{' '}
           <Link href={`${LP_PATH}/privacy`} className="underline underline-offset-2 hover:text-ink">
             privacy policy
           </Link>

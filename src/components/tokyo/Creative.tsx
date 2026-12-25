@@ -1,9 +1,11 @@
 import Image from 'next/image'
-import { INFLUENCER_PATH } from '@/lib/faise-tokyo'
+import TrackedAnchor from '@/components/TrackedAnchor'
+import { INFLUENCER_PATH, casePath } from '@/lib/faise-tokyo'
 import { influencer } from '@/lib/tokyo-pages'
 import Backdrop, { backdropHost } from './Backdrop'
 import CreativeWall from './CreativeWall'
-import { Head, TextLink, pad, wrap } from './ui'
+import Rail from './Rail'
+import { TextLink, wrap } from './ui'
 
 // ---- クリエイター：代表から受け取った一覧（2026-12-24）。アカウント名・氏名は出さない。動画も出さない。アイコンは同日に受け取ったイメージ画像（本人の写真ではないので注記する）
 const creators: [string, string][] = [
@@ -11,9 +13,15 @@ const creators: [string, string][] = [
   ['557K', 'Gadget'], ['475K', 'Food'], ['340K', 'Beauty'], ['299K', 'Fashion'],
   ['185K', 'Lifestyle'], ['286K', 'Beauty'], ['97K', 'Gadget'], ['54K', 'AI'],
 ]
+// 制作物の横に出す成果。数字は faise-tokyo.ts の事例と同じもの。流れる画像はイメージなので、画像には重ねず事例へリンクする
+const proofs = [
+  { value: '100M+', label: 'views on 7 Instagram Reels', slug: 'k-beauty-viral-reels' },
+  { value: '−28%', label: 'CPA with creator-led ads', slug: 'power-station' },
+]
+
 export function CreatorNetwork() {
   return (
-    <section id="creators" className={`bg-paper ${pad} ${backdropHost}`}>
+    <section id="creators" className={`bg-paper pt-16 md:pt-24 ${backdropHost}`}>
       <Backdrop name="sakura" className="left-0 top-0 w-[115%] opacity-25 md:w-[58%] md:opacity-35" />
       <div className={wrap}>
         <div className="grid gap-6 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:items-end lg:gap-14">
@@ -33,9 +41,9 @@ export function CreatorNetwork() {
             </div>
           ))}
         </dl>
-        <ul className="mt-10 grid grid-cols-2 md:mt-12 gap-2.5 md:grid-cols-3 md:gap-4 lg:grid-cols-4">
+        <Rail label="Creators in our network" count={creators.length} className="rail-small mt-10 md:mt-12" heading={<p className="max-w-[34em] text-[16px] leading-[1.5] text-mute">{influencer.categories}</p>}>
           {creators.map(([followers, field], i) => (
-            <li key={followers} className="flex flex-col gap-3 border border-line bg-white p-4 sm:flex-row sm:items-center sm:gap-4 md:px-5 md:py-5 xl:gap-6">
+            <li key={followers} className="flex flex-col items-start gap-3 border border-line bg-white p-4 md:p-5">
               <Image src={`/images/tokyo/creators/v2-${String(i + 1).padStart(2, '0')}.webp`} alt="" width={240} height={240} sizes="120px" quality={90} className="h-[84px] w-[84px] shrink-0 rounded-full object-cover xl:h-[112px] xl:w-[112px]" />
               <div>
                 <p className="font-head text-[clamp(28px,2.8vw,42px)] leading-none">{followers}</p>
@@ -44,22 +52,27 @@ export function CreatorNetwork() {
               </div>
             </li>
           ))}
-        </ul>
-        <p className="mt-6 text-[16px] leading-[1.5] text-mute">{influencer.categories}</p>
+        </Rail>
       </div>
-    </section>
-  )
-}
 
-// ---- 制作物：見出しは上に置き、その下で縦型の画像だけを何も重ねずに流す
-export function CreativePortfolio() {
-  return (
-    <section id="gallery" className="on-dark bg-ink pt-16 text-white md:pt-24">
-      <div className={`${wrap} grid gap-5 md:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] md:items-end md:gap-12`}>
-        <Head jp="制作" light>Creative built for Japanese consumers, not simply translated for them.</Head>
-        <p className="t-lead max-w-[30em] text-white/80">We plan around how people here shop and what is trending on social media. From short-form videos and UGC to performance ads and product visuals, we create content designed to connect and convert in Japan.</p>
+      {/* 制作物：黒い帯の左に見出しと成果、右に縦型の画像を流す（スマホは上下）。画像は代表から受け取ったイメージ */}
+      <div id="gallery" data-anchor className="on-dark mt-14 grid bg-ink text-white md:mt-20 lg:grid-cols-2">
+        <div className="px-5 pb-10 pt-12 md:px-10 md:pt-16 lg:py-16 lg:pr-12 min-[1480px]:pl-[calc((100vw-1480px)/2+40px)]">
+          <h3 className="t-h2 max-w-[11em] lg:text-[clamp(44px,4.3vw,72px)]">Creative built for Japanese consumers, not simply translated for them.</h3>
+          <p className="t-lead mt-5 max-w-[32em] text-white/80">Short-form videos, UGC, performance ads and product visuals, planned around how people here shop and what is trending on social media.</p>
+          <ul className="mt-8 grid grid-cols-2 gap-x-5 border-t border-white/30 pt-6 md:max-w-[560px]">
+            {proofs.map((x) => (
+              <li key={x.slug}>
+                <TrackedAnchor href={casePath(x.slug)} ctaId={`creative_${x.slug}`} ctaText={x.label} placement="creative" className="group block">
+                  <span className="t-num block text-[clamp(42px,4.4vw,68px)] text-accent">{x.value}</span>
+                  <span className="mt-3 block text-[16px] leading-[1.35] text-white/85 underline decoration-white/35 underline-offset-[5px] group-hover:decoration-white">{x.label} <span aria-hidden="true">↗</span></span>
+                </TrackedAnchor>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <CreativeWall className="h-[340px] md:h-[440px] lg:h-auto lg:min-h-[560px]" />
       </div>
-      <CreativeWall />
     </section>
   )
 }

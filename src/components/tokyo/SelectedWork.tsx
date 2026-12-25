@@ -1,65 +1,23 @@
-import Image from 'next/image'
 import TrackedAnchor from '@/components/TrackedAnchor'
-import { CASES_PATH, USD_NOTE, caseBySlug, casePath, luxora, workTiles, type WorkTile } from '@/lib/faise-tokyo'
+import { CASES_PATH, USD_NOTE, casePath, workTiles, type WorkTile } from '@/lib/faise-tokyo'
 import { CaseTile } from './CaseMedia'
-import { Button, Head, TextLink, keepHyphens, pad, wrap } from './ui'
+import Rail from './Rail'
+import { Head, TextLink, keepHyphens, pad, wrap } from './ui'
 
-// 実績。Luxora を左40%・写真60%で大きく見せ、その下に残り6件を3列で並べる（スマホは1列）。
-// 数字は src/lib/faise-tokyo.ts だけに置く。
+// 実績。全件を同じ形のカードで横1列に並べる。並び順・数字・総数は src/lib/faise-tokyo.ts の workTiles だけで決まる
+const ALL = 'View all case studies'
 
-// スマホは ラベル→名前→写真→見出し→数字→説明→ボタン、PC は左に文字・右に写真
-function Featured() {
-  const l = luxora
+// 行は subgrid でそろえる（写真・名前・見出し・数字・説明・リンクの6行）
+function Card({ t }: { t: WorkTile }) {
   return (
-    <article id="luxora" data-anchor className="grid lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] lg:grid-rows-[auto_auto_1fr_auto_auto] lg:gap-x-14">
-      <div className="lg:col-start-1 lg:row-start-1">
-        <p className="text-[15px] font-semibold text-accent-deep">Featured case study</p>
-        <h3 className="mt-1.5 font-head text-[clamp(34px,3vw,46px)] leading-none">Luxora</h3>
-        <p className="mt-2 text-[15px] text-mute">{l.eyebrow}</p>
-      </div>
-      <div className="relative -mx-5 mt-6 aspect-[1673/940] isolate overflow-hidden bg-sand md:mx-0 lg:col-start-2 lg:row-span-5 lg:row-start-1 lg:mt-0 lg:self-center">
-        <Image src="/images/tokyo/luxora-store-home.webp" alt="The Luxora online store, with the headline Doctor-Developed Skincare above a row of skincare products" fill sizes="(min-width: 1024px) 60vw, 100vw" quality={85} className="object-cover mix-blend-multiply" />
-      </div>
-      <p className="mt-7 font-head text-[clamp(32px,3.5vw,54px)] leading-[1] [text-wrap:balance] lg:col-start-1 lg:row-start-2">{keepHyphens(l.headline)}</p>
-      <dl className="mt-8 grid grid-cols-[minmax(0,3fr)_minmax(0,4fr)] gap-x-4 lg:col-start-1 lg:row-start-4 lg:mt-10 lg:gap-x-6">
-        {l.kpis.map((k) => (
-          <div key={k.value} className="flex flex-col">
-            <dt className="order-2 mt-3 text-[15px] leading-[1.3] text-mute md:text-[16px]">{k.label}</dt>
-            <dd className="t-num order-1 text-[clamp(52px,17vw,108px)] text-accent lg:text-[clamp(64px,6.5vw,104px)]">{k.value}</dd>
-            <dd className="order-3 mt-1 whitespace-nowrap text-[17px] font-bold tracking-[-0.02em] md:text-[20px]">
-              {k.before} <span aria-hidden="true">→</span><span className="sr-only">to</span> {k.after}
-            </dd>
-            {'usd' in k && <dd className="order-4 mt-1 text-[15px] text-mute">{k.usd}</dd>}
-          </div>
-        ))}
-      </dl>
-      <p className="mt-7 max-w-[34em] text-[16px] leading-[1.55] text-mute md:text-[17px] lg:col-start-1 lg:row-start-3 lg:mt-5">{l.sub}</p>
-      <Button href={casePath('luxora')} id="read_luxora" placement="selected_work" tone="ink" arrow className="mt-7 w-full sm:w-auto sm:justify-self-start lg:col-start-1 lg:row-start-5 lg:mt-9">View case study</Button>
-    </article>
-  )
-}
-
-function TileImage({ t }: { t: WorkTile }) {
-  const sizes = '(min-width: 1024px) 32vw, (min-width: 640px) 48vw, 100vw'
-  return <CaseTile slug={t.slug} sizes={sizes} className="aspect-[16/9] w-full" />
-}
-
-const cta = 'inline-flex min-h-[44px] items-center gap-1.5 text-[16px] font-semibold underline decoration-ink/35 decoration-1 underline-offset-[6px] after:absolute after:inset-0 group-hover:text-accent-deep group-hover:decoration-accent'
-
-// 1枚の実績。subgrid で、同じ行の見出し・数字・リンクの高さをそろえる。スマホは写真のすぐ下に数字を出す
-function Tile({ t }: { t: WorkTile }) {
-  return (
-    <li id={t.id} data-anchor className="group relative row-span-6 grid content-start pb-16 [grid-template-rows:subgrid] last:pb-0 sm:pb-14 sm:last:pb-14">
-      <TileImage t={t} />
+    <li id={t.id} data-anchor className="group relative row-span-6 grid content-start [grid-template-rows:subgrid]">
+      <CaseTile slug={t.slug} sizes="(min-width: 1024px) 32vw, (min-width: 640px) 46vw, 82vw" className="aspect-[16/9] w-full" />
       <p className="mt-4 text-[15px] font-semibold leading-[1.3]">{t.name}</p>
-      <h4 className="order-1 mt-4 font-head text-[25px] leading-[1.08] sm:order-none sm:mt-2 sm:text-[clamp(21px,1.75vw,27px)]">{keepHyphens(t.headline)}</h4>
-      <p className="order-1 mt-2 max-w-[32em] text-[16px] leading-[1.5] text-mute sm:order-none sm:text-[15px]">{keepHyphens(t.body)}</p>
-      <div className="mt-3 sm:mt-6">
-        <p className="t-num text-[clamp(60px,19vw,84px)] text-accent sm:text-[clamp(46px,4.5vw,70px)]">{t.kpi.value}</p>
-        <p className="mt-2.5 text-[15px] leading-[1.35] text-mute">{t.kpi.label}</p>
-      </div>
-      <div className="order-1 mt-2 sm:order-none sm:mt-3">
-        <TrackedAnchor href={casePath(t.slug)} ctaId={`work_${t.slug}`} ctaText={t.name} placement="selected_work" className={cta}>
+      <h3 className="mt-2 font-head text-[clamp(22px,1.9vw,28px)] leading-[1.08]">{keepHyphens(t.headline)}</h3>
+      <p className="t-num mt-6 text-[clamp(52px,5vw,72px)] text-accent">{t.kpi.value}</p>
+      <p className="mt-2.5 text-[15px] leading-[1.35] text-mute">{t.kpi.label}</p>
+      <div className="mt-2">
+        <TrackedAnchor href={casePath(t.slug)} ctaId={t.slug === 'luxora' ? 'read_luxora' : `work_${t.slug}`} ctaText={t.name} placement="selected_work" className="inline-flex min-h-[44px] items-center gap-1.5 text-[16px] font-semibold underline decoration-ink/35 decoration-1 underline-offset-[6px] after:absolute after:inset-0 group-hover:text-accent-deep group-hover:decoration-accent">
           <span>View case<span className="sr-only">: {t.name}</span></span> <span aria-hidden="true">↗</span>
         </TrackedAnchor>
       </div>
@@ -71,17 +29,18 @@ export default function SelectedWork() {
   return (
     <section id="work" className={`bg-white ${pad}`}>
       <span id="cases" data-anchor aria-hidden="true" />
+      <span id="results" data-anchor aria-hidden="true" />
       <div className={wrap}>
-        <Head jp="実績">Case studies</Head>
-        <div className="mt-8 md:mt-12"><Featured /></div>
-        <div className="mt-16 flex flex-wrap items-end justify-between gap-x-10 gap-y-2 border-t-2 border-ink pt-6 md:mt-24">
-          <h3 className="font-head text-[clamp(28px,2.8vw,42px)] leading-none">More case studies</h3>
-          <TextLink href={CASES_PATH} id="work_all" placement="work">All case studies</TextLink>
-        </div>
-        <ul className="mt-6 grid gap-x-6 sm:grid-cols-2 md:mt-8 lg:grid-cols-3">
-          {workTiles.map((t) => <Tile key={t.id} t={t} />)}
-        </ul>
-        <p className="mt-10 max-w-[52em] text-[14px] leading-[1.5] text-mute sm:mt-0">{caseBySlug('luxora')!.related} {USD_NOTE}</p>
+        <Rail label="Case studies" count={workTiles.length} heading={<Head jp="実績">Case studies</Head>} link={<TextLink href={CASES_PATH} id="work_all" placement="work">{ALL}</TextLink>}>
+          {workTiles.map((t) => <Card key={t.id} t={t} />)}
+          <li className="row-span-6 grid">
+            <TrackedAnchor href={CASES_PATH} ctaId="work_all_card" ctaText={ALL} placement="selected_work" className="on-dark flex flex-col justify-between bg-ink p-6 text-white transition-colors hover:bg-accent-deep md:p-8">
+              <span className="font-head text-[clamp(30px,3vw,44px)] leading-none">{ALL}</span>
+              <span aria-hidden="true" className="text-[36px] leading-none">→</span>
+            </TrackedAnchor>
+          </li>
+        </Rail>
+        <p className="mt-7 max-w-[52em] text-[14px] leading-[1.5] text-mute">{USD_NOTE}</p>
       </div>
     </section>
   )

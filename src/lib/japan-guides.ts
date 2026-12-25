@@ -6995,7 +6995,7 @@ export const japanGuides: Guide[] = [
           items: [
             'Faise Japan (Faise Inc., Tokyo) supports overseas brands with **Japan market-entry strategy, Amazon Japan / Rakuten / Makuake launch support, Japanese Instagram management, influencer casting and campaigns, and paid media**.',
             'Led by founder Haruto Fukunaga (formerly Executive Director of Marketing at Katana Marketing for Immersive Fort Tokyo, and previously in sales and retail marketing at Sony), our team helps foreign brands choose the right first channel and build full-funnel demand in Japan.',
-            'Review our [Japan e-commerce market entry guide](/en/faise-japan/guide/japan-ecommerce-market-entry), explore [Faise Japan services](/en/faise-japan), or [book an intro call](/en/faise-japan#book) to discuss your category and timeline.',
+            'Review our [Japan e-commerce market entry guide](/en/faise-japan/guide/japan-ecommerce-market-entry), explore [Faise Japan services](/en/faise-japan), or [get in touch](/en/faise-japan#book) to discuss your category and timeline.',
           ],
         },
       },

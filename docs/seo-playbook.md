@@ -22,7 +22,7 @@ At least one inquiry from an overseas brand every two days, through the contact 
    Before choosing a topic, count the guides per `goal` in src/lib/japan-guides.ts and pick one that is behind.
 3. **Put the exact search phrase in the title and h1.** The first sentence of the body, and of each FAQ answer, gives the answer directly. Use h2 sections.
 4. **Add something other sites don't have.** Use Faise's own published experience: Luxora, the anonymized cases, 5,000+ creators, 90M+ combined followers, the genres. Never invent anything.
-5. **Every article ends by pointing to the next step**: the contact form ("contact us", /en/faise-japan#book; do not offer a 15-minute call or a free growth review, both were retired on 2026-12-24) or /en/faise-japan/services.
+5. **Every article ends by pointing to the next step**: the contact form (button: "Get in Touch"; the first reply is by email, so never write "book a call" or "book a consultation"; /en/faise-japan#book; do not offer a 15-minute call or a free growth review, both were retired on 2026-12-24) or /en/faise-japan/services.
 6. **No thin mass content.** One genuinely useful page beats several thin ones (Google's scaled-content-abuse policy).
 7. **Be transparent about who, how and why.** The guide footer says AI-assisted, checked against official sources and our own work, written for overseas brands.
 8. **Monthly CTR review.** When a page has many impressions and a low CTR, rewrite the title and description to match the queries it actually gets. Look at those queries in Search Console, filtered by page.

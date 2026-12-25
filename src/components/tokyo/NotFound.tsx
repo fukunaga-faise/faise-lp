@@ -1,4 +1,4 @@
-import { BOOK_HREF, CASES_PATH, GUIDES_PATH, LP_PATH, SERVICES_PATH } from '@/lib/faise-tokyo'
+import { BOOK_HREF, CASES_PATH, CTA, GUIDES_PATH, LP_PATH, SERVICES_PATH } from '@/lib/faise-tokyo'
 import Header from './Header'
 import { LinkRows } from './SubPage'
 import { Button, Footer, wrap } from './ui'
@@ -14,7 +14,7 @@ export default function NotFound() {
             <h1 className="t-h2">We couldn’t find that page.</h1>
             <p className="t-lead mt-6 max-w-[28em] text-mute">It may have moved or no longer exist. Try one of these instead.</p>
             <Button href={BOOK_HREF} id="404_book" placement="404" className="mt-8">
-              Contact us
+              {CTA.contact}
             </Button>
           </div>
           <div className="lg:col-span-6">

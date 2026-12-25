@@ -3,8 +3,8 @@ import type { Metadata } from 'next'
 import Image, { getImageProps } from 'next/image'
 import {
   AGENCY_PATH, BOOK_HREF, BRAND, BRAND_LINE, CTA, IMG, LP_PATH,
-  agencyTeaser, capabilities, clients, entry, faq, final, founder, founderExperience, founderVideo, hero, lpMeta,
-  plans, ways, why, workItem, type Work,
+  agencyTeaser, capabilities, clients, ENTRY_NOTE, faq, final, founder, founderExperience, founderVideo, hero, lpMeta,
+  plans, ways, workItem, type Work,
 } from '@/lib/faise-tokyo'
 import { FOUNDER_ID, FOUNDER_LINKEDIN_URL, ORG_ID, SITE_URL } from '@/lib/site'
 import TrackedAnchor from '@/components/TrackedAnchor'
@@ -12,13 +12,14 @@ import { photos, type Photo } from '@/lib/tokyo-photos'
 import { PREVIEW } from '@/lib/preview'
 import Backdrop, { backdropHost } from './Backdrop'
 import { PhotoFill } from './CaseVisual'
-import { CreativePortfolio, CreatorNetwork } from './Creative'
+import { CreatorNetwork } from './Creative'
 import Header from './Header'
 import Inquiry from './Inquiry'
 import { Button, FaqRows, Footer, Head, TextLink, keepHyphens, pad, wrap } from './ui'
 import { PlaceholderTag } from './Placeholder'
 import Partner from './Partner'
 import SelectedWork from './SelectedWork'
+import Testimonials from './Testimonials'
 import VideoPlayer from './VideoPlayer'
 
 // FAISE JAPAN の英語トップ（/en/faise-japan）。文言と数字は src/lib/faise-tokyo.ts だけに置く。
@@ -98,7 +99,7 @@ function HeroSection() {
             <span className="block text-[17px] font-semibold min-[380px]:text-[19px] tracking-[-0.025em] text-white md:text-[23px]">{hero.lead}</span>
             {keepHyphens(hero.sub)}
           </p>
-          <Button id="hero_book" placement="hero" lpEvent="hero_book_call_click" arrow className="shrink-0">{CTA.consult}</Button>
+          <Button id="hero_book" placement="hero" lpEvent="hero_book_call_click" arrow className="shrink-0">{CTA.contact}</Button>
         </div>
       </div>
     </section>
@@ -160,7 +161,7 @@ function FounderSection() {
           </ul>
           {founderVideo && <VideoPlayer video={founderVideo} event="founder_video_play" className="mt-8 aspect-video" />}
           <div className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-3">
-            <Button id="founder_book" placement="founder" lpEvent="founder_book_call_click" tone="ink" arrow>Talk to Haruto</Button>
+            <Button id="founder_book" placement="founder" lpEvent="founder_book_call_click" tone="ink" arrow>{CTA.contact}</Button>
             <TextLink href={FOUNDER_LINKEDIN_URL} id="founder_linkedin" placement="founder">LinkedIn</TextLink>
           </div>
           <div className="mt-8 border-l-4 border-line pl-5">
@@ -209,41 +210,6 @@ function ServicesSection() {
             </li>
           ))}
         </ul>
-        <div id="why-faise" data-anchor className="mt-14 grid gap-5 border-t-2 border-ink pt-6 md:mt-20 lg:grid-cols-[1fr_3fr] lg:gap-10">
-          <h3 className="font-head text-[clamp(28px,2.8vw,42px)] leading-none">{why.h}</h3>
-          <ul className="grid gap-x-10 sm:grid-cols-2">
-            {why.items.map((x, i) => (
-              <li key={x.title} className={`border-line py-4 sm:py-5 ${i ? 'border-t' : ''} ${i < 2 ? 'sm:border-t-0 sm:pt-0' : ''}`}>
-                <p className="text-[18px] font-bold leading-[1.25] tracking-[-0.025em] md:text-[20px]">{x.title}</p>
-                <p className="mt-1.5 max-w-[32em] text-[16px] leading-[1.45] text-mute">{keepHyphens(x.body)}</p>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </div>
-    </section>
-  )
-}
-
-// ---- 日本進出の流れ：試す → 出す → 売る → 広げる
-function MarketEntry() {
-  return (
-    <section id="market-entry" className={`border-b border-line bg-white pb-[34vw] pt-16 md:pb-[20vw] md:pt-24 lg:pb-[17.5vw] ${backdropHost}`}>
-      {/* 街並みは絵のある範囲だけに切ってあり、本文のすぐ下に置く。下の余白（pb）は絵の高さに合わせる */}
-      <Image src="/images/tokyo/backdrop/tokyo-skyline.webp" alt="" aria-hidden="true" width={1600} height={377} sizes="(min-width: 768px) 100vw, 150vw" quality={60} className="pointer-events-none absolute bottom-0 right-0 -z-10 h-auto w-[150%] max-w-none select-none opacity-60 md:w-full" />
-      <div className={wrap}>
-        <Head jp="日本進出">{entry.h2}</Head>
-        <ol className="mt-8 grid border-t-2 border-ink md:mt-10 md:grid-cols-2 md:gap-x-10 lg:grid-cols-4 lg:gap-x-8">
-          {entry.steps.map((x) => (
-            <li key={x.title} className="flex flex-col border-b border-line py-6 lg:border-b-0">
-              <h3 className="font-head text-[clamp(30px,2.8vw,42px)] leading-none">{x.title}</h3>
-              <p className="mt-3 max-w-[30em] text-[16px] leading-[1.5] text-mute">{keepHyphens(x.body)}</p>
-              <TextLink href={x.link.href} id={`entry_${x.title.toLowerCase()}`} placement="market_entry" className="mt-2 self-start lg:mt-auto">{x.link.label}</TextLink>
-            </li>
-          ))}
-        </ol>
-        {/* 左の五重塔の先端と重ならないよう、PC では2列目から始める */}
-        <p className="mt-3 max-w-[52em] text-[15px] leading-[1.55] text-mute lg:ml-[calc(25%+8px)] lg:max-w-[40em]">{entry.note}</p>
       </div>
     </section>
   )
@@ -256,6 +222,7 @@ export function WaysSection() {
       <Backdrop name="pine" className="right-0 top-0 w-[110%] opacity-20 md:w-[62%] md:opacity-30" />
       <span id="pricing" data-anchor aria-hidden="true" />
       <span id="first-90-days" data-anchor aria-hidden="true" />
+      <span id="market-entry" data-anchor aria-hidden="true" />
       <div className={`${wrap} grid gap-8 lg:grid-cols-12 lg:gap-14`}>
         <div className="relative h-[260px] overflow-hidden sm:h-[420px] lg:col-span-5 lg:h-auto">
           <PhotoFill p={photos.board} sizes="(min-width: 1024px) 40vw, 100vw" />
@@ -289,13 +256,10 @@ export function WaysSection() {
             ))}
           </ol>
           <p className="mt-4 text-[15px] leading-[1.55] text-mute">{ways.note}</p>
-          <div className="mt-8 flex flex-col items-start gap-5 bg-sand p-5 sm:flex-row sm:items-center sm:justify-between sm:gap-8 md:p-7">
-            <div>
-              <h3 className="text-[20px] font-bold leading-[1.15] tracking-[-0.025em] md:text-[23px]">{agencyTeaser.h}</h3>
-              <p className="mt-2 max-w-[28em] text-[16px] leading-[1.45] text-mute">{agencyTeaser.body}</p>
-            </div>
-            <Button href={AGENCY_PATH} id="agency" placement="ways" lpEvent="agency_partner_click" tone="outline" className="shrink-0">{agencyTeaser.cta}</Button>
-          </div>
+          <p className="mt-2 text-[15px] leading-[1.55] text-mute">{ENTRY_NOTE}</p>
+          <p className="mt-5 flex flex-wrap items-center gap-x-3 text-[16px]">
+            <span className="hidden sm:inline">{agencyTeaser.h}:</span><TextLink href={AGENCY_PATH} id="agency" placement="ways" lpEvent="agency_partner_click">{agencyTeaser.cta}</TextLink>
+          </p>
         </div>
       </div>
     </section>
@@ -371,10 +335,9 @@ export default function Home() {
         <ClientLogos />
         <Partner />
         <SelectedWork />
-        <CreatorNetwork />
-        <CreativePortfolio />
-        <MarketEntry />
+        <Testimonials />
         <ServicesSection />
+        <CreatorNetwork />
         <WaysSection />
         <FounderSection />
         <FaqSection />

@@ -71,7 +71,7 @@ export function Footer() {
   const groups = [
     { h: 'Company', l: [['Work', CASES_PATH], ['Services', SERVICES_PATH], ['How we work', WAYS_HREF], ['About', `${LP_PATH}/about`], ['Founder', `${LP_PATH}/founder`], ['Agency partners', AGENCY_PATH]] },
     { h: 'Learn', l: [['Insights', GUIDES_PATH], ['FAQ', `${LP_PATH}/faq`], ['Creator marketing in Japan', `${LP_PATH}/influencer-marketing`], ['3-minute overview', `${LP_PATH}/overview`], ['Reviews & reputation', `${LP_PATH}/reviews`]] },
-    { h: 'Contact', l: [[CTA.bookShort, BOOK_HREF], [CONTACT_EMAIL, `mailto:${CONTACT_EMAIL}`], ['Haruto on LinkedIn', FOUNDER_LINKEDIN_URL], ['Faise on LinkedIn', COMPANY_LINKEDIN_URL], ['日本語サイト', '/']] },
+    { h: 'Contact', l: [[CTA.contact, BOOK_HREF], [CONTACT_EMAIL, `mailto:${CONTACT_EMAIL}`], ['Haruto on LinkedIn', FOUNDER_LINKEDIN_URL], ['Faise on LinkedIn', COMPANY_LINKEDIN_URL], ['日本語サイト', '/']] },
   ]
   return (
     <footer className="on-dark bg-ink py-12 text-white md:py-16 print:hidden">

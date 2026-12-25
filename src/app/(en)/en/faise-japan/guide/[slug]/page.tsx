@@ -51,7 +51,7 @@ const CTA_COPY = {
   kicker: '',
   title: 'Planning to sell in Japan?',
   body: 'Tell us about your brand and what you’d like to do. Our Tokyo team replies within 2 business days.',
-  primary: { href: BOOK_HREF, label: CTA.launch },
+  primary: { href: BOOK_HREF, label: CTA.contact },
   secondary: { href: LP_PATH, label: 'See how Faise Japan works' },
 }
 
@@ -327,7 +327,7 @@ export default function JapanGuidePage({ params }: { params: { slug: string } })
       </article>
 
       <BackToTop href="#guide-top" label="Back to top" className="bottom-24 md:bottom-5" />
-      <GuideStickyCta mode="anchor" tone="ninja" href="#article-scan" label={CTA.launch} ctaId="en_guide_sticky" />
+      <GuideStickyCta mode="anchor" tone="ninja" href="#article-scan" label={CTA.contact} ctaId="en_guide_sticky" />
       <Footer />
     </main>
   )
