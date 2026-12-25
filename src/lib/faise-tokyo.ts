@@ -59,16 +59,16 @@ export const hero = {
 }
 
 // クライアントのロゴ（代表から受け取り、掲載の指示あり。2026-12-25）。背景を抜いて黒一色にそろえてある。
-// w は PC での表示幅(px)、sp はスマホでの幅(vw。4つ＋3つの2段に収まる)。ロゴごとの見た目の大きさをそろえるための値
+// w は PC での表示幅(px)（スマホはその82%）。ロゴごとの見た目の大きさをそろえるための値
 // 事例で名前を出してよいのは Luxora・Rappoel Clinic・Cyspera だけ。ほかのロゴの会社を匿名の事例と結びつけて書かない
 export const clients = [
-  { id: 'luxora', name: 'Luxora', w: 118, sp: 18, r: [640, 158] },
-  { id: 'cyspera', name: 'Cyspera Switzerland', w: 140, sp: 22, r: [199, 47] },
-  { id: 'rappoel', name: 'Rappoel Clinic', w: 82, sp: 14, r: [640, 612] },
-  { id: 'luverie', name: 'Luvérie', w: 128, sp: 20, r: [198, 56] },
-  { id: 'halilon', name: 'Halilon', w: 98, sp: 17, r: [346, 279] },
-  { id: 'aquatech', name: 'Aquatech', w: 152, sp: 25, r: [384, 57] },
-  { id: 'ch', name: 'C&H', w: 84, sp: 14, r: [600, 528] },
+  { id: 'luxora', name: 'Luxora', w: 118, r: [640, 158] },
+  { id: 'cyspera', name: 'Cyspera Switzerland', w: 140, r: [199, 47] },
+  { id: 'rappoel', name: 'Rappoel Clinic', w: 82, r: [640, 612] },
+  { id: 'luverie', name: 'Luvérie', w: 128, r: [198, 56] },
+  { id: 'halilon', name: 'Halilon', w: 98, r: [346, 279] },
+  { id: 'aquatech', name: 'Aquatech', w: 152, r: [384, 57] },
+  { id: 'ch', name: 'C&H', w: 84, r: [600, 528] },
 ]
 
 // ヒーロー直下のメッセージと3ステップ（代表の指定文、2026-12-24）。ヒーローの見出しは Home.tsx の HeroSection

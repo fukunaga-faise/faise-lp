@@ -105,19 +105,22 @@ function HeroSection() {
   )
 }
 
-// ---- クライアントのロゴ。PC は1列、スマホは折り返して中央にそろえる
+// ---- クライアントのロゴ。端から端まで横に流れ続ける。同じ並びを4回つなげ、半分（2回分）進むと元の位置に重なるので、つなぎ目が見えない。
+// 読み上げは1回分だけ。カーソルを乗せると止まり、動きを減らす設定の人には止めて折り返して見せる
 function ClientLogos() {
   return (
-    <section id="clients" aria-labelledby="clients-title" className="border-b border-line bg-white">
-      <div className={`${wrap} py-8 md:py-9 lg:flex lg:items-center lg:gap-14`}>
-        <h2 id="clients-title" className="text-center text-[15px] font-semibold leading-none lg:whitespace-nowrap lg:text-left">Our clients</h2>
-        <ul className="mt-6 flex flex-wrap items-center justify-center gap-x-[4.8vw] gap-y-6 md:gap-x-12 lg:mt-0 lg:flex-1 lg:flex-nowrap lg:justify-between lg:gap-x-6">
-          {clients.map((c) => (
-            <li key={c.id} className="w-[var(--sp)] md:w-[var(--w)] lg:w-[calc(var(--w)*0.78)] min-[1280px]:w-[var(--w)]" style={{ '--w': `${c.w}px`, '--sp': `${c.sp}vw` } as CSSProperties}>
-              <Image src={`/images/tokyo/clients/${c.id}.webp`} alt={c.name} width={c.r[0]} height={c.r[1]} unoptimized className="h-auto w-full" />
-            </li>
-          ))}
-        </ul>
+    <section id="clients" aria-labelledby="clients-title" className="overflow-hidden border-b border-line bg-white py-7 md:py-9">
+      <h2 id="clients-title" className="text-center text-[15px] font-semibold leading-none">Our clients</h2>
+      <div className="faise-anim mt-6 flex w-max [animation:faiseMarqueeL_55s_linear_infinite] hover:[animation-play-state:paused] motion-reduce:w-auto">
+        {[0, 1, 2, 3].map((n) => (
+          <ul key={n} aria-hidden={n > 0 || undefined} className={`flex shrink-0 items-center ${n ? 'motion-reduce:hidden' : 'motion-reduce:w-full motion-reduce:flex-wrap motion-reduce:justify-center motion-reduce:gap-y-6'}`}>
+            {clients.map((c) => (
+              <li key={c.id} className="mx-[22px] w-[calc(var(--w)*0.82)] shrink-0 md:mx-9 md:w-[var(--w)]" style={{ '--w': `${c.w}px` } as CSSProperties}>
+                <Image src={`/images/tokyo/clients/${c.id}.webp`} alt={n ? '' : c.name} width={c.r[0]} height={c.r[1]} unoptimized loading="eager" className="h-auto w-full" />
+              </li>
+            ))}
+          </ul>
+        ))}
       </div>
     </section>
   )
