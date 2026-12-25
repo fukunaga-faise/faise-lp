@@ -207,7 +207,7 @@ export function FactCards({
   return (
     <figure className="mt-8">
       {caption && <figcaption className="mb-3 text-[13px] font-medium text-[#555]">{caption}</figcaption>}
-      <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+      <ul className={`grid gap-3 sm:grid-cols-2 ${tone === 'ninja' && items.every((x) => String(x.value).length <= 13) ? 'grid-cols-2' : 'grid-cols-1'}`}>
         {items.map((item, i) => (
           <li key={i} className={`flex flex-col rounded-md bg-white px-4 py-4 ring-1 ${a.ring}`}>
             <p className={`font-inter text-[26px] font-semibold leading-none tracking-tight ${tone === 'ninja' ? 'text-sumi' : 'text-brand-navy'}`}>{item.value}</p>
@@ -417,9 +417,11 @@ export function DataTable({
   rows: string[][]
 }) {
   const headClass = tone === 'ninja' ? 'bg-beni text-white' : 'bg-brand-navy text-white'
+  // 英語ガイドでは、2列の表と、3〜4列でも中身が短い表は、スマホでも表のまま見せる（縦に積むと長くなりすぎる）
+  const compact = tone === 'ninja' && (head.length <= 2 || (head.length <= 4 && rows.every((r) => r.every((c) => c.length <= (head.length === 3 ? 34 : 20)))))
   return (
     <div className="mt-8">
-      <table className={`guide-table w-full border-collapse text-left text-[14.5px] leading-[1.75] ${tone === 'ninja' ? 'guide-table-ninja' : ''}`}>
+      <table className={`${compact ? 'guide-table-compact' : 'guide-table'} w-full border-collapse text-left text-[14.5px] leading-[1.75] ${tone === 'ninja' ? 'guide-table-ninja' : ''}`}>
         <caption className="mb-2 text-left text-[13px] font-medium text-[#555]">{caption}</caption>
         <thead>
           <tr className={headClass}>

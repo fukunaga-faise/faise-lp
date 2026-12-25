@@ -1,3 +1,7 @@
+import type { ReactNode } from 'react'
+import { ChevronDown } from 'lucide-react'
+import { CreditText } from '@/components/guide/visuals'
+import { guidePhotoItem, type GuidePhotoKey } from '@/lib/guide-photos'
 import Image from 'next/image'
 import Link from 'next/link'
 import Header from '@/components/tokyo/Header'
@@ -78,5 +82,54 @@ export function AuthorBox() {
         </p>
       </div>
     </aside>
+  )
+}
+
+// 本文の写真。横長はそろえて 16:9、画面や広告の画像（full）と縦長は切らない。2枚なら PC では横に並べる
+export function SectionPhotos({ photos }: { photos?: { key: GuidePhotoKey; caption?: string }[] }) {
+  if (!photos?.length) return null
+  const two = photos.length > 1
+  return (
+    <div className={`mt-7 grid gap-x-4 gap-y-6 ${two ? 'sm:grid-cols-2' : ''}`}>
+      {photos.map(({ key, caption }) => {
+        const p = guidePhotoItem(key)
+        const links = [
+          ...(p.creditUrl ? [{ label: p.credit?.match(/Wikimedia Commons|Pexels|Pakutaso/)?.[0] ?? '', href: p.creditUrl }] : []),
+          ...(p.licenseUrl ? [{ label: p.credit?.match(/CC[ -][A-Z0-9][A-Z0-9.\- ]*[0-9](?: de)?|CC0/)?.[0] ?? '', href: p.licenseUrl }] : []),
+        ].filter((l) => l.label)
+        const sizes = two ? '(min-width: 640px) 352px, 100vw' : '(min-width: 1024px) 720px, 100vw'
+        return (
+          <figure key={key}>
+            {p.full && !two ? (
+              <Image src={p.src} alt={p.alt} width={p.w} height={p.h} sizes={sizes} className="h-auto w-full" />
+            ) : (
+              <div className={`relative overflow-hidden bg-paper ${two && !photos.some((x) => guidePhotoItem(x.key).full) ? 'aspect-[4/3]' : 'aspect-[16/9]'}`}>
+                <Image src={p.src} alt={p.alt} fill sizes={sizes} className={p.full ? 'object-contain' : 'object-cover'} />
+              </div>
+            )}
+            {(caption || p.credit) && (
+              <figcaption className="mt-2 text-[14px] leading-[1.55] text-[#444]">
+                {caption}
+                {p.credit && <span className="mt-0.5 block text-[12px] text-[#777]"><CreditText text={p.credit} links={links} /></span>}
+              </figcaption>
+            )}
+          </figure>
+        )
+      })}
+    </div>
+  )
+}
+
+// 詳しい説明を閉じておく枠。閉じていても HTML に入るので、検索エンジンと AI にも読まれる
+export function MoreDetails({ label, children }: { label: string; children: ReactNode }) {
+  return (
+    <details className="group mt-5">
+      <summary className="inline-flex min-h-[44px] cursor-pointer list-none items-center gap-1.5 text-[16px] font-medium text-beni underline decoration-beni/40 underline-offset-4 hover:decoration-beni [&::-webkit-details-marker]:hidden">
+        <span className="group-open:hidden">{label}</span>
+        <span className="hidden group-open:inline">Show less</span>
+        <ChevronDown size={18} strokeWidth={1.75} aria-hidden="true" className="transition-transform duration-300 group-open:rotate-180" />
+      </summary>
+      <div className="pb-2">{children}</div>
+    </details>
   )
 }

@@ -86,3 +86,9 @@ Scores are our own judgment: Original /25, Buyer fit /20, Evidence /20, Usable /
 - New optional field `cta` in japan-guides.ts for a closing written per guide.
 - Every source was opened and read today. The METI and Makuake help pages refuse automated requests but open in a browser.
 - Next: check positions and inquiries for these three after 2027-01-22.
+
+## 2026-12-25 (JST, Fri) — all 33 guides made easier to read (manual session)
+- Text visible without opening anything: 79,073 → about 49,600 words over the 33 pages (-37%, including navigation and form text). Nothing was removed except three-line summaries that were shortened; the long explanations are behind "Read the details" and stay in the HTML.
+- Every guide now has a short lead, short section answers and at least three pictures in the body. 17 guides had none before.
+- Makuake guide: Makuake logo with an "independent guide" note, both published campaigns shown side by side.
+- New fields: `gist`, `photos`, `fold`, `note`, `logo`. New file: src/lib/guide-photos.ts.

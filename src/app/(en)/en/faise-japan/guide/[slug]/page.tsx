@@ -1,3 +1,4 @@
+import { Fragment, type ReactNode } from 'react'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
@@ -27,8 +28,8 @@ import {
   Takeaways,
   proseClass,
 } from '@/components/guide/visuals'
-import { GuideNav, GuideBreadcrumb, AuthorBox, CaseStudyBlock, GuideFigure, Footer } from '@/components/views/JapanGuideParts'
-import { GUIDE_AUTHOR, GUIDE_BASE, guideCoverAsset, japanGuideBySlug, japanGuidePlain, japanGuides, type Guide, type GuideThumbnail } from '@/lib/japan-guides'
+import { GuideNav, GuideBreadcrumb, AuthorBox, CaseStudyBlock, GuideFigure, Footer, MoreDetails, SectionPhotos } from '@/components/views/JapanGuideParts'
+import { GUIDE_AUTHOR, GUIDE_BASE, guideCoverAsset, japanGuideBySlug, japanGuidePlain, japanGuides, splitSectionBody, type Guide, type GuideBlockKey, type GuideSection, type GuideThumbnail } from '@/lib/japan-guides'
 import { guidePhoto, nextGuides } from '@/lib/guide-goals'
 import { BRAND, BOOK_HREF, CTA, LP_PATH } from '@/lib/faise-tokyo'
 import { readingMinutes } from '@/lib/reading-time'
@@ -98,20 +99,93 @@ function Body({ text }: { text: string }) {
   return <p className={`mt-5 ${prose}`}>{inline(text)}</p>
 }
 
+// 要点は1段大きく出す。「Short answer:」と全文の太字は、要点だけになった今は不要なので外す
+const gistText = (t: string) => {
+  const m = t.match(/^\*\*Short answer: ([\s\S]*?)\*\*/i)
+  return m ? m[1].charAt(0).toUpperCase() + m[1].slice(1) + t.slice(m[0].length) : t
+}
+
+// 出典の節は、見出しごと閉じておく。並びと番号は変えない
+const isSources = (s: GuideSection) => /^(\d+\.\s*)?sources/i.test(s.h2) && !!s.list
+
+function NoteBox({ c }: { c: NonNullable<GuideSection['callout']> }) {
+  return <Callout tone="ninja" kind={c.kind} title={c.title} text={c.text ? inline(c.text) : undefined} items={c.items?.map((li) => inline(li))} />
+}
+
+// 1つの節の中身。見せるのは「要点 → 写真 → 図や表を2つまで」。残りと詳しい文章は「Read the details」に入れる
+const MAX_BLOCKS = 2
+function SectionContent({ s, id }: { s: GuideSection; id: string }) {
+  const { open, more, pinned } = splitSectionBody(s)
+  const blocks: { key: GuideBlockKey; node: ReactNode }[] = []
+  const add = (key: GuideBlockKey, node: ReactNode) => blocks.push({ key, node })
+  if (s.facts) add('facts', <FactCards tone="ninja" caption={s.facts.caption} items={s.facts.items} />)
+  if (s.flow) add('flow', <FlowDiagram tone="ninja" caption={s.flow.caption} items={s.flow.items.map((x) => ({ title: inline(x.title), text: x.text ? inline(x.text) : undefined }))} />)
+  if (s.steps) add('steps', <StepFlow tone="ninja" items={s.steps.map((x) => ({ title: inline(x.title), text: x.text ? inline(x.text) : undefined }))} />)
+  if (!s.steps && s.list && s.ordered) add('list', <StepFlow tone="ninja" items={s.list.map((li) => ({ title: inline(li) }))} />)
+  if (s.lessons) add('lessons', <LessonCards tone="ninja" caption={s.lessons.caption} items={s.lessons.items.map((x) => ({ title: inline(x.title), text: inline(x.text) }))} />)
+  if (s.checklist) add('checklist', <Checklist tone="ninja" title={s.checklist.title} items={s.checklist.items.map((li) => inline(li))} />)
+  if (s.list && !s.ordered && !s.checklist) add('list', <BulletList tone="ninja" items={s.list.map((li) => inline(li))} />)
+  if (s.table) add('table', <DataTable tone="ninja" caption={s.table.caption} head={s.table.head} rows={s.table.rows} />)
+  if (s.takeaways) add('takeaways', <Takeaways tone="ninja" title={s.takeaways.title ?? 'Key takeaways'} items={s.takeaways.items.map((x) => inline(x))} variant={s.takeaways.variant === 'cards' ? 'cards' : 'list'} headingId={`${id}-takeaways`} />)
+
+  // 教訓カードと表が両方ある節は、表が同じ内容の言い換えなので閉じる。記事側の fold が優先
+  const fold: GuideBlockKey[] = s.fold ?? (s.lessons && s.table ? ['table'] : [])
+  const shown = blocks.filter((b) => !fold.includes(b.key)).slice(0, MAX_BLOCKS)
+  const rest = blocks.filter((b) => !shown.includes(b))
+  // 注意の囲みは隠さない。ポイントやヒントの囲みと引用は、ほかに図や表があれば閉じる
+  const boxOpen = !!s.callout && (s.callout.kind === 'caution' || shown.length === 0)
+  const quoteOpen = !!s.quote && shown.length === 0 && !s.photos
+  const hasMore = more.length > 0 || rest.length > 0 || (!!s.callout && !boxOpen) || (!!s.quote && !quoteOpen)
+  return (
+    <>
+      {open.map((p, j) => (j === 0 ? <p key={j} className="mt-5 text-[18px] leading-[1.7] text-ink md:text-[19px]">{inline(gistText(p))}</p> : <Body key={j} text={p} />))}
+      <SectionPhotos photos={s.photos} />
+      {s.figure && <GuideFigure img={s.figure.img} caption={s.figure.caption} />}
+      {s.images?.map((img) => (
+        <ArticleImage key={img.src} src={img.src} alt={img.alt} caption={img.caption} width={img.width} height={img.height} creditText={img.creditText} creditUrl={img.creditUrl} licenseUrl={img.licenseUrl} />
+      ))}
+      {s.image && <ArticleImage src={s.image.src} alt={s.image.alt} caption={s.image.caption} width={s.image.width} height={s.image.height} creditText={s.image.creditText} creditUrl={s.image.creditUrl} licenseUrl={s.image.licenseUrl} />}
+      {pinned.map((p, j) => <Body key={j} text={p} />)}
+      {quoteOpen && s.quote && <PullQuote tone="ninja">{inline(s.quote)}</PullQuote>}
+      {shown.map((b) => <Fragment key={b.key}>{b.node}</Fragment>)}
+      {boxOpen && s.callout && <NoteBox c={s.callout} />}
+      {hasMore && (
+        <MoreDetails label="Read the details">
+          {more.map((p, j) => <Body key={j} text={gistText(p)} />)}
+          {!quoteOpen && s.quote && <PullQuote tone="ninja">{inline(s.quote)}</PullQuote>}
+          {!boxOpen && s.callout && <NoteBox c={s.callout} />}
+          {rest.map((b) => <Fragment key={b.key}>{b.node}</Fragment>)}
+        </MoreDetails>
+      )}
+    </>
+  )
+}
+
+// 読了時間は、開かなくても見える文章で数える（FAQ と出典は閉じているので除く）
+function visiblePlain(g: Guide) {
+  return japanGuidePlain({
+    ...g,
+    faq: [],
+    sections: g.sections.filter((s) => !isSources(s)).map((s) => {
+      const { open, pinned } = splitSectionBody(s)
+      return { ...s, gist: undefined, body: [...open, ...pinned] }
+    }),
+  })
+}
+
 export default function JapanGuidePage({ params }: { params: { slug: string } }) {
   const g = japanGuideBySlug(params.slug)
   if (!g) notFound()
   const url = `${SITE_URL}${GUIDE_BASE}/${g.slug}`
   const others = nextGuides(g)
   const cover = guideCoverAsset(g)
-  const minutes = readingMinutes(japanGuidePlain(g), 'en')
+  const minutes = readingMinutes(visiblePlain(g), 'en')
   const mid = Math.floor(g.sections.length / 2)
   const photo = guidePhoto(g)
   const summaryVariant = g.summaryVariant === 'cards' ? 'cards' : 'list'
 
   const toc = [
     ...g.sections.map((s, i) => ({ id: `s${i + 1}`, text: headingText(s.h2) })),
-    ...(g.closing ? [{ id: 'closing', text: g.closing.title ?? 'Key takeaways' }] : []),
     { id: 'faq', text: 'FAQ' },
   ]
 
@@ -175,7 +249,13 @@ export default function JapanGuidePage({ params }: { params: { slug: string } })
             <figure className="mt-7">
               <div className="relative aspect-[16/9] overflow-hidden bg-paper">
                 <Image src={photo.src} alt={photo.alt} fill priority sizes="(min-width: 1024px) 720px, 100vw" className="object-cover" />
+                {g.logo && (
+                  <div className="absolute bottom-0 left-0 bg-white px-5 py-4 md:px-7 md:py-5">
+                    <img src={g.logo.src} alt={g.logo.alt} width={g.logo.w} height={g.logo.h} className="h-7 w-auto md:h-9" />
+                  </div>
+                )}
               </div>
+              {g.logo && <p className="mt-2 text-[12px] leading-[1.6] text-[#666]">{g.logo.note}</p>}
               {photo.credit && (
                 <figcaption className="mt-2 text-[12px] leading-[1.6] text-[#888]">
                   <CreditText text={photo.credit} links={thumbnailLinks(photo)} />
@@ -183,59 +263,38 @@ export default function JapanGuidePage({ params }: { params: { slug: string } })
               )}
             </figure>
 
-            <p className={`mt-8 ${prose}`}>{inline(g.lead)}</p>
-            <Takeaways tone="ninja" title="Key takeaways" items={g.summary.map((t) => inline(t))} variant={summaryVariant} />
+            <p className="mt-8 text-[19px] leading-[1.65] text-ink md:text-[21px]">{inline(g.lead)}</p>
+            {g.note && <p className="mt-3 text-[13px] leading-[1.7] text-[#666]">{g.note}</p>}
+            <Takeaways tone="ninja" title="Key takeaways" items={g.summary.slice(0, 3).map((t) => inline(t))} variant={summaryVariant} />
+            {g.summary.length > 3 && (
+              <MoreDetails label={g.summary.length === 4 ? 'One more point' : `${g.summary.length - 3} more points`}>
+                <BulletList tone="ninja" items={g.summary.slice(3).map((t) => inline(t))} />
+              </MoreDetails>
+            )}
             <TableOfContents label="Contents" items={toc} tone="ninja" collapsible className="mt-10 lg:hidden" />
 
             {g.sections.map((s, i) => (
               <section key={s.h2} className="mt-14">
                 <SectionHeading tone="ninja" n={i + 1} id={`s${i + 1}`}>{headingText(s.h2)}</SectionHeading>
-                {s.body.map((p, j) => <Body key={j} text={p} />)}
-                {s.facts && <FactCards tone="ninja" caption={s.facts.caption} items={s.facts.items} />}
-                {s.quote && <PullQuote tone="ninja">{inline(s.quote)}</PullQuote>}
-                {s.callout && (
-                  <Callout
-                    tone="ninja"
-                    kind={s.callout.kind}
-                    title={s.callout.title}
-                    text={s.callout.text ? inline(s.callout.text) : undefined}
-                    items={s.callout.items?.map((li) => inline(li))}
-                  />
-                )}
-                {s.steps && <StepFlow tone="ninja" items={s.steps.map((step) => ({ title: inline(step.title), text: step.text ? inline(step.text) : undefined }))} />}
-                {s.flow && <FlowDiagram tone="ninja" caption={s.flow.caption} items={s.flow.items.map((step) => ({ title: inline(step.title), text: step.text ? inline(step.text) : undefined }))} />}
-                {!s.steps && s.list && s.ordered && <StepFlow tone="ninja" items={s.list.map((li) => ({ title: inline(li) }))} />}
-                {s.checklist && <Checklist tone="ninja" title={s.checklist.title} items={s.checklist.items.map((li) => inline(li))} />}
-                {s.list && !s.ordered && !s.checklist && <BulletList tone="ninja" items={s.list.map((li) => inline(li))} />}
-                {s.lessons && <LessonCards tone="ninja" caption={s.lessons.caption} items={s.lessons.items.map((lesson) => ({ title: inline(lesson.title), text: inline(lesson.text) }))} />}
-                {s.table && <DataTable tone="ninja" caption={s.table.caption} head={s.table.head} rows={s.table.rows} />}
-                {s.takeaways && (
-                  <Takeaways
-                    tone="ninja"
-                    title={s.takeaways.title ?? 'Key takeaways'}
-                    items={s.takeaways.items.map((t) => inline(t))}
-                    variant={s.takeaways.variant === 'cards' ? 'cards' : 'list'}
-                    headingId={`s${i + 1}-takeaways`}
-                  />
-                )}
+                {isSources(s) ? (
+                  <MoreDetails label={`Show ${s.list?.length ?? ''} sources`}>
+                    {s.body.map((p, j) => <Body key={j} text={p} />)}
+                    <BulletList tone="ninja" items={(s.list ?? []).map((li) => inline(li))} />
+                    {s.callout && <NoteBox c={s.callout} />}
+                  </MoreDetails>
+                ) : <SectionContent s={s} id={`s${i + 1}`} />}
                 {s.caseStudy && <CaseStudyBlock />}
-                {s.figure && <GuideFigure img={s.figure.img} caption={s.figure.caption} />}
-                {s.images?.map((img) => (
-                  <ArticleImage key={img.src} src={img.src} alt={img.alt} caption={img.caption} width={img.width} height={img.height} creditText={img.creditText} creditUrl={img.creditUrl} licenseUrl={img.licenseUrl} />
-                ))}
-                {s.image && <ArticleImage src={s.image.src} alt={s.image.alt} caption={s.image.caption} width={s.image.width} height={s.image.height} creditText={s.image.creditText} creditUrl={s.image.creditUrl} licenseUrl={s.image.licenseUrl} />}
                 {i === mid && <ArticleCta tone="ninja" {...CTA_COPY} {...g.cta} placement="article_inline" ctaId="en_guide_inline" />}
               </section>
             ))}
 
+            {/* まとめは冒頭の要点と重なるので、閉じておく */}
             {g.closing && (
-              <Takeaways
-                tone="ninja"
-                title={g.closing.title ?? 'Key takeaways'}
-                items={g.closing.items.map((t) => inline(t))}
-                variant={g.closing.variant ?? summaryVariant}
-                headingId="closing"
-              />
+              <div className="mt-14">
+                <MoreDetails label={`Recap: ${(g.closing.title ?? 'key takeaways').toLowerCase()}`}>
+                  <BulletList tone="ninja" items={g.closing.items.map((t) => inline(t))} />
+                </MoreDetails>
+              </div>
             )}
 
             <section id="faq" className="mt-16 scroll-mt-28">

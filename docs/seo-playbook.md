@@ -73,6 +73,16 @@ Never change `updated` without a real change to the content, and never add words
 
 Why these rows: Google's helpful-content questions (originality, sourcing, value compared with other results, first-hand expertise): https://developers.google.com/search/docs/fundamentals/creating-helpful-content . The GEO paper (KDD 2024) found that adding statistics, quotations and cited sources raised visibility in AI answers, while keyword stuffing did not: https://arxiv.org/abs/2311.09735 . The point weights are our own judgment. Review them once we have inquiry data by guide.
 
+## Easy to read (since 2026-12-25): short text, real pictures
+Readers told us the guides had too much text. A guide that is hard to scan fails, whatever its score.
+- `lead`: two or three short sentences, 45 words at most. No "This guide from Faise Japan, a Tokyo-based marketing agency...". Disclaimers go in `note`.
+- `summary`: three points, 22 words each at most.
+- Every section has a `gist` of 45 words at most: the answer in plain words. The long explanation goes in `body`, which the page puts behind "Read the details". Never put something the reader must know (a legal limit, a condition) only in `body`.
+- The page shows at most two blocks per section (facts, flow, steps, lessons, checklist, list, table). The others move into "Read the details". So don't write "the table below" about a block that may be folded, and prefer one good table to three blocks.
+- Pictures: at least three `photos` per guide, spread out, never the same one twice and never the same as the thumbnail. Keys are in `src/lib/guide-photos.ts`. Choose in this order: (1) our own published results and campaign images (`case...`), (2) real photos with a `credit`, (3) our prepared images. In a case study about another company, use only credited photos for the parts about that company. Never caption a stock or prepared image as our work.
+- New photos: only with a license that allows it, with credit, source and license in `guide-photos.ts`.
+- Logos: only the service the guide is about, unchanged, in `logo`, with the "independent guide" note, after checking the owner's rules. Makuake has one. Don't add Amazon, Rakuten or other logos without checking their brand rules.
+
 ## Improve one existing guide on every run (since 2026-12-25)
 Every daily run does two things: one new guide (only if it can reach 80 on the scorecard) and one improvement of an existing guide. If there is time for only one, improve.
 
