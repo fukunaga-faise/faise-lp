@@ -6222,6 +6222,330 @@ export const japanGuides: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'japan-ecommerce-channels-comparison',
+    title: 'Japan E-Commerce & Crowdfunding Channels Compared (2026–2027 Reference Matrix)',
+    h1: 'Japan e-commerce and crowdfunding channels compared: 2026–2027 reference matrix for overseas brands',
+    description:
+      'Side-by-side comparison of Amazon Japan, Rakuten Ichiba, Qoo10 Japan, Yahoo! Shopping, Makuake, and Shopify D2C using METI’s FY2025 e-commerce survey and verified 2026–2027 official platform fee schedules.',
+    lead:
+      'Choosing where to sell first in Japan is rarely a question of which platform is "biggest"—it is a question of entity eligibility, fixed overhead, fulfillment mechanics, and how Japanese shoppers actually discover new brands. In this 2026–2027 reference guide from Faise Japan, we compile verified public data from Japan’s Ministry of Economy, Trade and Industry (METI) alongside official fee and eligibility schedules for six core channels: Amazon Japan, Rakuten Ichiba, Qoo10 Japan, Yahoo! Shopping, Makuake, and direct-to-consumer (Shopify). Use this matrix to model landed margins, check upcoming 2027 fee revisions, and sequence your Japan channel roadmap before committing capital.',
+    summary: [
+      '**Japan’s B2C e-commerce market reached ¥27.6 trillion in 2025** (+5.5% YoY), with merchandise EC penetration at **9.80%**—and far higher in books/media (**57.93%**), consumer electronics/PCs (**43.08%**), and home/furniture (**31.73%**), according to METI’s FY2025 survey.',
+      '**No single channel fits every foreign brand.** Amazon Japan and Qoo10 Japan allow overseas entities directly with low or zero monthly fixed fees; Rakuten Ichiba and Yahoo! Shopping carry stricter localization or entity requirements; **Makuake** acts as a 20%-commission test-marketing launchpad rather than an evergreen store.',
+      '**Fee structures are shifting heading into 2027.** Rakuten Ichiba announced on September 17, 2026 that monthly fixed fees will rise across all plans effective **February 1, 2027** (e.g., Standard / Ichiba Basic Shop Open Plan from ¥65,000 to **¥90,000/month** excl. tax), and Yahoo! Shopping charges a **¥10,000/month** system usage fee.',
+    ],
+    summaryVariant: 'cards',
+    closing: {
+      title: 'Key takeaways',
+      items: [
+        'Start with channel fit, not platform hype — Match your first channel to entity status, category penetration, and whether you need demand validation (Makuake) or search capture (Amazon Japan).',
+        'Model 2027 fees before signing annual contracts — Rakuten’s February 2027 monthly fee revision and Yahoo! Shopping’s ¥10,000 monthly fee materially change breakeven volume for early-stage stores.',
+        'Treat marketplaces as traffic engines and D2C as margin capture — Most overseas brands struggle on standalone Shopify stores in Japan until marketplaces, influencers, or crowdfunding build branded search.',
+        'Verify compliance and logistics first — PSE/Giteki, cosmetics/PMDA rules, Japanese customer support, and domestic fulfillment (FBA or 3PL) determine whether a channel scales smoothly.',
+      ],
+    },
+    published: '2026-12-25',
+    updated: '2026-12-25',
+    cover: { type: 'typographic' },
+    thumbnail: {
+      src: '/images/guide/en/thumbs/japan-ecommerce-channels-comparison.jpg',
+      alt: 'Daytime aerial view of the Tokyo skyline with Tokyo Skytree rising above commercial and residential districts under a clear blue sky',
+      credit: 'Photo: Rin Gakusho / Pexels',
+      sourceLabel: 'Pexels',
+      sourceUrl: 'https://www.pexels.com/photo/cityscape-of-tokyo-20378121/',
+    },
+    sections: [
+      {
+        h2: '1. Japan e-commerce market benchmarks (METI FY2025 official data)',
+        body: [
+          'Before comparing individual sales channels, overseas decision-makers need a reliable baseline for the size and maturity of Japan’s online retail market. Japan’s Ministry of Economy, Trade and Industry (METI) publishes the definitive annual benchmark in its E-Commerce Market Survey (released October 21, 2026 and updated November 11, 2026 for calendar year 2025).',
+          'According to METI, Japan’s domestic B2C e-commerce market expanded to **¥27.6 trillion in 2025** (up 5.5% from ¥26.1 trillion in 2024 and ¥24.8 trillion in 2023). Overall B2C merchandise EC penetration (EC-ka-ritsu) stood at **9.80%**, meaning more than 90% of retail goods still move offline—yet online share is already mature in electronics, home goods, and media.',
+          'METI also tracks consumer-to-consumer (C2C) e-commerce, which reached **¥2.687 trillion in 2025** (+6.34% YoY). For overseas brands, that secondary market matters because Japanese shoppers frequently check resale value and peer reviews before buying unfamiliar foreign brands.',
+        ],
+        facts: {
+          caption: 'Official Japan e-commerce benchmarks (CY2025, METI FY2025 Survey)',
+          items: [
+            {
+              value: '¥27.6 trillion',
+              label: 'Japan domestic B2C-EC market size (+5.5% YoY)',
+              source: 'METI FY2025 E-Commerce Market Survey',
+              href: 'https://www.meti.go.jp/press/2026/10/20261021001.html',
+            },
+            {
+              value: '9.80%',
+              label: 'B2C merchandise EC penetration rate (+0.02 pt YoY)',
+              source: 'METI FY2025 E-Commerce Market Survey',
+              href: 'https://www.meti.go.jp/press/2026/10/20261021001.html',
+            },
+            {
+              value: '¥560.1 trillion',
+              label: 'Japan domestic B2B-EC market size (45.9% EC ratio)',
+              source: 'METI FY2025 E-Commerce Market Survey',
+              href: 'https://www.meti.go.jp/press/2026/10/20261021001.html',
+            },
+            {
+              value: '¥2.687 trillion',
+              label: 'Japan domestic C2C-EC market size (+6.34% YoY)',
+              source: 'METI FY2025 E-Commerce Market Survey',
+              href: 'https://www.meti.go.jp/press/2026/10/20261021001.html',
+            },
+          ],
+        },
+        table: {
+          caption: 'Top B2C merchandise e-commerce categories and high-penetration sectors in Japan (CY2025, METI)',
+          head: ['Category', '2025 Market Size / Penetration', 'Strategic Implication for Overseas Brands'],
+          rows: [
+            ['Food, beverages & alcohol', '¥3.3332 trillion (largest merchandise segment)', 'High repeat potential, but strict Japanese food labeling, import inspection, and shelf-life rules apply.'],
+            ['Apparel & fashion accessories', '¥2.8941 trillion', 'Size localization, fit imagery, and hassle-free domestic returns are decisive for conversion.'],
+            ['Home appliances, AV, PCs & peripherals', '¥2.8829 trillion | 43.08% EC penetration', 'Strongest online readiness for hardware; Makuake-to-Amazon paths work well once PSE/Giteki compliance is cleared.'],
+            ['Household goods, furniture & interior', '¥2.6258 trillion | 31.73% EC penetration', 'High EC adoption; compact sizing for Japanese apartments and local warranty support improve reviews.'],
+            ['Books, video & music software', '57.93% EC penetration (highest ratio)', 'Demonstrates high Japanese consumer comfort with online ordering when product specs are standardized.'],
+          ],
+        },
+        image: {
+          src: '/images/guide/en/japan-ecommerce-channels-comparison/tokyo-bay-skyline.jpg',
+          alt: 'Aerial daylight view of Tokyo’s commercial bayfront district and Tokyo Bay under a clear blue sky',
+          caption: 'Japan’s ¥27.6 trillion B2C e-commerce market sits alongside a massive offline retail economy—making channel sequencing critical for overseas entrants.',
+          width: 1600,
+          height: 1068,
+          creditText: 'Photo: Kuma Jio / Pexels',
+          creditUrl: 'https://www.pexels.com/photo/aerial-urban-view-of-tokyo-skyline-31416353/',
+          licenseUrl: 'https://www.pexels.com/license/',
+        },
+      },
+      {
+        h2: '2. Master comparison matrix: 6 Japan e-commerce & crowdfunding channels (2026–2027)',
+        body: [
+          'Overseas brands entering Japan typically evaluate six core online channels: **Amazon Japan**, **Rakuten Ichiba**, **Qoo10 Japan**, **Yahoo! Shopping**, **Makuake**, and **Direct D2C (Shopify)**. Each operates under a distinct commercial model, entity rulebook, and customer acquisition dynamic.',
+          'The matrix below compiles verified fee structures and overseas-seller eligibility directly from each platform’s official documentation as of late December 2026, including Rakuten Ichiba’s confirmed February 2027 fee revision. All yen figures exclude Japanese consumption tax unless noted.',
+        ],
+        table: {
+          caption: 'Japan e-commerce & crowdfunding channel comparison matrix (verified official schedules, 2026–2027)',
+          head: ['Channel', 'Fixed Monthly Fee', 'Sales / Referral Commission', 'Overseas Entity Without Japan Subsidiary?', 'Best-Fit Stage & Category'],
+          rows: [
+            [
+              'Amazon Japan',
+              '¥4,900/mo (Professional, excl. tax) or ¥100/unit (Individual)',
+              'Mostly 5%–15.4% by category (excl. tax); FBA shipping & storage separate',
+              'Yes — overseas companies can register directly (Importer of Record required for FBA imports)',
+              'First evergreen storefront for search-driven categories: gadgets, home, beauty, supplements',
+            ],
+            [
+              'Rakuten Ichiba',
+              'Through Jan 2027: ¥25,000–¥130,000/mo; From Feb 1, 2027: ¥34,000–¥181,000/mo (excl. tax)',
+              'System usage fee + payment/point fees vary by plan & sales volume',
+              'Limited — Ichiba Basic Shop Open Plan (¥90,000/mo from Feb 2027) supports eligible overseas merchants; other plans require Japan-incorporated entity',
+              'Scale-up channel for brands ready to invest in Japanese store design, point campaigns, and repeat buyers',
+            ],
+            [
+              'Qoo10 Japan (eBay Japan)',
+              '¥0 initial / ¥0 monthly fixed fee',
+              '6%–10% by category (includes card payment fee; consumption tax applies to fee)',
+              'Yes — open to overseas companies and individuals (excluding OFAC-sanctioned regions); supports overseas bank payouts',
+              'Beauty, K-beauty, fashion, lifestyle, and Mega-Wari (Mega Sale) promotional campaigns',
+            ],
+            [
+              'Yahoo! Shopping Japan',
+              '¥0 initial / ¥10,000/mo system usage fee',
+              'Store point cost + payment processing (e.g., ~3% for PayPay Card/Balance) + affiliate/campaign fees',
+              'No — official FAQ specifies Japan-registered legal entities only (even when shipping from overseas)',
+              'Incremental domestic reach for brands with a Japanese subsidiary or local retail distributor',
+            ],
+            [
+              'Makuake (Crowdfunding)',
+              '¥0 initial / ¥0 monthly fixed fee',
+              '20% of total pre-order amount (excl. tax; includes payment processing)',
+              'Possible via approved overseas application or Japanese partner; strict legal, safety & curator review applies',
+              'Pre-launch test marketing for innovative hardware, design goods, and new-to-Japan products',
+            ],
+            [
+              'Direct D2C (e.g., Shopify)',
+              'Basic $29–$39/mo, Grow $89–$105/mo, Advanced $359–$399/mo (USD)',
+              'Payment processing fees (e.g., from 2.5%–2.9% + fixed fee depending on plan/gateway)',
+              'Yes — global storefront possible, but local payment methods & Japanese legal notices (Tokushoho) are needed',
+              'Brand storytelling and margin capture once paid ads, influencers, or marketplaces create branded demand',
+            ],
+          ],
+        },
+        callout: {
+          kind: 'caution',
+          title: 'Three 2026–2027 fee changes that break outdated Japan launch spreadsheets',
+          items: [
+            '**Rakuten Ichiba’s February 1, 2027 monthly fee hike:** On September 17, 2026, Rakuten Group announced higher monthly fixed fees across every store plan (up roughly 36%–39%), while making CSV bulk product editing (previously ¥10,000/month) free starting January 2027.',
+            '**Yahoo! Shopping is no longer ¥0/month:** While initial setup remains ¥0, Yahoo! Shopping’s official store-opening guide now lists a ¥10,000 monthly system usage fee in addition to payment and point costs.',
+            '**Makuake’s 20% commission rate:** Since July 2024 applications, Makuake’s standard fee is 20% (excl. tax, payment fee included), up from the legacy 18.2% figure still quoted in older blog posts.',
+          ],
+        },
+      },
+      {
+        h2: '3. Deep dive on Rakuten Ichiba’s February 2027 fee revision',
+        body: [
+          'Because Rakuten Ichiba is frequently shortlisted alongside Amazon Japan, overseas brands budgeting for 2027 should use Rakuten’s newly published rates rather than legacy agency decks. On September 17, 2026, Rakuten Group announced a revision to Basic Store Fees effective **Monday, February 1, 2027**, citing infrastructure costs and new AI merchant tools including Rakuten AI for RMS.',
+          'Crucially for overseas companies, Rakuten’s notice reiterates that **plans other than the Ichiba Basic Shop Open Plan are available to Japan-incorporated businesses only**. For a foreign brand opening directly without a Japanese subsidiary, the baseline fixed fee moves from ¥65,000/month to **¥90,000/month (excl. tax)**—or ¥1.08 million per year before ads, creative production, or fulfillment.',
+        ],
+        table: {
+          caption: 'Rakuten Ichiba monthly fixed fee (Basic Store Fee) revision schedule — effective Feb 1, 2027 (excl. tax)',
+          head: ['Store Plan', 'Through Jan 31, 2027', 'From Feb 1, 2027', 'Overseas Entity Eligibility'],
+          rows: [
+            ['Ichiba Basic Shop Open Plan', '¥65,000 / month', '¥90,000 / month', 'Available to eligible overseas merchants'],
+            ['Ganbare! Plan', '¥25,000 / month', '¥34,000 / month', 'Japan-incorporated businesses only'],
+            ['Standard Plan', '¥65,000 / month', '¥90,000 / month', 'Japan-incorporated businesses only'],
+            ['Mega Shop Plan', '¥130,000 / month', '¥181,000 / month', 'Japan-incorporated businesses only'],
+          ],
+        },
+        callout: {
+          kind: 'tip',
+          title: 'Transitional billing rule for accounts opened before February 2027',
+          text: 'Per Rakuten’s September 17, 2026 notice, merchants whose accounts open between February 1, 2026 and January 31, 2027 continue paying the pre-revision fee during the transitional period from February 1 to May 31, 2027, with the revised fee applying from June 1, 2027 onward. For deeper platform tactics, see our [Rakuten Ichiba guide for overseas brands](/en/faise-japan/guide/sell-on-rakuten-japan) and [Amazon Japan vs. Rakuten comparison](/en/faise-japan/guide/amazon-japan-vs-rakuten-for-overseas-brands).',
+        },
+      },
+      {
+        h2: '4. Recommended channel sequence for overseas brands entering Japan',
+        body: [
+          'The biggest mistake foreign founders make is launching on three marketplaces plus a localized Shopify site simultaneously. Each Japanese platform demands its own creative conventions, customer-service workflows, promotional calendar, and review flywheel.',
+          'Across the Japan market-entry cases we analyze—from hardware brands like [EcoFlow using Makuake as a launchpad](/en/faise-japan/guide/ecoflow-japan-success-case) to [Korean cosmetics brands scaling via Qoo10 and social proof](/en/faise-japan/guide/korean-cosme-japan-success-case)—the strongest performers sequence channels deliberately rather than spreading budget thin.',
+        ],
+        flow: {
+          caption: 'Typical 4-stage Japan e-commerce channel progression for overseas brands',
+          items: [
+            { title: '1. Validate', text: 'Makuake (for novel hardware/design) or focused Amazon/Qoo10 test' },
+            { title: '2. Capture Search', text: 'Amazon Japan with FBA, localized A+ content, and initial reviews' },
+            { title: '3. Scale Malls', text: 'Qoo10 Mega-Wari or Rakuten Ichiba once unit economics are proven' },
+            { title: '4. Own & Expand', text: 'Shopify D2C + Japanese retail distribution backed by EC sales data' },
+          ],
+        },
+        quote: 'Japanese marketplaces are not interchangeable storefronts; they are distinct stages of demand creation, search capture, and loyalty retention.',
+        steps: [
+          {
+            title: 'Step 1: Check entity & compliance constraints first',
+            text: 'If you do not have a Japanese subsidiary (KK/GK) or local distributor, Yahoo! Shopping and Rakuten’s domestic plans are off the table on day one. Start with channels that accept overseas entities (Amazon Japan, Qoo10 Japan, Shopify, or Makuake with an approved structure) while confirming product regulations such as [PSE and Giteki certification](/en/faise-japan/guide/pse-giteki-japan) or cosmetics import rules.',
+          },
+          {
+            title: 'Step 2: Match your category to shopper intent',
+            text: 'New-to-Japan gadgets, home tech, and distinctive lifestyle products often generate early proof and PR through [Makuake crowdfunding](/en/faise-japan/guide/makuake-japan-launch). Beauty, skincare, and trend-driven fashion frequently gain faster initial traction on **Qoo10 Japan** paired with Instagram/TikTok creators. Search-led everyday goods usually start on [Amazon Japan](/en/faise-japan/guide/sell-on-amazon-japan).',
+          },
+          {
+            title: 'Step 3: Solve domestic fulfillment before buying media',
+            text: 'Japanese shoppers expect fast, trackable domestic shipping and clean packaging. Using **Fulfillment by Amazon (FBA)** or a vetted Japanese 3PL reduces delivery anxiety and protects review scores far more effectively than increasing ad spend on slow cross-border shipping.',
+          },
+          {
+            title: 'Step 4: Pair your storefront with external Japanese demand',
+            text: 'No Japanese marketplace automatically hands traffic to an unknown overseas brand. Plan a coordinated launch combining [Japanese influencer marketing](/en/faise-japan/guide/influencer-marketing-japan), Instagram content, and platform-native ads so early shoppers arrive with social proof.',
+          },
+        ],
+        image: {
+          src: '/images/guide/en/japan-ecommerce-channels-comparison/ecommerce-shipping-boxes.jpg',
+          alt: 'Five plain brown cardboard shipping boxes neatly stacked on a light wooden shelf against a white brick wall',
+          caption: 'Clean domestic fulfillment, predictable delivery timelines, and Japanese-language customer support directly protect marketplace review scores.',
+          width: 1600,
+          height: 1067,
+          creditText: 'Photo: Ayrat / Pexels',
+          creditUrl: 'https://www.pexels.com/photo/photograph-of-brown-cardboard-boxes-12354555/',
+          licenseUrl: 'https://www.pexels.com/license/',
+        },
+      },
+      {
+        h2: '5. Four structural realities overseas brands often underestimate',
+        body: [
+          'Even with accurate fee tables, international teams regularly miscalculate what it takes to convert Japanese online shoppers. These four operational realities apply across every channel in the matrix.',
+        ],
+        lessons: {
+          caption: 'Core operational realities of Japan e-commerce',
+          items: [
+            {
+              title: 'Standalone D2C rarely works without trust anchors',
+              text: 'Japanese consumers hesitate to enter credit card details on an unfamiliar foreign Shopify site. Having an official Amazon Japan, Qoo10, or Makuake presence—plus Japanese-language reviews—dramatically lowers perceived risk.',
+            },
+            {
+              title: 'Page density and visual proof beat minimal copy',
+              text: 'On Rakuten, Qoo10, and Makuake especially, shoppers expect rich vertical product pages showing dimensions, materials, usage steps, comparison charts, and warranty terms in natural Japanese.',
+            },
+            {
+              title: 'Promotional calendars drive huge sales spikes',
+              text: 'Rakuten Super Sale, Qoo10 Mega-Wari, Amazon Prime Day, and Black Friday concentrate buyer attention. Inventory planning and creator seeding should be scheduled weeks ahead of those tentpole events.',
+            },
+            {
+              title: 'Japanese customer service is a conversion lever',
+              text: 'Prompt, polite Japanese responses to pre-purchase questions, shipping inquiries, and warranty claims directly influence star ratings—which in turn govern organic rank across Amazon, Rakuten, and Qoo10.',
+            },
+          ],
+        },
+      },
+      {
+        h2: '6. Pre-launch Japan e-commerce channel readiness checklist',
+        body: [
+          'Before opening a seller account or signing an agency retainer, run your product and team through this 10-point readiness check. If more than three items are unresolved, address those gaps before paying fixed monthly platform fees.',
+        ],
+        checklist: {
+          title: '10-point Japan EC & crowdfunding readiness checklist',
+          items: [
+            '**Entity & Importer of Record (IOR):** Confirm whether you will sell via an overseas entity, a Japan subsidiary, or a local partner/IOR.',
+            '**Regulatory & safety clearance:** Verify PSE/Giteki (electronics/wireless), PMDA/cosmetics importer licensing (beauty), or Food Sanitation Act labeling (food/supplements) before shipping stock.',
+            '**Landed-cost & 2027 fee model:** Include customs duty, 10% consumption tax, domestic 3PL/FBA fees, platform referral/point fees, and Rakuten’s Feb 2027 fixed fee if applicable.',
+            '**Hero SKU selection:** Focus initial launch budget on 1–5 hero SKUs with clear differentiation rather than translating a 100-SKU catalog.',
+            '**Native Japanese localization:** Translate and culturally adapt titles, search keywords, vertical infographics, packaging inserts, and warranty cards (never raw machine translation).',
+            '**Domestic fulfillment plan:** Confirm FBA prep or Japanese 3PL warehouse terms, return address in Japan, and standard 1–3 day delivery coverage.',
+            '**Payment & Tokushoho compliance:** Ensure local payment methods (credit cards, convenience store / Konbini, PayPay, carrier billing where supported) and Japanese Commercial Transactions Act disclosures are ready.',
+            '**Japanese customer support workflow:** Define response SLAs, polite Japanese templates, and defect/return handling before the first order arrives.',
+            '**External traffic & social proof plan:** Line up Japanese Instagram/TikTok/YouTube creators and platform ad budgets to seed initial reviews during launch month.',
+            '**Channel-to-retail roadmap:** Decide how early Makuake, Amazon, or Qoo10 sales data will be packaged later for Japanese offline retail buyers or distributors.',
+          ],
+        },
+        takeaways: {
+          title: 'Need a tailored channel plan for your category?',
+          items: [
+            'Faise Japan (Faise Inc., Tokyo) supports overseas brands with **Japan market-entry strategy, Amazon Japan / Rakuten / Makuake launch support, Japanese Instagram management, influencer casting and campaigns, and paid media**.',
+            'Led by founder Haruto Fukunaga (formerly Executive Director of Marketing at Katana Marketing for Immersive Fort Tokyo, and previously in sales and retail marketing at Sony), our team helps foreign brands choose the right first channel and build full-funnel demand in Japan.',
+            'Review our [Japan e-commerce market entry guide](/en/faise-japan/guide/japan-ecommerce-market-entry), explore [Faise Japan services](/en/faise-japan), or [book an intro call](/en/faise-japan#book) to discuss your category and timeline.',
+          ],
+        },
+      },
+      {
+        h2: '7. Sources and official references',
+        body: [
+          'All market statistics, fee schedules, and eligibility rules in this reference guide are compiled exclusively from official primary sources verified in December 2026. Platform terms and fees are subject to change; confirm live schedules with each platform before signing contracts.',
+        ],
+        list: [
+          'Ministry of Economy, Trade and Industry (METI), "Results of FY2025 E-Commerce Market Survey" (令和7年度電子商取引に関する市場調査, published October 21, 2026; updated November 11, 2026): https://www.meti.go.jp/press/2026/10/20261021001.html',
+          'Amazon Japan Seller Central, "Selling Plans, Shipping Fees and Cost Calculator" (official English pricing page, accessed December 2026): https://sell.amazon.co.jp/en/pricing',
+          'Rakuten Group, Inc., "Notice of New Rakuten Ichiba Initiatives and Monthly Fixed Fee (Basic Store Fee) Revision" (September 17, 2026, effective February 1, 2027): https://www.rakuten.co.jp/ec/sellinjapan/ichiba_notice_202608',
+          'Rakuten Ichiba, "Sell on Japan’s #1 Online Shopping Mall" (official overseas merchant portal, accessed December 2026): https://www.rakuten.co.jp/ec/sellonjapan/',
+          'Qoo10 Japan (eBay Japan) — Qoo10 University, "Fees / Cost" and "FAQ" (official seller fee schedule and overseas registration FAQ, accessed December 2026): https://university.qoo10.jp/cost/ and https://university.qoo10.jp/faq/',
+          'LY Corporation — Yahoo! Shopping Business, "Store Opening Introduction" and "FAQ" (official ¥10,000 monthly system fee and Japan-registered entity requirement, accessed December 2026): https://business-ec.yahoo.co.jp/shopping/introduction/ and https://business-ec.yahoo.co.jp/shopping/question/',
+          'Makuake, Inc., "Notice of Fee Revision for Project Creators" (手数料改定のお知らせ, June 21, 2024; 20% excl. tax effective July 22, 2024 applications): https://www.makuake.co.jp/4307/',
+          'Shopify, "Shopify Pricing Plans" (official pricing page, accessed December 2026): https://www.shopify.com/jp/pricing',
+          'Photography credits (all Pexels License, https://www.pexels.com/license/): Rin Gakusho (Tokyo skyline thumbnail, https://www.pexels.com/photo/cityscape-of-tokyo-20378121/), Kuma Jio (Tokyo bayfront aerial, https://www.pexels.com/photo/aerial-urban-view-of-tokyo-skyline-31416353/), and Ayrat (cardboard shipping boxes, https://www.pexels.com/photo/photograph-of-brown-cardboard-boxes-12354555/).',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Which Japanese e-commerce platform is easiest for an overseas company without a Japan subsidiary?',
+        a: 'Amazon Japan and Qoo10 Japan are the most accessible marketplaces for foreign entities without a Japanese subsidiary. Amazon Japan allows overseas registration directly (¥4,900/month excl. tax for Professional, plus category referral fees of mostly 5%–15.4%, though an Importer of Record is needed to ship inventory into FBA). Qoo10 Japan charges ¥0 monthly fixed fees and 6%–10% category commissions and accepts overseas companies directly.',
+      },
+      {
+        q: 'How much does Rakuten Ichiba cost for overseas brands in 2027?',
+        a: 'According to Rakuten Group’s September 17, 2026 notice, monthly fixed fees increase effective February 1, 2027. The Ichiba Basic Shop Open Plan—the plan available to eligible overseas merchants—rises from ¥65,000 to ¥90,000 per month (excl. tax), alongside variable system usage, payment, and point fees. Domestic plans (Ganbare! ¥34,000, Standard ¥90,000, Mega Shop ¥181,000 from Feb 2027) require a Japan-incorporated business.',
+      },
+      {
+        q: 'Is Yahoo! Shopping Japan still free to open and run?',
+        a: 'Initial store opening remains ¥0, but Yahoo! Shopping’s official business site lists a ¥10,000 monthly system usage fee after opening, plus payment processing fees (around 3% for PayPay Card/Balance), store point costs, and affiliate/campaign fees. In addition, Yahoo! Shopping’s official FAQ states that only Japan-registered legal entities can open a store.',
+      },
+      {
+        q: 'When should an overseas brand launch on Makuake instead of going straight to Amazon Japan?',
+        a: 'Makuake works best for innovative, story-driven, or new-to-Japan products—especially consumer hardware, design goods, and functional lifestyle items—where pre-order validation, PR coverage, and early Japanese reviews matter. Makuake charges ¥0 upfront and 20% (excl. tax, including payment fees) of total pre-orders, making it a strong test-marketing launchpad before moving into Amazon Japan and offline retail.',
+      },
+      {
+        q: 'Should an overseas brand launch in Japan with a standalone Shopify D2C store?',
+        a: 'Usually not as your only day-one channel. Because Japanese shoppers are cautious about buying unfamiliar foreign brands on standalone websites, most overseas brands perform better by first establishing trust and reviews on Amazon Japan, Qoo10 Japan, or Makuake, then layering in a Japanese Shopify store once branded search and repeat demand grow.',
+      },
+      {
+        q: 'How big is Japan’s B2C e-commerce market according to official government data?',
+        a: 'According to METI’s FY2025 E-Commerce Market Survey (published October 2026), Japan’s domestic B2C e-commerce market reached ¥27.6 trillion in 2025 (+5.5% YoY), with an overall merchandise EC penetration rate of 9.80%. Penetration is substantially higher in books/media (57.93%), home appliances and PCs (43.08%), and household goods and furniture (31.73%).',
+      },
+    ],
+  },
 ]
 
 export const japanGuideBySlug = (slug: string) => japanGuides.find((g) => g.slug === slug)
