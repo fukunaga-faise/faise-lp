@@ -472,8 +472,13 @@ export const final = {
   // 初回の聞き取りと簡単な見立てだけ。調査レポートを無料で渡すと読める書き方をしない
   discussTitle: 'What we can help with',
   discuss: ['Your brand’s potential in the Japanese market', 'Relevant competitors and market positioning', 'Recommended marketing channels', 'Suggested next steps for market entry or growth'],
-  note: 'We’ll reply by email within 2 business days. If it’s a good fit, we’ll arrange a free 30-minute call in English.',
 }
+// フォームの上に出す、送信後の流れ
+export const inquirySteps = [
+  { title: 'Send your message.', body: '' },
+  { title: 'We reply directly in English', body: 'within 2 business days.' },
+  { title: 'If it looks like a fit,', body: 'we schedule an online call.' },
+]
 
 export const company = [
   { k: 'Company', v: 'Faise Inc. (株式会社Faise)' },

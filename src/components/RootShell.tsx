@@ -101,10 +101,11 @@ export default function RootShell({ lang, fontClassName = '', children }: { lang
   return (
     <html lang={lang} className={`${inter.variable} ${fontClassName}`}>
       <head>
+        {/* 手元の確認やプレビューの操作が GA4 に混ざらないよう、本番のドメイン以外では送らない */}
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-8N1V5BVY4K" />
         <script
           dangerouslySetInnerHTML={{
-            __html: `window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-8N1V5BVY4K');`,
+            __html: `if(!/(^|\\.)faise-inc\\.com$/.test(location.hostname))window['ga-disable-G-8N1V5BVY4K']=true;window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-8N1V5BVY4K');`,
           }}
         />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />

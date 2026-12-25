@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import LeadForm, { contactForm } from './LeadForm'
+import LeadForm, { InquirySteps, contactForm } from './LeadForm'
 
 // 最終セクションのご相談フォーム。#book・#scan・#video-review（旧リンク）のどれから来ても同じフォームが開く。
 export default function Inquiry() {
@@ -17,7 +17,8 @@ export default function Inquiry() {
 
   return (
     <div>
-      <h3 id="contact-form-title" className="t-h3 mb-7">Tell us about your brand</h3>
+      <h3 id="contact-form-title" className="t-h3 mb-5">Tell us about your brand</h3>
+      <InquirySteps className="mb-7" />
       {plan && (
         <p className="mb-7 flex items-center justify-between gap-4 border-l-4 border-accent bg-white px-4 py-2 text-[15px]">
           <span>You’re asking about: <strong className="font-semibold">{plan}</strong></span>
