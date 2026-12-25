@@ -79,7 +79,7 @@ export const partner = {
   audience: 'Whether you’re entering Japan for the first time or looking to accelerate your existing business, we help you take the next step.',
   steps: [
     { id: 'strategy', title: 'Market Entry Strategy', body: 'Identify the right opportunities in Japan through market research, competitive analysis, positioning and go-to-market strategy.' },
-    { id: 'creators', title: 'Influencer & Content Marketing', body: 'Build local demand through Japanese creators, localized content, creative production and social media marketing.' },
+    { id: 'brand', title: 'Brand Marketing & Communications', body: 'Build brand awareness and connect with Japanese consumers through localized campaigns, creative content, social media, PR and influencer marketing.' },
     { id: 'growth', title: 'Launch & Growth Execution', body: 'Turn awareness into sales through paid media, e-commerce and continuous performance optimization.' },
   ],
 }

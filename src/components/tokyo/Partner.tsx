@@ -8,7 +8,7 @@ import { Button, keepHyphens, wrap } from './ui'
 // 文言と数字は faise-tokyo.ts、写真は tokyo-photos.ts の stepPhotos を差し替える。
 const icons: Record<string, ReactNode> = {
   strategy: <><circle cx="14" cy="14" r="10" /><path d="m21.5 21.5 7.5 7.5M9.5 17.5v-3M14 17.5v-7M18.5 17.5V13" /></>,
-  creators: <><circle cx="16" cy="11" r="4.5" /><path d="M7.5 27v-1.5a8.5 8.5 0 0 1 17 0V27M8.5 14.5a3.5 3.5 0 1 1 1-6.6M23.5 14.5a3.5 3.5 0 1 0-1-6.6M1.5 24v-.5a6 6 0 0 1 4.5-5.8M30.5 24v-.5a6 6 0 0 0-4.5-5.8" /></>,
+  brand: <><path d="M4 12.5h5.5L22 6v19L9.5 18.5H4a1.5 1.5 0 0 1-1.5-1.5v-3A1.5 1.5 0 0 1 4 12.5ZM9.5 12.5v6M6.5 18.5l2 8.5h3.7l-1.7-7.9M25.3 12.2a4.5 4.5 0 0 1 0 6.6M27.8 9a9 9 0 0 1 0 13" /></>,
   growth: <><path d="M2.5 4.5h4l4 16h14l4-11.5H7.8" /><circle cx="12.5" cy="26" r="2.2" /><circle cx="22.5" cy="26" r="2.2" /></>,
 }
 
