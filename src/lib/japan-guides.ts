@@ -1837,7 +1837,7 @@ export const japanGuides: Guide[] = [
       { q: 'Do we need a Japanese company to sell in Japan?', a: 'Not to start. Overseas companies can sell on Japanese marketplaces from abroad — Rakuten describes a direct route without a Japanese entity for eligible countries — and a Japanese partner can handle import, certification and sales. A subsidiary makes sense once volume justifies fixed costs.' },
       { q: 'What does it cost to set up a company in Japan?', a: 'JETRO’s model for a two-person base puts company establishment and related filings at about US$6,200 for a subsidiary and about US$4,500 for a branch, before capital, office, hiring, visas and housing. The registration and license tax alone has a minimum of ¥150,000 for a kabushiki kaisha and ¥60,000 for a godo kaisha.' },
       { q: 'How much does a marketing agency in Japan cost?', a: 'It depends on the agency type, the channels and the scope. Agencies charge retainers, project fees, a share of ad spend, performance fees or a mix, and some partners take an exclusive license and earn from product sales instead. Ask for a proposal that lists every cost line before you sign.' },
-      { q: 'How much does Faise Japan charge?', a: 'It depends on your goals, market readiness and scope of work. We offer a 3-Month Japan Growth Plan and project-based requests. We confirm the scope and cost in a written proposal before you commit. Media spend, creator fees and other external costs are quoted separately.' },
+      { q: 'How much does Faise Japan charge?', a: 'It depends on your goals, market readiness and scope of work. We offer a 3-Month Japan Growth Plan and project-based services. We confirm the scope and cost in a written proposal before you commit. Media spend, creator fees and other external costs are quoted separately.' },
     ],
   },
   {
@@ -6661,8 +6661,8 @@ export const japanGuides: Guide[] = [
           'There are two ways overseas brands work with us:',
         ],
         list: [
-          '**3-Month Japan Growth Plan:** One team runs your Japan launch end to end. Month 1 is set-up, month 2 is the launch and month 3 is scaling, across creators, localization, PR and ads.',
-          '**Project-based requests:** A single service, scoped and quoted per project, such as a creator campaign, a Japanese product page, a press release or a crowdfunding launch.',
+          '**3-Month Japan Growth Plan:** One team plans and runs your marketing in Japan. Month 1 is strategy and set-up, month 2 is execution and month 3 is optimization. The mix depends on your stage, goals and budget.',
+          '**Project-Based Services:** A single service, scoped and quoted per project, such as a creator campaign, a Japanese product page, a press release or a crowdfunding launch.',
         ],
         callout: {
           kind: 'point',

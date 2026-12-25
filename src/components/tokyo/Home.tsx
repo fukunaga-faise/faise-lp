@@ -2,7 +2,7 @@ import type { CSSProperties } from 'react'
 import type { Metadata } from 'next'
 import Image, { getImageProps } from 'next/image'
 import {
-  AGENCY_PATH, BOOK_HREF, BRAND, BRAND_LINE, CTA, IMG, LP_PATH,
+  AGENCY_PATH, BOOK_HREF, BRAND, BRAND_LINE, CTA, IMG, LP_PATH, SERVICES_PATH,
   agencyTeaser, capabilities, clients, ENTRY_NOTE, faq, final, founder, founderExperience, founderVideo, hero, lpMeta,
   plans, ways, workItem, type Work,
 } from '@/lib/faise-tokyo'
@@ -174,7 +174,7 @@ function FounderSection() {
   )
 }
 
-// ---- 提供内容：カラー写真つきの3列×2段。クリエイティブと EC は実際の制作物、ほかは仕事の場面のイメージ写真
+// ---- 提供内容：カラー写真つきの4列×2段（7件と、一覧ページへのリンク）。クリエイティブと EC は実際の制作物、ほかは仕事の場面のイメージ写真
 const visuals: Record<string, { photo?: Photo; work?: string; pos?: string }> = {
   strategy: { photo: photos.desk },
   creators: { photo: photos.creator },
@@ -182,6 +182,7 @@ const visuals: Record<string, { photo?: Photo; work?: string; pos?: string }> = 
   creative: { work: 'ads-crop' },
   ecommerce: { work: 'store-list', pos: 'object-center sm:object-left' },
   social: { photo: photos.social },
+  launch: { photo: photos.earbuds },
 }
 // サービスの写真（一覧ページと共用）
 export function ServiceVisual({ id, className = '', sizes }: { id: string; className?: string; sizes: string }) {
@@ -194,10 +195,10 @@ function ServicesSection() {
     <section id="services" className={`bg-white ${pad}`}>
       <div className={wrap}>
         <Head jp="サービス">Services</Head>
-        <ul className="mt-8 grid gap-x-6 gap-y-6 sm:grid-cols-2 sm:gap-y-10 md:mt-10 lg:grid-cols-3">
+        <ul className="mt-8 grid gap-x-6 gap-y-6 sm:grid-cols-2 sm:gap-y-10 md:mt-10 lg:grid-cols-4">
           {capabilities.map((c) => (
             <li key={c.id} className="grid grid-cols-[112px_1fr] items-start gap-x-4 sm:block">
-              <ServiceVisual id={c.id} className="aspect-square sm:aspect-[16/10]" sizes="(min-width: 1024px) 32vw, (min-width: 640px) 48vw, 112px" />
+              <ServiceVisual id={c.id} className="aspect-square sm:aspect-[16/10]" sizes="(min-width: 1024px) 24vw, (min-width: 640px) 48vw, 112px" />
               <div>
                 <h3 className="text-[20px] font-bold leading-[1.15] tracking-[-0.025em] sm:mt-4 md:text-[23px]">
                   <TrackedAnchor href={c.href} ctaId={`cap_${c.id}`} ctaText={c.title} placement="capabilities" className="underline-offset-4 hover:text-accent-deep hover:underline">{c.title}</TrackedAnchor>
@@ -209,6 +210,10 @@ function ServicesSection() {
               </div>
             </li>
           ))}
+          <li className="sm:self-end">
+            <p className="max-w-[16em] text-[17px] leading-[1.45] text-mute">See what each service includes and the results behind it.</p>
+            <TextLink href={SERVICES_PATH} id="cap_all" placement="capabilities" className="mt-2">All services in detail</TextLink>
+          </li>
         </ul>
       </div>
     </section>
@@ -216,7 +221,7 @@ function ServicesSection() {
 }
 
 // ---- 契約の形：写真と文章の一覧。金額は出さない（目安は FAQ の1問だけ）
-export function WaysSection() {
+export function WaysSection({ bookHref = BOOK_HREF }: { bookHref?: string }) {
   return (
     <section id="how-we-work" className={`bg-white ${pad} ${backdropHost}`}>
       <Backdrop name="pine" className="right-0 top-0 w-[110%] opacity-20 md:w-[62%] md:opacity-30" />
@@ -233,16 +238,16 @@ export function WaysSection() {
             {plans.map((p, i) => (
               <li key={p.id} id={p.id} data-anchor className="relative grid gap-x-8 border-b border-ink py-6 sm:grid-cols-[1fr_1.1fr] md:py-7">
                 {p.aliases.map((a) => <span key={a} id={a} data-anchor aria-hidden="true" className="absolute top-0" />)}
-                <div>
+                <div className={p.includes.length > 4 ? 'sm:col-span-2' : ''}>
                   <h3 className="font-head text-[clamp(26px,2.3vw,34px)] leading-[1.02]">
                     <span className="mr-3 text-accent-deep">{pad2(i + 1)}</span>{p.name}
                   </h3>
                   {p.badge && <p className="mt-3 inline-block border border-ink px-2.5 py-1 text-[14px] font-semibold leading-none">{p.badge}</p>}
-                  <p className="mt-3 max-w-[22em] text-[17px] leading-[1.45] text-mute">{p.forWho}</p>
-                  {p.services && <p className="mt-3 max-w-[22em] text-[16px] leading-[1.45]"><span className="text-mute">Included: </span>{p.services.join(', ')}</p>}
+                  <p className={`mt-3 text-[17px] leading-[1.45] text-mute ${p.includes.length > 4 ? 'max-w-[34em]' : 'max-w-[22em]'}`}>{p.forWho}</p>
+                  {p.note && <p className="mt-3 max-w-[24em] text-[16px] leading-[1.45]">{p.note}</p>}
                 </div>
-                <div className="mt-3 sm:mt-0">
-                  <ul className="space-y-3 text-[16px] leading-[1.45]">
+                <div className={p.includes.length > 4 ? 'mt-4 sm:col-span-2 sm:mt-5' : 'mt-3 sm:mt-0'}>
+                  <ul className={`text-[16px] leading-[1.45] ${p.includes.length > 4 ? 'grid gap-x-8 gap-y-3 sm:grid-cols-2' : 'space-y-3'}`}>
                     {p.includes.map((t) => (
                       <li key={t.title}>
                         <p className="font-semibold">{t.label && <span className="mr-2 text-accent-deep">{t.label}</span>}{t.title}</p>
@@ -250,7 +255,7 @@ export function WaysSection() {
                       </li>
                     ))}
                   </ul>
-                  <TrackedAnchor href={BOOK_HREF} ctaId={`plan_${p.id}`} ctaText={p.cta} placement="ways" lpEvent="pricing_cta_click" plan={p.name} className="mt-2 inline-flex min-h-[44px] items-center gap-2 text-[17px] font-semibold tracking-[-0.02em] text-accent-deep underline decoration-accent/40 underline-offset-[6px] hover:decoration-accent">{p.cta} <span aria-hidden="true">↗</span></TrackedAnchor>
+                  <TrackedAnchor href={bookHref} ctaId={`plan_${p.id}`} ctaText={p.cta} placement="ways" lpEvent="pricing_cta_click" plan={p.name} className="mt-2 inline-flex min-h-[44px] items-center gap-2 text-[17px] font-semibold tracking-[-0.02em] text-accent-deep underline decoration-accent/40 underline-offset-[6px] hover:decoration-accent">{p.cta} <span aria-hidden="true">↗</span></TrackedAnchor>
                 </div>
               </li>
             ))}

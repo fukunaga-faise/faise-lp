@@ -20,6 +20,7 @@ export const photos = {
   social: { src: '/images/tokyo/social-luxora.webp', alt: 'Illustration of a Luxora social media profile on a phone, next to Instagram, TikTok, YouTube and X icons', pos: 'object-[33%_50%] sm:object-center' },
   power: { src: P('scene-power'), alt: 'A man filming friends at a campsite at dusk', pos: 'object-[50%_60%]' },
   gadget: { src: P('scene-gadget'), alt: 'Two travellers talking at a small coffee shop in Tokyo', pos: 'object-[60%_40%]' },
+  earbuds: { src: '/images/tokyo/ai-earbuds.webp', alt: 'Wireless translation earbuds in their charging case, next to a phone with a Japanese app screen', pos: 'object-[35%_50%]' },
 } satisfies Record<string, Photo>
 
 // 事例ページの「The situation in Japan」に添えるイメージ写真。注記を必ず出す

@@ -23,6 +23,7 @@ export const CTA = {
   contact: 'Get in Touch',
   send: 'Send Message', // フォームの送信ボタン
   client: 'Discuss Your Client Project', // 代理店ページ
+  strategy: 'Discuss Your Japan Strategy', // サービス一覧ページの冒頭（同じページのフォームへ進む）
   explore: 'Explore our work',
 }
 
@@ -182,7 +183,7 @@ export type CaseStudy = {
   links?: { label: string; href: string }[]
 }
 const S = {
-  ecom: { label: 'Localization & conversion', href: `${SERVICES_PATH}/japanese-localization` },
+  ecom: { label: 'E-commerce & localization', href: `${SERVICES_PATH}/japanese-localization` },
   paid: { label: 'Paid media', href: `${SERVICES_PATH}/japan-ads-management` },
   creators: { label: 'Creator & influencer marketing', href: INFLUENCER_PATH },
   social: { label: 'Social media management', href: `${SERVICES_PATH}#social` },
@@ -386,13 +387,15 @@ export const founderExperience = {
 
 // ---- 提供内容
 export type Capability = { num: string; id: string; title: string; body: string; href: string; result?: { text: string; href: string } }
+// トップと3分資料に出す短い一覧。詳しい中身（すること・実績・リンク）はサービス一覧ページの serviceSections（tokyo-pages.ts）に置く
 export const capabilities: Capability[] = [
-  { num: '01', id: 'strategy', title: 'Japan Growth Strategy', body: 'Market positioning, competitor research, channel selection, and growth planning.', href: `${SERVICES_PATH}#strategy` },
-  { num: '02', id: 'creators', title: 'Creator & Influencer Marketing', body: 'Creator sourcing, casting, negotiation, campaign management, and content licensing coordination.', href: INFLUENCER_PATH, result: { text: '50M+ views', href: casePath('power-station') } },
-  { num: '03', id: 'paid-media', title: 'Paid Media', body: 'Meta, Google, TikTok, and performance optimization based on the agreed channel scope.', href: `${SERVICES_PATH}/japan-ads-management`, result: { text: '28% lower CPA', href: casePath('power-station') } },
-  { num: '04', id: 'creative', title: 'Creative Production', body: 'Japanese-first concepts, short-form video, UGC, photography, and advertising creatives.', href: `${SERVICES_PATH}/japan-ads-management`, result: { text: '100M+ views on 7 Reels', href: casePath('k-beauty-viral-reels') } },
-  { num: '05', id: 'ecommerce', title: 'Localization & Conversion', body: 'Product pages, landing pages, localization, and conversion rate optimization.', href: `${SERVICES_PATH}/japanese-localization`, result: { text: '10× monthly sales, 4.66× conversion', href: casePath('luxora') } },
-  { num: '06', id: 'social', title: 'Social Media Management', body: 'Content strategy, production, publishing, and performance reporting.', href: `${SERVICES_PATH}#social` },
+  { num: '01', id: 'strategy', title: 'Market Strategy', body: 'Market research, positioning, channel selection and a go-to-market plan for Japan.', href: `${SERVICES_PATH}#strategy` },
+  { num: '02', id: 'creators', title: 'Influencer Marketing', body: 'Creator casting, gifting, ambassadors, campaign management and content licensing.', href: INFLUENCER_PATH, result: { text: '50M+ views', href: casePath('power-station') } },
+  { num: '03', id: 'paid-media', title: 'Paid Media', body: 'Meta, Google and TikTok campaigns, tested and optimized for CPA and ROAS.', href: `${SERVICES_PATH}/japan-ads-management`, result: { text: '28% lower CPA', href: casePath('power-station') } },
+  { num: '04', id: 'creative', title: 'Creative Production', body: 'Japanese-first concepts, short-form video, UGC, photography and ad creatives.', href: `${SERVICES_PATH}#creative`, result: { text: '100M+ views on 7 Reels', href: casePath('k-beauty-viral-reels') } },
+  { num: '05', id: 'ecommerce', title: 'E-commerce & Localization', body: 'Stores, product pages and landing pages in Japanese, improved for conversion.', href: `${SERVICES_PATH}/japanese-localization`, result: { text: '10× monthly sales', href: casePath('luxora') } },
+  { num: '06', id: 'social', title: 'Social Media', body: 'Content planning, production, publishing and reporting for your Japanese accounts.', href: `${SERVICES_PATH}#social`, result: { text: 'About 4× the Japanese patients', href: casePath('seoul-clinic-japanese-patients') } },
+  { num: '07', id: 'launch', title: 'PR & Product Launch', body: 'Makuake campaigns, press releases and the marketing that follows the launch.', href: `${SERVICES_PATH}/japan-pr-crowdfunding`, result: { text: '¥32.4M raised on Makuake', href: casePath('translation-earbuds') } },
 ]
 
 export const model = {
@@ -409,27 +412,30 @@ export const ENTRY_NOTE = 'We run the marketing and demand testing from start to
 
 // ---- 契約の形。金額はサイトのどこにも書かない（2026-12-24 に FAQ の目安も削除）
 // aliases は以前のプラン名のリンク（#sprint など）を壊さないための別名
-export type Plan = { id: string; name: string; badge?: string; forWho: string; services?: string[]; includes: { label?: string; title: string; body: string }[]; cta: string; aliases: string[] }
+export type Plan = { id: string; name: string; badge?: string; forWho: string; note?: string; includes: { label?: string; title: string; body: string }[]; cta: string; aliases: string[] }
 export const plans: Plan[] = [
   {
     id: 'growth-plan', aliases: ['growth-team', 'growth-lead', 'partnership'], name: '3-Month Japan Growth Plan', badge: 'Recommended',
-    forWho: 'Start with a small test or pre-sale, then scale what works. For brands entering Japan and brands already selling here. One team plans and runs creators, localization, PR and ads together over three months.',
-    services: ['Influencer & Creators', 'Localization', 'Press & PR', 'Performance'],
+    forWho: 'A flexible 90-day marketing program tailored to your brand’s stage in Japan. Whether you’re entering the market or scaling an existing business, we identify the right priorities, execute locally and optimize based on real results.',
+    note: 'No two plans are the same. What we do each month depends on where you are in Japan, your goals and your budget.',
     includes: [
-      { label: 'Month 1', title: 'Set up', body: 'Market and competitor research. Japanese site and social accounts localized, or improved if you already have them. Creators selected.' },
-      { label: 'Month 2', title: 'Launch', body: 'Creator posts go live. Social media running. Press release out.' },
-      { label: 'Month 3', title: 'Scale', body: 'Best creator content turned into ads. Weekly optimization and a full report.' },
+      { label: 'Month 1', title: 'Strategy & Setup', body: 'Market research, competitor analysis, performance assessment and marketing planning.' },
+      { label: 'Month 2', title: 'Execution', body: 'Launch the most relevant marketing initiatives across creators, creative, paid media, PR and e-commerce.' },
+      { label: 'Month 3', title: 'Optimization & Growth', body: 'Analyze performance, improve conversion and scale the initiatives that demonstrate the strongest results.' },
     ],
     cta: CTA.contact,
   },
   {
-    id: 'projects', aliases: ['sprint'], name: 'Project-based requests',
-    forWho: 'Need one thing done? Book a single service, scoped and quoted per project.',
+    id: 'projects', aliases: ['sprint'], name: 'Project-Based Services',
+    forWho: 'Need one thing done? Book any of our services on its own, scoped and quoted per project.',
     includes: [
-      { title: 'Influencer & Creators', body: 'A casting campaign for one launch or season' },
-      { title: 'Localization', body: 'A Japanese website, product page or social account' },
-      { title: 'Press & PR', body: 'A press release or a crowdfunding launch' },
-      { title: 'Performance', body: 'Ad creatives shot in-house, or ad management' },
+      { title: 'Market strategy', body: 'Research, competitor analysis or a go-to-market plan' },
+      { title: 'Influencer marketing', body: 'A casting campaign for one launch or season' },
+      { title: 'Paid media', body: 'Campaign setup and ad management' },
+      { title: 'Creative production', body: 'Short-form videos, ad creatives or product photos' },
+      { title: 'E-commerce & localization', body: 'A Japanese store, product page or landing page' },
+      { title: 'Social media', body: 'A Japanese account, planned and run for you' },
+      { title: 'PR & product launch', body: 'A press release or a crowdfunding launch' },
     ],
     cta: CTA.contact,
   },
@@ -453,7 +459,7 @@ export const faq = [
   { q: 'Can you work with our existing Shopify or Amazon Japan store?', a: 'Yes. We can start with the store you already have. We review its traffic, pages and ads first, then decide with you what to fix before spending more on acquisition.' },
   { q: 'Do we need to speak Japanese?', a: 'No. Calls, messages and reports are in English. The work itself, from creator briefs to product pages, is done in Japanese.' },
   { q: 'Who will manage our account?', a: 'Haruto Fukunaga, our founder, leads your strategy and is your direct contact. A team in Tokyo handles creators, creative, media and e-commerce.' },
-  { q: 'How much does it cost to work with Faise?', a: 'Our pricing depends on your goals, market readiness, and the scope of work. We offer a 3-Month Japan Growth Plan and project-based requests. We confirm the scope and cost in a written proposal before you commit. Media spend, creator fees and other external costs are quoted separately.' },
+  { q: 'How much does it cost to work with Faise?', a: 'Our pricing depends on your goals, market readiness, and the scope of work. We offer a 3-Month Japan Growth Plan and project-based services. We confirm the scope and cost in a written proposal before you commit. Media spend, creator fees and other external costs are quoted separately.' },
   { q: 'Are creator fees and advertising costs included?', a: 'No. They are quoted separately, along with product samples, shipping and substantial production costs, so you can see what goes to us and what goes into the market.' },
   { q: 'Can we start with a one-time project?', a: 'Yes. You can book a single service, such as a creator campaign, a Japanese product page, a press release or ad management. Each project is scoped and quoted on its own.' },
   { q: 'How soon can we launch our first campaign?', a: 'We plan the first tests within the first 30 days. Timing depends on account access, product samples, approvals and any product claims that need checking.' },
@@ -477,7 +483,7 @@ export const final = {
 export const inquirySteps = [
   { title: 'Send your message.', body: '' },
   { title: 'We reply directly in English', body: 'within 2 business days.' },
-  { title: 'If it looks like a fit,', body: 'we schedule an online call.' },
+  { title: 'If we can help,', body: 'we’ll arrange an online meeting to discuss your goals.' },
 ]
 
 export const company = [

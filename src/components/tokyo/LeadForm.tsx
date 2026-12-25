@@ -37,7 +37,7 @@ const CONSULT: Field[] = [
   EMAIL,
   { name: 'website', label: 'Company website', type: 'url', autoComplete: 'url', placeholder: 'brand.com' },
   { name: 'japan_status', label: 'Where are you in Japan today?', type: 'select', options: ['Not yet in Japan', 'Selling on Amazon or other online stores', 'Working with a distributor', 'Other'] },
-  { name: 'japan_budget', label: 'Budget for your first 3 months in Japan', type: 'select', options: ['Under $10,000', '$10,000–$25,000', '$25,000–$50,000', 'Over $50,000', 'Not sure yet'], hint: 'Including our fee, creators and ads. A rough idea is fine.' },
+  { name: 'japan_budget', label: 'Estimated marketing budget', type: 'select', options: ['Under $10,000', '$10,000–$25,000', '$25,000–$50,000', 'Over $50,000', 'Not sure yet'], hint: 'For one project or your first three months, including our fee, creators and ads. A rough idea is fine.' },
   { name: 'challenge', label: 'How can we help?', type: 'textarea', placeholder: 'Tell us about your brand and what you’d like to do in Japan.' },
 ]
 export const contactForm: FormDef = {

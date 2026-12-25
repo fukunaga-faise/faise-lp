@@ -1,11 +1,95 @@
-import SubPage, { Block, LinkRows, subPageMetadata } from '@/components/tokyo/SubPage'
+import Image from 'next/image'
+import SubPage, { Block, faqLd, subPageMetadata } from '@/components/tokyo/SubPage'
 import { ServiceVisual, WaysSection } from '@/components/tokyo/Home'
-import { TextLink, wrap } from '@/components/tokyo/ui'
-import { capabilities, plans } from '@/lib/faise-tokyo'
-import { pages, serviceLinks } from '@/lib/tokyo-pages'
+import { Button, FaqRows, TextLink, keepHyphens, wrap } from '@/components/tokyo/ui'
+import TrackedAnchor from '@/components/TrackedAnchor'
+import { CTA, capabilities, plans, workItem } from '@/lib/faise-tokyo'
+import { pages, serviceSections, servicesFaq, servicesIntro, type ServiceSection } from '@/lib/tokyo-pages'
 import { ORG_ID, SITE_URL } from '@/lib/site'
 
+// サービス一覧：トップはブランドと実績、このページは「何を頼めるか」を具体的に見せる。文言は tokyo-pages.ts の serviceSections
 export const metadata = subPageMetadata(pages.services)
+
+const BOOK = '#book' // このページの問い合わせボタンは、トップへ移らず同じページのフォームへ進む
+const num = (i: number) => String(i + 1).padStart(2, '0')
+const SIZES = '(min-width: 1024px) 58vw, 100vw'
+
+// 制作とSNSは実際の制作物・投稿を見せる。ほかは1枚の写真
+function Visual({ id }: { id: string }) {
+  if (id === 'creative') {
+    const ads = workItem('ads')
+    const reels = ['reel-2', 'reel-3'].map(workItem)
+    return (
+      <div className="grid grid-cols-2 gap-2 md:gap-3">
+        {ads && <Image src={ads.img} alt={ads.alt} width={ads.w} height={ads.h} sizes={SIZES} className="col-span-2 h-auto w-full" />}
+        {reels.map((r) => r && (
+          <div key={r.key} className="relative aspect-square overflow-hidden bg-sand">
+            <Image src={r.img} alt={r.alt} fill sizes="(min-width: 768px) 29vw, 50vw" className="object-cover object-[50%_72%]" />
+          </div>
+        ))}
+      </div>
+    )
+  }
+  if (id === 'social') {
+    return (
+      <div className="grid grid-cols-[1.2fr_1fr] gap-2 md:gap-3">
+        <ServiceVisual id={id} sizes={SIZES} className="h-full" />
+        <div className="relative aspect-[345/483] md:max-lg:aspect-square overflow-hidden bg-sand">
+          <Image src="/images/tokyo/rappoel-post.webp" alt="A Japanese creator’s video about visiting Rappoel Clinic, with captions in Japanese" fill sizes="(min-width: 768px) 27vw, 46vw" className="object-cover" />
+        </div>
+      </div>
+    )
+  }
+  // 画面の見本（EC・広告）は切らない比率のまま、写真は PC で文章の高さに合わせて伸ばす
+  const shape = id === 'ecommerce' ? 'aspect-[16/9] lg:aspect-[4/3]' : id === 'paid-media' ? 'aspect-[4/3] md:max-lg:aspect-[16/9]' : 'aspect-[4/3] md:max-lg:aspect-[16/9] lg:aspect-auto lg:h-full'
+  return <ServiceVisual id={id} sizes={SIZES} className={shape} />
+}
+
+function Section({ s, i }: { s: ServiceSection; i: number }) {
+  const flip = i % 2 === 1
+  return (
+    <section id={s.id} aria-labelledby={`${s.id}-title`} className="grid gap-x-16 gap-y-6 md:gap-y-8 lg:grid-cols-12 lg:items-center">
+      <div className={`lg:col-span-7 ${flip ? 'lg:order-2' : ''} ${['strategy', 'creators', 'launch'].includes(s.id) ? 'lg:self-stretch' : ''}`}><Visual id={s.id} /></div>
+      {/* タブレットは画像の下に文章を2列で流す */}
+      <div className="gap-10 md:columns-2 lg:col-span-5 lg:columns-1">
+        <div className="break-inside-avoid">
+        <h2 id={`${s.id}-title`} className="font-head text-[clamp(32px,3.3vw,50px)] leading-[1]">
+          <span className="mb-2 block text-[20px] leading-none text-accent-deep md:text-[22px]">{num(i)}</span>
+          {keepHyphens(s.title)}
+        </h2>
+        <p className="mt-4 max-w-[32em] text-[17px] leading-[1.5] text-mute md:text-[18px]">{keepHyphens(s.body)}</p>
+        </div>
+        <div className="break-inside-avoid">
+        <h3 className="mt-5 md:max-lg:mt-6 text-[16px] font-semibold">What we do</h3>
+        <ul className="mt-2 space-y-1.5 text-[16px] leading-[1.45]">
+          {s.does.map((d) => (
+            <li key={d} className="relative pl-5 before:absolute before:left-0 before:top-[0.6em] before:h-[6px] before:w-[6px] before:bg-accent">{keepHyphens(d)}</li>
+          ))}
+        </ul>
+        </div>
+        <div className="break-inside-avoid">
+        {s.bestFor && <p className="mt-5 text-[16px] leading-[1.5]"><span className="font-semibold">Best for: </span><span className="text-mute">{s.bestFor}</span></p>}
+        {s.note && <p className="mt-5 max-w-[32em] text-[16px] font-semibold leading-[1.45]">{s.note}</p>}
+        {s.proof && (
+          <ul className="mt-5 grid grid-cols-2 gap-x-6 border-t border-line pt-5">
+            {s.proof.map((x) => (
+              <li key={x.value} className={s.proof!.length === 1 ? 'col-span-2' : ''}>
+                <TrackedAnchor href={x.href} ctaId={`svc_result_${s.id}`} ctaText={`${x.value} ${x.label}`} placement="services" className="group block">
+                  <span className="t-num block text-[clamp(34px,3vw,46px)] text-accent-deep">{x.value}</span>
+                  <span className="mt-1.5 block text-[15px] leading-[1.4] text-mute underline decoration-ink/25 underline-offset-4 group-hover:decoration-accent">{x.label}</span>
+                </TrackedAnchor>
+              </li>
+            ))}
+          </ul>
+        )}
+        <ul className="mt-3">
+          {s.links.map((l) => <li key={l.href}><TextLink href={l.href} id={`svc_${s.id}`} placement="services">{l.label}</TextLink></li>)}
+        </ul>
+        </div>
+      </div>
+    </section>
+  )
+}
 
 export default function Page() {
   const url = `${SITE_URL}${pages.services.path}`
@@ -15,40 +99,48 @@ export default function Page() {
       hasOfferCatalog: {
         '@type': 'OfferCatalog', name: 'Japan marketing services',
         itemListElement: [
-          ...capabilities.map((c) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: c.title, description: c.body } })),
+          ...serviceSections.map((s) => ({ '@type': 'Offer', url: `${url}#${s.id}`, itemOffered: { '@type': 'Service', name: s.title, description: `${s.body} Includes: ${s.does.join('; ')}.` } })),
           ...plans.map((p) => ({ '@type': 'Offer', name: p.name, description: p.forWho })),
         ],
       },
     },
+    faqLd(url, servicesFaq),
   ]
   return (
-    <SubPage page={pages.services} ld={ld} lead="One team in Tokyo for strategy, creators, paid media, creative, e-commerce and social. We plan and run them together, so your ads, creators and store say the same thing.">
-      <section className="bg-white py-14 md:py-24">
+    <SubPage
+      page={pages.services}
+      ld={ld}
+      lead={servicesIntro.lead}
+      bookHref={BOOK}
+      heroExtra={
+        <>
+          <p className="mt-4 max-w-[42em] text-[17px] leading-[1.55] text-mute">{servicesIntro.support}</p>
+          <Button href={BOOK} id="services_hero" placement="services_hero" arrow className="mt-8 w-full sm:w-auto">{CTA.strategy}</Button>
+        </>
+      }
+    >
+      <nav aria-label="Services on this page" className="bg-white">
         <div className={wrap}>
-          <ul className="space-y-16 md:space-y-28">
+          <ul className="grid grid-cols-2 gap-x-5 border-b border-ink sm:grid-cols-4 xl:grid-cols-7">
             {capabilities.map((c, i) => (
-              <li key={c.id} id={c.id} data-anchor className="grid gap-x-12 gap-y-7 md:grid-cols-12 md:items-end">
-                <ServiceVisual
-                  id={c.id}
-                  sizes="(min-width: 768px) 58vw, 100vw"
-                  className={i % 2 ? 'aspect-[4/3] md:order-2 md:col-span-6 md:col-start-7' : 'aspect-[4/3] md:col-span-7 md:aspect-[3/2]'}
-                />
-                <div className={i % 2 ? 'md:order-1 md:col-span-5 md:row-start-1' : 'md:col-span-5'}>
-                  <h2 className="font-head text-[clamp(32px,3.7vw,58px)] leading-[0.98]">{c.title}</h2>
-                  <p className="mt-5 max-w-[30em] text-[18px] leading-[1.6] text-mute">{c.body}</p>
-                  <div className="mt-3 flex flex-wrap gap-x-8">
-                    {!c.href.includes('#') && <TextLink href={c.href} id={`svc_${c.id}`} placement="services">How it works</TextLink>}
-                    {c.result && <TextLink href={c.result.href} id={`svc_result_${c.id}`} placement="services">{`Case: ${c.result.text}`}</TextLink>}
-                  </div>
-                </div>
+              <li key={c.id} className="border-t border-line last:col-span-2 sm:last:col-span-1 xl:border-t-0">
+                <TrackedAnchor href={`#${c.id}`} ctaId={`svc_nav_${c.id}`} ctaText={c.title} placement="services_nav" className="group flex h-full min-h-[60px] items-center justify-between gap-2 py-3 text-[15px] font-semibold leading-[1.25] tracking-[-0.015em] hover:text-accent-deep xl:min-h-[84px] xl:items-start xl:pt-4">
+                  <span><span className="mr-1.5 text-accent-deep xl:mb-1 xl:block">{num(i)}</span>{keepHyphens(c.title)}</span>
+                  <span aria-hidden="true" className="transition-transform group-hover:translate-y-1 xl:mt-[22px] motion-reduce:transform-none">↓</span>
+                </TrackedAnchor>
               </li>
             ))}
           </ul>
         </div>
-      </section>
-      <WaysSection />
-      <Block title="Each service in detail" tint>
-        <LinkRows items={serviceLinks} />
+      </nav>
+      <div className="bg-white py-12 md:py-20">
+        <div className={`${wrap} space-y-16 md:space-y-24`}>
+          {serviceSections.map((s, i) => <Section key={s.id} s={s} i={i} />)}
+        </div>
+      </div>
+      <WaysSection bookHref={BOOK} />
+      <Block id="faq" title="Questions about our services" tint>
+        <FaqRows items={servicesFaq} />
       </Block>
     </SubPage>
   )

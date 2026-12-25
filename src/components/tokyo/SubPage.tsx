@@ -78,7 +78,7 @@ function CaseHero({ crumbs, h1, lead, extra, media }: { crumbs: { name: string; 
   )
 }
 
-export default function SubPage({ page: p, lead, ld = [], pageType = 'WebPage', cta = true, heroExtra, hero, children }: { page: PageMeta; lead?: string; ld?: Record<string, unknown>[]; pageType?: string; cta?: boolean; heroExtra?: ReactNode; hero?: ReactNode; children: ReactNode }) {
+export default function SubPage({ page: p, lead, ld = [], pageType = 'WebPage', cta = true, heroExtra, hero, bookHref, children }: { bookHref?: string; page: PageMeta; lead?: string; ld?: Record<string, unknown>[]; pageType?: string; cta?: boolean; heroExtra?: ReactNode; hero?: ReactNode; children: ReactNode }) {
   const url = `${SITE_URL}${p.path}`
   const crumbs = [{ name: BRAND, path: LP_PATH }, ...(p.parent ? [p.parent] : []), { name: p.crumb, path: p.path }]
   const photo = heroPhoto[p.path]
@@ -93,7 +93,7 @@ export default function SubPage({ page: p, lead, ld = [], pageType = 'WebPage', 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(graph) }} />
-      <Header />
+      <Header bookHref={bookHref} />
       <main id="main" className="bg-white text-ink">
         {hero ? <CaseHero crumbs={crumbs} h1={p.h1} lead={lead} extra={heroExtra} media={hero} /> : <header className={`bg-paper pt-[96px] md:pt-[128px] print:py-12 ${photo ? '' : 'pb-14 md:pb-20'}`}>
           <div className={wrap}>
@@ -115,7 +115,7 @@ export default function SubPage({ page: p, lead, ld = [], pageType = 'WebPage', 
           </div>
         )}
       </main>
-      <Footer />
+      <Footer bookHref={bookHref} />
     </>
   )
 }
