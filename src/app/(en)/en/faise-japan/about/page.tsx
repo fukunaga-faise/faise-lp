@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import SubPage, { Block, Facts, Lines, LinkRows, Steps, subPageMetadata } from '@/components/tokyo/SubPage'
+import Backdrop, { backdropHost } from '@/components/tokyo/Backdrop'
 import { CaseTile } from '@/components/tokyo/CaseMedia'
 import { Button, TextLink, keepHyphens, wrap } from '@/components/tokyo/ui'
 import TrackedAnchor from '@/components/TrackedAnchor'
@@ -25,7 +26,8 @@ export default function Page() {
       finalCopy={about.cta}
       heroExtra={<p className="mt-4 max-w-[42em] text-[17px] leading-[1.55] text-mute">{about.support}</p>}
     >
-      <section className="on-dark bg-ink py-16 text-white md:py-28">
+      <section className={`on-dark bg-ink py-16 text-white md:py-28 ${backdropHost}`}>
+        <Backdrop name="waves-light" sizes="(min-width: 1024px) 100vw, 60vw" className="bottom-0 right-0 w-[200%] opacity-20 md:w-full md:opacity-25" />
         <div className={`${wrap} grid gap-10 lg:grid-cols-12 lg:gap-14`}>
           <Image src={IMG('founder')} alt={`${founder.name}, ${founder.title}`} width={1120} height={1400} sizes="(min-width: 1024px) 40vw, 100vw" className="h-auto w-full self-start lg:col-span-5" />
           <div className="lg:col-span-7">
@@ -44,12 +46,13 @@ export default function Page() {
         </div>
       </section>
 
-      <Block id="team" title={about.team.h2}>
+      <Block id="team" title={about.team.h2} backdrop={<Backdrop name="alley" className="-left-[3%] bottom-0 hidden w-[34%] max-w-[560px] opacity-35 lg:block" />}>
         <p className="t-lead mb-8 max-w-[38em]">{about.team.body}</p>
         <Steps items={about.team.items} />
       </Block>
 
-      <section id="why" className="bg-paper py-14 md:py-24">
+      <section id="why" className={`bg-paper pb-[42vw] pt-14 md:pb-[31vw] md:pt-24 ${backdropHost}`}>
+        <Backdrop name="tokyo" sizes="100vw" className="bottom-0 left-0 w-full opacity-50 md:-bottom-[3vw]" />
         <div className={wrap}>
           <h2 className="t-h2">{about.why.h2}</h2>
           <ol className="mt-9 grid gap-x-8 gap-y-9 sm:grid-cols-2 md:mt-12 xl:grid-cols-4">
@@ -64,7 +67,7 @@ export default function Page() {
         </div>
       </section>
 
-      <Block title={about.roles.h2}>
+      <Block title={about.roles.h2} backdrop={<Backdrop name="sakura" className="left-0 top-[34%] hidden w-[46%] max-w-[700px] opacity-40 lg:block" />}>
         <p className="t-lead text-ink">{about.roles.body}</p>
         <p className="mb-9 mt-3 font-semibold text-ink">{about.roles.line}</p>
         <div className="grid gap-10 sm:grid-cols-2">
@@ -106,7 +109,7 @@ export default function Page() {
         </div>
       </section>
 
-      <Block title="Company Information">
+      <Block title="Company Information" backdrop={<Backdrop name="pine" className="left-0 top-[30%] hidden w-[44%] max-w-[660px] -scale-x-100 opacity-30 lg:block" />}>
         <p className="mb-8 max-w-[40em]">{about.company}</p>
         <Facts items={company} />
         <div className="mt-10">

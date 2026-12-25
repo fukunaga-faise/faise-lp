@@ -1,5 +1,7 @@
+import type { ReactNode } from 'react'
 import Image from 'next/image'
 import SubPage, { Block, faqLd, subPageMetadata } from '@/components/tokyo/SubPage'
+import Backdrop, { backdropHost } from '@/components/tokyo/Backdrop'
 import { ServiceVisual, WaysSection } from '@/components/tokyo/Home'
 import { Button, FaqRows, TextLink, keepHyphens, wrap } from '@/components/tokyo/ui'
 import TrackedAnchor from '@/components/TrackedAnchor'
@@ -45,10 +47,19 @@ function Visual({ id }: { id: string }) {
   return <ServiceVisual id={id} sizes={SIZES} className={shape} />
 }
 
+// 文章の側にだけ薄く敷く水墨画。1つおきに入れて、写真と文字を主役にする
+const sectionBackdrop: Record<string, ReactNode> = {
+  creators: <Backdrop name="sakura" className="-top-[6%] left-0 hidden w-[56%] opacity-[.18] lg:block" />,
+  creative: <Backdrop name="alley" className="bottom-0 left-0 hidden w-[52%] opacity-[.16] lg:block" />,
+  social: <Backdrop name="waves" className="bottom-0 left-0 hidden w-[62%] opacity-[.18] lg:block" />,
+}
+
 function Section({ s, i }: { s: ServiceSection; i: number }) {
   const flip = i % 2 === 1
   return (
-    <section id={s.id} aria-labelledby={`${s.id}-title`} className="grid gap-x-16 gap-y-6 md:gap-y-8 lg:grid-cols-12 lg:items-center">
+    <section id={s.id} aria-labelledby={`${s.id}-title`} className={`py-8 md:py-12 ${i % 2 ? 'bg-paper' : 'bg-white'} ${backdropHost}`}>
+      {sectionBackdrop[s.id]}
+      <div className={`${wrap} grid gap-x-16 gap-y-6 md:gap-y-8 lg:grid-cols-12 lg:items-center`}>
       <div className={`lg:col-span-7 ${flip ? 'lg:order-2' : ''} ${['strategy', 'creators', 'launch'].includes(s.id) ? 'lg:self-stretch' : ''}`}><Visual id={s.id} /></div>
       {/* タブレットは画像の下に文章を2列で流す */}
       <div className="gap-10 md:columns-2 lg:col-span-5 lg:columns-1">
@@ -86,6 +97,7 @@ function Section({ s, i }: { s: ServiceSection; i: number }) {
           {s.links.map((l) => <li key={l.href}><TextLink href={l.href} id={`svc_${s.id}`} placement="services">{l.label}</TextLink></li>)}
         </ul>
         </div>
+      </div>
       </div>
     </section>
   )
@@ -133,13 +145,11 @@ export default function Page() {
           </ul>
         </div>
       </nav>
-      <div className="bg-white py-12 md:py-20">
-        <div className={`${wrap} space-y-16 md:space-y-24`}>
-          {serviceSections.map((s, i) => <Section key={s.id} s={s} i={i} />)}
-        </div>
+      <div className="bg-white py-4 md:py-8">
+        {serviceSections.map((s, i) => <Section key={s.id} s={s} i={i} />)}
       </div>
       <WaysSection bookHref={BOOK} />
-      <Block id="faq" title="Questions about our services" tint>
+      <Block id="faq" title="Questions about our services" tint backdrop={<Backdrop name="alley" className="-left-[3%] bottom-0 hidden w-[33%] max-w-[540px] opacity-35 lg:block" />}>
         <FaqRows items={servicesFaq} />
       </Block>
     </SubPage>
