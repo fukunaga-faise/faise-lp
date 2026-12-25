@@ -42,9 +42,6 @@ export default function Header() {
             </ul>
           </nav>
           <div className="flex items-center gap-2 md:gap-5">
-            <a href="/" hrefLang="ja" className="hidden text-[14px] text-mute hover:text-ink hover:underline lg:inline">
-              日本語
-            </a>
             <TrackedAnchor href={BOOK_HREF} ctaId="header_book" ctaText={CTA.contact} placement="header" lpEvent="header_book_call_click" className="inline-flex min-h-[44px] items-center gap-1.5 whitespace-nowrap bg-ink px-2.5 min-[360px]:px-4 text-[14px] min-[360px]:text-[15px] font-semibold tracking-[-0.02em] text-white transition-colors hover:bg-accent md:px-5 md:text-[16px]">
               {CTA.contact} <span aria-hidden="true" className="hidden min-[360px]:inline">↗</span>
             </TrackedAnchor>
@@ -66,9 +63,6 @@ export default function Header() {
               </li>
             ))}
           </ul>
-          <a href="/" hrefLang="ja" className="mt-8 inline-block py-2 text-[15px] text-mute">
-            日本語サイト
-          </a>
         </nav>
       )}
     </>
