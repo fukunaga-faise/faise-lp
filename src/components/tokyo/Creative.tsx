@@ -33,8 +33,7 @@ export function CreatorNetwork() {
             </div>
           ))}
         </dl>
-        <p className="mt-10 text-[16px] font-semibold md:mt-12">A few of the creators we work with <span className="block text-[14px] font-normal text-mute sm:ml-2 sm:inline">Profile images are illustrative, not photos of the creators.</span></p>
-        <ul className="mt-4 grid grid-cols-2 gap-2.5 md:grid-cols-3 md:gap-4 lg:grid-cols-4">
+        <ul className="mt-10 grid grid-cols-2 md:mt-12 gap-2.5 md:grid-cols-3 md:gap-4 lg:grid-cols-4">
           {creators.map(([followers, field], i) => (
             <li key={followers} className="flex flex-col gap-3 border border-line bg-white p-4 sm:flex-row sm:items-center sm:gap-4 md:px-5 md:py-5 xl:gap-6">
               <Image src={`/images/tokyo/creators/v2-${String(i + 1).padStart(2, '0')}.webp`} alt="" width={240} height={240} sizes="120px" quality={90} className="h-[84px] w-[84px] shrink-0 rounded-full object-cover xl:h-[112px] xl:w-[112px]" />
