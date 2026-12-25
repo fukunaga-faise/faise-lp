@@ -2,7 +2,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import Header from '@/components/tokyo/Header'
 import { Breadcrumb } from '@/components/tokyo/SubPage'
-import { BOOK_HREF, BRAND, IMG, LP_PATH, casePath } from '@/lib/faise-tokyo'
+import { BOOK_HREF, BRAND, CTA, IMG, LP_PATH, casePath } from '@/lib/faise-tokyo'
 import { GUIDE_AUTHOR, GUIDE_BASE, guideImage, type GuideImageKey } from '@/lib/japan-guides'
 import { FOUNDER_LINKEDIN_URL } from '@/lib/site'
 
@@ -26,7 +26,7 @@ export function FitCheckBox() {
       <h2 className="text-[clamp(26px,3vw,40px)] font-head leading-[1.1]">Planning to sell in Japan?</h2>
       <p className="mt-4 max-w-[38em] text-[17px] leading-[1.6] text-white/90">Tell us about your brand and what you’d like to do. Our Tokyo team replies within 2 business days.</p>
       <div className="mt-7 flex flex-wrap gap-x-8 gap-y-3 text-[16px] font-medium">
-        <Link href={BOOK_HREF} className="underline underline-offset-[6px]">Contact us →</Link>
+        <Link href={BOOK_HREF} className="underline underline-offset-[6px]">{CTA.launch} →</Link>
         <Link href={LP_PATH} className="underline underline-offset-[6px]">See how Faise Japan works →</Link>
       </div>
     </div>

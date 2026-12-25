@@ -32,7 +32,7 @@ import {
 } from '@/components/guide/visuals'
 import { GuideNav, GuideBreadcrumb, AuthorBox, CaseStudyBlock, GuideFigure, Footer } from '@/components/views/JapanGuideParts'
 import { GUIDE_AUTHOR, GUIDE_BASE, guideCoverAsset, isTypographicCover, japanGuideBySlug, japanGuidePlain, japanGuides, type Guide, type GuideThumbnail } from '@/lib/japan-guides'
-import { BRAND, BOOK_HREF, LP_PATH } from '@/lib/faise-tokyo'
+import { BRAND, BOOK_HREF, CTA, LP_PATH } from '@/lib/faise-tokyo'
 import { readingMinutes } from '@/lib/reading-time'
 import { SITE_URL, ORG_ID, FOUNDER_ID, FOUNDER_LINKEDIN_URL } from '@/lib/site'
 
@@ -58,7 +58,7 @@ const CTA_COPY = {
   kicker: '',
   title: 'Planning to sell in Japan?',
   body: 'Tell us about your brand and what you’d like to do. Our Tokyo team replies within 2 business days.',
-  primary: { href: BOOK_HREF, label: 'Contact us' },
+  primary: { href: BOOK_HREF, label: CTA.launch },
   secondary: { href: LP_PATH, label: 'See how Faise Japan works' },
 }
 
@@ -315,7 +315,7 @@ export default function JapanGuidePage({ params }: { params: { slug: string } })
       </article>
 
       <BackToTop href="#guide-top" label="Back to top" className="bottom-24 md:bottom-5" />
-      <GuideStickyCta mode="anchor" tone="ninja" href="#article-scan" label="Contact us" ctaId="en_guide_sticky" />
+      <GuideStickyCta mode="anchor" tone="ninja" href="#article-scan" label={CTA.launch} ctaId="en_guide_sticky" />
       <Footer />
     </main>
   )

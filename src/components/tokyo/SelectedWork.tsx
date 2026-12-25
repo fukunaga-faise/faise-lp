@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import TrackedAnchor from '@/components/TrackedAnchor'
-import { CASES_PATH, caseBySlug, casePath, luxora, workTiles, type WorkTile } from '@/lib/faise-tokyo'
+import { CASES_PATH, USD_NOTE, caseBySlug, casePath, luxora, workTiles, type WorkTile } from '@/lib/faise-tokyo'
 import { CaseTile } from './CaseMedia'
 import { Button, Head, TextLink, keepHyphens, pad, wrap } from './ui'
 
@@ -29,6 +29,7 @@ function Featured() {
             <dd className="order-3 mt-1 whitespace-nowrap text-[17px] font-bold tracking-[-0.02em] md:text-[20px]">
               {k.before} <span aria-hidden="true">→</span><span className="sr-only">to</span> {k.after}
             </dd>
+            {'usd' in k && <dd className="order-4 mt-1 text-[15px] text-mute">{k.usd}</dd>}
           </div>
         ))}
       </dl>
@@ -80,7 +81,7 @@ export default function SelectedWork() {
         <ul className="mt-6 grid gap-x-6 sm:grid-cols-2 md:mt-8 lg:grid-cols-3">
           {workTiles.map((t) => <Tile key={t.id} t={t} />)}
         </ul>
-        <p className="mt-10 max-w-[52em] text-[14px] leading-[1.5] text-mute sm:mt-0">{caseBySlug('luxora')!.related}</p>
+        <p className="mt-10 max-w-[52em] text-[14px] leading-[1.5] text-mute sm:mt-0">{caseBySlug('luxora')!.related} {USD_NOTE}</p>
       </div>
     </section>
   )

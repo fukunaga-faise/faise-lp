@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import { contactContext, trackFormOpen, trackFormStart, trackGenerateLead, trackLpEvent, type LpEvent } from '@/lib/analytics'
 import { LAST_CTA_KEY } from '@/components/TrackedAnchor'
-import { LP_PATH } from '@/lib/faise-tokyo'
+import { CTA, LP_PATH, final } from '@/lib/faise-tokyo'
 
 // 英語サイトの問い合わせフォーム（ご相談・代理店・記事・資料請求）を、項目の定義だけ変えて1つの部品で作る。
 // 送信先は既存の /api/contact（Resend で通知）。ハニーポット・二重送信の防止・入力保持・流入元の送付は以前のフォームから引き継ぐ。
@@ -40,9 +40,9 @@ const CONSULT: Field[] = [
 ]
 export const contactForm: FormDef = {
   id: 'growth_call',
-  submit: 'Send message',
+  submit: CTA.consult,
   done: 'contact_form_submit',
-  thanks: { title: 'Thank you. We have your message.', body: 'Haruto will reply by email within 2 business days.' },
+  thanks: { title: 'Thank you. We have your message.', body: 'Haruto will reply by email within 2 business days to arrange your call.' },
   fields: CONSULT,
 }
 // 英語ガイドの末尾に置く同じフォーム。どの記事から来たかを分けて数える
@@ -56,7 +56,7 @@ export const overviewForm: FormDef = {
 }
 export const agencyForm: FormDef = {
   id: 'agency_partner',
-  submit: 'Start the conversation',
+  submit: CTA.client,
   done: 'agency_partner_inquiry',
   thanks: { title: 'Thank you for reaching out.', body: 'Haruto will reply by email within 2 business days.' },
   fields: [
@@ -239,7 +239,8 @@ export default function LeadForm({ def, extra = {}, labelledBy }: { def: FormDef
         <button type="submit" disabled={status === 'loading'} aria-busy={status === 'loading'} className="inline-flex min-h-[56px] w-full items-center justify-center bg-accent px-8 text-[17px] font-semibold tracking-[-0.02em] text-white transition-colors hover:bg-accent-deep disabled:cursor-wait disabled:opacity-70 sm:w-auto">
           {status === 'loading' ? 'Sending…' : def.submit}
         </button>
-        <p className="mt-4 text-[14px] leading-[1.6] text-mute">
+        {(def.id === 'growth_call' || def.id === 'article_scan') && <p className="mt-4 text-[15px] font-semibold leading-[1.4]">{final.note}</p>}
+        <p className="mt-2 text-[14px] leading-[1.6] text-mute">
           {def.id === 'overview_pdf' ? 'We’ll also email you the link.' : 'We reply within 2 business days.'} See our{' '}
           <Link href={`${LP_PATH}/privacy`} className="underline underline-offset-2 hover:text-ink">
             privacy policy

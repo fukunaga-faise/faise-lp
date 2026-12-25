@@ -19,7 +19,7 @@ export function CreatorNetwork() {
         <div className="grid gap-6 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:items-end lg:gap-14">
           <h2 className="max-w-[12em] font-head text-[clamp(38px,4.3vw,66px)] leading-[0.97]">Connect with the creators Japan trusts.</h2>
           <div>
-            <p className="t-lead max-w-[30em] text-mute">We cast and brief creators in Japanese, check every post, and run the strongest ones as ads.</p>
+            <p className="t-lead max-w-[30em] text-mute">We choose creators to fit your brand and audience, direct the content in native Japanese, and manage the campaign from end to end. We also coordinate content licensing and run the strongest posts as paid ads.</p>
             <TextLink href={INFLUENCER_PATH} id="creators_more" placement="creators" className="mt-3">How creator campaigns work</TextLink>
           </div>
         </div>
@@ -33,7 +33,7 @@ export function CreatorNetwork() {
             </div>
           ))}
         </dl>
-        <p className="mt-10 text-[16px] font-semibold md:mt-12">A few of the creators we work with</p>
+        <p className="mt-10 text-[16px] font-semibold md:mt-12">A few of the creators we work with <span className="block text-[14px] font-normal text-mute sm:ml-2 sm:inline">Profile images are illustrative, not photos of the creators.</span></p>
         <ul className="mt-4 grid grid-cols-2 gap-2.5 md:grid-cols-3 md:gap-4 lg:grid-cols-4">
           {creators.map(([followers, field], i) => (
             <li key={followers} className="flex flex-col gap-3 border border-line bg-white p-4 sm:flex-row sm:items-center sm:gap-4 md:px-5 md:py-5 xl:gap-6">
@@ -46,7 +46,7 @@ export function CreatorNetwork() {
             </li>
           ))}
         </ul>
-        <p className="mt-6 text-[16px] leading-[1.5] text-mute">{influencer.categories} <span className="block text-[14px]">Profile images are illustrative.</span></p>
+        <p className="mt-6 text-[16px] leading-[1.5] text-mute">{influencer.categories}</p>
       </div>
     </section>
   )
@@ -57,8 +57,8 @@ export function CreativePortfolio() {
   return (
     <section id="gallery" className="on-dark bg-ink pt-16 text-white md:pt-24">
       <div className={`${wrap} grid gap-5 md:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] md:items-end md:gap-12`}>
-        <Head jp="制作" light>Creative that feels native to Japan.</Head>
-        <p className="t-lead max-w-[30em] text-white/80">We build content around local consumer behavior, not just translated global assets. Short video ads for beauty, food, travel, gadgets, fashion and clinics.</p>
+        <Head jp="制作" light>Creative built for Japanese consumers, not simply translated for them.</Head>
+        <p className="t-lead max-w-[30em] text-white/80">We plan around how people here shop and what is trending on social media. From short-form videos and UGC to performance ads and product visuals, we create content designed to connect and convert in Japan.</p>
       </div>
       <CreativeWall />
     </section>

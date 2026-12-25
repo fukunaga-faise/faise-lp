@@ -152,7 +152,7 @@ export default function Page({ params }: { params: { slug: string } }) {
         <div className={`${wrap} flex flex-col items-start gap-8 md:flex-row md:items-end md:justify-between`}>
           <h2 className="t-h2 max-w-[12em]">What could this look like for your brand?</h2>
           <Button href={BOOK_HREF} id={`case_cta_${c.slug}`} placement="case" lpEvent="case_study_cta_click" tone="white">
-            {CTA.book}
+            {CTA.growth}
           </Button>
         </div>
       </section>

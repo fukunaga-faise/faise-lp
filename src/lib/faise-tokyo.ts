@@ -21,7 +21,12 @@ export const WAYS_HREF = `${LP_PATH}#how-we-work` // #pricing は以前のリン
 export const CTA = {
   book: 'Contact us',
   bookShort: 'Contact us',
-  bookHero: 'Talk to our Japan team',
+  // 訪問者の目的ごとに言い分ける。どれも同じご相談フォーム（代理店だけ専用フォーム）に進む
+  consult: 'Book a Free Consultation', // ヒーロー・最後のフォーム
+  strategy: 'Discuss Your Japan Strategy', // ヒーロー直下
+  growth: 'Explore Growth Opportunities', // 3か月プラン・事例ページ
+  launch: 'Plan Your Japan Launch', // ガイド記事
+  client: 'Discuss Your Client Project', // 代理店ページ
   explore: 'Explore our work',
 }
 
@@ -47,11 +52,18 @@ export const nav = [
   { label: 'Insights', href: GUIDES_PATH },
 ]
 
+// ヒーロー写真のすぐ下の帯
+export const hero = {
+  lead: 'Your Tokyo-based marketing team.',
+  sub: 'From market entry to influencer campaigns, paid media and e-commerce growth.',
+}
+
 // ヒーロー直下のメッセージと3ステップ（代表の指定文、2026-12-24）。ヒーローの見出しは Home.tsx の HeroSection
 export const partner = {
-  eyebrow: 'Your local partner in Japan',
+  eyebrow: 'Your local marketing team in Japan',
   h2: ['Global brands.', 'Local expertise.', 'Real growth.'],
-  body: 'We help global brands enter, grow and win in Japan. From market strategy and localization to influencer marketing, creative production, paid media and e-commerce, we turn local insights into measurable business results.',
+  body: 'We act as your local marketing team in Japan, combining market expertise, creative execution and performance marketing to grow your business.',
+  audience: 'Whether you’re entering Japan for the first time or looking to accelerate your existing business, we help you take the next step.',
   steps: [
     { id: 'strategy', title: 'Market Entry Strategy', body: 'Identify the right opportunities in Japan through market research, competitive analysis, positioning and go-to-market strategy.' },
     { id: 'creators', title: 'Influencer & Content Marketing', body: 'Build local demand through Japanese creators, localized content, creative production and social media marketing.' },
@@ -73,6 +85,9 @@ export const results: Result[] = [
   { value: '28%', title: 'Lower cost per acquisition', detail: 'Portable power station. Creator videos run as paid ads.', caseSlug: 'power-station' },
 ]
 
+// USD は概算。確認済みの ¥32.4M ≒ $210K と同じ換算（1ドル約154円）でそろえる
+export const USD_NOTE = 'US dollar figures are approximate, converted at about ¥154 to the dollar.'
+
 // ---- Luxora（主役の事例）。10倍は代表提供の丸め値。数字だけを出し、推移は描かない
 const EV = '/images/evidence/'
 export const luxora = {
@@ -80,7 +95,7 @@ export const luxora = {
   headline: 'From ¥3M to ¥30M in monthly sales in one year.',
   sub: 'We rebuilt the store and its path to purchase, ran Meta ads and influencer casting, and brought buyers back with segmented LINE and email campaigns.',
   kpis: [
-    { value: '10×', label: 'Monthly sales growth', before: '¥3M', after: '¥30M', ratio: 3 / 30, note: 'In 12 months. Rounded figures.' },
+    { value: '10×', label: 'Monthly sales growth', before: '¥3M', after: '¥30M', usd: '≈ $19K to $195K', ratio: 3 / 30, note: 'In 12 months. Rounded figures.' },
     { value: '4.66×', label: 'Online store conversion rate', before: '0.65%', after: '3.03%', ratio: 0.65 / 3.03, note: 'Share of visits that end in a purchase, up 2.38 points.' },
   ],
 }
@@ -174,7 +189,7 @@ export const cases: CaseStudy[] = [
     slug: 'luxora', num: '01',
     name: 'Luxora', category: 'E-commerce / Beauty',
     headline: 'From ¥3M to ¥30M in monthly e-commerce revenue.',
-    stats: [{ value: '10×', label: 'monthly sales, ¥3M to ¥30M in 12 months' }, { value: '4.66×', label: 'conversion rate, 0.65% to 3.03%' }],
+    stats: [{ value: '10×', label: 'monthly sales, ¥3M to ¥30M (about $19K to $195K) in 12 months' }, { value: '4.66×', label: 'conversion rate, 0.65% to 3.03%' }],
     compare: [{ label: 'Before: ¥3M a month', pct: 10 }, { label: 'After 12 months: ¥30M a month', pct: 100 }],
     summary: 'We changed how a Japanese beauty store turns visitors into repeat customers: purchase flow, messaging, advertising and retention.',
     meta: { title: 'Case Study: Luxora, 10× Monthly E-commerce Revenue in 12 Months | Faise Japan', description: 'How a Japanese beauty and skincare store grew monthly e-commerce revenue from ¥3M to ¥30M in 12 months: purchase flow, brand messaging, ads and repeat-purchase work by Faise in Tokyo.' },
@@ -295,7 +310,7 @@ export const cases: CaseStudy[] = [
   {
     slug: 'gaming-power-bank', name: 'Gaming power bank', category: 'Consumer Electronics',
     headline: '¥3.32M in pre-orders on Makuake: 3,319% of the goal.',
-    stats: [{ value: '¥3.32M', label: 'in pre-orders on Makuake' }, { value: '361', label: 'supporters' }, { value: '3,319%', label: 'of the ¥100,000 goal' }],
+    stats: [{ value: '¥3.32M', label: 'in pre-orders on Makuake' }, { value: '361', label: 'supporters' }, { value: '3,319%', label: 'of the ¥100,000 goal' }, { value: '$21K', label: 'approx. in USD' }],
     compare: [{ label: 'Goal: ¥100,000', pct: 3 }, { label: 'Raised: ¥3.32M', pct: 100 }],
     summary: 'A power bank that is also a retro game console found 361 paying supporters in Japan before general sale. We worked on how to sell it on Makuake.',
     meta: { title: 'Makuake Case Study: Gaming Power Bank, ¥3.32M in Pre-Orders | Faise Japan', description: 'What a completed Makuake campaign for a gaming power bank shows: ¥3,319,800 from 361 supporters, 3,319% of the goal, and lessons for overseas gadget brands launching in Japan.' },
@@ -316,12 +331,12 @@ export const lpCases = cases.filter((c) => c.num).sort((a, b) => a.num!.localeCo
 // ---- LP の実績欄（Luxora の下に並べる6件）。数字と内容は上の事例データと同じもの。写真は CasePhoto（Rappoel・スキンケア・Makuake の画面は実物、ほかはイメージ。トップでは注記なし）
 export type WorkTile = { slug: string; id: string; name: string; headline: string; body: string; kpi: { value: string; label: string } }
 export const workTiles: WorkTile[] = [
-  { slug: 'translation-earbuds', id: 'makuake', name: 'AI translation earbuds', headline: '108×\u00a0the funding goal on Makuake.', body: 'An unknown gadget brand needs proof before Japan will buy. We opened with a Makuake pre-sale, ran a Japanese Instagram account beside it, and localized the store so demand had somewhere to go after the campaign.', kpi: { value: '¥32.4M', label: 'raised from 630 backers' } },
+  { slug: 'translation-earbuds', id: 'makuake', name: 'AI translation earbuds', headline: '108×\u00a0the funding goal on Makuake.', body: 'An unknown gadget brand needs proof before Japan will buy. We opened with a Makuake pre-sale, ran a Japanese Instagram account beside it, and localized the store so demand had somewhere to go after the campaign.', kpi: { value: '¥32.4M', label: 'raised from 630 backers, about $210K' } },
   { slug: 'power-station', id: 'power-station', name: 'Portable power station', headline: '28% lower CPA with creator-led ads.', body: 'Watt-hours don’t sell to first-time buyers. Real situations do. We cast 100+ creators to show the product from car camping to home backup, then put ad budget only behind the videos that performed best.', kpi: { value: '−28%', label: 'CPA compared with previous ads' } },
   { slug: 'k-beauty-viral-reels', id: 'k-beauty-viral-reels', name: 'K-beauty brand', headline: 'From unknown in Japan to #3 on Qoo10.', body: 'Nobody in Japan knew the brand. We appointed a creator as its ambassador and planned the social content that followed as one package, so awareness and sales could take off together.', kpi: { value: '100M+', label: 'views on 7 Instagram Reels' } },
   { slug: 'seoul-clinic-japanese-patients', id: 'seoul-clinic-japanese-patients', name: 'Rappoel Clinic, Seoul', headline: 'From 5–6 to 21 Japanese patients.', body: 'Patients from Japan often worry about language and aftercare before they book. We run the clinic’s Japanese Instagram and send 5–7 creators every month, so there is always a recent first-hand visit to read.', kpi: { value: '~4×', label: 'Japanese patients' } },
   { slug: 'skincare-launch', id: 'skincare-launch', name: 'Cyspera, Swiss skincare', headline: '10,000+ units sold in Japan in six months.', body: 'European skincare has a good image in Japan, but shoppers still need it explained. We handled positioning, store, ads, creators and shipping together, so every touchpoint told the same story.', kpi: { value: '10,000+', label: 'units sold within six months' } },
-  { slug: 'gaming-power-bank', id: 'gaming-power-bank', name: 'Gaming power bank', headline: '3,319% of the funding goal on Makuake.', body: 'Power banks compete on price. This one is also a retro game console, an idea people understand at a glance. We worked on how to sell it on Makuake, where being new is the reason people look.', kpi: { value: '¥3.32M', label: 'in pre-orders from 361 supporters' } },
+  { slug: 'gaming-power-bank', id: 'gaming-power-bank', name: 'Gaming power bank', headline: '3,319% of the funding goal on Makuake.', body: 'Power banks compete on price. This one is also a retro game console, an idea people understand at a glance. We worked on how to sell it on Makuake, where being new is the reason people look.', kpi: { value: '¥3.32M', label: 'in pre-orders from 361 supporters, about $21K' } },
 ]
 
 // ---- 創業者
@@ -335,6 +350,12 @@ export const founder = {
     'When you work with Faise, you have a direct line to me and a dedicated team in Tokyo.',
   ],
   facts: ['Former Sony', 'Former Katana', 'Seven years living in the United States', 'Founder & CEO of Faise Inc.', '40+ brands supported'],
+  // トップの代表紹介に出す、海外企業にとっての利点
+  forYou: [
+    { title: 'You talk to Haruto directly, in English.', body: 'No interpreter and no account layer in between.' },
+    { title: 'He knows consumers on both sides.', body: 'Seven years growing up in the US, then a marketing career in Japan.' },
+    { title: 'A Tokyo team carries out the plan.', body: 'Creators, creative, paid media and e-commerce, not advice alone.' },
+  ],
   career: [
     { period: '2025 – now', org: 'Faise Inc.', role: 'Founder & CEO' },
     { period: '2023 – 2025', org: 'Katana Inc.', role: 'Executive Director of Marketing. Led the launch of Immersive Fort Tokyo' },
@@ -365,6 +386,17 @@ export const capabilities: Capability[] = [
   { num: '06', id: 'social', title: 'Social Media Management', body: 'Content strategy, production, publishing, and performance reporting.', href: `${SERVICES_PATH}#social` },
 ]
 
+// ---- 選ばれる理由。サービス一覧のすぐ下に小さく置く
+export const why = {
+  h: 'Why Faise',
+  items: [
+    { title: 'Global communication. Local execution.', body: 'Work with us in English while we execute natively in Japanese.' },
+    { title: 'Business growth, not just awareness.', body: 'We focus on revenue, conversions and measurable results.' },
+    { title: 'One integrated marketing team.', body: 'Strategy, creators, creative, paid media and e-commerce under one roof.' },
+    { title: 'Test before you scale.', body: 'Validate demand and identify what works before increasing your investment.' },
+  ],
+}
+
 export const model = {
   h2: 'Keep control of your brand in Japan.',
   body: 'You own the product, inventory, and sales channels. We manage the marketing work that drives growth.',
@@ -391,14 +423,14 @@ export type Plan = { id: string; name: string; badge?: string; forWho: string; s
 export const plans: Plan[] = [
   {
     id: 'growth-plan', aliases: ['growth-team', 'growth-lead', 'partnership'], name: '3-Month Japan Growth Plan', badge: 'Recommended',
-    forWho: 'One team runs your Japan launch end to end: creators, localization, PR and ads, planned together over three months.',
+    forWho: 'For brands entering Japan and brands already selling here. One team plans and runs creators, localization, PR and ads together over three months.',
     services: ['Influencer & Creators', 'Localization', 'Press & PR', 'Performance'],
     includes: [
-      { label: 'Month 1', title: 'Set up', body: 'Market and competitor research. Japanese site and social accounts localized. Creators selected.' },
+      { label: 'Month 1', title: 'Set up', body: 'Market and competitor research. Japanese site and social accounts localized, or improved if you already have them. Creators selected.' },
       { label: 'Month 2', title: 'Launch', body: 'Creator posts go live. Social media running. Press release out.' },
       { label: 'Month 3', title: 'Scale', body: 'Best creator content turned into ads. Weekly optimization and a full report.' },
     ],
-    cta: 'Discuss the 3-month plan',
+    cta: CTA.growth,
   },
   {
     id: 'projects', aliases: ['sprint'], name: 'Project-based requests',
@@ -413,6 +445,13 @@ export const plans: Plan[] = [
   },
 ]
 export const ways = { h2: 'Ways to work with us.', note: 'We confirm the scope and cost in a written proposal before you commit.' }
+
+// 海外代理店向けの案内（契約の形のすぐ下）。詳しくは専用ページ
+export const agencyTeaser = {
+  h: 'For international agencies',
+  body: 'Your local execution partner in Japan for influencer campaigns, creative production and paid media.',
+  cta: 'Explore Agency Partnerships',
+}
 
 export const agency = {
   h2: 'Need a local team for your clients in Japan?',
@@ -442,8 +481,12 @@ export const faq = [
 ]
 
 export const final = {
-  h2: 'Let’s talk about your growth in Japan.',
-  body: 'Tell us where you are today, and we’ll discuss what we’d prioritize in your first 90 days.',
+  h2: 'Discover your brand’s potential in Japan.',
+  body: 'Book a complimentary consultation with our Tokyo-based team to discuss your brand, market opportunities and the best next steps for growth in Japan.',
+  // 初回の聞き取りと簡単な見立てだけ。調査レポートを無料で渡すと読める書き方をしない
+  discussTitle: 'What we’ll discuss',
+  discuss: ['Your brand’s potential in the Japanese market', 'Relevant competitors and market positioning', 'Recommended marketing channels', 'Suggested next steps for market entry or growth'],
+  note: '30-minute introductory call. In English. No commitment.',
 }
 
 export const company = [
