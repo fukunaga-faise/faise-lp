@@ -2427,7 +2427,7 @@ export const japanGuides: Guide[] = [
           'Since October 1, 2023, advertising that hides the fact that it is an ad is a violation of Japan’s Act against Unjustifiable Premiums and Misleading Representations. The Consumer Affairs Agency says this covers ads that companies ask or instruct influencers to post, including SNS posts and review posts.',
           'The regulated party is the advertiser, not the influencer. The agency says expressions such as “広告” (ad), “宣伝”, “プロモーション” and “PR”, or a sentence such as “posted with a product provided by Company A”, can make it clear. For video, it considers it desirable to show the label throughout, and a label placed only in a reply thread is often not clear enough.',
           'For violations, the agency can order the advertiser to correct the misleading impression and prevent a recurrence.',
-          'For labels, wording and a brief checklist, see [Influencer disclosure rules in Japan](/en/faise-japan/guide/influencer-disclosure-rules-japan).',
+          'For labels, wording and a brief checklist, see [Influencer disclosure rules in Japan](/en/faise-japan/guide/influencer-disclosure-rules-japan). For real campaigns, see [influencer marketing examples in Japan](/en/faise-japan/guide/influencer-marketing-examples-japan).',
         ],
         callout: {
           kind: 'caution',
@@ -4571,7 +4571,7 @@ export const japanGuides: Guide[] = [
       {
         h2: '6. What a large creator campaign looked like for us',
         body: [
-          'For a portable power station brand, we cast 100+ creators who showed the product in everyday Japanese life, reaching 50M+ views. For [Cyspera, a Swiss skincare brand](/en/faise-japan/case-studies/skincare-launch), we sold more than 10,000 units within six months of launch. These are past results, not guarantees, and the right mix of creators depends on your product. After the posts, the best ones can be reused as ads and on product pages; see [Instagram marketing in Japan for overseas brands](/en/faise-japan/guide/japanese-instagram-marketing-overseas-brands) for how creators, ads and your own account fit together.',
+          'For a portable power station brand, we cast 100+ creators who showed the product in everyday Japanese life, reaching 50M+ views. For [Cyspera, a Swiss skincare brand](/en/faise-japan/case-studies/skincare-launch), we sold more than 10,000 units within six months of launch. These are past results, not guarantees, and the right mix of creators depends on your product. After the posts, the best ones can be reused as ads and on product pages; see [Instagram marketing in Japan for overseas brands](/en/faise-japan/guide/japanese-instagram-marketing-overseas-brands) for how creators, ads and your own account fit together. For four real campaigns, see [influencer marketing examples in Japan](/en/faise-japan/guide/influencer-marketing-examples-japan).',
         ],
       },
       {
@@ -5683,6 +5683,110 @@ export const japanGuides: Guide[] = [
       { q: 'Do Japanese consumers use credit cards online?', a: 'Yes. Japan’s cashless payment ratio was 58.0% in 2025, and credit cards made up 82.7% of cashless payments, according to METI. Offer the payment options your category’s shoppers expect.' },
       { q: 'Do sponsored influencer posts need a label in Japan?', a: 'Yes. Since October 1, 2023, advertising that hides the fact that it is advertising violates Japan’s Act against Unjustifiable Premiums and Misleading Representations. The advertiser is the regulated party, so put the label in the brief.' },
       { q: 'Can Faise Japan check how our product page reads to a Japanese shopper?', a: 'Yes. Localizing product pages is part of our work. Tell us about the page and your goals at faise-inc.com/en/faise-japan#book.' },
+    ],
+  },
+  {
+    slug: 'influencer-marketing-examples-japan',
+    title: 'Influencer Marketing Examples in Japan: 4 Campaigns and What They Show',
+    h1: 'Influencer marketing examples in Japan: 4 campaigns and what they show',
+    description:
+      'Influencer marketing examples in Japan from real campaigns: creator-led ads that cut CPA by 28%, one ambassador and 7 Reels that passed 100M views, monthly creator visits for a Seoul clinic, and creators inside a full skincare launch. What each shows and how to apply it.',
+    lead:
+      'The clearest influencer marketing examples in Japan share one pattern: the creator content was planned as part of a larger job, such as ads, a store or a launch, rather than bought as a one-off post. This guide from Faise Japan, a Tokyo-based marketing agency for overseas consumer brands, walks through four campaigns we ran, using only the figures already published on our case study pages, and pulls out what each one shows. Client names stay confidential except Rappoel Clinic and Luxora, and the results belong to those brands and categories; they are examples, not promises for yours.',
+    summary: [
+      '**Creator videos can double as ad creative.** For a portable power station, 100+ Japanese creators showed the product in real situations, and the best videos then ran as paid social ads with a CPA 28% below the brand’s previous ads.',
+      '**One face repeated beats many single posts.** A K-beauty brand unknown in Japan appointed one ambassador and planned 7 Reels as a set: 100M+ total views and #3 overall on Qoo10 Japan.',
+      '**Steady creator visits keep first-hand stories fresh.** Rappoel Clinic in Seoul, with a Japanese Instagram account and 5–7 creator visits a month, went from 5–6 to 21 Japanese patients.',
+      '**Creators work best next to a store that is ready.** Luxora and Cyspera used creators beside localized pages, ads and retention work; the campaigns were never creator-only.',
+    ],
+    published: '2026-12-25',
+    updated: '2026-12-25',
+    cover: { type: 'typographic' },
+    sections: [
+      {
+        h2: '1. The short answer: what good influencer marketing in Japan looks like',
+        body: [
+          'In the campaigns below, influencer marketing in Japan worked when creators showed the product in a believable daily situation and the brand had a plan for that content afterward: ads, a series, a store page or a booking path. A creator post on its own is a moment. The same post turned into an ad, repeated across a series, or connected to a ready store becomes part of a sales system.',
+          'The table compares the four examples. Each row uses figures already published on our case study pages.',
+        ],
+        table: {
+          caption: 'Four influencer marketing examples in Japan, compared',
+          head: ['Example', 'What we did with creators', 'Published result', 'What it shows'],
+          rows: [
+            ['Portable power station (consumer electronics, mainland China)', 'Cast 100+ creators to show the product in real situations, from car camping to home backup; ran the best videos as paid social ads', 'CPA 28% below previous ads; 50M+ total views; 38.1M views on one Reel', 'Creator content can become your best ad creative'],
+            ['K-beauty brand (South Korea)', 'Appointed one entertainment creator as ambassador and planned 7 Reels around that person as one launch', '100M+ views across 7 Reels; #3 overall on Qoo10 Japan', 'A face plus a series builds awareness from zero'],
+            ['Rappoel Clinic, Seoul', 'Run the clinic’s Japanese Instagram and send 5–7 creators every month', 'Japanese patients from 5–6 to 21 (about 4×)', 'Ongoing visits keep proof recent'],
+            ['Cyspera (skincare, Switzerland)', 'Cast Japanese creators and planned and managed their content inside a launch that also covered positioning, store, ads and shipping', '10,000+ units sold within six months', 'Creators work best inside a joined-up launch'],
+          ],
+        },
+      },
+      {
+        h2: '2. Example 1: creator videos turned into ads (portable power station)',
+        body: [
+          'A technical product is hard to sell with specifications alone. For a portable power station from mainland China, we cast 100+ Japanese creators who showed it in real situations, from car camping to home backup. One Reel reached 38.1M views, and total views passed 50M.',
+          'The important step came next. We ran the best of those creator videos as paid social ads, and the CPA came in 28% below the brand’s previous ads. The creators found out which situations resonated, and the ad budget only backed what had already proved itself. Read the full account in the [power station case study](/en/faise-japan/case-studies/power-station).',
+          'Use it when: the product needs a believable use case before people understand why they want it. Check first that your contracts allow reuse of creator content as ads; see [how to find influencers in Japan](/en/faise-japan/guide/find-influencers-in-japan-for-brands) for what to put in the brief.',
+        ],
+      },
+      {
+        h2: '3. Example 2: one ambassador and seven Reels (K-beauty brand)',
+        body: [
+          'A Korean beauty brand that was unknown in Japan needed awareness quickly in a crowded category. Instead of buying many one-off posts, we appointed one creator as the face of the brand in Japan and planned a series of seven Reels around that person at the same time. We chose an entertainment creator to reach people beyond the usual beauty audience.',
+          'The Reels opened with an odd visual and a cliffhanger line, showed the product in a way viewers did not expect, and let the creator’s humor carry the message. Seven Reels from one creator gave the audience several chances to meet the product. The series reached 100M+ views, with 22.8M on a single Reel, and the brand ranked #3 overall on Qoo10 Japan. See the [K-beauty case study](/en/faise-japan/case-studies/k-beauty-viral-reels).',
+          'Use it when: nobody knows your brand yet. Decide what the creator will do next before you appoint them, not after.',
+        ],
+      },
+      {
+        h2: '4. Example 3: a steady monthly rhythm (Rappoel Clinic, Seoul)',
+        body: [
+          'Patients from Japan often worry about language and aftercare before they book a clinic abroad. For Rappoel Clinic in Seoul we run a Japanese Instagram account, which reached 20K followers, and send 5–7 Japanese creators to visit every month. They share their own treatment experience in Japanese.',
+          'Because the visits never stop, there is always a recent first-hand account for a prospective patient to read. Japanese patients grew from 5–6 to 21, about 4×. This is a service business, so treat it as a model for any offer where trust and a first-hand story matter. The [Rappoel Clinic case study](/en/faise-japan/case-studies/seoul-clinic-japanese-patients) has the details.',
+          'Use it when: buyers need reassurance before they act and the story must stay current. Healthcare and cosmetic claims have strict rules in Japan, so confirm the wording with a specialist.',
+        ],
+      },
+      {
+        h2: '5. Example 4: creators inside a full launch (Cyspera and Luxora)',
+        body: [
+          'For Cyspera, a Swiss skincare brand, we led the Japan launch across positioning, product pages, in-house ads, Japanese creators and shipping, and sold 10,000+ units within six months. Creators were one part of one story that every touchpoint told the same way. See the [Cyspera case study](/en/faise-japan/case-studies/skincare-launch).',
+          'For Luxora, a Japanese online skincare store, creator casting sat beside Meta ads, a rebuilt purchase flow, upsell and LINE and email retention. Monthly revenue grew from ¥3M to ¥30M in 12 months. Because several levers moved at once, we do not credit the growth to creators alone. Our [Luxora case study](/en/faise-japan/case-studies/luxora) lists everything that changed.',
+          'Use it when: you already sell in Japan, or plan to. Creator content that lands on a weak page or a slow checkout wastes the attention it earned.',
+        ],
+      },
+      {
+        h2: '6. What the four examples have in common',
+        body: ['Looking across the campaigns, five habits repeat. Copy these before you copy any tactic:'],
+        ordered: true,
+        list: [
+          'Show the product in a believable daily situation, not a spec sheet.',
+          'Plan what happens to the content afterward: ads, a series, a store page.',
+          'Prefer repetition from a few well-chosen creators over a single post from many.',
+          'Keep the cadence going so there is always something recent to find.',
+          'Make sure the page, price and support are ready before the traffic arrives. See [Japanese consumer behavior](/en/faise-japan/guide/japanese-consumer-behavior-overseas-brands).',
+        ],
+      },
+      {
+        h2: '7. Before you copy any of this: the rules',
+        body: [
+          'In Japan, a post you paid for or supplied a product for must be labeled as an ad. Since October 1, 2023, advertising that hides the fact that it is advertising violates the Act against Unjustifiable Premiums and Misleading Representations, and the advertiser is the regulated party. Our [disclosure rules guide](/en/faise-japan/guide/influencer-disclosure-rules-japan) covers the label wording and the checks.',
+          'For costs, platforms and how a campaign runs end to end, see [influencer marketing in Japan: costs, platforms and how it works](/en/faise-japan/guide/influencer-marketing-japan).',
+        ],
+      },
+      {
+        h2: '8. How Faise Japan helps',
+        body: [
+          'Faise Japan casts creators from a network of more than 5,000 Japanese influencers with 9M+ combined followers, briefs them in Japanese, checks ad labels and content, runs the paid media behind the best videos and reports to you in English. You keep the product, inventory and sales channels. Scope and cost are confirmed in a written proposal; media spend and creator fees are quoted separately.',
+          'Want to see which of these examples fits your product? Tell us about it with the form below.',
+        ],
+        caseStudy: true,
+      },
+    ],
+    faq: [
+      { q: 'What are good examples of influencer marketing in Japan?', a: 'Four published examples from Faise Japan: a portable power station with 100+ creators and a 28% lower CPA, a K-beauty brand with one ambassador and 7 Reels that passed 100M views, Rappoel Clinic in Seoul with monthly creator visits, and Cyspera’s skincare launch with 10,000+ units sold in six months. Results belong to those brands and categories.' },
+      { q: 'Can creator videos be used as ads in Japan?', a: 'Yes, if the usage rights are agreed in advance. For the portable power station, the best creator videos ran as paid social ads and the CPA came in 28% below the brand’s previous ads. Put the rights, period and platforms in the brief.' },
+      { q: 'Is one ambassador better than many creators?', a: 'It depends on the goal. For a K-beauty brand unknown in Japan, one ambassador and a planned series of 7 Reels gave the audience repeated chances to meet the product. For a product that needs many use cases, casting 100+ creators worked better. Match the approach to the question you need answered.' },
+      { q: 'Do influencer posts need a label in Japan?', a: 'Yes. Since October 1, 2023, advertising that hides the fact that it is advertising violates Japan’s Act against Unjustifiable Premiums and Misleading Representations. The advertiser is the regulated party, so put the label in the brief.' },
+      { q: 'Will we get the same results as these examples?', a: 'Not necessarily. Results depend on the product, category, price, page, ad budget and timing, and several of these campaigns combined creators with other work. Use them to learn what to test, not as a forecast.' },
+      { q: 'How do we start influencer marketing in Japan with Faise Japan?', a: 'Send a message through the contact form at faise-inc.com/en/faise-japan#book with your product and goals. We confirm scope and cost in a written proposal.' },
     ],
   },
   {
