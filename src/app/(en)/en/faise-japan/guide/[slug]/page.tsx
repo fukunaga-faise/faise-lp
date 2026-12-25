@@ -1,6 +1,4 @@
 import type { Metadata } from 'next'
-import fs from 'node:fs'
-import path from 'node:path'
 import Link from 'next/link'
 import Image from 'next/image'
 import { notFound } from 'next/navigation'
@@ -8,7 +6,6 @@ import ArticleScanForm from '@/components/ArticleScanForm'
 import FaqList from '@/components/FaqList'
 import GuideStickyCta from '@/components/GuideStickyCta'
 import GuideCardPhoto from '@/components/guide/GuideCardPhoto'
-import TypographicCover, { coverVariant } from '@/components/guide/TypographicCover'
 import { renderInline } from '@/components/guide/inline'
 import {
   ArticleCta,
@@ -31,7 +28,8 @@ import {
   proseClass,
 } from '@/components/guide/visuals'
 import { GuideNav, GuideBreadcrumb, AuthorBox, CaseStudyBlock, GuideFigure, Footer } from '@/components/views/JapanGuideParts'
-import { GUIDE_AUTHOR, GUIDE_BASE, guideCoverAsset, isTypographicCover, japanGuideBySlug, japanGuidePlain, japanGuides, type Guide, type GuideThumbnail } from '@/lib/japan-guides'
+import { GUIDE_AUTHOR, GUIDE_BASE, guideCoverAsset, japanGuideBySlug, japanGuidePlain, japanGuides, type Guide, type GuideThumbnail } from '@/lib/japan-guides'
+import { guidePhoto, nextGuides } from '@/lib/guide-goals'
 import { BRAND, BOOK_HREF, CTA, LP_PATH } from '@/lib/faise-tokyo'
 import { readingMinutes } from '@/lib/reading-time'
 import { SITE_URL, ORG_ID, FOUNDER_ID, FOUNDER_LINKEDIN_URL } from '@/lib/site'
@@ -39,12 +37,6 @@ import { SITE_URL, ORG_ID, FOUNDER_ID, FOUNDER_LINKEDIN_URL } from '@/lib/site'
 const prose = proseClass('ninja')
 const LEGAL_NOTE = 'This guide is general information, not legal advice.'
 const headingText = (h2: string) => h2.replace(/^\d+\.\s*/, '')
-
-function enCoverPng(slug: string): string | null {
-  const rel = `/images/guide/en/${slug}.png`
-  const abs = path.join(process.cwd(), 'public', 'images', 'guide', 'en', `${slug}.png`)
-  return fs.existsSync(abs) ? rel : null
-}
 
 function inline(text: string) {
   return renderInline(
@@ -94,26 +86,9 @@ const fmtDate = (d: string) => new Date(`${d}T00:00:00Z`).toLocaleDateString('en
 
 function thumbnailLinks(thumb: GuideThumbnail) {
   return [
-    { label: thumb.sourceLabel, href: thumb.sourceUrl },
+    ...(thumb.sourceLabel && thumb.sourceUrl ? [{ label: thumb.sourceLabel, href: thumb.sourceUrl }] : []),
     ...(thumb.licenseLabel && thumb.licenseUrl ? [{ label: thumb.licenseLabel, href: thumb.licenseUrl }] : []),
   ]
-}
-
-function CoverThumb({ g }: { g: Guide }) {
-  if (isTypographicCover(g.cover)) {
-    return (
-      <TypographicCover variant={coverVariant(g.slug)}>
-        <p className="text-[15px] font-medium">{BRAND}</p>
-        <p className="text-[22px] font-head leading-[1.18] !tracking-[-0.02em]">{g.h1}</p>
-      </TypographicCover>
-    )
-  }
-  const t = guideCoverAsset(g)
-  return (
-    <span className="relative block aspect-[3/2] bg-paper">
-      <Image src={t.src} alt="" fill sizes="(min-width: 640px) 480px, 100vw" className="object-cover" />
-    </span>
-  )
 }
 
 function Body({ text }: { text: string }) {
@@ -127,12 +102,11 @@ export default function JapanGuidePage({ params }: { params: { slug: string } })
   const g = japanGuideBySlug(params.slug)
   if (!g) notFound()
   const url = `${SITE_URL}${GUIDE_BASE}/${g.slug}`
-  const others = japanGuides.filter((o) => o.slug !== g.slug).slice(0, 4)
+  const others = nextGuides(g)
   const cover = guideCoverAsset(g)
   const minutes = readingMinutes(japanGuidePlain(g), 'en')
   const mid = Math.floor(g.sections.length / 2)
-  const typed = isTypographicCover(g.cover)
-  const ogImage = enCoverPng(g.slug)
+  const photo = guidePhoto(g)
   const summaryVariant = g.summaryVariant === 'cards' ? 'cards' : 'list'
 
   const toc = [
@@ -186,19 +160,7 @@ export default function JapanGuidePage({ params }: { params: { slug: string } })
           <div className="min-w-0">
             <GuideBreadcrumb current={g.h1} />
 
-            {g.thumbnail || ogImage ? (
-              <h1 className="text-balance text-[clamp(32px,4.4vw,54px)] font-head leading-[1.08]">{g.h1}</h1>
-            ) : typed ? (
-              <TypographicCover variant={coverVariant(g.slug)} className="mt-6">
-                <p className="text-[15px] font-medium">{BRAND}</p>
-                <h1 className="text-balance text-[clamp(28px,3.8vw,44px)] font-head leading-[1.1]">{g.h1}</h1>
-              </TypographicCover>
-            ) : (
-              <>
-                <h1 className="text-balance text-[clamp(32px,4.4vw,54px)] font-head leading-[1.08]">{g.h1}</h1>
-                {typeof g.cover === 'string' && <GuideFigure img={g.cover} priority />}
-              </>
-            )}
+            <h1 className="text-balance text-[clamp(32px,4.4vw,54px)] font-head leading-[1.08]">{g.h1}</h1>
 
             <p className="mt-5 text-[13px] leading-[1.7] text-[#666]">
               Published <time dateTime={g.published}>{fmtDate(g.published)}</time>
@@ -210,25 +172,16 @@ export default function JapanGuidePage({ params }: { params: { slug: string } })
               By <a href={FOUNDER_LINKEDIN_URL} target="_blank" rel="noopener" className="underline decoration-[#ccc] underline-offset-4 hover:text-beni">{GUIDE_AUTHOR.name}</a>, {GUIDE_AUTHOR.jobTitle}
             </p>
 
-            {g.thumbnail ? (
-              <figure className="mt-7">
-                <div className="relative aspect-[16/9] overflow-hidden bg-paper">
-                  <Image src={g.thumbnail.src} alt={g.thumbnail.alt} fill priority sizes="(min-width: 1024px) 720px, 100vw" className="object-cover" />
-                </div>
+            <figure className="mt-7">
+              <div className="relative aspect-[16/9] overflow-hidden bg-paper">
+                <Image src={photo.src} alt={photo.alt} fill priority sizes="(min-width: 1024px) 720px, 100vw" className="object-cover" />
+              </div>
+              {photo.credit && (
                 <figcaption className="mt-2 text-[12px] leading-[1.6] text-[#888]">
-                  <CreditText text={g.thumbnail.credit} links={thumbnailLinks(g.thumbnail)} />
+                  <CreditText text={photo.credit} links={thumbnailLinks(photo)} />
                 </figcaption>
-              </figure>
-            ) : ogImage ? (
-              <img
-                src={ogImage}
-                alt={g.h1}
-                width={1200}
-                height={630}
-                fetchPriority="high"
-                className="mt-7 aspect-[1200/630] w-full object-cover"
-              />
-            ) : null}
+              )}
+            </figure>
 
             <p className={`mt-8 ${prose}`}>{inline(g.lead)}</p>
             <Takeaways tone="ninja" title="Key takeaways" items={g.summary.map((t) => inline(t))} variant={summaryVariant} />
@@ -308,7 +261,7 @@ export default function JapanGuidePage({ params }: { params: { slug: string } })
           items={others.map((o) => ({
             href: `${GUIDE_BASE}/${o.slug}`,
             heading: o.h1,
-                        cover: o.thumbnail ? <GuideCardPhoto src={o.thumbnail.src} sizes="(min-width: 640px) 480px, 100vw" /> : <CoverThumb g={o} />,
+            cover: <GuideCardPhoto src={guidePhoto(o).src} sizes="(min-width: 640px) 480px, 100vw" />,
           }))}
           footer={<Link href={GUIDE_BASE} className="font-medium text-beni underline underline-offset-4">All guides</Link>}
         />

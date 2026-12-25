@@ -21,11 +21,12 @@ export type GuideCover = GuideImageKey | { type: 'typographic' }
 export type GuideThumbnail = {
   src: string
   alt: string
-  // ヒーロー下に出す短いクレジット。例: "Photo: Behn / Wikimedia Commons, CC BY-SA 3.0 de"
-  credit: string
+  // 他者が撮った写真では必ず入れる短いクレジット。例: "Photo: Behn / Wikimedia Commons, CC BY-SA 3.0 de"
+  // 自社で用意した写真（scripts/generate-guide-photos.mjs など）は、credit・sourceLabel・sourceUrl を書かない
+  credit?: string
   // credit の中で原典ページへリンクする語（"Wikimedia Commons" や "Pexels"）
-  sourceLabel: string
-  sourceUrl: string
+  sourceLabel?: string
+  sourceUrl?: string
   // 帰属が必要なライセンスだけ。credit 内の語を licenseUrl へリンクする
   licenseLabel?: string
   licenseUrl?: string
@@ -68,8 +69,13 @@ export type GuideSection = {
   takeaways?: GuideSummaryBox
 }
 
+// 一覧での分類（読む人の目的）。説明は guide-goals.ts
+export type GuideGoal = 'entry' | 'sell' | 'promote' | 'customers' | 'industry' | 'partner' | 'cases'
+
 export type Guide = {
   slug: string
+  // 新しい記事には必ず1つ書く。未指定なら slug から推測する
+  goal?: GuideGoal
   title: string
   h1: string
   description: string
@@ -98,6 +104,7 @@ const REG_NOTE =
 export const japanGuides: Guide[] = [
   {
     slug: 'cocalero-japan-success-case',
+    goal: 'cases',
     title: 'How Cocalero Won in Japan: Lessons for Overseas Brands',
     h1: 'How Cocalero won in Japan: lessons for overseas brands',
     description:
@@ -346,6 +353,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'anker-japan-success-case',
+    goal: 'cases',
     title: 'How Anker Won in Japan: Lessons for Overseas Brands',
     h1: 'How Anker won in Japan: lessons for overseas brands',
     description:
@@ -641,6 +649,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'japanese-instagram-marketing-overseas-brands',
+    goal: 'promote',
     title: 'Instagram Marketing in Japan for Overseas Brands',
     h1: 'Instagram marketing in Japan for overseas brands',
     description:
@@ -897,6 +906,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'yogibo-japan-success-case',
+    goal: 'cases',
     title: 'How Yogibo Won in Japan: Lessons for Overseas Brands',
     h1: 'How Yogibo won in Japan: lessons for overseas brands',
     description:
@@ -1156,6 +1166,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'kleiner-feigling-japan-success-case',
+    goal: 'cases',
     title: 'How Kleiner Feigling Won in Japan',
     h1: 'How Kleiner Feigling won in Japan',
     description:
@@ -1437,6 +1448,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'exclusive-license-vs-marketing-only-japan',
+    goal: 'entry',
     title: 'Japan Partner: License, Marketing, or Distributor',
     h1: 'Japan partner: license, marketing, or distributor',
     description:
@@ -1588,6 +1600,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'japan-market-entry-cost',
+    goal: 'entry',
     title: 'How Much Does It Cost to Enter the Japanese Market?',
     h1: 'How much does it cost to enter the Japanese market?',
     description:
@@ -1755,6 +1768,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'sell-on-rakuten-japan',
+    goal: 'sell',
     title: 'How to Sell on Rakuten Ichiba as an Overseas Brand',
     h1: 'How to sell on Rakuten Ichiba as an overseas brand',
     description:
@@ -1898,6 +1912,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'makuake-japan-launch',
+    goal: 'sell',
     title: 'Launching on Makuake to Test the Japan Market',
     h1: 'Launching on Makuake to test the Japan market',
     description:
@@ -2029,6 +2044,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'japan-market-entry',
+    goal: 'entry',
     title: 'How to Enter the Japanese Market, Step by Step',
     h1: 'How to enter the Japanese market, step by step',
     description:
@@ -2274,6 +2290,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'influencer-marketing-japan',
+    goal: 'promote',
     title: 'Influencer Marketing in Japan: Costs, Platforms & How It Works (2026)',
     h1: 'Influencer marketing in Japan: costs, platforms and how it works',
     description:
@@ -2580,6 +2597,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'launch-beauty-brand-japan',
+    goal: 'industry',
     title: 'How to Launch a Beauty or Skincare Brand in Japan | Faise Japan',
     h1: 'How to launch a beauty or skincare brand in Japan: a step-by-step guide for overseas brands',
     description:
@@ -2864,6 +2882,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'marketing-in-japan',
+    goal: 'promote',
     title: 'Marketing in Japan: Channels and a 90-Day Plan',
     h1: 'Marketing in Japan: channels and a 90-day plan',
     description:
@@ -3102,6 +3121,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'choose-marketing-agency-japan',
+    goal: 'partner',
     title: 'Marketing Agencies in Japan: How to Choose',
     h1: 'Marketing agencies in Japan: how to choose',
     description:
@@ -3326,6 +3346,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'sell-on-amazon-japan',
+    goal: 'sell',
     title: 'How to Sell on Amazon Japan as an Overseas Brand: A Practical Guide | Faise Japan',
     h1: 'How to sell on Amazon Japan as an overseas brand',
     description:
@@ -3614,6 +3635,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'localize-brand-japan',
+    goal: 'customers',
     title: 'How to Localize Your Brand for Japan: A Practical Guide | Faise Japan',
     h1: 'How to localize your brand for Japan: a practical guide for overseas brands',
     description:
@@ -3886,6 +3908,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'pse-giteki-japan',
+    goal: 'industry',
     title: 'PSE and Giteki Certification in Japan: A Practical Guide for Overseas Brands | Faise Japan',
     h1: 'PSE and Giteki certification in Japan: a practical guide for overseas gadget brands',
     description:
@@ -4170,6 +4193,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'japan-ecommerce-market-entry',
+    goal: 'sell',
     title: 'Best Way to Enter the Japan Ecommerce Market',
     h1: 'The best way to enter the Japan ecommerce market',
     description:
@@ -4185,6 +4209,7 @@ export const japanGuides: Guide[] = [
     published: '2026-12-14',
     updated: '2026-12-14',
     cover: { type: 'typographic' },
+    thumbnail: { src: '/images/guide/en/thumbs/japan-ecommerce-market-entry.jpg', alt: 'A shopper in a Tokyo apartment opening a delivery box' },
     sections: [
       {
         h2: '1. The short answer: start small, in Japanese, and build demand',
@@ -4273,6 +4298,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'marketing-agency-vs-country-manager-japan',
+    goal: 'partner',
     title: 'Marketing Agency in Japan vs Country Manager: Which to Choose?',
     h1: 'Marketing agency in Japan vs hiring a country manager',
     description:
@@ -4288,6 +4314,7 @@ export const japanGuides: Guide[] = [
     published: '2026-12-15',
     updated: '2026-12-15',
     cover: { type: 'typographic' },
+    thumbnail: { src: '/images/guide/en/thumbs/marketing-agency-vs-country-manager-japan.jpg', alt: 'Two business people comparing two plans by a window over Tokyo' },
     sections: [
       {
         h2: '1. The short answer: agency first, country manager when demand is proven',
@@ -4377,6 +4404,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'customer-support-japan-overseas-brands',
+    goal: 'customers',
     title: 'Customer Support in Japan for Overseas Brands: What to Set Up Before Launch',
     h1: 'Customer support in Japan for overseas brands',
     description:
@@ -4392,6 +4420,7 @@ export const japanGuides: Guide[] = [
     published: '2026-12-16',
     updated: '2026-12-16',
     cover: { type: 'typographic' },
+    thumbnail: { src: '/images/guide/en/thumbs/customer-support-japan-overseas-brands.jpg', alt: 'A customer support specialist with a headset at a desk in Tokyo' },
     sections: [
       {
         h2: '1. The short answer: answer in Japanese, set the policy first, and learn from every message',
@@ -4474,6 +4503,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'find-influencers-in-japan-for-brands',
+    goal: 'promote',
     title: 'How to Find Influencers in Japan for Your Brand: Where to Look and How to Vet Them',
     h1: 'How to find influencers in Japan for your brand',
     description:
@@ -4489,6 +4519,7 @@ export const japanGuides: Guide[] = [
     published: '2026-12-17',
     updated: '2026-12-17',
     cover: { type: 'typographic' },
+    thumbnail: { src: '/images/guide/en/thumbs/find-influencers-in-japan-for-brands.jpg', alt: 'A marketer sorting portrait photos into a shortlist at a cafe table' },
     sections: [
       {
         h2: '1. The short answer: three ways to find Japanese influencers',
@@ -4594,6 +4625,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'find-distributor-in-japan',
+    goal: 'entry',
     title: 'How to Find a Distributor or Importer in Japan: What to Check Before You Sign',
     h1: 'How to find a distributor or importer in Japan',
     description:
@@ -4609,6 +4641,7 @@ export const japanGuides: Guide[] = [
     published: '2026-12-18',
     updated: '2026-12-18',
     cover: { type: 'typographic' },
+    thumbnail: { src: '/images/guide/en/thumbs/find-distributor-in-japan.jpg', alt: 'Two business people talking in a warehouse aisle' },
     sections: [
       {
         h2: '1. The short answer: where overseas brands find Japanese distributors',
@@ -4700,6 +4733,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'japan-market-entry-agency',
+    goal: 'partner',
     title: 'Best Japan Market Entry Agency: How to Shortlist and Compare One (2026)',
     h1: 'How to choose the best Japan market entry agency',
     description:
@@ -4715,6 +4749,7 @@ export const japanGuides: Guide[] = [
     published: '2026-12-19',
     updated: '2026-12-19',
     cover: { type: 'typographic' },
+    thumbnail: { src: '/images/guide/en/thumbs/japan-market-entry-agency.jpg', alt: 'Three colleagues planning around a map of Japan' },
     sections: [
       {
         h2: '1. What a Japan market entry agency does, and what it does not',
@@ -4797,6 +4832,7 @@ export const japanGuides: Guide[] = [
   // ───────────────────────────────────────────────────────────────
   {
     slug: 'blue-bottle-coffee-japan-success-case',
+    goal: 'cases',
     title: 'How Blue Bottle Coffee Won in Japan: Lessons for Overseas Brands',
     h1: 'How Blue Bottle Coffee won in Japan: lessons for overseas brands',
     description:
@@ -5151,6 +5187,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'pr-in-japan-for-overseas-brands',
+    goal: 'promote',
     title: 'PR in Japan for Overseas Brands: How to Write and Send a Japanese Press Release',
     h1: 'PR in Japan for overseas brands',
     description:
@@ -5166,6 +5203,7 @@ export const japanGuides: Guide[] = [
     published: '2026-12-20',
     updated: '2026-12-20',
     cover: { type: 'typographic' },
+    thumbnail: { src: '/images/guide/en/thumbs/pr-in-japan-for-overseas-brands.jpg', alt: 'Journalists facing a bottle on a podium at a small press event' },
     sections: [
       {
         h2: '1. The short answer: a Japanese angle, a Japanese release and a place to buy',
@@ -5243,6 +5281,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'influencer-disclosure-rules-japan',
+    goal: 'promote',
     title: 'Influencer Disclosure Rules in Japan: What Overseas Brands Must Label (Stealth Marketing Rule)',
     h1: 'Influencer disclosure rules in Japan',
     description:
@@ -5258,6 +5297,7 @@ export const japanGuides: Guide[] = [
     published: '2026-12-21',
     updated: '2026-12-21',
     cover: { type: 'typographic' },
+    thumbnail: { src: '/images/guide/en/thumbs/influencer-disclosure-rules-japan.jpg', alt: 'Hands holding a phone showing a cream jar, next to a checklist' },
     sections: [
       {
         h2: '1. The short answer: label every ad, and the brand is responsible',
@@ -5352,6 +5392,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'amazon-japan-vs-rakuten-for-overseas-brands',
+    goal: 'sell',
     title: 'Amazon Japan vs Rakuten: Which Should an Overseas Brand Start With?',
     h1: 'Amazon Japan vs Rakuten: which should an overseas brand start with?',
     description:
@@ -5367,6 +5408,7 @@ export const japanGuides: Guide[] = [
     published: '2026-12-22',
     updated: '2026-12-22',
     cover: { type: 'typographic' },
+    thumbnail: { src: '/images/guide/en/thumbs/amazon-japan-vs-rakuten-for-overseas-brands.jpg', alt: 'Two different parcels side by side on a doorstep in Tokyo' },
     sections: [
       {
         h2: '1. The short answer: which marketplace first',
@@ -5461,6 +5503,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'english-speaking-marketing-agency-japan',
+    goal: 'partner',
     title: 'English-Speaking Marketing Agency in Japan: What to Look For (2026)',
     h1: 'English-speaking marketing agency in Japan: what to look for',
     description:
@@ -5476,6 +5519,7 @@ export const japanGuides: Guide[] = [
     published: '2026-12-23',
     updated: '2026-12-23',
     cover: { type: 'typographic' },
+    thumbnail: { src: '/images/guide/en/thumbs/english-speaking-marketing-agency-japan.jpg', alt: 'A marketer in Tokyo on a video call with overseas colleagues' },
     sections: [
       {
         h2: '1. The short answer: English for you, Japanese for your buyers',
@@ -5561,6 +5605,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'japanese-consumer-behavior-overseas-brands',
+    goal: 'customers',
     title: 'Japanese Consumer Behavior: How Shoppers Decide to Buy an Overseas Brand',
     h1: 'Japanese consumer behavior: how shoppers decide to buy an overseas brand',
     description:
@@ -5576,6 +5621,7 @@ export const japanGuides: Guide[] = [
     published: '2026-12-24',
     updated: '2026-12-24',
     cover: { type: 'typographic' },
+    thumbnail: { src: '/images/guide/en/thumbs/japanese-consumer-behavior-overseas-brands.jpg', alt: 'A shopper comparing two skincare bottles in a drugstore' },
     sections: [
       {
         h2: '1. The short answer: Japanese shoppers check first, then buy',
@@ -5687,6 +5733,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'influencer-marketing-examples-japan',
+    goal: 'promote',
     title: 'Influencer Marketing Examples in Japan: 4 Campaigns and What They Show',
     h1: 'Influencer marketing examples in Japan: 4 campaigns and what they show',
     description:
@@ -5702,6 +5749,7 @@ export const japanGuides: Guide[] = [
     published: '2026-12-25',
     updated: '2026-12-25',
     cover: { type: 'typographic' },
+    thumbnail: { src: '/images/guide/en/thumbs/influencer-marketing-examples-japan.jpg', alt: 'Creators filming a skincare scene in a bright studio' },
     sections: [
       {
         h2: '1. The short answer: what good influencer marketing in Japan looks like',
@@ -5791,6 +5839,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'korean-cosme-japan-success-case',
+    goal: 'cases',
     title: 'How Korean Cosmetics & VT Cosmetics Won in Japan: Lessons for Overseas Brands',
     h1: 'How Korean cosmetics won in Japan: VT Cosmetics case study and lessons for overseas brands',
     description:
@@ -6066,6 +6115,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'ecoflow-japan-success-case',
+    goal: 'cases',
     title: 'How EcoFlow Won in Japan: Lessons for Overseas Brands',
     h1: 'How EcoFlow won in Japan: crowdfunding-to-retail case study and lessons for overseas brands',
     description:
@@ -6328,6 +6378,7 @@ export const japanGuides: Guide[] = [
   },
   {
     slug: 'japan-ecommerce-channels-comparison',
+    goal: 'sell',
     title: 'Japan E-Commerce & Crowdfunding Channels Compared (2026–2027 Reference Matrix)',
     h1: 'Japan e-commerce and crowdfunding channels compared: 2026–2027 reference matrix for overseas brands',
     description:

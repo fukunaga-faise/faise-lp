@@ -1,7 +1,7 @@
 # SEO/AIO playbook — Faise Japan (English pages)
 
 **Brand and URL change (2026-12-20): the service is now called Faise Japan and lives under /en/faise-japan.** /en/launch-ninja and /en/japan-launch are 301 redirects; never link to them. Never write "LAUNCH NINJA", "Faise Tokyo", "Japan Scan", "Exclusive License" (as our offer) or "Marketing Only" (as our offer) in new text.
-- Positioning: Japan growth partner for global consumer brands. The brand keeps the product, inventory and sales channels; we run the marketing. We don't buy stock or act as a distributor.
+- Positioning: Japan growth partner for global consumer brands: strategy, brand marketing, localization, creative, social, influencers, paid media, e-commerce and Makuake. Never describe Faise as an influencer agency; influencers are one of several channels. The brand keeps the product, inventory and sales channels; we run the marketing. We don't buy stock or act as a distributor.
 - Copy, numbers, prices and cases live in src/lib/faise-tokyo.ts and src/lib/tokyo-pages.ts. Use them exactly.
 
 Read this before every daily run. It holds the method, the rules and the targets. docs/seo-daily-log.md holds what has been done.
@@ -11,11 +11,15 @@ At least one inquiry from an overseas brand every two days, through the contact 
 
 ## Method (adopted 2026-12-14; based on Google's official guidance)
 1. **Answer the questions of people who don't know Faise yet.** Searches containing "Faise" are already won. Growth comes from non-brand questions such as "influencer marketing in japan", "how to enter the japan ecommerce market" and "marketing agencies japan".
-2. **Keep 4 fixed theme pillars and rotate through them.** Don't switch themes because one week or month dips:
-   - P1 Influencer marketing in Japan (costs, platforms, creator selection, disclosure, examples)
-   - P2 Japan market entry & ecommerce (Amazon/Rakuten/own store, distributors, importers, compliance, budgets as a way of thinking)
-   - P3 Choosing a marketing agency / partner in Japan (agency vs country manager, what to ask, how fees work)
-   - P4 Localization & Japanese consumers (consumer behavior, PR, customer support, product-category launch guides)
+2. **Plan by reader goal and keep the mix balanced** (since 2026-12-25; replaces the old pillars P1-P4). Over the last 20 guides, aim for roughly:
+   - 25% entering Japan and marketing strategy (`entry`)
+   - 20% e-commerce, Makuake and sales growth (`sell`)
+   - 20% paid ads, social media, influencers and PR (`promote`). Do not let influencer topics crowd out ads, LINE, TikTok and brand marketing.
+   - 15% industries, beauty and K-beauty first, then gadgets and consumer goods (`industry`)
+   - 10% choosing an agency, comparisons, how fees work, white label for overseas agencies (`partner`)
+   - 10% consumer behavior and current trends in Japan (`customers`)
+   - Brand case studies (`cases`) count towards the topic they teach.
+   Before choosing a topic, count the guides per `goal` in src/lib/japan-guides.ts and pick one that is behind.
 3. **Put the exact search phrase in the title and h1.** The first sentence of the body, and of each FAQ answer, gives the answer directly. Use h2 sections.
 4. **Add something other sites don't have.** Use Faise's own published experience: Luxora, the anonymized cases, 5,000+ creators, 9M+ combined followers, the genres. Never invent anything.
 5. **Every article ends by pointing to the next step**: the contact form ("contact us", /en/faise-japan#book; do not offer a 15-minute call or a free growth review, both were retired on 2026-12-24) or /en/faise-japan/services.
@@ -27,6 +31,19 @@ At least one inquiry from an overseas brand every two days, through the contact 
    - Seasonal drops and core updates are not a reason to change course.
    - Rewrite only pages that are out of date or thinner than competitors.
 10. **Measure what matters.** Count form inquiries (the target), not just impressions. AI-answer traffic is counted inside Search Console's web numbers.
+
+## Every guide must have (since 2026-12-25)
+1. **`goal`** in src/lib/japan-guides.ts, one of: `entry` `sell` `promote` `customers` `industry` `partner` `cases`. The Insights page groups guides by it. Meanings are in src/lib/guide-goals.ts.
+2. **A photo** (`thumbnail`, 1600x900 jpg at public/images/guide/en/thumbs/<slug>.jpg). Two ways:
+   - A free-licence photo (Pexels, Wikimedia Commons) with `credit`, `sourceLabel` and `sourceUrl`. Always use this way for guides about a real brand.
+   - `PROMPT="..." node scripts/generate-guide-photos.mjs <slug>` when OPENAI_API_KEY is available. Then write only `src` and `alt`. Never describe it as a photo of a real client, product or event.
+   - If neither is possible, leave `thumbnail` out: the page shows a spare photo for that goal. Say so in the log so that it can be replaced.
+3. **No duplicates.** Read the list of existing guides first, including guides added the same day by another writer. If one already answers the same search intent, improve that guide and set `updated` instead of adding a new one.
+4. **Evidence.** Current data with the source named and linked, official sources first. Costs of third parties (platform fees, media prices) need a source. Never publish Faise's own prices.
+5. **Useful for a decision**: a direct answer in the first paragraph, steps, a comparison table, common mistakes, FAQ.
+6. **Links**: 2 or more related guides, one matching service page or case page, and a closing paragraph written for that topic that links to /en/faise-japan#book. Do not paste the same closing text into every guide.
+
+Readers: founders, marketing heads and international business heads of overseas brands entering or already selling in Japan, K-beauty makers, Western D2C brands, gadget makers, overseas agencies looking for a local partner, trading companies and distributors.
 
 ## Search Console snapshot 2026-12-14 (28 days, pages under /en/)
 | Page | Impressions | CTR | Position | Notes |
@@ -68,12 +85,12 @@ Based on an X article on AI-search site structure (a 3-page site rebuilt into ~2
 
 ## Rules (always)
 - Only facts already published on the site. Never invent numbers, case studies, logos or testimonials.
-- No client company names, product brand names, logos or creator handles.
+- No client company names, product brand names, logos or creator handles, except those listed below.
   - Makuake may be named (the user approved it on 2026-12-24). Never name the earbuds product, its brand, its Instagram handle or its store.
-  - Luxora and Rappoel Clinic are the only client or product brands that may be named on the English site (user decision, 2026-12-24). Describe every other case by category and country. Never link to a page or post that reveals the brand.
+  - Luxora, Rappoel Clinic and Cyspera are the only client brands that may be named in guides (user decision, 2026-12-24). Describe every other case by category and country. Never link to a page or post that reveals the brand.
   - The anonymized cases already on the site (category, country, what Faise did, results) may be reused exactly as published.
 - Usable facts: 5,000+ Japanese influencers in the network; 9M+ combined followers; genres beauty, gadgets, travel, fashion, cooking, food, lifestyle, parenting, sports; 40+ product launches in Japan.
-- Prices are public now. Use only the ones in src/lib/faise-tokyo.ts, with "Media spend and creator fees are quoted separately." Never offer a revenue share.
+- Describe the network as "5,000+ Japanese creators".
 - Don't change designs, hero images, or the original copy and layout of existing pages. Add things, and improve meta, structured data, CTAs and internal links.
 - Keep SHOW_CREATOR_CONTENT = false in src/lib/japan-launch.ts. The creator posts and ad images in src/lib/faise-tokyo.ts were cleared for production by the user on 2026-12-19. Do not add any other influencer posts or images without permission, and never publish creator handles.
 - Don't change the body text of the Japanese /japan-launch page. Don't change the contact form's fields or how it sends.

@@ -1,11 +1,10 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { BRAND, LP_PATH } from '@/lib/faise-tokyo'
+import { BOOK_HREF, BRAND, LP_PATH } from '@/lib/faise-tokyo'
 import { GuideNav, GuideBreadcrumb, FitCheckBox, Footer } from '@/components/views/JapanGuideParts'
-import Image from 'next/image'
 import GuideCardPhoto from '@/components/guide/GuideCardPhoto'
-import TypographicCover, { coverVariant } from '@/components/guide/TypographicCover'
-import { GUIDE_BASE, guideCoverAsset, isTypographicCover, japanGuides } from '@/lib/japan-guides'
+import { guideGoals, guidePhoto, guidesFor } from '@/lib/guide-goals'
+import { GUIDE_BASE, japanGuides } from '@/lib/japan-guides'
 import { SITE_URL } from '@/lib/site'
 
 const title = 'Guides to Marketing and Selling in Japan for Overseas Brands | Faise Japan'
@@ -48,44 +47,57 @@ export default function JapanGuideIndex() {
     <main id="main" className="bg-white text-ink">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <GuideNav />
-      <section className="pt-28 pb-16 md:pt-40 md:pb-24">
+      <section className="pb-16 pt-28 md:pb-24 md:pt-40">
         <div className="mx-auto w-full max-w-[1400px] px-5 md:px-10">
           <GuideBreadcrumb />
-          <h1 className="max-w-[15em] text-balance text-[clamp(36px,5.2vw,76px)] font-head leading-[1.04]">Guides to marketing and selling in Japan</h1>
-          <p className="t-lead mt-7 max-w-[42em] text-[#3D3D3D]">{description}</p>
-          <ul className="mt-14 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
-            {japanGuides.map((g) => {
-              const c = guideCoverAsset(g)
-              return (
-                <li key={g.slug}>
-                  {g.thumbnail ? (
-                    <Link href={`${GUIDE_BASE}/${g.slug}`} className="group block">
-                      <GuideCardPhoto src={g.thumbnail.src} sizes="(min-width: 1024px) 430px, (min-width: 640px) 50vw, 100vw" />
-                      <div className="pt-4">
-                        <h2 className="text-[20px] font-head leading-[1.3] !tracking-[-0.02em] group-hover:text-accent">{g.h1}</h2>
-                        <p className="mt-2 line-clamp-3 text-[15px] leading-[1.6] text-mute">{g.description}</p>
+          <h1 className="max-w-[15em] text-balance font-head text-[clamp(36px,5.2vw,76px)] leading-[1.04]">Guides to marketing and selling in Japan</h1>
+
+          {/* 目的を選ぶと、下のその目的の記事へ移動する */}
+          <nav aria-labelledby="goal-title" className="mt-10 md:mt-14">
+            <h2 id="goal-title" className="text-[20px] font-bold tracking-[-0.02em] md:text-[24px]">What do you want to do in Japan?</h2>
+            <ul className="mt-4 grid border-l border-t border-line md:mt-5 md:grid-cols-2 lg:grid-cols-4">
+              {guideGoals.map((x) => (
+                <li key={x.id} className="border-b border-r border-line">
+                  <a href={`#${x.id}`} className="group flex h-full items-center justify-between gap-4 px-4 py-3.5 transition-colors hover:bg-ink hover:text-white md:min-h-[148px] md:flex-col md:items-start md:p-5">
+                    <span className="text-[17px] font-semibold leading-[1.25] tracking-[-0.02em] md:text-[21px]">{x.pick}</span>
+                    <span className="flex shrink-0 items-center gap-3 text-[14px] text-mute group-hover:text-white md:w-full md:justify-between md:text-[15px]">
+                      {guidesFor(x.id).length} guides <span aria-hidden="true" className="text-accent group-hover:text-white">↓</span>
+                    </span>
+                  </a>
+                </li>
+              ))}
+              <li className="border-b border-r border-line">
+                <Link href={BOOK_HREF} className="flex h-full items-center justify-between gap-4 bg-accent px-4 py-3.5 text-white transition-colors hover:bg-accent-deep md:min-h-[148px] md:flex-col md:items-start md:p-5">
+                  <span className="text-[17px] font-semibold leading-[1.25] tracking-[-0.02em] md:text-[21px]">Not sure where to start?</span>
+                  <span className="flex shrink-0 items-center gap-3 text-[14px] md:w-full md:justify-between md:text-[15px]">Ask our Tokyo team <span aria-hidden="true">→</span></span>
+                </Link>
+              </li>
+            </ul>
+          </nav>
+
+          {guideGoals.map((x) => (
+            <section key={x.id} id={x.id} aria-labelledby={`${x.id}-title`} className="mt-14 scroll-mt-20 border-t-2 border-ink pt-6 md:mt-20 md:scroll-mt-24 md:pt-8 lg:grid lg:grid-cols-[minmax(0,3fr)_minmax(0,9fr)] lg:gap-10">
+              <div className="lg:sticky lg:top-28 lg:self-start">
+                <h2 id={`${x.id}-title`} className="text-balance font-head text-[clamp(27px,2.5vw,38px)] leading-[1.08]">{x.title}</h2>
+                <p className="mt-2.5 max-w-[24em] text-[16px] leading-[1.5] text-mute md:text-[17px]">{x.text}</p>
+              </div>
+              <ul className="mt-6 grid gap-5 sm:grid-cols-2 sm:gap-x-6 sm:gap-y-10 lg:mt-0 xl:grid-cols-3">
+                {guidesFor(x.id).map((g) => (
+                  <li key={g.slug}>
+                    {/* スマホは写真を左に小さく置き、見出しを続けて見比べられるようにする */}
+                    <Link href={`${GUIDE_BASE}/${g.slug}`} className="group grid grid-cols-[116px_minmax(0,1fr)] items-start gap-4 sm:block">
+                      <GuideCardPhoto src={guidePhoto(g).src} sizes="(min-width: 1280px) 320px, (min-width: 640px) 50vw, 232px" />
+                      <div className="sm:pt-3.5">
+                        {g.slug === x.start && <p className="mb-1 text-[14px] font-semibold leading-none text-accent-deep sm:mb-1.5">Start here</p>}
+                        <h3 className="font-head text-[17px] leading-[1.25] !tracking-[-0.02em] group-hover:text-accent sm:text-[19px] sm:leading-[1.3]">{g.h1}</h3>
+                        <p className="mt-2 hidden text-[15px] leading-[1.55] text-mute sm:line-clamp-2">{g.description}</p>
                       </div>
                     </Link>
-                  ) : (
-                    <Link href={`${GUIDE_BASE}/${g.slug}`} className="group block">
-                      {isTypographicCover(g.cover) ? (
-                        <TypographicCover variant={coverVariant(g.slug)} >
-                          <p className="text-[14px] font-medium">{BRAND}</p>
-                          <p className="text-[20px] font-head leading-[1.2] !tracking-[-0.02em]">{g.h1}</p>
-                        </TypographicCover>
-                      ) : (
-                        <div className="relative aspect-[3/2] overflow-hidden bg-paper">
-                          <Image src={c.src} alt={c.alt} fill sizes="(min-width: 1024px) 430px, (min-width: 640px) 50vw, 100vw" className="object-cover transition-transform duration-700 group-hover:scale-[1.04]" />
-                        </div>
-                      )}
-                      <h2 className="mt-4 text-[20px] font-head leading-[1.3] !tracking-[-0.02em] group-hover:text-accent">{g.h1}</h2>
-                      <p className="mt-2 line-clamp-3 text-[15px] leading-[1.6] text-mute">{g.description}</p>
-                    </Link>
-                  )}
-                </li>
-              )
-            })}
-          </ul>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))}
           <FitCheckBox />
         </div>
       </section>
