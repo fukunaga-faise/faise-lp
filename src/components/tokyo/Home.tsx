@@ -1,7 +1,7 @@
 import type { CSSProperties } from 'react'
 import type { Metadata } from 'next'
 import Image, { getImageProps } from 'next/image'
-import { BRANDS_SUPPORTED, AGENCY_PATH, BOOK_HREF, BRAND, BRAND_LINE, CTA, IMG, LP_PATH, SERVICES_PATH, agencyTeaser, capabilities, clients, ENTRY_NOTE, faq, final, founder, founderExperience, founderVideo, hero, lpMeta, plans, ways, workItem, type Work } from '@/lib/faise-tokyo'
+import { BRANDS_SUPPORTED, AGENCY_PATH, BOOK_HREF, BRAND, BRAND_LINE, CTA, IMG, LP_PATH, SERVICES_PATH, agencyTeaser, capabilities, clients, ENTRY_NOTE, faq, final, founder, founderVideo, hero, lpMeta, plans, ways, workItem, type Work } from '@/lib/faise-tokyo'
 import { FOUNDER_ID, FOUNDER_LINKEDIN_URL, ORG_ID, SITE_URL } from '@/lib/site'
 import TrackedAnchor from '@/components/TrackedAnchor'
 import { photos, type Photo } from '@/lib/tokyo-photos'
@@ -123,7 +123,7 @@ function ClientLogos() {
   )
 }
 
-// ---- 創業者：自然な色の写真。前職の実績は Faise の実績と分けて書く
+// ---- 代表メッセージ：会社の考え方が主役。前職の実績はここに出さず、プロフィールページに置く
 function FounderSection() {
   return (
     <section id="founder" className={`bg-paper ${pad} ${backdropHost}`}>
@@ -140,26 +140,18 @@ function FounderSection() {
             </div>
           )}
         </div>
-        <div>
-          <h2 className="font-head text-[clamp(36px,4vw,62px)] leading-[0.99]">{founder.h2.map((l) => <span key={l} className="block">{l} </span>)}</h2>
-          <p className="mt-6">
-            <span className="block font-head text-[24px] leading-none">{founder.name}</span>
-            <span className="mt-2 block text-[16px] leading-none text-mute">{founder.title}</span>
-          </p>
-          <ul className="mt-7 border-t-2 border-ink">
-            {founder.background.map((x) => (
-              <li key={x.name} className="grid gap-x-8 gap-y-2 border-b border-line py-4 sm:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] sm:items-center md:max-lg:grid-cols-1">
-                <h3 className="font-head text-[clamp(30px,2.9vw,42px)] leading-[0.95]">
-                  {x.name}
-                  {'sub' in x && <span className="mt-1.5 block text-[16px] font-semibold leading-[1.1] tracking-[-0.02em]">{x.sub}</span>}
-                </h3>
-                <p className="text-[16px] leading-[1.45] text-mute">{x.body}</p>
-              </li>
-            ))}
-          </ul>
-          <div className="mt-6 max-w-[38em] space-y-3 text-[17px] leading-[1.5]">
-            {founder.bio.map((t) => <p key={t}>{t}</p>)}
-            <p className="font-semibold">{founder.english}</p>
+        <div className="md:self-center">
+          <p className="text-[14px] font-bold uppercase leading-none tracking-[0.02em] text-accent-deep md:text-[15px]">{founder.message.label}</p>
+          <h2 className="mt-4 text-balance font-head text-[clamp(36px,4.1vw,64px)] leading-[1]">{founder.message.h2}</h2>
+          <div className="mt-7 max-w-[36em] space-y-4 text-[18px] leading-[1.6] text-[#2B2B2A] lg:text-[19px]">
+            {founder.message.body.map((t) => <p key={t}>{t}</p>)}
+          </div>
+          <div className="mt-8 border-t border-line pt-5">
+            <p className="font-head text-[20px] leading-none">{founder.name}</p>
+            <p className="mt-2 text-[16px] leading-none text-mute">{founder.title}</p>
+            <ul aria-label="Career background" className="mt-3.5 flex flex-wrap gap-y-1 text-[14px] leading-[1.4] text-mute">
+              {founder.message.background.map((t, i) => <li key={t} className="whitespace-nowrap">{t}{i < founder.message.background.length - 1 && <span aria-hidden="true" className="px-2 text-ink/30">/</span>}</li>)}
+            </ul>
           </div>
           {founderVideo && <VideoPlayer video={founderVideo} event="founder_video_play" className="mt-8 aspect-video" />}
           <div className="mt-6 flex flex-wrap items-center gap-x-7 gap-y-3">
@@ -167,24 +159,6 @@ function FounderSection() {
             <TextLink href={`${LP_PATH}/founder`} id="founder_profile" placement="founder">Founder profile</TextLink>
             <TextLink href={FOUNDER_LINKEDIN_URL} id="founder_linkedin" placement="founder">LinkedIn</TextLink>
           </div>
-        </div>
-      </div>
-      {/* 前職のプロジェクトの実績。Faise の実績は赤い数字なので、ここは黒にして見分けられるようにする */}
-      <div className={`${wrap} mt-10 md:mt-14`}>
-        <div className="grid gap-x-12 gap-y-6 border-t-2 border-ink pt-6 lg:grid-cols-12 lg:items-end">
-          <div className="lg:col-span-5">
-            <h3 className="font-head text-[22px] leading-[1.1] md:text-[26px]">Selected Career Highlights</h3>
-            <p className="mt-2 text-[16px] font-semibold">{founderExperience.title}, a Katana project</p>
-            <p className="mt-1 max-w-[30em] text-[15px] leading-[1.45] text-mute">{founderExperience.teamNote}</p>
-          </div>
-          <dl className="grid grid-cols-[1.6fr_1fr_1fr] gap-x-4 sm:gap-x-8 lg:col-span-7">
-            {founderExperience.stats.map((x) => (
-              <div key={x.label} className="flex flex-col-reverse justify-end">
-                <dt className="mt-2 text-[14px] leading-[1.3] text-mute sm:text-[16px]">{x.label}</dt>
-                <dd className="t-num text-[clamp(25px,3.7vw,54px)]">{x.value}</dd>
-              </div>
-            ))}
-          </dl>
         </div>
       </div>
     </section>
