@@ -2,7 +2,6 @@ import type { ReactNode } from 'react'
 import { CTA, LP_PATH, partner } from '@/lib/faise-tokyo'
 import { stepPhotos } from '@/lib/tokyo-photos'
 import { PhotoFill } from './CaseVisual'
-import { MissingSlot } from './Placeholder'
 import { Button, keepHyphens, wrap } from './ui'
 
 // ヒーロー直下：Faise が何者か（メッセージ）→ どう支援するか（3ステップ）。成果の数字は下の Case Studies だけに出す。
@@ -52,7 +51,6 @@ export default function Partner() {
             </li>
           ))}
         </ol>
-        <MissingSlot id="client-logos" className="mt-5">Client logos appear here once each brand has approved the use of its logo.</MissingSlot>
       </div>
     </section>
   )

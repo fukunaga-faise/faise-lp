@@ -1,8 +1,9 @@
+import type { CSSProperties } from 'react'
 import type { Metadata } from 'next'
 import Image, { getImageProps } from 'next/image'
 import {
   AGENCY_PATH, BOOK_HREF, BRAND, BRAND_LINE, CTA, IMG, LP_PATH,
-  agencyTeaser, capabilities, entry, faq, final, founder, founderExperience, founderVideo, hero, lpMeta,
+  agencyTeaser, capabilities, clients, entry, faq, final, founder, founderExperience, founderVideo, hero, lpMeta,
   plans, ways, why, workItem, type Work,
 } from '@/lib/faise-tokyo'
 import { FOUNDER_ID, FOUNDER_LINKEDIN_URL, ORG_ID, SITE_URL } from '@/lib/site'
@@ -99,6 +100,24 @@ function HeroSection() {
           </p>
           <Button id="hero_book" placement="hero" lpEvent="hero_book_call_click" arrow className="shrink-0">{CTA.consult}</Button>
         </div>
+      </div>
+    </section>
+  )
+}
+
+// ---- クライアントのロゴ。PC は1列、スマホは折り返して中央にそろえる
+function ClientLogos() {
+  return (
+    <section id="clients" aria-labelledby="clients-title" className="border-b border-line bg-white">
+      <div className={`${wrap} py-8 md:py-9 lg:flex lg:items-center lg:gap-14`}>
+        <h2 id="clients-title" className="text-center text-[15px] font-semibold leading-none lg:whitespace-nowrap lg:text-left">Our clients</h2>
+        <ul className="mt-6 flex flex-wrap items-center justify-center gap-x-[4.8vw] gap-y-6 md:gap-x-12 lg:mt-0 lg:flex-1 lg:flex-nowrap lg:justify-between lg:gap-x-6">
+          {clients.map((c) => (
+            <li key={c.id} className="w-[var(--sp)] md:w-[var(--w)] lg:w-[calc(var(--w)*0.78)] min-[1280px]:w-[var(--w)]" style={{ '--w': `${c.w}px`, '--sp': `${c.sp}vw` } as CSSProperties}>
+              <Image src={`/images/tokyo/clients/${c.id}.webp`} alt={c.name} width={c.r[0]} height={c.r[1]} unoptimized className="h-auto w-full" />
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   )
@@ -346,6 +365,7 @@ export default function Home() {
       <Header />
       <main id="main" className="bg-paper text-ink">
         <HeroSection />
+        <ClientLogos />
         <Partner />
         <SelectedWork />
         <CreatorNetwork />
