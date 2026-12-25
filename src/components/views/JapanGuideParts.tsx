@@ -56,7 +56,7 @@ export function CaseStudyBlock() {
     <div className="mt-8 border-y border-line py-7">
       <p className="text-[15px] text-mute">Case study: Cyspera, a Swiss skincare brand</p>
       <p className="mt-2 text-[22px] font-head leading-[1.25] !tracking-[-0.02em]">10,000+ skincare units sold within six months of launch in Japan</p>
-      <p className="mt-2 text-[16px] leading-[1.6] text-mute">Localization, the Japanese online store, ad creatives and campaigns, creators and fulfillment.</p>
+      <p className="mt-2 text-[16px] leading-[1.6] text-mute">Localization, the Japanese online store, ad creatives and campaigns, and creators.</p>
       <Link href={casePath('skincare-launch')} className="mt-3 inline-block text-[16px] font-medium text-accent underline underline-offset-4">Read the case study</Link>
     </div>
   )

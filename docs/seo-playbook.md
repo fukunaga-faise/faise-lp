@@ -173,6 +173,7 @@ Based on an X article on AI-search site structure (a 3-page site rebuilt into ~2
   - Makuake may be named (the user approved it on 2026-12-24). Never name the earbuds product, its brand, its Instagram handle or its store.
   - Luxora, Rappoel Clinic and Cyspera are the only client brands that may be named in guides (user decision, 2026-12-24). Describe every other case by category and country. Never link to a page or post that reveals the brand.
   - The anonymized cases already on the site (category, country, what Faise did, results) may be reused exactly as published.
+- Shipping: Faise does not do it. For Cyspera, the brand handled shipping itself, so never list shipping, delivery or fulfillment as our work.
 - Usable facts: 5,000+ Japanese influencers in the network; 90M+ combined followers; genres beauty, gadgets, travel, fashion, cooking, food, lifestyle, parenting, sports; 40+ product launches in Japan.
 - Describe the network as "5,000+ Japanese creators".
 - Don't change designs, hero images, or the original copy and layout of existing pages. Add things, and improve meta, structured data, CTAs and internal links.
