@@ -73,6 +73,39 @@ Never change `updated` without a real change to the content, and never add words
 
 Why these rows: Google's helpful-content questions (originality, sourcing, value compared with other results, first-hand expertise): https://developers.google.com/search/docs/fundamentals/creating-helpful-content . The GEO paper (KDD 2024) found that adding statistics, quotations and cited sources raised visibility in AI answers, while keyword stuffing did not: https://arxiv.org/abs/2311.09735 . The point weights are our own judgment. Review them once we have inquiry data by guide.
 
+## Improve one existing guide on every run (since 2026-12-25)
+Every daily run does two things: one new guide (only if it can reach 80 on the scorecard) and one improvement of an existing guide. If there is time for only one, improve.
+
+Take the first guide in the queue that has not been done, unless fresh Search Console data clearly points to another one. Then:
+1. Score it as it is now, row by row.
+2. Open the pages that rank for its main phrase and note what none of them answers.
+3. Rewrite the weak rows. Usually this means linked official sources (opened and read today), a table with real values, one or two of our published cases read critically, and links to every guide it mentions.
+4. Keep the slug and `published`. Set `updated` to today. Add `cta: { title, body }` written for this reader. Remove em dashes and long introductions.
+5. If the h1 changed, delete its PNG in public/images/guide/en and run `node scripts/render-guide-covers.mjs`.
+6. Score it again, write both scores in the log, and tick it off here.
+
+Models to follow: `marketing-in-japan`, `choose-marketing-agency-japan` and `makuake-japan-launch` (rewritten 2026-12-25).
+
+Queue (guides without any external source first, closest to a buying decision first):
+- [ ] japan-market-entry
+- [ ] japan-market-entry-cost
+- [ ] sell-on-rakuten-japan
+- [ ] amazon-japan-vs-rakuten-for-overseas-brands
+- [ ] launch-beauty-brand-japan
+- [ ] influencer-disclosure-rules-japan
+- [ ] japan-market-entry-agency (check for overlap with choose-marketing-agency-japan and english-speaking-marketing-agency-japan)
+- [ ] marketing-agency-vs-country-manager-japan
+- [ ] find-distributor-in-japan
+- [ ] exclusive-license-vs-marketing-only-japan (neutral comparison; exclusive license is not our offer)
+- [ ] japan-ecommerce-market-entry (check for overlap with japan-ecommerce-channels-comparison)
+- [ ] influencer-marketing-examples-japan
+- [ ] find-influencers-in-japan-for-brands
+- [ ] japanese-consumer-behavior-overseas-brands
+- [ ] pr-in-japan-for-overseas-brands
+- [ ] customer-support-japan-overseas-brands
+- [ ] english-speaking-marketing-agency-japan
+- [ ] influencer-marketing-japan (has sources; improve clicks first)
+
 ## Every guide must have (since 2026-12-25)
 1. **`goal`** in src/lib/japan-guides.ts, one of: `entry` `sell` `promote` `customers` `industry` `partner` `cases`. The Insights page groups guides by it. Meanings are in src/lib/guide-goals.ts.
 2. **A photo** (`thumbnail`, 1600x900 jpg at public/images/guide/en/thumbs/<slug>.jpg). Two ways:

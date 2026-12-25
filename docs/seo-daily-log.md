@@ -77,3 +77,12 @@
 - Internal links added from influencer-disclosure-rules-japan and japanese-instagram-marketing-overseas-brands. OG PNG added, public/llms.txt updated.
 - tsc/build passed; pushed to master (74e1b8c); Vercel deployment READY (verified via connector).
 - Backlog: P2 next (budget thinking); P3 comparison ("marketing agency for overseas brands"); P4 product-category launch guides; P1 TikTok; CTR check of influencer guide; Type D for 'japanese tips for content creators'; Type B FAQPage entries; link PR guide from marketing-in-japan; link new examples guide from influencer-marketing-japan. Update playbook: creators 5,000+.
+
+## 2026-12-25 (JST, Fri) — three existing guides rewritten against the scorecard (manual session)
+Scores are our own judgment: Original /25, Buyer fit /20, Evidence /20, Usable /20, Clear /10, Next step /5.
+- marketing-in-japan: 48 → 84 (20, 16, 19, 17, 8, 4). Added platform use by age (government survey), the ad arithmetic behind a 0.65% → 3.03% conversion rate, a first move for each situation. Still a broad topic.
+- choose-marketing-agency-japan: 58 → 87 (23, 20, 16, 18, 6, 4). Added a test for case studies using our own results, who carries the legal risk, account ownership, a scoring sheet.
+- makuake-japan-launch: 53 → 88 (21, 17, 19, 18, 8, 5). Added the fee and payout example, two campaigns compared, project types, when not to use it.
+- New optional field `cta` in japan-guides.ts for a closing written per guide.
+- Every source was opened and read today. The METI and Makuake help pages refuse automated requests but open in a browser.
+- Next: check positions and inquiries for these three after 2027-01-22.
