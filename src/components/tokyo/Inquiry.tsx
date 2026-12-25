@@ -25,6 +25,7 @@ export default function Inquiry() {
           <button type="button" onClick={() => setPlan('')} className="min-h-[44px] underline underline-offset-4">Remove</button>
         </p>
       )}
+      <p className="mb-7 max-w-[36em] text-[16px] leading-[1.6] text-mute">After you submit, Haruto will reply by email.</p>
       <LeadForm def={contactForm} extra={{ plan }} labelledBy="contact-form-title" />
     </div>
   )
