@@ -83,7 +83,7 @@ function resolveFrom() {
 
 // 英語サイト（Faise Japan）の自動返信。フォームごとに「次に何が届くか」だけを変える
 const TOKYO_NEXT: Record<string, { subject: string; next: string }> = {
-  growth_call: { subject: 'We received your message', next: 'Thank you for contacting Faise Japan.\nHaruto will read your message and reply within 2 business days to arrange your introductory call.' },
+  growth_call: { subject: 'We received your message', next: 'Thank you for contacting Faise Japan.\nWe’ve received your message and will reply by email within 2 business days. If it’s a good fit, we’ll arrange a free 30-minute call in English.' },
   agency_partner: { subject: 'We received your message', next: 'Thank you for your interest in working with Faise Japan as an agency partner.\nHaruto will reply within 2 business days.' },
 }
 TOKYO_NEXT.video_review = TOKYO_NEXT.growth_call // 以前のフォーム（開いたままのページからの送信用）
@@ -202,15 +202,10 @@ export async function POST(req: NextRequest) {
     console.log('[contact] honeypot hit')
     return NextResponse.json({ success: true })
   }
-  // 英語サイトのフォーム：代理店は URL が必須。ご相談は URL が任意で、相談内容（以前のフォームなら URL）が必須
-  const isConsult = isArticleScan || (!!tokyoForm && tokyoForm !== 'agency_partner')
-  if ((website || !isConsult) && (tokyoForm || isArticleScan) && !isWebUrl(website)) {
+  // 英語サイトのフォーム：代理店は URL が必須。ご相談は名前とメールだけが必須で、URL 欄は「N/A」などでも受け付ける
+  if (tokyoForm === 'agency_partner' && !isWebUrl(website)) {
     return NextResponse.json({ error: '必須項目を入力してください' }, { status: 400 })
   }
-  if (isConsult && !website && !text(body.challenge)) {
-    return NextResponse.json({ error: '必須項目を入力してください' }, { status: 400 })
-  }
-
   if (!name || !isEmail(email)) {
     return NextResponse.json({ error: '必須項目を入力してください' }, { status: 400 })
   }
@@ -227,7 +222,7 @@ export async function POST(req: NextRequest) {
   const source = sourceLines(body, fromPage, pageUrl)
   const subject = (
     tokyoForm
-      ? `【Faise Japan・英語】${TOKYO_FORMS[tokyoForm]}：${name} 様${website ? `（${new URL(website).hostname}）` : ''}`
+      ? `【Faise Japan・英語】${TOKYO_FORMS[tokyoForm]}：${name} 様${isWebUrl(website) ? `（${new URL(website).hostname}）` : ''}`
       : isOverviewPdf
       ? `【資料請求・英語】${company || name} 様が Faise Japan の3分資料（PDF）を請求`
       : isArticleScan
@@ -239,6 +234,11 @@ export async function POST(req: NextRequest) {
     .replace(/[\r\n]+/g, ' ')
     .slice(0, 180)
 
+  // ご相談フォームの任意の選択項目
+  const consultLines = [
+    `日本での状況: ${oneLine(body.japan_status, 80) || '未回答'}`,
+    `最初の3か月の予算: ${oneLine(body.japan_budget, 80) || '未回答'}`,
+  ]
   const adminText = tokyoForm
     ? [
         `問い合わせ種別: ${TOKYO_FORMS[tokyoForm]}（英語サイト Faise Japan）`,
@@ -248,6 +248,7 @@ export async function POST(req: NextRequest) {
         `お名前: ${name}`,
         `メールアドレス: ${email}`,
         `Webサイト: ${website || '未記入'}`,
+        ...(tokyoForm === 'agency_partner' ? [] : consultLines),
         `興味のあるプラン: ${oneLine(body.plan, 80) || '指定なし'}`,
         `押したボタン: ${oneLine(body.cta, 120) || '不明'}`,
         '',
@@ -275,6 +276,7 @@ export async function POST(req: NextRequest) {
         `お名前: ${name}`,
         `メールアドレス: ${email}`,
         `Webサイト: ${website || '未記入'}`,
+        ...consultLines,
         '',
         'メッセージ:',
         block(body.challenge || message),

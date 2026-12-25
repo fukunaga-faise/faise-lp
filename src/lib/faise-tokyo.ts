@@ -19,13 +19,9 @@ export const BOOK_HREF = `${LP_PATH}#book`
 export const WAYS_HREF = `${LP_PATH}#how-we-work` // #pricing は以前のリンク用の別名として残す
 
 export const CTA = {
-  book: 'Contact us',
-  bookShort: 'Contact us',
-  // 訪問者の目的ごとに言い分ける。どれも同じご相談フォーム（代理店だけ専用フォーム）に進む
-  consult: 'Book a Free Consultation', // ヒーロー・最後のフォーム
-  strategy: 'Discuss Your Japan Strategy', // ヒーロー直下
-  growth: 'Explore Growth Opportunities', // 3か月プラン・事例ページ
-  launch: 'Plan Your Japan Launch', // ガイド記事
+  // #book へ進むボタンはすべてこの文言。最初の返事はメールなので、日時を予約できると読める「Book」は使わない
+  contact: 'Get in Touch',
+  send: 'Send Message', // フォームの送信ボタン
   client: 'Discuss Your Client Project', // 代理店ページ
   explore: 'Explore our work',
 }
@@ -71,17 +67,12 @@ export const clients = [
   { id: 'ch', name: 'C&H', w: 84, r: [600, 528] },
 ]
 
-// ヒーロー直下のメッセージと3ステップ（代表の指定文、2026-12-24）。ヒーローの見出しは Home.tsx の HeroSection
+// ヒーロー直下のメッセージ（代表の指定文、2026-12-24）。ヒーローの見出しは Home.tsx の HeroSection
 export const partner = {
   eyebrow: 'Your local marketing team in Japan',
   h2: ['Global brands.', 'Local expertise.', 'Real growth.'],
   body: 'We act as your local marketing team in Japan, combining market expertise, creative execution and performance marketing to grow your business.',
   audience: 'Whether you’re entering Japan for the first time or looking to accelerate your existing business, we help you take the next step.',
-  steps: [
-    { id: 'strategy', title: 'Market Entry Strategy', body: 'Identify the right opportunities in Japan through market research, competitive analysis, positioning and go-to-market strategy.' },
-    { id: 'brand', title: 'Brand Marketing & Communications', body: 'Build brand awareness and connect with Japanese consumers through localized campaigns, creative content, social media, PR and influencer marketing.' },
-    { id: 'growth', title: 'Launch & Growth Execution', body: 'Turn awareness into sales through paid media, e-commerce and continuous performance optimization.' },
-  ],
 }
 
 // 動画は用意できたら入れるだけで表示される（null の間は何も出さない）
@@ -303,8 +294,8 @@ export const cases: CaseStudy[] = [
     slug: 'skincare-launch', name: 'Cyspera', category: 'Skincare', origin: 'Switzerland',
     headline: '10,000+ skincare units sold in Japan within six months.',
     stats: [{ value: '10,000+', label: 'units sold' }, { value: '6', label: 'months from launch' }, { value: '1,600+', label: 'units a month, on average' }],
-    summary: 'We led the Japan launch of Cyspera, a Swiss skincare brand, from positioning and product pages to ads, creators and shipping.',
-    meta: { title: 'Case Study: Cyspera Sold 10,000+ Units in Japan in Six Months | Faise Japan', description: 'How Faise led the Japan launch of Cyspera, a Swiss skincare brand: localization, a Japanese online store, in-house ads, Japanese influencers and fulfillment. 10,000+ units sold within six months.' },
+    summary: 'We led the Japan launch of Cyspera, a Swiss skincare brand, from positioning and product pages to ads and creators.',
+    meta: { title: 'Case Study: Cyspera Sold 10,000+ Units in Japan in Six Months | Faise Japan', description: 'How Faise led the Japan launch of Cyspera, a Swiss skincare brand: localization, a Japanese online store, in-house ads and Japanese influencers. 10,000+ units sold within six months.' },
     context: 'Cyspera is a skincare brand from Switzerland. This was its launch in Japan.',
     challenge: 'Bring Cyspera to Japanese consumers, with a message and product information written for them.',
     strategy: 'Run positioning, store, advertising and creators as one launch, with one team.',
@@ -313,9 +304,8 @@ export const cases: CaseStudy[] = [
       { title: 'E-commerce', body: 'Built and ran the Japanese online store.' },
       { title: 'Advertising', body: 'Produced the ad creatives in-house and ran the paid campaigns.' },
       { title: 'Creators', body: 'Cast Japanese creators, and planned and managed their content.' },
-      { title: 'Fulfillment', body: 'Managed shipping to customers in Japan for this launch.' },
     ],
-    role: 'Faise led the launch in Japan across positioning, store, advertising, creators and shipping.',
+    role: 'Faise led the marketing and the online store in Japan: positioning, store, advertising and creators. Cyspera handled shipping.',
     related: 'Some sales are counted in more than one of our case studies, so the results should not be added together.',
     services: [S.ecom, S.creators, S.paid], workKeys: ['reel-2', 'reel-1', 'reel-3'],
   },
@@ -341,16 +331,22 @@ export const casePath = (slug: string) => `${CASES_PATH}/${slug}`
 export const orderedCases = () => [...lpCases, ...cases.filter((c) => !c.num)]
 export const lpCases = cases.filter((c) => c.num).sort((a, b) => a.num!.localeCompare(b.num!))
 
-// ---- LP の実績欄（Luxora の下に並べる6件）。数字と内容は上の事例データと同じもの。写真は CasePhoto（Rappoel・スキンケア・Makuake の画面は実物、ほかはイメージ。トップでは注記なし）
-export type WorkTile = { slug: string; id: string; name: string; headline: string; body: string; kpi: { value: string; label: string } }
+// ---- LP の実績欄（横スクロール）。並びは代表の指定順（2026-12-25）。数字と内容は上の事例データと同じもの。総数もこの配列から数える
+export type WorkTile = { slug: string; id: string; name: string; headline: string; kpi: { value: string; label: string } }
 export const workTiles: WorkTile[] = [
-  { slug: 'translation-earbuds', id: 'makuake', name: 'AI translation earbuds', headline: '108×\u00a0the funding goal on Makuake.', body: 'An unknown gadget brand needs proof before Japan will buy. We opened with a Makuake pre-sale, ran a Japanese Instagram account beside it, and localized the store so demand had somewhere to go after the campaign.', kpi: { value: '¥32.4M', label: 'raised from 630 backers, about $210K' } },
-  { slug: 'power-station', id: 'power-station', name: 'Portable power station', headline: '28% lower CPA with creator-led ads.', body: 'Watt-hours don’t sell to first-time buyers. Real situations do. We cast 100+ creators to show the product from car camping to home backup, then put ad budget only behind the videos that performed best.', kpi: { value: '−28%', label: 'CPA compared with previous ads' } },
-  { slug: 'k-beauty-viral-reels', id: 'k-beauty-viral-reels', name: 'K-beauty brand', headline: 'From unknown in Japan to #3 on Qoo10.', body: 'Nobody in Japan knew the brand. We appointed a creator as its ambassador and planned the social content that followed as one package, so awareness and sales could take off together.', kpi: { value: '100M+', label: 'views on 7 Instagram Reels' } },
-  { slug: 'seoul-clinic-japanese-patients', id: 'seoul-clinic-japanese-patients', name: 'Rappoel Clinic, Seoul', headline: 'From 5–6 to 21 Japanese patients.', body: 'Patients from Japan often worry about language and aftercare before they book. We run the clinic’s Japanese Instagram and send 5–7 creators every month, so there is always a recent first-hand visit to read.', kpi: { value: '~4×', label: 'Japanese patients' } },
-  { slug: 'skincare-launch', id: 'skincare-launch', name: 'Cyspera, Swiss skincare', headline: '10,000+ units sold in Japan in six months.', body: 'European skincare has a good image in Japan, but shoppers still need it explained. We handled positioning, store, ads, creators and shipping together, so every touchpoint told the same story.', kpi: { value: '10,000+', label: 'units sold within six months' } },
-  { slug: 'gaming-power-bank', id: 'gaming-power-bank', name: 'Gaming power bank', headline: '3,319% of the funding goal on Makuake.', body: 'Power banks compete on price. This one is also a retro game console, an idea people understand at a glance. We worked on how to sell it on Makuake, where being new is the reason people look.', kpi: { value: '¥3.32M', label: 'in pre-orders from 361 supporters, about $21K' } },
+  { slug: 'skincare-launch', id: 'skincare-launch', name: 'Cyspera, Swiss skincare', headline: '10,000+ units sold in Japan in six months.', kpi: { value: '10,000+', label: 'units sold within six months' } },
+  { slug: 'translation-earbuds', id: 'makuake', name: 'AI translation earbuds', headline: '108×\u00a0the funding goal on Makuake.', kpi: { value: '¥32.4M', label: 'raised from 630 backers, about $210K' } },
+  { slug: 'power-station', id: 'power-station', name: 'Portable power station', headline: '28% lower CPA with creator-led ads.', kpi: { value: '−28%', label: 'CPA compared with previous ads' } },
+  { slug: 'k-beauty-viral-reels', id: 'k-beauty-viral-reels', name: 'K-beauty brand', headline: 'From unknown in Japan to #3 on Qoo10.', kpi: { value: '100M+', label: 'views on 7 Instagram Reels' } },
+  { slug: 'seoul-clinic-japanese-patients', id: 'seoul-clinic-japanese-patients', name: 'Rappoel Clinic, Seoul', headline: 'From 5–6 to 21 Japanese patients.', kpi: { value: '~4×', label: 'Japanese patients' } },
+  { slug: 'gaming-power-bank', id: 'gaming-power-bank', name: 'Gaming power bank', headline: '3,319% of the funding goal on Makuake.', kpi: { value: '¥3.32M', label: 'in pre-orders from 361 supporters, about $21K' } },
+  { slug: 'luxora', id: 'luxora', name: 'Luxora', headline: luxora.headline, kpi: { value: luxora.kpis[0].value, label: luxora.kpis[0].label } },
 ]
+
+// ---- お客様の声。本人から受け取り、掲載の許可を得たコメントだけを入れる（作文・要約で補わない）。空のあいだ、公開版では欄ごと出ない
+// 名前や会社名を出してよいのは許可のあるお客様だけ。例：{ quote: '…', name: '…', title: 'Marketing Director, Company / Country' }
+export type Testimonial = { quote: string; name: string; title: string }
+export const testimonials: Testimonial[] = []
 
 // ---- 創業者
 export const founder = {
@@ -399,17 +395,6 @@ export const capabilities: Capability[] = [
   { num: '06', id: 'social', title: 'Social Media Management', body: 'Content strategy, production, publishing, and performance reporting.', href: `${SERVICES_PATH}#social` },
 ]
 
-// ---- 選ばれる理由。サービス一覧のすぐ下に小さく置く
-export const why = {
-  h: 'Why Faise',
-  items: [
-    { title: 'Global communication. Local execution.', body: 'Work with us in English while we execute natively in Japanese.' },
-    { title: 'Business growth, not just awareness.', body: 'We focus on revenue, conversions and measurable results.' },
-    { title: 'One integrated marketing team.', body: 'Strategy, creators, creative, paid media and e-commerce under one roof.' },
-    { title: 'Test before you scale.', body: 'Validate demand and identify what works before increasing your investment.' },
-  ],
-}
-
 export const model = {
   h2: 'Keep control of your brand in Japan.',
   body: 'You own the product, inventory, and sales channels. We manage the marketing work that drives growth.',
@@ -419,16 +404,8 @@ export const model = {
 }
 
 // ---- 日本進出の流れ。成果は保証しない。物流・認証・小売は請け負うと書かない
-export const entry = {
-  h2: 'From first test to steady sales.',
-  steps: [
-    { title: 'Validate', body: 'Check demand before you commit stock, with market research, small ad tests or a pre-sale on Makuake, a Japanese crowdfunding platform.', link: { label: 'PR and crowdfunding', href: `${SERVICES_PATH}/japan-pr-crowdfunding` } },
-    { title: 'Launch', body: 'Enter with Japanese positioning, product pages and creative, and with creators who show the product in use.', link: { label: 'Localization', href: `${SERVICES_PATH}/japanese-localization` } },
-    { title: 'Sell', body: 'Bring in buyers with paid media, and improve the store so more of them purchase.', link: { label: 'Paid media', href: `${SERVICES_PATH}/japan-ads-management` } },
-    { title: 'Scale', body: 'Put budget behind what works, and win repeat orders with LINE, email, upsell and cross-sell.', link: { label: 'See the Luxora case', href: casePath('luxora') } },
-  ],
-  note: 'A pre-sale tests demand. It doesn’t guarantee later sales. Import, certification and logistics stay with you or a specialist partner.',
-}
+// トップの「Ways to work with us」の下に置く注記
+export const ENTRY_NOTE = 'We run the marketing and demand testing from start to finish. If you need import, certification or logistics support, we can introduce trusted specialist partners in Japan and work alongside them.'
 
 // ---- 契約の形。金額はサイトのどこにも書かない（2026-12-24 に FAQ の目安も削除）
 // aliases は以前のプラン名のリンク（#sprint など）を壊さないための別名
@@ -436,14 +413,14 @@ export type Plan = { id: string; name: string; badge?: string; forWho: string; s
 export const plans: Plan[] = [
   {
     id: 'growth-plan', aliases: ['growth-team', 'growth-lead', 'partnership'], name: '3-Month Japan Growth Plan', badge: 'Recommended',
-    forWho: 'For brands entering Japan and brands already selling here. One team plans and runs creators, localization, PR and ads together over three months.',
+    forWho: 'Start with a small test or pre-sale, then scale what works. For brands entering Japan and brands already selling here. One team plans and runs creators, localization, PR and ads together over three months.',
     services: ['Influencer & Creators', 'Localization', 'Press & PR', 'Performance'],
     includes: [
       { label: 'Month 1', title: 'Set up', body: 'Market and competitor research. Japanese site and social accounts localized, or improved if you already have them. Creators selected.' },
       { label: 'Month 2', title: 'Launch', body: 'Creator posts go live. Social media running. Press release out.' },
       { label: 'Month 3', title: 'Scale', body: 'Best creator content turned into ads. Weekly optimization and a full report.' },
     ],
-    cta: CTA.growth,
+    cta: CTA.contact,
   },
   {
     id: 'projects', aliases: ['sprint'], name: 'Project-based requests',
@@ -454,17 +431,13 @@ export const plans: Plan[] = [
       { title: 'Press & PR', body: 'A press release or a crowdfunding launch' },
       { title: 'Performance', body: 'Ad creatives shot in-house, or ad management' },
     ],
-    cta: 'Request a project',
+    cta: CTA.contact,
   },
 ]
 export const ways = { h2: 'Ways to work with us.', note: 'We confirm the scope and cost in a written proposal before you commit.' }
 
 // 海外代理店向けの案内（契約の形のすぐ下）。詳しくは専用ページ
-export const agencyTeaser = {
-  h: 'For international agencies',
-  body: 'Your local execution partner in Japan for influencer campaigns, creative production and paid media.',
-  cta: 'Explore Agency Partnerships',
-}
+export const agencyTeaser = { h: 'For international agencies', cta: 'Explore Agency Partnerships' }
 
 export const agency = {
   h2: 'Need a local team for your clients in Japan?',
@@ -474,9 +447,9 @@ export const agency = {
 }
 
 export const faq = [
-  { q: 'Can we work with you from overseas, without a Japanese subsidiary?', a: 'Yes. We work with your team directly, in English, wherever you are based. How you import and sell in Japan depends on your product and channels, so confirm those requirements with a specialist. We can discuss external partners if you need one.' },
+  { q: 'Can we work with you from overseas, without a Japanese subsidiary?', a: 'Yes. We work with your team directly, in English, wherever you are based. How you import and sell in Japan depends on your product and channels. We can work alongside the partners you already have, or introduce trusted specialists in Japan for import, certification and logistics.' },
   { q: 'Can you work with our existing Japanese distributor?', a: 'Yes. Your distributor keeps sales and logistics, and we run the marketing alongside them. We agree at the start who approves what, so messaging and pricing stay consistent.' },
-  { q: 'Do you buy or hold inventory?', a: 'No. You own the product, the inventory and the sales channels. You pay us for marketing work, not for reselling your product.' },
+  { q: 'Do you buy or hold inventory?', a: 'No. We are a marketing team, not a distributor or reseller, so we don’t buy stock. That means your brand, your margins and your sales channels stay 100% under your control.' },
   { q: 'Can you work with our existing Shopify or Amazon Japan store?', a: 'Yes. We can start with the store you already have. We review its traffic, pages and ads first, then decide with you what to fix before spending more on acquisition.' },
   { q: 'Do we need to speak Japanese?', a: 'No. Calls, messages and reports are in English. The work itself, from creator briefs to product pages, is done in Japanese.' },
   { q: 'Who will manage our account?', a: 'Haruto Fukunaga, our founder, leads your strategy and is your direct contact. A team in Tokyo handles creators, creative, media and e-commerce.' },
@@ -484,23 +457,28 @@ export const faq = [
   { q: 'Are creator fees and advertising costs included?', a: 'No. They are quoted separately, along with product samples, shipping and substantial production costs, so you can see what goes to us and what goes into the market.' },
   { q: 'Can we start with a one-time project?', a: 'Yes. You can book a single service, such as a creator campaign, a Japanese product page, a press release or ad management. Each project is scoped and quoted on its own.' },
   { q: 'How soon can we launch our first campaign?', a: 'We plan the first tests within the first 30 days. Timing depends on account access, product samples, approvals and any product claims that need checking.' },
-  { q: 'Do you support beauty and skincare brands?', a: 'Yes, it is one of our main categories. We write with Japanese advertising rules in mind, but we are not a law firm. Product classification and claims should be confirmed with a qualified specialist.' },
+  { q: 'Do you support beauty and skincare brands?', a: 'Yes, it is one of our main categories. We write with Japan’s advertising rules in mind, including the PMD Act for cosmetics and the law on misleading representations. When a claim or product classification needs formal review, we work with a qualified specialist to get it checked.' },
   { q: 'Can you work as a white-label partner?', a: 'Yes. We work behind international agencies on creator campaigns, localized creative and paid media in Japan. Agency work is quoted per project.' },
   { q: 'How do you measure performance?', a: 'We set KPIs with you in the first month, such as revenue, cost per acquisition, conversion rate and return on ad spend. We report views and followers too, as supporting numbers.' },
   { q: 'What happens after the first three months?', a: 'We review the results together and plan the next 90 days. You can continue or change the scope. Renewal terms are written in your proposal.' },
   { q: 'We have no sales in Japan yet. Can we still talk?', a: 'Yes. Is there demand, what should we say, where should we sell: those questions come before the first sale. The 3-Month Japan Growth Plan starts with that research, or you can begin with a single project.' },
-  { q: 'Can you help with a Makuake campaign only?', a: 'Yes, we can discuss it as a one-time project. We’ll look at your product and timing first, then agree the scope in writing. No one can guarantee a funding result.' },
-  { q: 'What do you handle, and what stays with us?', a: 'We handle strategy, localization, creators, ad creative, paid media, e-commerce improvement and social media in Japan. Inventory, pricing decisions, import, certification and customer support stay with you. If you need help there, we can discuss external partners.' },
+  { q: 'Can you help with a Makuake campaign only?', a: 'Yes, as a one-time project. We start by looking at your product, how well it fits Makuake’s audience, and the best time to launch. Then we agree a clear scope in writing before any work begins.' },
+  { q: 'What do you handle, and what stays with us?', a: 'We handle strategy, localization, creators, ad creative, paid media, e-commerce improvement and social media in Japan. You keep control of inventory and pricing. For import, certification, logistics and customer support, we work alongside your existing partners, or introduce trusted specialists in Japan if you need them.' },
 ]
 
 export const final = {
   h2: 'Discover your brand’s potential in Japan.',
-  body: 'Book a complimentary consultation with our Tokyo-based team to discuss your brand, market opportunities and the best next steps for growth in Japan.',
+  body: 'Tell us about your product and your goals in Japan. Our Tokyo-based team will reply by email with the best next steps.',
   // 初回の聞き取りと簡単な見立てだけ。調査レポートを無料で渡すと読める書き方をしない
-  discussTitle: 'What we’ll discuss',
+  discussTitle: 'What we can help with',
   discuss: ['Your brand’s potential in the Japanese market', 'Relevant competitors and market positioning', 'Recommended marketing channels', 'Suggested next steps for market entry or growth'],
-  note: '30-minute introductory call. In English. No commitment.',
 }
+// フォームの上に出す、送信後の流れ
+export const inquirySteps = [
+  { title: 'Send your message.', body: '' },
+  { title: 'We reply directly in English', body: 'within 2 business days.' },
+  { title: 'If it looks like a fit,', body: 'we schedule an online call.' },
+]
 
 export const company = [
   { k: 'Company', v: 'Faise Inc. (株式会社Faise)' },

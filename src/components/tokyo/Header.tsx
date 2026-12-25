@@ -42,11 +42,8 @@ export default function Header() {
             </ul>
           </nav>
           <div className="flex items-center gap-2 md:gap-5">
-            <a href="/" hrefLang="ja" className="hidden text-[14px] text-mute hover:text-ink hover:underline lg:inline">
-              日本語
-            </a>
-            <TrackedAnchor href={BOOK_HREF} ctaId="header_book" ctaText={CTA.bookShort} placement="header" lpEvent="header_book_call_click" className="inline-flex min-h-[44px] items-center gap-1.5 whitespace-nowrap bg-ink px-2.5 min-[360px]:px-4 text-[14px] min-[360px]:text-[15px] font-semibold tracking-[-0.02em] text-white transition-colors hover:bg-accent md:px-5 md:text-[16px]">
-              {CTA.bookShort} <span aria-hidden="true" className="hidden min-[360px]:inline">↗</span>
+            <TrackedAnchor href={BOOK_HREF} ctaId="header_book" ctaText={CTA.contact} placement="header" lpEvent="header_book_call_click" className="inline-flex min-h-[44px] items-center gap-1.5 whitespace-nowrap bg-ink px-2.5 min-[360px]:px-4 text-[14px] min-[360px]:text-[15px] font-semibold tracking-[-0.02em] text-white transition-colors hover:bg-accent md:px-5 md:text-[16px]">
+              {CTA.contact} <span aria-hidden="true" className="hidden min-[360px]:inline">↗</span>
             </TrackedAnchor>
             <button type="button" onClick={() => setOpen((v) => !v)} aria-expanded={open} aria-controls="site-menu" aria-label={open ? 'Close menu' : 'Open menu'} className="-mr-3 inline-flex h-11 w-11 flex-col items-center justify-center gap-[7px] lg:hidden">
               <span className={`h-[1.5px] w-6 transition-transform bg-ink ${open ? 'translate-y-[4.25px] rotate-45' : ''}`} />
@@ -66,9 +63,6 @@ export default function Header() {
               </li>
             ))}
           </ul>
-          <a href="/" hrefLang="ja" className="mt-8 inline-block py-2 text-[15px] text-mute">
-            日本語サイト
-          </a>
         </nav>
       )}
     </>

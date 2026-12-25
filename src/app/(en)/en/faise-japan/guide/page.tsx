@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { BOOK_HREF, BRAND, LP_PATH } from '@/lib/faise-tokyo'
+import { BOOK_HREF, BRAND, CTA, LP_PATH } from '@/lib/faise-tokyo'
 import { GuideNav, GuideBreadcrumb, FitCheckBox, Footer } from '@/components/views/JapanGuideParts'
 import GuideCardPhoto from '@/components/guide/GuideCardPhoto'
 import { guideGoals, guidePhoto, guidesFor } from '@/lib/guide-goals'
@@ -69,7 +69,7 @@ export default function JapanGuideIndex() {
               <li className="border-b border-r border-line">
                 <Link href={BOOK_HREF} className="flex h-full items-center justify-between gap-4 bg-accent px-4 py-3.5 text-white transition-colors hover:bg-accent-deep md:min-h-[148px] md:flex-col md:items-start md:p-5">
                   <span className="text-[17px] font-semibold leading-[1.25] tracking-[-0.02em] md:text-[21px]">Not sure where to start?</span>
-                  <span className="flex shrink-0 items-center gap-3 text-[14px] md:w-full md:justify-between md:text-[15px]">Ask our Tokyo team <span aria-hidden="true">→</span></span>
+                  <span className="flex shrink-0 items-center gap-3 text-[14px] md:w-full md:justify-between md:text-[15px]">{CTA.contact} <span aria-hidden="true">→</span></span>
                 </Link>
               </li>
             </ul>

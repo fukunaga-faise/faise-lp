@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import { contactContext, trackFormOpen, trackFormStart, trackGenerateLead, trackLpEvent, type LpEvent } from '@/lib/analytics'
 import { LAST_CTA_KEY } from '@/components/TrackedAnchor'
-import { CTA, LP_PATH, final } from '@/lib/faise-tokyo'
+import { CTA, LP_PATH, inquirySteps } from '@/lib/faise-tokyo'
 
 // 英語サイトの問い合わせフォーム（ご相談・代理店・記事・資料請求）を、項目の定義だけ変えて1つの部品で作る。
 // 送信先は既存の /api/contact（Resend で通知）。ハニーポット・二重送信の防止・入力保持・流入元の送付は以前のフォームから引き継ぐ。
@@ -31,18 +31,20 @@ export type FormDef = {
 const FULL_NAME: Field = { name: 'name', label: 'Full name', type: 'text', required: true, autoComplete: 'name', half: true }
 const EMAIL: Field = { name: 'email', label: 'Work email', type: 'email', required: true, autoComplete: 'email', placeholder: 'name@brand.com', half: true }
 
-// ご相談フォーム：名前・メール・相談内容だけが必須。id は以前の「通話の申し込み」のまま（GA4 と毎日の件数集計を途切れさせないため）
+// ご相談フォーム：必須は名前とメールだけ。日本での状況と予算は、返信の前に状況をつかむための任意の選択式。id は以前の「通話の申し込み」のまま（GA4 と毎日の件数集計を途切れさせないため）
 const CONSULT: Field[] = [
   { ...FULL_NAME, label: 'Name' },
   EMAIL,
   { name: 'website', label: 'Company website', type: 'url', autoComplete: 'url', placeholder: 'brand.com' },
-  { name: 'challenge', label: 'How can we help?', type: 'textarea', required: true, placeholder: 'Tell us about your brand and what you’d like to do in Japan.' },
+  { name: 'japan_status', label: 'Where are you in Japan today?', type: 'select', options: ['Not yet in Japan', 'Selling on Amazon or other online stores', 'Working with a distributor', 'Other'] },
+  { name: 'japan_budget', label: 'Budget for your first 3 months in Japan', type: 'select', options: ['Under $10,000', '$10,000–$25,000', '$25,000–$50,000', 'Over $50,000', 'Not sure yet'], hint: 'Including our fee, creators and ads. A rough idea is fine.' },
+  { name: 'challenge', label: 'How can we help?', type: 'textarea', placeholder: 'Tell us about your brand and what you’d like to do in Japan.' },
 ]
 export const contactForm: FormDef = {
   id: 'growth_call',
-  submit: CTA.consult,
+  submit: CTA.send,
   done: 'contact_form_submit',
-  thanks: { title: 'Thank you. We have your message.', body: 'Haruto will reply by email within 2 business days to arrange your call.' },
+  thanks: { title: 'Thank you.', body: 'We’ve received your message and will reply by email within 2 business days.' },
   fields: CONSULT,
 }
 // 英語ガイドの末尾に置く同じフォーム。どの記事から来たかを分けて数える
@@ -73,7 +75,9 @@ function normalizeUrl(v: string) {
   const t = v.trim()
   return !t || /^https?:\/\//i.test(t) ? t : `https://${t}`
 }
+// サーバー（/api/contact の isWebUrl）と同じ条件にそろえる。片方だけ通ると、理由を出せないまま送信に失敗する
 function isUrl(v: string) {
+  if (v.length > 500 || /\s/.test(v)) return false
   try {
     return new URL(v).hostname.includes('.')
   } catch {
@@ -83,9 +87,24 @@ function isUrl(v: string) {
 function check(f: Field, raw: string) {
   const v = raw.trim()
   if (!v) return f.required ? (f.type === 'select' ? 'Please choose one.' : f.type === 'email' ? 'Please enter your work email.' : f.type === 'url' ? 'Please enter a web address.' : 'Please fill this in.') : ''
-  if (f.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) return 'This email doesn’t look right. Example: name@brand.com'
-  if (f.type === 'url' && !isUrl(normalizeUrl(v))) return 'Please enter a valid address. Example: brand.com'
+  if (f.type === 'email' && (v.length > 200 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v))) return 'This email doesn’t look right. Example: name@brand.com'
+  // 任意の URL 欄は「N/A」「Not yet」などと書かれても止めない。書かれたまま届ける
+  if (f.type === 'url' && f.required && !isUrl(normalizeUrl(v))) return 'Please enter a valid address. Example: brand.com'
   return ''
+}
+
+// 送信後の流れ。ご相談フォームの見出しのすぐ下に置く（スマホは縦、PC は横に3つ）
+export function InquirySteps({ className = '' }: { className?: string }) {
+  return (
+    <ol aria-label="What happens next" className={`grid gap-x-5 gap-y-3 border-y border-line py-5 sm:grid-cols-3 ${className}`}>
+      {inquirySteps.map((s, i) => (
+        <li key={s.title} className="grid grid-cols-[22px_1fr] sm:block">
+          <span aria-hidden="true" className="font-head text-[18px] leading-[1.35] text-accent-deep sm:text-[22px]">{i + 1}</span>
+          <p className="text-[15px] leading-[1.4]"><span className="font-semibold">{s.title}</span>{s.body && <span className="text-mute"> {s.body}</span>}</p>
+        </li>
+      ))}
+    </ol>
+  )
 }
 
 export default function LeadForm({ def, extra = {}, labelledBy }: { def: FormDef; extra?: Record<string, string>; labelledBy?: string }) {
@@ -96,9 +115,25 @@ export default function LeadForm({ def, extra = {}, labelledBy }: { def: FormDef
   const [fail, setFail] = useState('')
   const busy = useRef(false)
   const started = useRef(false)
+  const counted = useRef(false) // 入力漏れのエラーは、1回の表示につき1件だけ数える（押し直しで増やさない）
   const root = useRef<HTMLFormElement>(null)
   const done = useRef<HTMLDivElement>(null)
   const key = (n: string) => `${def.id}-${n}`
+
+  // 画面に実際に入っている値を読む。読み込みが終わる前の入力や自動入力は onChange が届かず、state だけでは空に見える
+  const read = () => {
+    const el = root.current
+    if (!el) return {}
+    return Object.fromEntries(
+      def.fields.map((f) => [f.name, (el.elements.namedItem(f.name) as HTMLInputElement | null)?.value ?? '']).filter(([, value]) => value),
+    ) as Record<string, string>
+  }
+  useEffect(() => {
+    const typed = read()
+    if (Object.keys(typed).length) setV((p) => ({ ...typed, ...p }))
+    // 最初の表示のときだけ
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
 
   useEffect(() => {
     const el = root.current
@@ -119,22 +154,29 @@ export default function LeadForm({ def, extra = {}, labelledBy }: { def: FormDef
     if (status === 'success') done.current?.focus()
   }, [status])
 
-  const error = (type: string, msg: string) => {
+  // error_type：validation＝入力漏れ、rejected＝サーバーが受け付けなかった、server＝送信の失敗、network＝通信。field は止まった欄の名前だけ（入力内容は送らない）
+  const error = (type: 'validation' | 'rejected' | 'server' | 'network', msg: string, field = '') => {
     busy.current = false
     setStatus('error')
     setFail(msg)
-    trackLpEvent('contact_form_error', { form_name: def.id, error_type: type })
+    if (type === 'validation') {
+      if (counted.current) return
+      counted.current = true
+    }
+    trackLpEvent('contact_form_error', { form_name: def.id, error_type: type, ...(field && { error_field: field }) })
   }
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault()
     if (busy.current) return
-    const bad = Object.fromEntries(def.fields.map((f) => [f.name, check(f, v[f.name] ?? '')]).filter(([, m]) => m))
+    const now = { ...v, ...read() }
+    setV(now)
+    const bad = Object.fromEntries(def.fields.map((f) => [f.name, check(f, now[f.name] ?? '')]).filter(([, m]) => m))
     setErrs(bad)
     const first = def.fields.find((f) => bad[f.name])
     if (first) {
       document.getElementById(key(first.name))?.focus()
-      return error('validation', '')
+      return error('validation', '', first.name)
     }
     busy.current = true
     setStatus('loading')
@@ -143,13 +185,14 @@ export default function LeadForm({ def, extra = {}, labelledBy }: { def: FormDef
     try {
       cta = sessionStorage.getItem(LAST_CTA_KEY) ?? ''
     } catch {}
+    const site = (now.website ?? '').trim()
     try {
       const res = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ ...v, ...extra, cta, website: normalizeUrl(v.website ?? ''), hp_field: hp, form_name: def.id, ...contactContext() }),
+        body: JSON.stringify({ ...now, ...extra, cta, website: isUrl(normalizeUrl(site)) ? normalizeUrl(site) : site, hp_field: hp, form_name: def.id, ...contactContext() }),
       })
-      if (!res.ok) return error(res.status === 400 ? 'validation' : 'server', 'Your message was not sent. Please check the fields and try again, or email fukunaga@faise-inc.com.')
+      if (!res.ok) return error(res.status === 400 ? 'rejected' : 'server', 'Your message was not sent. Please check the fields and try again, or email fukunaga@faise-inc.com.')
       setStatus('success')
       trackLpEvent(def.done, { form_name: def.id })
       trackGenerateLead({ form_name: def.id, lead_source_page: window.location.pathname, lead_category: def.id === 'agency_partner' ? 'agency' : 'brand', lead_language: 'en' })
@@ -239,9 +282,8 @@ export default function LeadForm({ def, extra = {}, labelledBy }: { def: FormDef
         <button type="submit" disabled={status === 'loading'} aria-busy={status === 'loading'} className="inline-flex min-h-[56px] w-full items-center justify-center bg-accent px-8 text-[17px] font-semibold tracking-[-0.02em] text-white transition-colors hover:bg-accent-deep disabled:cursor-wait disabled:opacity-70 sm:w-auto">
           {status === 'loading' ? 'Sending…' : def.submit}
         </button>
-        {(def.id === 'growth_call' || def.id === 'article_scan') && <p className="mt-4 text-[15px] font-semibold leading-[1.4]">{final.note}</p>}
-        <p className="mt-2 text-[14px] leading-[1.6] text-mute">
-          {def.id === 'overview_pdf' ? 'We’ll also email you the link.' : 'We reply within 2 business days.'} See our{' '}
+        <p className="mt-4 text-[14px] leading-[1.6] text-mute">
+          {def.id === 'overview_pdf' ? 'We’ll also email you the link. ' : def.id === 'agency_partner' ? 'We reply within 2 business days. ' : ''}See our{' '}
           <Link href={`${LP_PATH}/privacy`} className="underline underline-offset-2 hover:text-ink">
             privacy policy
           </Link>

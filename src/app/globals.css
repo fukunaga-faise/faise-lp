@@ -195,3 +195,15 @@ body {
   .guide-table-compact th,
   .guide-table-compact td { padding: 0.6rem 0.65rem; }
 }
+
+/* 横スクロールの列（components/tokyo/Rail.tsx）。--n は1画面に見せる枚数。次のカードが15%見える幅にする。
+   行は subgrid でそろえるので、カードの高さと、見出し・数字・リンクの位置が全部のカードで同じになる */
+.rail { --n: 1; --gap: 12px; --g: 20px; margin-inline: calc(var(--g) * -1); padding: 4px var(--g); overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding-inline: var(--g); scrollbar-width: none; }
+.rail::-webkit-scrollbar { display: none; }
+@media (hover: hover) and (pointer: fine) { .rail { cursor: grab; } }
+.rail[data-dragging], .rail[data-dragging] * { cursor: grabbing; user-select: none; }
+.rail > ul { position: relative; display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% + var(--g) - var(--gap) * var(--n)) / (var(--n) + 0.15)); gap: 0 var(--gap); }
+.rail > ul > li { scroll-snap-align: start; }
+@media (min-width: 640px) { .rail { --n: 2; --gap: 20px; } }
+@media (min-width: 768px) { .rail { --g: 40px; } }
+@media (min-width: 1024px) { .rail { --n: 3; --gap: 24px; } }

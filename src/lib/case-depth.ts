@@ -153,18 +153,18 @@ export const caseDepth: Record<string, CaseDepth> = {
     why: [
       { title: 'One message across every touchpoint', body: 'A shopper may see an ad, then a creator, then the store, all within a day. If each one describes the product differently, trust drops. Working on them together keeps the story the same.' },
       { title: 'Faster learning during launch', body: 'When the people who make the ads also see the store’s results, a message that works in one place can move to the others within days, not after a monthly meeting.' },
-      { title: 'Delivery is part of the brand', body: 'Buyers in Japan expect fast, careful delivery and clear tracking. For a new brand, the parcel is the first physical contact, so shipping belongs in the launch plan.' },
+      { title: 'Delivery is part of the brand', body: 'Buyers in Japan expect fast, careful delivery and clear tracking. Cyspera handled the shipping in this launch. Whoever does it, put it in the launch plan, because the parcel is the first physical contact with a new brand.' },
     ],
     numbers: [
       { value: '1,600+', title: 'Units a month, on average', body: '10,000+ units within six months. For a brand new to the market, that means the store, stock and shipping had to work from the first weeks.' },
-      { value: '5 areas', title: 'Moving at the same time', body: 'Positioning, store, ads, creators and shipping. Any one of them can hold back the other four, which is why we treat a launch as one project.' },
+      { value: '4 areas', title: 'Moving at the same time', body: 'Positioning, store, ads and creators. Any one of them can hold back the other three, which is why we treat them as one project.' },
     ],
     lessons: [
       { title: 'Start with claims, not with design', body: 'Confirm what you are allowed to say about the product in Japan first. Rewriting ads, pages and creator briefs after a legal check is slow and expensive.' },
       { title: 'Show how to use it, step by step', body: 'Say when in the routine it goes, how much to use and what to combine it with. This is often the most-read part of a skincare page.' },
       { title: 'Let ads and creators share material', body: 'Creator footage can become ads, and lines that work in ads can go into the next brief. Plan the rights so that both are possible.' },
     ],
-    fit: ['You are launching a beauty brand in Japan from zero', 'You have no team in Japan yet', 'You want one partner to answer for the whole launch'],
+    fit: ['You are launching a beauty brand in Japan from zero', 'You have no team in Japan yet', 'You want one partner for positioning, the store, ads and creators'],
     notFit: ['You already have a distributor who controls pricing and the store', 'Your product hasn’t been checked against Japanese cosmetics rules'],
     guides: [
       { slug: 'launch-beauty-brand-japan', title: 'Launching a beauty brand in Japan' },
