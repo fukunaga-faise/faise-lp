@@ -1284,7 +1284,7 @@ export const japanGuides: Guide[] = [
         h2: '5. Lesson 3: channel order — from the places where it is drunk to the places where it is bought',
         body: [
           'Toyo Keizai Online reports that Kleiner began to be served as a shot in **clubs and bars** in Japan and gradually raised its profile. Later public announcements show efforts to reach shoppers in retail: collaboration packages sold at **Don Quijote** in 2022 and 2024, and the 2024 commercial telling viewers that Kleiner can be bought at **convenience stores**.',
-          'GENDA’s filing notes that, as demand for drinking at home grew, retail sales also expanded, including at major liquor retailers. Starting where the product is experienced, and using that recognition to support purchases in retail later, is an order other overseas brands can consider.',
+          'GENDA’s filing notes that, as demand for drinking at home grew, retail sales also expanded, including at major liquor retailers. Starting where the product is experienced, and using that recognition to support purchases in retail later, is an order other overseas brands can consider. For another spirits case that started in bars before retail, see [how Cocalero won in Japan](/en/faise-japan/guide/cocalero-japan-success-case).',
           'The same thinking applies to online channels. A brand can test demand and collect early reviews through Japanese crowdfunding or creator content before scaling on marketplaces. See our guides on launching on Makuake and selling on Amazon Japan.',
         ],
         images: [
@@ -1693,7 +1693,7 @@ export const japanGuides: Guide[] = [
         h2: '6. How the partnership model changes who pays',
         body: [
           'The same launch can be financed in very different ways depending on who you work with. A general comparison:',
-          'Whatever the model, ask for a written proposal that lists every cost line, the term, the channels covered and how either side can review or end the agreement. For how to compare partners, see How to choose a marketing agency in Japan.',
+          'Whatever the model, ask for a written proposal that lists every cost line, the term, the channels covered and how either side can review or end the agreement. For how to compare partners, see How to choose a marketing agency in Japan. If you are deciding between hiring an agency and a country manager, see [Marketing agency in Japan vs hiring a country manager](/en/faise-japan/guide/marketing-agency-vs-country-manager-japan).',
           'At Faise Japan, you keep your current setup (your distributor, Amazon listings or online store), and we run localization, creators, ad creatives and campaigns in Japan. Most brands work with us as an ongoing monthly partnership, or start with a one-time project (see the [ways to work with us](/en/faise-japan#how-we-work)). Media spend and creator fees are quoted separately. We confirm the final scope in a written proposal before you sign.',
         ],
         table: {
@@ -1782,7 +1782,7 @@ export const japanGuides: Guide[] = [
         h2: '1. What Rakuten Ichiba is, and how it differs from Amazon Japan',
         body: [
           'Rakuten Ichiba is a Japanese online shopping mall. Each merchant runs its own shop inside the mall, with its own storefront, product pages, shop policies and promotions, and Rakuten points are part of how customers shop. Rakuten’s overseas-merchant FAQ describes its approach as brand-focused: a brand can build a customized official shop that serves both for sales and for brand awareness.',
-          'That is the main practical difference from Amazon Japan. On Amazon, the product listing is the center and many sellers can share one product page. On Rakuten, the shop is the center: you design the pages, plan campaigns and talk to your customers as a store. That gives a brand more room to tell its story, and it also means more operating work, all in Japanese. If you are also considering Amazon, see How to sell on Amazon Japan.',
+          'That is the main practical difference from Amazon Japan. On Amazon, the product listing is the center and many sellers can share one product page. On Rakuten, the shop is the center: you design the pages, plan campaigns and talk to your customers as a store. That gives a brand more room to tell its story, and it also means more operating work, all in Japanese. If you are also considering Amazon, see How to sell on Amazon Japan. For a side-by-side comparison of the two marketplaces, see [Amazon Japan vs Rakuten](/en/faise-japan/guide/amazon-japan-vs-rakuten-for-overseas-brands).',
         ],
       },
       {
@@ -1853,7 +1853,7 @@ export const japanGuides: Guide[] = [
         h2: '7. Rakuten, Amazon Japan or Makuake: which first?',
         body: [
           'There is no single right order. It depends on the product, how ready your certification and Japanese content are, and who will operate each channel. A rough comparison:',
-          'A common pattern for a new product is to test demand with a crowdfunding launch (see Launching on Makuake as an overseas brand), then open Amazon Japan and Rakuten once the project has delivered. Brands with an established product often start with one marketplace plus their own Japanese online store, then add the other marketplace once pages and reviews are in place. Keep pricing consistent across channels so none of them undercuts the others. For the bigger picture, see How to enter the Japanese market.',
+          'A common pattern for a new product is to test demand with a crowdfunding launch (see Launching on Makuake as an overseas brand), then open Amazon Japan and Rakuten once the project has delivered. Brands with an established product often start with one marketplace plus their own Japanese online store, then add the other marketplace once pages and reviews are in place. Keep pricing consistent across channels so none of them undercuts the others. For the bigger picture, see How to enter the Japanese market. For a broader comparison of Amazon Japan, Rakuten, Makuake and other channels, see [Japan e-commerce and crowdfunding channels compared](/en/faise-japan/guide/japan-ecommerce-channels-comparison).',
         ],
         table: {
           caption: 'A rough way to compare three starting points',
@@ -1985,7 +1985,7 @@ export const japanGuides: Guide[] = [
       {
         h2: '6. Makuake, Amazon Japan or Rakuten: how to choose',
         body: [
-          'Our guide How to sell on Amazon Japan covers the marketplace side. A common order for a new product is a crowdfunding launch to gather first buyers and feedback, then Amazon, Rakuten and your own store once the project is delivered. The right order depends on your product, your certification status and your team.',
+          'Our guide How to sell on Amazon Japan covers the marketplace side. A common order for a new product is a crowdfunding launch to gather first buyers and feedback, then Amazon, Rakuten and your own store once the project is delivered. The right order depends on your product, your certification status and your team. For a public example of a hardware brand that started on Makuake, see [how EcoFlow won in Japan](/en/faise-japan/guide/ecoflow-japan-success-case). To compare Makuake with Amazon Japan, Rakuten and other channels, see [Japan e-commerce and crowdfunding channels compared](/en/faise-japan/guide/japan-ecommerce-channels-comparison).',
         ],
         table: {
           caption: 'A rough way to compare the three starting points',
@@ -2074,7 +2074,7 @@ export const japanGuides: Guide[] = [
       {
         h2: '2. Step 1: check whether your product fits Japan',
         body: [
-          'Japanese consumers tend to research carefully before buying. They read ingredient lists, specifications and reviews, and they notice details such as packaging, instructions and after-sales support.',
+          'Japanese consumers tend to research carefully before buying. They read ingredient lists, specifications and reviews, and they notice details such as packaging, instructions and after-sales support. For how shoppers decide before they buy, see [Japanese consumer behavior for overseas brands](/en/faise-japan/guide/japanese-consumer-behavior-overseas-brands).',
           'A product that does well elsewhere is not automatically a fit, and a product that seems niche can find a loyal audience. Before committing budget, check whether similar products already sell in Japan and at what price, whether your product needs changes, and whether your brand story will make sense to Japanese buyers.',
         ],
         checklist: {
@@ -2172,7 +2172,7 @@ export const japanGuides: Guide[] = [
         h2: '7. Step 6: pick your first sales channel',
         body: [
           'You do not need every channel on day one. Pick one or two where your buyers already shop, learn from them, and add channels once you have reviews and a sales record.',
-          'Each channel has its own rules and fees, so check the official seller pages before you commit. Our detailed guides cover each one.',
+          'Each channel has its own rules and fees, so check the official seller pages before you commit. Our detailed guides cover each one. For a side-by-side look at Amazon Japan, Rakuten, Qoo10, Yahoo! Shopping, Makuake and your own store, see [Japan e-commerce and crowdfunding channels compared](/en/faise-japan/guide/japan-ecommerce-channels-comparison).',
         ],
         table: {
           caption: 'Common first channels for overseas consumer brands',
@@ -2204,7 +2204,7 @@ export const japanGuides: Guide[] = [
         h2: '9. Step 8: budget, measure and adjust',
         body: [
           'A Japan budget has more lines than most brands expect: certification and labeling, import and logistics, localization and content, creator fees, ad spend, marketplace fees and partner fees. Some are one-time, others recur every month.',
-          'Agree in advance which numbers you will watch for each channel, and review them on a fixed schedule. Our guide How much does it cost to enter the Japanese market? A budget guide for overseas brands breaks down each cost line with links to official sources.',
+          'Agree in advance which numbers you will watch for each channel, and review them on a fixed schedule. Our guide [How much does it cost to enter the Japanese market?](/en/faise-japan/guide/japan-market-entry-cost) breaks down each cost line with links to official sources.',
         ],
         callout: {
           kind: 'point',
@@ -5538,14 +5538,14 @@ export const japanGuides: Guide[] = [
       {
         h2: '6. Run a small pilot first',
         body: [
-          'The cheapest way to test English and Japanese quality together is a short, paid, written pilot with one product and one channel. Judge it on four things: whether the English plan was clear, whether the Japanese output read naturally to a native reader, whether the report explained results honestly, and whether the firm told you what it would stop doing. See [how to choose a Japan market entry agency](/en/faise-japan/guide/japan-market-entry-agency) for the scorecard and the 30/90-day deliverables, and [marketing agencies in Japan: how to choose](/en/faise-japan/guide/choose-marketing-agency-japan) for the types of partner.',
+          'The cheapest way to test English and Japanese quality together is a short, paid, written pilot with one product and one channel. Judge it on four things: whether the English plan was clear, whether the Japanese output read naturally to a native reader, whether the report explained results honestly, and whether the firm told you what it would stop doing. See [how to choose a Japan market entry agency](/en/faise-japan/guide/japan-market-entry-agency) for the scorecard and the 30/90-day deliverables, and [marketing agencies in Japan: how to choose](/en/faise-japan/guide/choose-marketing-agency-japan) for the types of partner. If you are also weighing an agency against a permanent hire, see [Marketing agency in Japan vs hiring a country manager](/en/faise-japan/guide/marketing-agency-vs-country-manager-japan).',
         ],
       },
       {
         h2: '7. How Faise Japan works with overseas brands',
         body: [
           'Faise Japan is a Tokyo-based, founder-led marketing team for overseas consumer brands. Calls, messages and reports are in English, and the work itself, from creator briefs to product pages, is done in Japanese. You do not need a Japanese subsidiary or a Japanese-speaking team. We have supported 40+ product launches in Japan and work with a network of more than 5,000 Japanese influencers with 9M+ combined followers. You keep the product, the inventory and the sales channels; we run the marketing. We are not a trading company and do not buy your stock.',
-          'If you want to see how we communicate before you commit, send us a message with the form below. We reply in English.',
+          'If you want to see how we communicate before you commit, send us a message with the form below. We reply in English. For an overview of the team and how we work, see [Faise Japan](/en/faise-japan).',
         ],
         caseStudy: true,
       },
