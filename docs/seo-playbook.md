@@ -32,6 +32,47 @@ At least one inquiry from an overseas brand every two days, through the contact 
    - Rewrite only pages that are out of date or thinner than competitors.
 10. **Measure what matters.** Count form inquiries (the target), not just impressions. AI-answer traffic is counted inside Search Console's web numbers.
 
+## What a good guide is (scorecard, since 2026-12-25)
+A guide is good when an overseas brand can make a decision with it and has a reason to contact us. Page views alone don't make a guide good. Score every guide before publishing it and before and after improving it. Write the score in docs/seo-daily-log.md with one line of reasons per row.
+
+**Must pass first (one "no" means do not publish):**
+- Every fact, number and rule is true, and the page it came from was opened and read, not only seen in a search result.
+- It answers one search intent that no other guide on the site answers.
+- The reader is a buyer (overseas brand, agency or trading company), not a creator, job seeker or shopper.
+- It follows the rules on client names, prices and confidential data below.
+
+| Points | Question | Full marks | Zero |
+|---|---|---|---|
+| 25 | **Original**: what is here that the current top results don't have? | Two or more things only we can say: a published case explained step by step, our reading of public data, a decision rule from real work | A summary of what other pages say |
+| 20 | **Buyer fit**: how close is the reader to choosing a partner, channel or budget? | Choice, cost, comparison, "how do I do this in Japan" | General knowledge about Japan |
+| 20 | **Evidence** | Three or more linked sources, official ones first, each with its year; the key claims carry a number | No external source link |
+| 20 | **Usable for a decision** | A comparison table with real values, conditions for and against, steps, the usual mistakes | Advice that fits any country or product |
+| 10 | **Fast and clear** | The answer is in the first two sentences; headings can be scanned; plain sentences; every guide it mentions is linked | A long introduction; names of guides without links |
+| 5 | **Next step** | Links to the matching service or case, and a closing written for this topic | The same closing as everywhere |
+
+- **80 or more**: publish. **60 to 79**: improve before publishing. **Under 60**: rewrite, or merge it into another guide.
+- A guide with 0 for Original or Evidence can't be published, whatever the total is.
+- If no new topic can reach 80 today, improve an existing guide instead of publishing a weak one.
+
+**Before writing**, open the pages that rank for the phrase now. Note what kind of page they are (official guide, directory, agency article), what they all cover, and what none of them answers. Write for the gap. Do not copy their structure or text. Other companies' page views can't be seen from outside, and traffic estimates for small sites are unreliable, so judge them by ranking, freshness and content.
+
+**After publishing**, judge by results in this order. Wait at least four weeks, because small numbers move by chance.
+1. Inquiries from the guide, and visits from the guide to service, case or contact pages.
+2. Clicks and position for buyer phrases in Search Console.
+3. Impressions. More impressions without clicks means the title or the intent is wrong.
+
+| What we see | What to do |
+|---|---|
+| Many impressions, few clicks | Match the title and description to the real queries |
+| Position 10 to 30 | Add original material, evidence and a better table |
+| Clicks, but nobody moves on | Fix the links, the closing and the buyer fit |
+| Two guides show for the same query | Merge them and redirect the weaker one |
+| Doing well | Update facts only |
+
+Never change `updated` without a real change to the content, and never add words to reach a length. Google's guidance names both as warning signs.
+
+Why these rows: Google's helpful-content questions (originality, sourcing, value compared with other results, first-hand expertise): https://developers.google.com/search/docs/fundamentals/creating-helpful-content . The GEO paper (KDD 2024) found that adding statistics, quotations and cited sources raised visibility in AI answers, while keyword stuffing did not: https://arxiv.org/abs/2311.09735 . The point weights are our own judgment. Review them once we have inquiry data by guide.
+
 ## Every guide must have (since 2026-12-25)
 1. **`goal`** in src/lib/japan-guides.ts, one of: `entry` `sell` `promote` `customers` `industry` `partner` `cases`. The Insights page groups guides by it. Meanings are in src/lib/guide-goals.ts.
 2. **A photo** (`thumbnail`, 1600x900 jpg at public/images/guide/en/thumbs/<slug>.jpg). Two ways:
