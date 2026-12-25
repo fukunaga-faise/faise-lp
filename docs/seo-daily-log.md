@@ -71,3 +71,9 @@
 - Internal links added from localize-brand-japan and customer-support-japan-overseas-brands. OG PNG added, public/llms.txt updated.
 - tsc/build passed; pushed to master (45bdc7c); Vercel deployment READY (verified via connector).
 - Backlog: P1 next (influencer marketing examples, TikTok); P2 budget thinking; P3 comparison; P4 product-category launch guides (e.g. gadgets, food); CTR check of influencer guide; Type D for 'japanese tips for content creators'; Type B FAQPage entries; link PR guide from marketing-in-japan. Update playbook: creators 5,000+.
+
+## 2026-12-25 (JST, Fri) — P1, Type A: new guide (scheduled run)
+- Added /en/faise-japan/guide/influencer-marketing-examples-japan ("Influencer marketing examples in Japan: 4 campaigns and what they show"), P1; targets "influencer marketing examples japan" (pos ~15). Comparison table of four published cases (power station, K-beauty, Rappoel Clinic, Cyspera/Luxora), common habits, rules, FAQ (6), CTA via caseStudy block. Only figures already on case pages; no prices.
+- Internal links added from influencer-disclosure-rules-japan and japanese-instagram-marketing-overseas-brands. OG PNG added, public/llms.txt updated.
+- tsc/build passed; pushed to master (74e1b8c); Vercel deployment READY (verified via connector).
+- Backlog: P2 next (budget thinking); P3 comparison ("marketing agency for overseas brands"); P4 product-category launch guides; P1 TikTok; CTR check of influencer guide; Type D for 'japanese tips for content creators'; Type B FAQPage entries; link PR guide from marketing-in-japan; link new examples guide from influencer-marketing-japan. Update playbook: creators 5,000+.
