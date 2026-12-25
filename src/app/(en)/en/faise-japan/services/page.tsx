@@ -14,6 +14,8 @@ export const metadata = subPageMetadata(pages.services)
 
 const BOOK = '#book' // このページの問い合わせボタンは、トップへ移らず同じページのフォームへ進む
 const num = (i: number) => String(i + 1).padStart(2, '0')
+const navCell = 'group flex h-full flex-col justify-between gap-5 px-3.5 pb-4 pt-4 xl:min-h-[164px] xl:px-4 xl:pb-5 xl:pt-5 transition-colors'
+const navLabel = 'min-h-[2.4em] text-[16px] font-semibold leading-[1.2] tracking-[-0.02em]'
 const SIZES = '(min-width: 1024px) 58vw, 100vw'
 
 // 制作とSNSは実際の制作物・投稿を見せる。ほかは1枚の写真
@@ -131,17 +133,30 @@ export default function Page() {
         </>
       }
     >
-      <nav aria-label="Services on this page" className="bg-white">
-        <div className={wrap}>
-          <ul className="grid grid-cols-2 gap-x-5 border-b border-ink sm:grid-cols-4 xl:grid-cols-7">
+      {/* 黒い帯の目次。最後のマスは問い合わせ */}
+      <nav aria-label="Services on this page" className="on-dark bg-ink text-white">
+        <div className="mx-auto max-w-[1480px] xl:px-10">
+          <ul className="grid grid-cols-2 gap-px bg-white/20 sm:grid-cols-4 xl:grid-cols-8 xl:border-x xl:border-white/20">
             {capabilities.map((c, i) => (
-              <li key={c.id} className="border-t border-line last:col-span-2 sm:last:col-span-1 xl:border-t-0">
-                <TrackedAnchor href={`#${c.id}`} ctaId={`svc_nav_${c.id}`} ctaText={c.title} placement="services_nav" className="group flex h-full min-h-[60px] items-center justify-between gap-2 py-3 text-[15px] font-semibold leading-[1.25] tracking-[-0.015em] hover:text-accent-deep xl:min-h-[84px] xl:items-start xl:pt-4">
-                  <span><span className="mr-1.5 text-accent-deep xl:mb-1 xl:block">{num(i)}</span>{keepHyphens(c.title)}</span>
-                  <span aria-hidden="true" className="transition-transform group-hover:translate-y-1 xl:mt-[22px] motion-reduce:transform-none">↓</span>
+              <li key={c.id} className="bg-ink">
+                <TrackedAnchor href={`#${c.id}`} ctaId={`svc_nav_${c.id}`} ctaText={c.title} placement="services_nav" className={`${navCell} hover:bg-accent focus-visible:bg-accent`}>
+                  <span className="flex items-start justify-between">
+                    <span className="t-num text-[34px] xl:text-[44px]">{num(i)}</span>
+                    <span aria-hidden="true" className="text-[18px] leading-none text-white/60 transition group-hover:translate-y-1 group-hover:text-white motion-reduce:transform-none">↓</span>
+                  </span>
+                  <span className={navLabel}>{keepHyphens(c.title)}</span>
                 </TrackedAnchor>
               </li>
             ))}
+            <li className="bg-accent">
+              <TrackedAnchor href={BOOK} ctaId="svc_nav_contact" ctaText={CTA.contact} placement="services_nav" className={`${navCell} hover:bg-accent-deep`}>
+                <span className="flex items-start justify-between">
+                  <span className="t-num text-[34px] xl:text-[44px]" aria-hidden="true">?</span>
+                  <span aria-hidden="true" className="text-[18px] leading-none transition group-hover:translate-x-1 motion-reduce:transform-none">→</span>
+                </span>
+                <span className={navLabel}>Not sure?<span className="block">{CTA.contact}</span></span>
+              </TrackedAnchor>
+            </li>
           </ul>
         </div>
       </nav>
