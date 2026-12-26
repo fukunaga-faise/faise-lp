@@ -1,4 +1,4 @@
-import { CTA, LP_PATH, partner } from '@/lib/faise-tokyo'
+import { CTA, LP_PATH, lpMeta, partner } from '@/lib/faise-tokyo'
 import { Button, keepHyphens, wrap } from './ui'
 
 // ヒーローとロゴのすぐ下：Faise が何者か。文言は faise-tokyo.ts。成果の数字は次の Case studies だけに出す
@@ -17,6 +17,7 @@ export default function Partner() {
           <div className="lg:pt-2">
             <p className="max-w-[34em] text-[17px] leading-[1.5] tracking-[-0.01em] text-[#2B2B2A] md:text-[19px] lg:text-[clamp(18px,1.45vw,21px)]">{keepHyphens(partner.body)}</p>
             <p className="mt-4 max-w-[34em] text-[17px] leading-[1.5] tracking-[-0.01em] text-mute md:text-[18px]">{partner.audience}</p>
+            <p className="mt-4 max-w-[34em] text-[16px] leading-[1.5] text-[#2B2B2A]">{lpMeta.definition}</p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row lg:mt-8 lg:flex-col xl:flex-row">
               <Button id="partner_book" placement="partner" tone="ink" arrow>{CTA.contact}</Button>
               <Button id="hero_work" placement="partner" href={`${LP_PATH}#work`} tone="outline">{CTA.explore}</Button>

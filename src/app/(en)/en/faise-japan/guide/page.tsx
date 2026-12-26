@@ -1,9 +1,10 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import Link from 'next/link'
 import { BOOK_HREF, BRAND, CTA, LP_PATH } from '@/lib/faise-tokyo'
 import { GuideNav, GuideBreadcrumb, FitCheckBox, Footer } from '@/components/views/JapanGuideParts'
 import GuideCardPhoto from '@/components/guide/GuideCardPhoto'
-import { guideGoals, guidePhoto, guidesFor } from '@/lib/guide-goals'
+import { goalPhoto, guideGoals, guidePhoto, guidesFor } from '@/lib/guide-goals'
 import { GUIDE_BASE, japanGuides } from '@/lib/japan-guides'
 import { SITE_URL } from '@/lib/site'
 
@@ -42,6 +43,11 @@ const jsonLd = {
   ],
 }
 
+// 目的のタイル：白黒写真に白い見出し。乗せるとカラーになる
+const tile = 'group relative isolate flex h-full min-h-[176px] flex-col justify-end overflow-hidden p-3.5 text-white sm:min-h-[220px] md:p-5 lg:min-h-[248px]'
+const tileTitle = 'text-balance font-head text-[clamp(19px,1.9vw,27px)] leading-[1.1]'
+const tileFoot = 'mt-3 flex items-center justify-between border-t border-white/40 pt-2.5 text-[14px] md:text-[15px]'
+
 export default function JapanGuideIndex() {
   return (
     <main id="main" className="bg-white text-ink">
@@ -54,22 +60,22 @@ export default function JapanGuideIndex() {
 
           {/* 目的を選ぶと、下のその目的の記事へ移動する */}
           <nav aria-labelledby="goal-title" className="mt-10 md:mt-14">
-            <h2 id="goal-title" className="text-[20px] font-bold tracking-[-0.02em] md:text-[24px]">What do you want to do in Japan?</h2>
-            <ul className="mt-4 grid border-l border-t border-line md:mt-5 md:grid-cols-2 lg:grid-cols-4">
+            <h2 id="goal-title" className="font-head text-[clamp(26px,2.7vw,40px)] leading-[1.05]">What do you want to do in Japan?</h2>
+            <ul className="mt-5 grid grid-cols-2 gap-1.5 md:mt-7 md:gap-2 lg:grid-cols-4">
               {guideGoals.map((x) => (
-                <li key={x.id} className="border-b border-r border-line">
-                  <a href={`#${x.id}`} className="group flex h-full items-center justify-between gap-4 px-4 py-3.5 transition-colors hover:bg-ink hover:text-white md:min-h-[148px] md:flex-col md:items-start md:p-5">
-                    <span className="text-[17px] font-semibold leading-[1.25] tracking-[-0.02em] md:text-[21px]">{x.pick}</span>
-                    <span className="flex shrink-0 items-center gap-3 text-[14px] text-mute group-hover:text-white md:w-full md:justify-between md:text-[15px]">
-                      {guidesFor(x.id).length} guides <span aria-hidden="true" className="text-accent group-hover:text-white">↓</span>
-                    </span>
+                <li key={x.id}>
+                  <a href={`#${x.id}`} className={`${tile} bg-ink`}>
+                    <Image src={goalPhoto(x.id)} alt="" fill sizes="(min-width: 1024px) 340px, 50vw" className="-z-20 object-cover grayscale transition duration-500 group-hover:scale-[1.04] group-hover:grayscale-0 group-focus-visible:grayscale-0 motion-reduce:transform-none" />
+                    <span aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-t from-ink/95 via-ink/50 to-transparent" />
+                    <span className={tileTitle}>{x.pick}</span>
+                    <span className={tileFoot}>{guidesFor(x.id).length} guides <span aria-hidden="true" className="text-[20px] leading-none transition-transform group-hover:translate-y-1 motion-reduce:transform-none">↓</span></span>
                   </a>
                 </li>
               ))}
-              <li className="border-b border-r border-line">
-                <Link href={BOOK_HREF} className="flex h-full items-center justify-between gap-4 bg-accent px-4 py-3.5 text-white transition-colors hover:bg-accent-deep md:min-h-[148px] md:flex-col md:items-start md:p-5">
-                  <span className="text-[17px] font-semibold leading-[1.25] tracking-[-0.02em] md:text-[21px]">Not sure where to start?</span>
-                  <span className="flex shrink-0 items-center gap-3 text-[14px] md:w-full md:justify-between md:text-[15px]">{CTA.contact} <span aria-hidden="true">→</span></span>
+              <li>
+                <Link href={BOOK_HREF} className={`${tile} bg-accent transition-colors hover:bg-accent-deep`}>
+                  <span className={tileTitle}>Not sure where to start?</span>
+                  <span className={tileFoot}>{CTA.contact} <span aria-hidden="true" className="text-[20px] leading-none transition-transform group-hover:translate-x-1 motion-reduce:transform-none">→</span></span>
                 </Link>
               </li>
             </ul>

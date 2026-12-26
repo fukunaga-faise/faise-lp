@@ -7,6 +7,7 @@ import { cases } from '@/lib/cases'
 import { GUIDE_BASE, japanGuides } from '@/lib/japan-guides'
 import { casePath, cases as tokyoCases } from '@/lib/faise-tokyo'
 import { pages as tokyoPages, serviceDetails } from '@/lib/tokyo-pages'
+import { dedicatedEnPages } from '@/lib/phase1-pages'
 
 type Entry = MetadataRoute.Sitemap[number]
 
@@ -44,6 +45,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...page('/clinic', 0.8, now),
     ...page('/group-casting', 0.8, now),
     ...page('/company', 0.5, now),
+    ...page('/why-faise', 0.7, now),
+    ...page('/industries/beauty-cosmetics-brand', 0.7, now),
     ...page('/privacy', 0.3, now),
     ...page('/en/faise-japan/privacy', 0.3, now),
     ...japanLaunch(now),
@@ -52,7 +55,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Faise Japan（英語サイト）の下層ページと代理店向けページ
     ...Object.values(tokyoPages).map((p) => ({ url: `${SITE_URL}${p.path}`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.7 })),
     // サービス別・事例別のページ（1テーマ1ページ）
-    ...[...serviceDetails.map((s) => s.path), ...tokyoCases.map((c) => casePath(c.slug))].map((path) => ({ url: `${SITE_URL}${path}`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.7 })),
+    ...[...serviceDetails.map((s) => s.path), ...dedicatedEnPages.map((p) => p.path), ...tokyoCases.map((c) => casePath(c.slug))].map((path) => ({ url: `${SITE_URL}${path}`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.7 })),
     // 英語のガイド記事（Japan Launch LP の配下）
     { url: `${SITE_URL}${GUIDE_BASE}`, lastModified: latestGuideDate(japanGuides), changeFrequency: 'weekly', priority: 0.6 },
     ...japanGuides.map((g) => ({

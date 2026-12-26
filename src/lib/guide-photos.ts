@@ -86,7 +86,7 @@ export const GUIDE_PHOTOS = {
   casePower: { src: '/images/tokyo/power-station.webp', w: 1536, h: 1024, alt: 'A portable power station at a campsite at dusk' },
   caseQoo10: { src: '/images/tokyo/qoo10-campaign.webp', w: 1671, h: 941, alt: 'A Qoo10 campaign page, a creator video on a phone and street screens', full: true },
   caseLuxora: { src: '/images/tokyo/luxora-store-home.webp', w: 1673, h: 940, alt: 'Home page of the Luxora online store', full: true },
-  caseCyspera: { src: '/images/tokyo/cyspera-scene.webp', w: 1536, h: 1024, alt: 'A tube of Cyspera on a stone stand' },
+  caseCyspera: { src: '/images/tokyo/cyspera-original.webp', w: 901, h: 448, alt: 'A tube of Cyspera Original+ next to its box' },
   caseRappoel: { src: '/images/tokyo/rappoel-clinic.webp', w: 1200, h: 1600, alt: 'Entrance of Rappoel Clinic in Seoul' },
   caseSocial: { src: '/images/tokyo/social-luxora.webp', w: 1672, h: 941, alt: 'A phone showing a brand’s Japanese Instagram account', full: true },
   strategyMeeting: { src: '/images/tokyo/growth-strategy.webp', w: 1671, h: 941, alt: 'A team discussing a Japan growth plan in a Tokyo office', full: true },

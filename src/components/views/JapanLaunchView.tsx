@@ -82,7 +82,7 @@ const buildLd = (lang: Lang) => {
         '@type': 'Service',
         '@id': `${url}#service`,
         name: SERVICE_NAME,
-        serviceType: lang === 'ja' ? '海外ブランドの日本上陸支援' : 'Japan market entry for overseas brands',
+        serviceType: lang === 'ja' ? '海外ブランドの日本マーケティング支援' : 'Japan market entry for overseas brands',
         description: hero.sub[lang],
         url,
         inLanguage: lang,
@@ -237,7 +237,7 @@ export default function JapanLaunchView({ lang }: { lang: Lang }) {
           <div className={container}>
             <h2 className="font-mincho text-[clamp(24px,4vw,34px)] font-bold leading-[1.45] tracking-[0.03em] text-sumi">日本上陸とは</h2>
             <p className={`mt-6 max-w-[46em] ${bodyClass}`}>
-              「日本上陸」とは、海外で売っている商品やブランドを、日本の買い手に合わせて売り始めることです。説明の言葉、知ってもらう場所、買える場所を日本向けに整えます。このページは、日本に拠点やチームがない海外ブランド向けの日本上陸支援です。
+              「日本上陸」とは、海外で売っている商品やブランドを、日本の買い手に合わせて届け始めることです。説明の言葉、知ってもらう場所、買える場所を日本向けに整えます。株式会社Faiseは、商品・在庫・価格をブランドが持ったまま、日本のマーケティングを実行するパートナーです。在庫の買い取りや独占販売は行いません。
             </p>
             <p className={`mt-4 max-w-[46em] ${bodyClass}`}>
               公開情報にもとづく事例は、

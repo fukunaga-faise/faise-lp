@@ -25,7 +25,21 @@ export type Service = {
   items: Record<Lang, string[]>
   when: Record<Lang, string[]> // こんなときに
   clients: Record<Lang, string>
+  flow: Record<Lang, { title: string; body: string }[]>
 }
+
+const jaFlow = (focus: string): { title: string; body: string }[] => [
+  { title: 'お問い合わせ', body: 'フォームから、現状と相談したいことをお送りください。内容を確認のうえ、2営業日以内にご連絡します。' },
+  { title: 'ヒアリング', body: `目的、対象のお客さま、これまでの施策を伺います。${focus}` },
+  { title: 'ご提案', body: '必要な範囲だけを組み合わせてご提案します。費用は内容に応じた個別見積もりです。' },
+  { title: '実行と改善', body: '合意した範囲で進め、数字を見て次の打ち手を決めます。' },
+]
+const enFlow = (focus: string): { title: string; body: string }[] => [
+  { title: 'Inquiry', body: 'Send your situation through the form. We review it and reply within 2 business days.' },
+  { title: 'Briefing', body: `We ask about your goal, audience and what you have already tried. ${focus}` },
+  { title: 'Proposal', body: 'We propose only the scope you need. Fees are quoted for that scope.' },
+  { title: 'Run and improve', body: 'We execute the agreed work and decide the next step from the numbers.' },
+]
 
 export const services: Service[] = [
   {
@@ -53,6 +67,10 @@ export const services: Service[] = [
       ja: 'テーマパーク、観光施設、商業施設、美容クリニック、各種サービス事業など。',
       en: 'Theme parks, tourist attractions, commercial facilities, beauty clinics, service businesses and more.',
     },
+    flow: {
+      ja: jaFlow('立ち上げ前でも、何から手をつけるかの整理から始められます。'),
+      en: enFlow('You can start before launch, from deciding where to begin.'),
+    },
   },
   {
     slug: 'ad-creative',
@@ -78,6 +96,10 @@ export const services: Service[] = [
     clients: {
       ja: '美容クリニック、コスメ・美容ブランド、EC、店舗、各種サービス事業など。',
       en: 'Beauty clinics, cosmetics brands, e-commerce, stores, service businesses and more.',
+    },
+    flow: {
+      ja: jaFlow('使える素材と、広告の反応が落ちている箇所を確認します。'),
+      en: enFlow('We check the assets you have and where ad response is dropping.'),
     },
   },
   {
@@ -105,6 +127,10 @@ export const services: Service[] = [
       ja: '美容、コスメ、エンタメ、観光、ライフスタイルブランドなど。',
       en: 'Beauty, cosmetics, entertainment, tourism, lifestyle brands and more.',
     },
+    flow: {
+      ja: jaFlow('誰に届けたいかと、予約や購入までの導線を確認します。'),
+      en: enFlow('We confirm who you need to reach and how posts should lead to a booking or purchase.'),
+    },
   },
   {
     slug: 'sns',
@@ -131,6 +157,10 @@ export const services: Service[] = [
       ja: '美容クリニック、コスメ・美容ブランド、飲食・店舗、施設、エンタメなど。',
       en: 'Beauty clinics, cosmetics brands, restaurants and stores, facilities, entertainment and more.',
     },
+    flow: {
+      ja: jaFlow('アカウントの現状と、予約や購入につながっていない理由を確認します。'),
+      en: enFlow('We review the account and why posts are not leading to bookings or sales.'),
+    },
   },
   {
     slug: 'digital-ads',
@@ -156,6 +186,10 @@ export const services: Service[] = [
     clients: {
       ja: '美容クリニック、EC、店舗、施設、各種サービス事業など。',
       en: 'Beauty clinics, e-commerce, stores, facilities, service businesses and more.',
+    },
+    flow: {
+      ja: jaFlow('いまの獲得単価と、LP・予約導線のどこで止まっているかを確認します。'),
+      en: enFlow('We review current acquisition cost and where the landing page or booking flow drops off.'),
     },
   },
 ]

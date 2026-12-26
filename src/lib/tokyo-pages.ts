@@ -1,14 +1,14 @@
 // Faise Japan（英語サイト）の下層ページ：タイトル・説明・サービス別ページ・インフルエンサー・FAQ の文言。
 // 方針：検索される言葉をタイトルと h1 に入れ、最初の段落で結論を言う。数字と事例は faise-tokyo.ts にある事実だけを使う。
-import { AGENCY_PATH, CASES_PATH, INFLUENCER_PATH, LP_PATH, SERVICES_PATH, casePath, faq } from './faise-tokyo'
+import { AGENCY_PATH, CASES_PATH, GUIDES_PATH, INFLUENCER_PATH, LP_PATH, SERVICES_PATH, casePath, faq } from './faise-tokyo'
 
 export type PageMeta = { path: string; title: string; description: string; h1: string; crumb: string; parent?: { name: string; path: string } }
 
 export const pages = {
-  services: { path: SERVICES_PATH, title: 'Japan Marketing Services for Overseas Brands | Faise Japan', description: 'Influencer marketing, paid media, creative, e-commerce and social media in Japan from one Tokyo team. See what each service covers and the ways to work with us.', h1: 'Japan marketing services', crumb: 'Services' },
+  services: { path: SERVICES_PATH, title: 'Japan Marketing Services for Overseas Brands | Faise Japan', description: 'Market entry strategy, influencer marketing, paid media, creative, e-commerce, social media and PR in Japan from one Tokyo team. See what each service includes.', h1: 'Japan Marketing Services', crumb: 'Services' },
   cases: { path: CASES_PATH, title: 'Japan Marketing Case Studies: Beauty, Gadgets & E-commerce | Faise Japan', description: 'What Faise Japan has done in Japan: 10× monthly e-commerce revenue in 12 months, ¥32.4M raised on Makuake, 100M+ views on 7 Reels and 28% lower CPA.', h1: 'Case studies from Japan', crumb: 'Case studies' },
   influencer: { path: INFLUENCER_PATH, title: 'Influencer Marketing Agency in Japan: 5,000+ Japanese Influencers | Faise Japan', description: 'Influencer marketing in Japan for overseas brands: 5,000+ Japanese influencers with 90M+ combined followers on Instagram, TikTok, YouTube and X, Japanese briefing, content checks, ads and reporting in English.', h1: 'Influencer marketing in Japan, with 5,000+ Japanese creators', crumb: 'Influencer marketing' },
-  about: { path: `${LP_PATH}/about`, title: 'About Faise Japan: a Founder-Led Marketing Team in Japan', description: 'Faise Japan is a founder-led marketing team in Tokyo for overseas consumer brands. Who runs it, how we work, how we compare with other options in Japan, and company facts.', h1: 'A founder-led marketing team in Tokyo', crumb: 'About' },
+  about: { path: `${LP_PATH}/about`, title: 'About Faise Japan | Your Marketing Partner in Japan', description: 'Meet Faise Japan, a Tokyo-based marketing team helping international brands enter and grow in Japan through local strategy, creative production, digital marketing and e-commerce.', h1: 'Your local marketing partner in Japan.', crumb: 'About' },
   faq: { path: `${LP_PATH}/faq`, title: 'FAQ: Working with a Marketing Agency in Japan | Faise Japan', description: 'Answers for overseas brands about marketing and selling in Japan: budgets, influencer marketing, Amazon Japan and Rakuten, distributors, certification, and working in English.', h1: 'Questions about marketing in Japan', crumb: 'FAQ' },
   founder: { path: `${LP_PATH}/founder`, title: 'Haruto Fukunaga, Founder & CEO of Faise Inc. | Faise Japan', description: 'Haruto Fukunaga is the founder and CEO of Faise Inc. in Tokyo. A former Sony and Katana marketer raised partly in the United States, Haruto leads Japan growth for overseas consumer brands.', h1: 'Haruto Fukunaga, founder and CEO', crumb: 'Founder' },
   reviews: { path: `${LP_PATH}/reviews`, title: 'Faise Inc. Reviews & Reputation: What You Can Verify | Faise Japan', description: 'Checking Faise Inc. before you work with us? Here is what you can verify yourself (company registration, our founder, named results), what we keep confidential, and why.', h1: 'What you can verify before working with us', crumb: 'Reviews & reputation' },
@@ -125,6 +125,8 @@ export const serviceDetails: ServiceDetail[] = [
 export const serviceDetail = (slug: string) => serviceDetails.find((s) => s.slug === slug)
 export const serviceLinks = [
   { title: 'Influencer marketing in Japan', body: '5,000+ Japanese creators on Instagram, TikTok, YouTube and X.', href: INFLUENCER_PATH },
+  { title: 'Japan market entry strategy', body: 'Research, positioning, channels and a go-to-market plan for Japan.', href: svc('japan-market-entry-strategy') },
+  { title: 'Social media marketing in Japan', body: 'Japanese accounts planned, written and run from Tokyo.', href: svc('social-media-marketing-japan') },
   ...serviceDetails.map((s) => ({ title: s.name, body: s.description.split(': ').slice(1).join(': ').replace(/^./, (c) => c.toUpperCase()).split('. ')[0].replace(/\.?$/, '.'), href: s.path })),
 ]
 
@@ -148,22 +150,63 @@ export const influencer = {
   fee: 'Creator campaigns are part of our 3-Month Japan Growth Plan. A single campaign can be booked as a project. Creator fees, product samples and shipping are quoted separately.',
 }
 
-// ---- 比較（他社を名指ししない一般的な比較。断定を避ける）
-export const compare = {
-  cols: ['Run it from abroad', 'Global agency', 'Distributor', 'Faise Japan'],
-  rows: [
-    { k: 'Who controls the brand and channels', v: ['You', 'You', 'Often shared', 'You'] },
-    { k: 'Japanese copy and product pages', v: ['Hard without native speakers', 'Varies', 'Varies', 'Our Tokyo team'] },
-    { k: 'Japanese creators', v: ['Hard to cast from abroad', 'Varies', 'Varies', '5,000+ in our network'] },
-    { k: 'Ad creatives and paid media', v: ['You handle it', 'Yes', 'Varies', 'Yes, made in-house'] },
-    { k: 'Import, logistics and inventory', v: ['You', 'Usually not included', 'Yes', 'You (we can discuss external partners)'] },
-    { k: 'Works in English', v: ['—', 'Yes', 'Varies', 'Yes'] },
-  ],
-  note: 'A general comparison of common options, not of specific companies. What each provider offers varies.',
+// ---- About ページ。代表個人ではなく、戦略から実行まで担うチームとして見せる。文章は代表の指定文（2026-12-25）
+// チームの欄に個人の写真・氏名は出さない。Meta・Google 出身や元映像監督などの経歴は、所属の形を確認できるまでここには書かない
+export const about = {
+  lead: 'We help international brands enter and grow in Japan through market strategy, localized creative, digital marketing and e-commerce optimization.',
+  support: 'Based in Tokyo, our team combines local market expertise with a global perspective, bridging the gap between international brands and Japanese consumers.',
+  founder: {
+    h2: ['Global perspective.', 'Japanese market expertise.'],
+    body: [
+      'Having spent seven years growing up in the United States, I developed a global perspective before building my marketing career in Japan at Sony and Katana, a Japanese marketing and business growth company.',
+      'My experience spans marketing strategy, large-scale consumer campaigns, creative production and customer acquisition.',
+      'I founded Faise to bridge the gap between international brands and the Japanese market, combining strategic understanding with hands-on local execution.',
+      'When you work with Faise, you gain a dedicated marketing team in Japan, with direct communication in English and a shared focus on business growth.',
+    ],
+  },
+  team: {
+    h2: 'One local team. Multiple disciplines.',
+    body: 'Our team brings together specialists across strategy, creative production, digital marketing and e-commerce to help international brands execute effectively in Japan.',
+    items: [
+      { title: 'Strategy & Account Management', body: 'Japan market strategy, project management and bilingual client communication.' },
+      { title: 'Creative & Production', body: 'Localized advertising creative, video production, photography and design.' },
+      { title: 'Performance Marketing', body: 'Paid media strategy, campaign management, creative testing and performance optimization.' },
+      { title: 'Social & Creator Marketing', body: 'Social media management, creator partnerships and influencer campaigns, with a network of 5,000+ Japanese creators.' },
+      { title: 'E-commerce & Growth', body: 'Conversion optimization, customer acquisition and retention strategies.' },
+    ],
+  },
+  why: {
+    h2: 'Why Faise Japan?',
+    items: [
+      { title: 'Local Expertise, Global Mindset', body: 'A deep understanding of Japanese consumers, combined with seamless English communication and an international perspective.' },
+      { title: 'Focused on Business Growth', body: 'We look beyond impressions and engagement, developing marketing strategies around customer acquisition, conversion and sustainable growth.' },
+      { title: 'Strategy Meets Execution', body: 'From market positioning and campaign planning to creative production, paid media and e-commerce optimization, we connect strategy with local execution.' },
+      { title: 'Direct, Hands-on Partnership', body: 'Work closely with our founder and a dedicated marketing team that understands your business, adapts to your needs and takes ownership of marketing execution.' },
+    ],
+  },
+  roles: {
+    h2: 'An extension of your team in Japan.',
+    body: 'We work as your local marketing team, helping you grow in Japan while you retain control of your brand, products and business.',
+    line: 'You bring the product and vision. We bring the local expertise and execution.',
+    note: 'This is a typical split, not a fixed one. We agree the scope with you and adjust it as your needs change. For logistics, import, certification or distribution, we can discuss working with external partners.',
+  },
+  work: {
+    h2: 'Our work speaks for itself.',
+    body: 'Explore how we approach marketing challenges, create locally relevant campaigns and help brands grow through strategy and execution.',
+    cta: 'Explore Our Work',
+    slugs: ['luxora', 'skincare-launch', 'seoul-clinic-japanese-patients'], // 名前を出してよく、実物の画像がある3件（EC・商品ローンチ・SNS）
+  },
+  company: 'Faise Japan is a Japanese marketing agency for international brands, run by Faise Inc. in Tokyo. We work as a long-term Japan growth partner, from market entry marketing to digital campaigns and e-commerce.',
+  cta: {
+    h2: 'Let’s grow your brand in Japan.',
+    body: 'Whether you’re exploring the Japanese market or looking to accelerate your existing business, we’d love to understand your goals and discuss how we can help.',
+  },
 }
 
 // ---- FAQ ページ：LP の14問＋検索でよく聞かれる一般的な質問
 export const marketFaq = [
+  { q: 'Do you work with K-beauty and cosmetics brands?', a: 'Yes. Beauty and cosmetics, including K-beauty, are a priority category. We write within Japan’s cosmetics advertising rules, then run creators, social, ads and e-commerce. Published results include a K-beauty brand that reached 100M+ views on 7 Instagram Reels and ranked #3 overall on Qoo10 Japan, and Cyspera, which sold 10,000+ units within six months of launch.' },
+  { q: 'Do you work with gadget and consumer electronics brands?', a: 'Yes. Gadgets and consumer electronics are a priority category. Published results include AI translation earbuds that raised ¥32.4M on Makuake, a portable power station campaign that lowered CPA by 28% with creator-led ads, and a gaming power bank that raised ¥3.32M in Makuake pre-orders. PSE and Giteki certification stay with specialist partners.' },
   { q: 'What does a marketing agency in Japan do for overseas brands?', a: 'A Japan-based marketing agency adapts your brand for Japanese buyers and runs the marketing that drives sales here. At Faise, that means localizing your story and product pages, casting Japanese creators, producing ad creatives, running paid campaigns and improving your store, Amazon Japan or Rakuten pages.' },
   { q: 'Why work with a Japan-based agency instead of a global one?', a: 'Japanese buyers respond to different messages, platforms and levels of detail than buyers in the US or Europe. A team in Tokyo works in Japanese every day, knows local creators and marketplaces, and can spot cultural and regulatory issues early. We still work with you in English.' },
   { q: 'Which marketing channels work best in Japan?', a: 'It depends on the product. Most consumer brands combine Japanese creator content on Instagram, TikTok, YouTube and X with paid ads, and sell through Amazon Japan, Rakuten Ichiba and their own online store. Detailed Japanese product pages and early reviews matter, because Japanese buyers research carefully before they buy.' },
@@ -174,4 +217,84 @@ export const marketFaq = [
   { q: 'How do we know Faise is a legitimate company?', a: 'Faise Inc. is registered in Japan, was founded in December 2025 and is based in Tokyo. You can look us up in the National Tax Agency’s corporate number registry, and our founder’s background is public on LinkedIn. We’re happy to sign an NDA before you share anything.' },
 ]
 export const allFaq = [...faq, ...marketFaq]
-export const influencerFaq = [marketFaq[3], marketFaq[4], faq[7]]
+export const influencerFaq = [marketFaq[5], marketFaq[6], faq.find((f) => f.q === 'Are creator fees and advertising costs included?')!]
+
+// ---- サービス一覧ページ（/services）の7つの欄。id は faise-tokyo.ts の capabilities と同じ（ページ内リンクと画像に使う）
+// 実績の数字は faise-tokyo.ts の事例にあるものだけ。詳細ページがあるサービスは、ここから直接リンクする
+export type ServiceSection = {
+  id: string
+  title: string
+  body: string
+  does: string[]
+  bestFor?: string
+  note?: string // 担当範囲や、ほかの支援とのつながり
+  proof?: { value: string; label: string; href: string }[]
+  links: { label: string; href: string }[]
+}
+const guide = (slug: string) => `${GUIDES_PATH}/${slug}`
+export const servicesIntro = {
+  lead: 'Your local marketing team in Japan — from market entry strategy and brand building to creative production, paid media and e-commerce growth. Faise Japan executes the marketing; you keep the product, inventory and pricing.',
+  support: 'Whether you’re entering Japan for the first time or looking to accelerate your existing business, we combine strategy and hands-on execution to help you grow.',
+}
+export const serviceSections: ServiceSection[] = [
+  {
+    id: 'strategy', title: 'Japan Market Strategy',
+    body: 'Understand the Japanese market, identify the right opportunities and build a practical roadmap for sustainable growth.',
+    does: ['Market and competitor research', 'Consumer insights and audience analysis', 'Brand positioning and messaging', 'Channel selection and go-to-market strategy', 'Marketing planning and KPI development'],
+    bestFor: 'Brands entering Japan or looking to strengthen their existing market strategy.',
+    links: [{ label: 'Japan market entry strategy', href: svc('japan-market-entry-strategy') }, { label: 'Case: Cyspera’s launch in Japan', href: casePath('skincare-launch') }, { label: 'Guide: Japan market entry', href: guide('japan-market-entry') }],
+  },
+  {
+    id: 'creators', title: 'Influencer Marketing',
+    body: 'Connect your brand with the right Japanese creators and turn authentic recommendations into measurable business results.',
+    does: ['Creator research, selection and casting', 'Product gifting and paid collaborations', 'Ambassador partnerships', 'End-to-end campaign management', 'Content licensing and paid media amplification', 'Campaign analysis and reporting'],
+    proof: [{ value: '5,000+', label: 'Japanese creators in our network', href: INFLUENCER_PATH }, { value: '50M+', label: 'views for a portable power station', href: casePath('power-station') }],
+    links: [{ label: 'How our influencer marketing works', href: INFLUENCER_PATH }, { label: 'Guide: Influencer campaign examples in Japan', href: guide('influencer-marketing-examples-japan') }],
+  },
+  {
+    id: 'paid-media', title: 'Paid Media & Performance Marketing',
+    body: 'Drive measurable business growth through data-driven advertising, localized creative and continuous optimization.',
+    does: ['Paid media strategy and campaign management', 'Meta, Google and TikTok advertising', 'Audience and creative testing', 'Conversion tracking and performance analysis', 'CPA and ROAS optimization', 'Performance reporting in English'],
+    proof: [{ value: '−28%', label: 'CPA with creator-led ads, compared with the brand’s previous ads', href: casePath('power-station') }],
+    links: [{ label: 'How we manage ads in Japan', href: svc('japan-ads-management') }],
+  },
+  {
+    id: 'creative', title: 'Creative Production',
+    body: 'Create content that resonates with Japanese consumers and is designed to perform across digital platforms.',
+    does: ['Creative strategy and campaign concepts', 'Short-form video and performance ad production', 'UGC-style content', 'Product photography and visual assets', 'Social media content production', 'Japanese-native scripts and messaging'],
+    note: 'We don’t translate global ads. We plan, script and shoot for Japan from the start.',
+    proof: [{ value: '100M+', label: 'views on 7 Instagram Reels for a K-beauty brand', href: casePath('k-beauty-viral-reels') }],
+    links: [{ label: 'See creator videos from the Cyspera launch', href: casePath('skincare-launch') }, { label: 'How we make ad creatives', href: svc('japan-ads-management') }],
+  },
+  {
+    id: 'ecommerce', title: 'E-commerce & Localization',
+    body: 'Turn Japanese consumer interest into sales with localized shopping experiences and conversion-focused e-commerce strategies.',
+    does: ['Japanese website and product page localization', 'Landing page design and optimization', 'Shopify store development and improvement', 'Amazon Japan, Rakuten and marketplace marketing', 'Conversion rate optimization', 'Upselling, cross-selling and customer retention', 'LINE and email marketing'],
+    proof: [{ value: '10×', label: 'monthly sales for Luxora in 12 months', href: casePath('luxora') }, { value: '4.66×', label: 'conversion rate, from 0.65% to 3.03%', href: casePath('luxora') }],
+    links: [{ label: 'How we localize and improve stores', href: svc('japanese-localization') }, { label: 'Amazon Japan and Rakuten marketing', href: svc('amazon-japan-rakuten') }],
+  },
+  {
+    id: 'social', title: 'Social Media Management',
+    body: 'Build a consistent and engaging brand presence across the social platforms used by Japanese consumers.',
+    does: ['Social media strategy', 'Content planning and production', 'Instagram, TikTok and other relevant platform management', 'Japanese copywriting and publishing', 'Campaign planning', 'Performance analysis and reporting'],
+    proof: [{ value: '20K', label: 'followers on Rappoel Clinic’s Japanese Instagram account', href: casePath('seoul-clinic-japanese-patients') }, { value: '~4×', label: 'Japanese patients at the clinic', href: casePath('seoul-clinic-japanese-patients') }],
+    links: [{ label: 'Social media marketing in Japan', href: svc('social-media-marketing-japan') }, { label: 'Guide: Instagram marketing in Japan', href: guide('japanese-instagram-marketing-overseas-brands') }],
+  },
+  {
+    id: 'launch', title: 'PR & Product Launch',
+    body: 'Introduce your brand to Japan, validate local demand and build momentum through strategic product launches and PR campaigns.',
+    does: ['Product launch strategy', 'Makuake and crowdfunding campaign support', 'Pre-launch marketing and demand testing', 'Japanese press release production and distribution', 'Launch campaign planning and execution', 'Post-launch growth strategy'],
+    note: 'We don’t stop when the campaign ends. The same team can carry the launch into your online store, social media and ads.',
+    proof: [{ value: '¥32.4M', label: 'raised on Makuake for AI translation earbuds, 108× the goal', href: casePath('translation-earbuds') }, { value: '¥3.32M', label: 'in Makuake pre-orders for a gaming power bank', href: casePath('gaming-power-bank') }],
+    links: [{ label: 'How we run PR and crowdfunding', href: svc('japan-pr-crowdfunding') }, { label: 'Guide: Launching on Makuake', href: guide('makuake-japan-launch') }],
+  },
+]
+// サービス一覧ページの質問。依頼できる範囲と、直接の仕事・外部の専門会社の仕事の区別をはっきり書く
+export const servicesFaq = [
+  { q: 'What does a marketing agency in Japan do for foreign brands?', a: 'It plans and runs your marketing for Japanese consumers. At Faise, one Tokyo team covers market strategy, influencer marketing, paid media, creative, e-commerce, social media and PR. You keep the product, the inventory and the sales channels, and you work with us in English.' },
+  { q: 'Can you build our Japan market entry strategy before we start selling?', a: 'Yes. We research the market, your competitors and your audience, then recommend how to position the brand, which channels to use and what to measure. You can book this as a single project or as the first month of the 3-Month Japan Growth Plan.' },
+  { q: 'Do we need separate agencies for influencers, ads and creative?', a: 'No. We work as your influencer marketing agency, digital advertising agency and creative production agency in Japan. One team plans all three, so your best creator videos can become ads. You can also bring us in for just one of them.' },
+  { q: 'We already sell online in Japan. Can you help us grow?', a: 'Yes. As a Japan e-commerce marketing agency, we start with the store you have: its traffic, pages and ads. Then we agree what to fix first, whether that is product pages, conversion, repeat purchases or social media marketing. The starting page for that situation is Grow sales in Japan.' },
+  { q: 'Can you support both the Makuake campaign and what comes after it?', a: 'Yes. As a Makuake launch agency, we prepare and run the campaign. After it ends, we can continue with your online store, social media and ads, so the launch leads into regular sales.' },
+  { q: 'Do you handle import, certification and logistics?', a: 'Not directly. Faise runs the marketing. Import, certification and logistics are handled by specialist companies. We can introduce partners in Japan or work alongside the ones you already have.' },
+]

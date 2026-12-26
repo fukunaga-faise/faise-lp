@@ -94,6 +94,16 @@ export function Footer() {
             </Link>
           )}
           {lang === 'ja' && (
+            <Link href="/why-faise" className="text-[12.5px] tracking-[0.04em] text-[#555] transition-colors hover:text-brand">
+              なぜFaiseか
+            </Link>
+          )}
+          {lang === 'ja' && (
+            <Link href="/industries/beauty-cosmetics-brand" className="text-[12.5px] tracking-[0.04em] text-[#555] transition-colors hover:text-brand">
+              美容・コスメブランドの支援
+            </Link>
+          )}
+          {lang === 'ja' && (
             <Link href="/clinic" className="text-[12.5px] tracking-[0.04em] text-[#555] transition-colors hover:text-brand">
               {t.clinicLink[lang]}
             </Link>

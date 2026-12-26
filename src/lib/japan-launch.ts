@@ -22,13 +22,13 @@ export const meta: Record<Lang, { title: string; description: string }> = {
       'Launch your brand in Japan without a local team or office. Faise handles Japan market entry for overseas beauty, lifestyle and gadget brands — localization, Japanese influencer marketing, Amazon Japan and e-commerce, and retail.',
   },
   ja: {
-    title: '日本上陸支援｜海外ブランドの販促と販売',
+    title: '日本マーケティング支援｜海外ブランドの実行パートナー',
     description:
-      '海外ブランドの日本上陸を支援します。拠点や現地チームがなくても、日本語の販促、インフルエンサー、販売をFaiseの日本チームが担います。',
+      '海外ブランドの日本でのマーケティングを、東京のチームが実行します。商品・在庫・価格はブランドが持ち、Faiseは戦略、ローカライズ、インフルエンサー、広告、SNS、EC改善を担います。在庫の買い取りや独占販売は行いません。',
   },
 }
 
-export const breadcrumb = { home: { ja: 'ホーム', en: 'Home' }, here: { ja: '日本上陸支援', en: 'Japan Launch' } }
+export const breadcrumb = { home: { ja: 'ホーム', en: 'Home' }, here: { ja: '日本マーケティング支援', en: 'Japan Launch' } }
 
 export const hero = {
   label: SERVICE_NAME,
@@ -45,10 +45,10 @@ export const hero = {
     } as L,
   },
   split: { abroad: { en: 'Abroad', ja: '海外' } as L, japan: { en: 'Japan', ja: '日本' } as L },
-  h1: { en: ['Your brand,', 'loved in Japan too.'], ja: ['海外ブランドの', '日本上陸を支援します。'] } as LL,
+  h1: { en: ['Your brand,', 'loved in Japan too.'], ja: ['海外ブランドの日本マーケティングを、', '東京のチームが実行します。'] } as LL,
   sub: {
     en: 'Never planned to sell in Japan? You don’t need a plan, a team or an office there. Our Japan team handles your entry into the Japanese market — localization, Japanese influencer marketing and sales — with very little effort on your side.',
-    ja: '日本での販売を考えていなかった海外ブランドでも大丈夫です。日本に拠点もチームも必要ありません。Faiseの日本チームがブランドを日本の消費者に届け、売上を育てます。ブランド側の負担はわずかです。',
+    ja: '商品・在庫・価格はブランドが持ったまま、日本での集客と売上づくりをFaiseが担います。在庫の買い取りや、独占的な販売代理は行いません。日本に拠点がなくても相談できます。',
   } as L,
   cta: { en: 'See if Japan fits — free', ja: '日本との相性を無料で診断' } as L,
   note: {
@@ -165,7 +165,7 @@ export const lowLift = {
   h2: { en: ['Japan, without', 'the heavy lift.'], ja: ['日本展開に、', '大きな負担はいりません。'] } as LL,
   lead: {
     en: 'A new country usually means a new language, new partners and new rules. With Faise, you keep doing what you do best — making great products. We take care of the rest.',
-    ja: '新しい国への展開には、言語・パートナー・ルールなど多くの準備が必要です。Faiseなら、ブランドは商品づくりに集中するだけ。それ以外はFaiseが引き受けます。',
+    ja: '新しい国への展開には、言語・パートナー・ルールなど多くの準備が必要です。ブランドは商品・在庫・価格を持ち、日本のマーケティングはFaiseが実行します。輸入・認証・物流は専門パートナーと連携します。',
   } as L,
   brand: {
     title: { en: 'What we ask of you', ja: 'ブランドにお願いすること' } as L,
@@ -244,7 +244,7 @@ export const scope = {
     { name: { en: 'Influencer casting', ja: 'インフルエンサーのキャスティング' }, by: 'faise' },
     { name: { en: 'Promotion through our influencer network', ja: '自社ネットワークのインフルエンサーによるプロモーション' }, by: 'faise' },
     { name: { en: 'Ads', ja: '広告運用' }, by: 'faise' },
-    { name: { en: 'E-commerce & retail expansion', ja: 'EC・小売への展開' }, by: 'faise' },
+    { name: { en: 'E-commerce & retail expansion', ja: 'EC・小売に向けたマーケティング' }, by: 'faise' },
     { name: { en: 'Import', ja: '輸入' }, by: 'partner' },
     { name: { en: 'Certification (PSE, Giteki, etc.)', ja: '認証（PSE・技適など）' }, by: 'partner' },
     { name: { en: 'Logistics', ja: '物流' }, by: 'partner' },
@@ -252,30 +252,29 @@ export const scope = {
   ] as ScopeItem[],
 }
 
-// 協業の形は2つ（独占契約／マーケティング代理）。価格は表示しない
-// TODO: 要確認 — 独占契約で Faise が在庫の仕入れまで行うかどうか（現状は「販売とマーケティングを担う」とだけ記載）
+// 協業の形はマーケティング支援。在庫の買い取りや独占販売は行わない（英語FAQ・llms.txt と同じ立ち位置）
 export const models = {
   label: 'Ways to work together',
-  h2: { en: ['Two ways', 'to work together.'], ja: ['協業の形は、', '2つから選べます。'] } as LL,
+  h2: { en: ['Two ways', 'to work together.'], ja: ['進め方は、', 'マーケティング支援です。'] } as LL,
   note: {
     en: 'Terms are tailored to each brand. Tell us about your product and we’ll suggest the best fit.',
     ja: '条件はブランドごとに個別にご提案します。まずは商品についてお聞かせください。',
   } as L,
   items: [
     {
-      name: 'Exclusive Partnership',
-      title: { en: 'Faise as your exclusive partner in Japan', ja: '独占契約：日本での展開をFaiseに一任' },
+      name: 'Marketing partner',
+      title: { en: 'Faise as your exclusive partner in Japan', ja: 'ブランドが商品を持ち、Faiseが日本のマーケを実行' },
       body: {
         en: 'We take exclusive responsibility for your brand in Japan and drive both sales and marketing as a long-term partner.',
-        ja: '日本におけるブランド展開をFaiseが独占的に担い、販売とマーケティングの両面から長期的に育てます。',
+        ja: '商品・在庫・価格・販売チャネルはブランド側が持ちます。Faiseは戦略、ローカライズ、インフルエンサー、広告、SNS、EC改善を東京から実行します。在庫の買い取りや独占販売は行いません。',
       },
     },
     {
-      name: 'Marketing Agency',
-      title: { en: 'Faise as your marketing team in Japan', ja: 'マーケティング代理：日本の集客をFaiseが代行' },
+      name: 'With your current partners',
+      title: { en: 'Faise as your marketing team in Japan', ja: '既存の販売体制はそのまま、集客を支援' },
       body: {
         en: 'You keep your current sales setup. We plan and run your marketing in Japan — localization, influencers, content and ads.',
-        ja: '販売体制はそのままに、日本でのマーケティング（ローカライズ・インフルエンサー・コンテンツ・広告）をFaiseが企画・実行します。',
+        ja: 'すでに日本の代理店や販売体制がある場合も、販売はそのままに、日本でのマーケティング（ローカライズ・インフルエンサー・コンテンツ・広告）をFaiseが企画・実行できます。',
       },
     },
   ] as { name: string; title: L; body: L }[],
@@ -422,7 +421,7 @@ export const faq = {
       // TODO: 要確認 — ブランド側の工数の目安
       a: {
         en: 'Very little. We mainly need product supply, product information and existing assets, and your approval on key decisions. Faise handles marketing, influencers and sales in Japan.',
-        ja: '負担はわずかです。主にお願いするのは商品の供給、商品情報と既存素材の共有、重要な判断の承認です。日本でのマーケティング・インフルエンサー施策・販売はFaiseが担います。',
+        ja: '主にお願いするのは商品の供給、商品情報と既存素材の共有、価格やブランドに関する重要な判断です。日本でのマーケティングとインフルエンサー施策はFaiseが担います。販売の名義と在庫はブランド側に残ります。',
       },
     },
     {
@@ -430,7 +429,7 @@ export const faq = {
       // TODO: 要確認 — 日本法人なしでの販売スキーム（輸入者・販売者を誰が担うか）の正式な回答
       a: {
         en: 'Not necessarily. Depending on the partnership model, Faise or our partners can act as the local party in Japan. We’ll confirm the right setup after your Japan Scan.',
-        ja: '必ずしも必要ではありません。契約形態によっては、Faiseまたはパートナーが日本側の窓口を担います。最適な形は Japan Fit Check の中でご提案します。',
+        ja: '必ずしも必要ではありません。輸入や販売の窓口は、商品とチャネルに応じて専門パートナーと連携します。Faiseはマーケティングを担当し、在庫の買い取りや独占販売は行いません。',
       },
     },
     {
@@ -460,7 +459,7 @@ export const faq = {
       q: { en: 'What does it cost?', ja: '費用はどのくらいかかりますか？' },
       a: {
         en: 'It depends on the partnership model and scope. The Japan Scan is free — we’ll propose terms after reviewing your product.',
-        ja: '契約形態と支援範囲によって異なります。Japan Fit Check は無料で、商品を確認したうえで条件をご提案します。',
+        ja: '支援範囲によって異なります。商品を確認したうえで、個別にご提案します。広告費やクリエイター費用などは別です。',
       },
     },
     {

@@ -47,7 +47,7 @@ const t = {
   faq: { ja: 'このようなご相談をいただいています', en: 'Topics clients bring to us' },
   jl: {
     label: { ja: 'New — Japan Launch', en: 'New — Japan Launch' },
-    title: { ja: '海外ブランドの日本上陸支援', en: 'Bring your product to Japan' },
+    title: { ja: '海外ブランドの日本マーケティング支援', en: 'Bring your product to Japan' },
     body: {
       ja: '海外ブランドの日本展開を、ローカライズからインフルエンサー施策、販売拡大までマーケティングで支えます。',
       en: 'We help overseas brands grow in Japan — localization, influencer promotion and sales expansion.',

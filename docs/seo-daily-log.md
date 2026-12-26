@@ -92,3 +92,8 @@ Scores are our own judgment: Original /25, Buyer fit /20, Evidence /20, Usable /
 - Every guide now has a short lead, short section answers and at least three pictures in the body. 17 guides had none before.
 - Makuake guide: Makuake logo with an "independent guide" note, both published campaigns shown side by side.
 - New fields: `gist`, `photos`, `fold`, `note`, `logo`. New file: src/lib/guide-photos.ts.
+
+## 2026-12-26 (JST, Sat) — scheduled run: no guide published
+- Planned: improve japan-market-entry (first open item in the queue; it has no linked sources). New guide: skipped.
+- Blocked: the sandbox could not open www.jetro.go.jp, www.meti.go.jp, www.customs.go.jp or www.mhlw.go.jp (DNS failure, not in the allowed network domains). The evidence rule allows only pages opened and read that day, so no source could be added and the guide could not honestly improve. Nothing was changed on the site.
+- To fix: allow those hosts (plus www.caa.go.jp and www.soumu.go.jp) in the environment's network settings. Queue is unchanged.

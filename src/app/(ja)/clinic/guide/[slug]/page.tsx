@@ -11,6 +11,7 @@ import { SITE_URL, ORG_ID, FOUNDER_ID, FOUNDER_LINKEDIN_URL } from '@/lib/site'
 import FaqList from '@/components/FaqList'
 import {
   ArticleCta,
+  ArticleImage,
   BackToTop,
   BulletList,
   Callout,
@@ -20,6 +21,7 @@ import {
   RelatedCards,
   SectionHeading,
   StepFlow,
+  SubHeading,
   TableOfContents,
   Takeaways,
   proseClass,
@@ -161,6 +163,18 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
               <section key={s.h2} className="mt-14">
                 <SectionHeading tone="faise" n={i + 1} id={`s${i + 1}`}>{s.h2}</SectionHeading>
                 {s.body.map((p, j) => <p key={j} className={`mt-5 ${prose}`}>{rich(p)}</p>)}
+                {s.image && (
+                  <ArticleImage
+                    src={s.image.src}
+                    alt={s.image.alt}
+                    caption={s.image.caption}
+                    width={s.image.width}
+                    height={s.image.height}
+                    creditText={s.image.creditText}
+                    creditUrl={s.image.creditUrl}
+                    licenseUrl={s.image.licenseUrl}
+                  />
+                )}
                 {s.quote && <PullQuote tone="faise">{s.quote}</PullQuote>}
                 {s.callout && <Callout tone="faise" kind={s.callout.kind} title={s.callout.title} text={s.callout.text} items={s.callout.items} />}
                 {s.steps && <StepFlow tone="faise" items={s.steps} />}
@@ -168,6 +182,12 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
                 {s.checklist && <Checklist tone="faise" title={s.checklist.title} items={s.checklist.items} />}
                 {s.list && !s.ordered && !s.checklist && <BulletList tone="faise" items={s.list} />}
                 {s.table && <DataTable tone="faise" caption={s.table.caption} head={s.table.head} rows={s.table.rows} />}
+                {s.subs?.map((sub, k) => (
+                  <div key={sub.h3}>
+                    <SubHeading tone="faise" id={`s${i + 1}-${k + 1}`}>{sub.h3}</SubHeading>
+                    {sub.body.map((p, j) => <p key={j} className={`mt-5 ${prose}`}>{rich(p)}</p>)}
+                  </div>
+                ))}
                 {i === mid && <ArticleCta tone="faise" {...CTA_COPY} placement="article_inline" ctaId="clinic_guide_inline" />}
               </section>
             ))}

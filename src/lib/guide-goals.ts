@@ -33,6 +33,10 @@ const POOL_ALT: Record<GuideGoal, [string, string]> = {
   cases: ['Shoppers on a busy street in Tokyo', 'People queuing outside a new store in Tokyo'],
 }
 
+// 一覧の一番上のタイルに敷く写真。下の記事の写真と重なりにくいものを選ぶ
+const GOAL_PHOTO: Record<GuideGoal, 1 | 2> = { entry: 1, sell: 2, promote: 2, customers: 1, industry: 1, partner: 1, cases: 1 }
+export const goalPhoto = (id: GuideGoal) => `/images/guide/en/thumbs/pool-${id}-${GOAL_PHOTO[id]}.jpg`
+
 // 表紙の写真。無い記事には目的ごとの予備を、公開日の順に交互に入れる（あとから記事が増えても入れ替わらない）
 export function guidePhoto(g: Guide): GuideThumbnail {
   if (g.thumbnail) return g.thumbnail

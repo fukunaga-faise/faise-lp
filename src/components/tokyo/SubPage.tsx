@@ -1,3 +1,4 @@
+import Backdrop, { backdropHost, type BackdropName } from './Backdrop'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import type { ReactNode } from 'react'
@@ -60,7 +61,27 @@ const heroPhoto: Record<string, Photo> = {
   [`${LP_PATH}/services/japan-ads-management`]: photos.crew,
   [`${LP_PATH}/services/japan-pr-crowdfunding`]: photos.gadget,
   [`${LP_PATH}/services/amazon-japan-rakuten`]: photos.power,
+  [`${LP_PATH}/services/japan-market-entry-strategy`]: photos.desk,
+  [`${LP_PATH}/services/social-media-marketing-japan`]: photos.social,
+  [`${LP_PATH}/industries/k-beauty-cosmetics-marketing`]: photos.creator,
+  [`${LP_PATH}/grow-sales-in-japan`]: photos.shop,
   '/en/agency-partners': photos.tower,
+}
+
+// 下層ページの冒頭に敷く水墨画。見出しの右の空いた場所に置き、写真の下にもぐらせる
+const HERO_RIGHT = 'right-0 top-[72px] w-[125%] max-w-[900px] opacity-[.16] md:w-[60%]'
+const heroBackdrop: Record<string, { name: BackdropName; className: string }> = {
+  [`${LP_PATH}/about`]: { name: 'fuji', className: `${HERO_RIGHT} lg:opacity-90` },
+  [`${LP_PATH}/services`]: { name: 'tokyo', className: `${HERO_RIGHT} lg:opacity-70 [mask-image:linear-gradient(to_right,transparent,black_30%)]` },
+  [`${LP_PATH}/influencer-marketing`]: { name: 'sakura', className: `${HERO_RIGHT} lg:opacity-60 -scale-x-100` },
+  [`${LP_PATH}/services/japanese-localization`]: { name: 'alley', className: `${HERO_RIGHT} lg:opacity-30` },
+  [`${LP_PATH}/services/japan-ads-management`]: { name: 'waves', className: `${HERO_RIGHT} lg:opacity-40 [mask-image:linear-gradient(to_right,transparent,black_30%)]` },
+  [`${LP_PATH}/services/japan-pr-crowdfunding`]: { name: 'fuji', className: `${HERO_RIGHT} lg:opacity-90` },
+  [`${LP_PATH}/services/amazon-japan-rakuten`]: { name: 'pine', className: `${HERO_RIGHT} lg:opacity-60` },
+  [`${LP_PATH}/services/japan-market-entry-strategy`]: { name: 'fuji', className: `${HERO_RIGHT} lg:opacity-70` },
+  [`${LP_PATH}/services/social-media-marketing-japan`]: { name: 'sakura', className: `${HERO_RIGHT} lg:opacity-50` },
+  [`${LP_PATH}/industries/k-beauty-cosmetics-marketing`]: { name: 'sakura', className: `${HERO_RIGHT} lg:opacity-55` },
+  [`${LP_PATH}/grow-sales-in-japan`]: { name: 'waves', className: `${HERO_RIGHT} lg:opacity-40` },
 }
 
 // 事例ページの冒頭：左に見出し、右に画面の端まで届く大きな画像。画像は切らない
@@ -78,14 +99,15 @@ function CaseHero({ crumbs, h1, lead, extra, media }: { crumbs: { name: string; 
   )
 }
 
-export default function SubPage({ page: p, lead, ld = [], pageType = 'WebPage', cta = true, heroExtra, hero, children }: { page: PageMeta; lead?: string; ld?: Record<string, unknown>[]; pageType?: string; cta?: boolean; heroExtra?: ReactNode; hero?: ReactNode; children: ReactNode }) {
+export default function SubPage({ page: p, lead, ld = [], pageType = 'WebPage', cta = true, heroExtra, hero, bookHref, finalCopy, mainEntity, children }: { bookHref?: string; finalCopy?: { h2: string; body: string }; mainEntity?: string; page: PageMeta; lead?: string; ld?: Record<string, unknown>[]; pageType?: string; cta?: boolean; heroExtra?: ReactNode; hero?: ReactNode; children: ReactNode }) {
   const url = `${SITE_URL}${p.path}`
   const crumbs = [{ name: BRAND, path: LP_PATH }, ...(p.parent ? [p.parent] : []), { name: p.crumb, path: p.path }]
   const photo = heroPhoto[p.path]
+  const drop = heroBackdrop[p.path]
   const graph = {
     '@context': 'https://schema.org',
     '@graph': [
-      { '@type': pageType, '@id': `${url}#webpage`, url, name: p.title, description: p.description, inLanguage: 'en', isPartOf: { '@id': `${SITE_URL}/#website` }, about: { '@id': `${SITE_URL}${LP_PATH}#service` }, publisher: { '@id': ORG_ID }, breadcrumb: { '@id': `${url}#breadcrumb` } },
+      { '@type': pageType, '@id': `${url}#webpage`, url, name: p.title, description: p.description, inLanguage: 'en', isPartOf: { '@id': `${SITE_URL}/#website` }, about: { '@id': `${SITE_URL}${LP_PATH}#service` }, publisher: { '@id': ORG_ID }, breadcrumb: { '@id': `${url}#breadcrumb` }, ...(mainEntity && { mainEntity: { '@id': mainEntity } }) },
       { '@type': 'BreadcrumbList', '@id': `${url}#breadcrumb`, itemListElement: [{ name: 'Faise Inc.', path: '' }, ...crumbs].map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: `${SITE_URL}${c.path}` })) },
       ...ld,
     ],
@@ -93,13 +115,14 @@ export default function SubPage({ page: p, lead, ld = [], pageType = 'WebPage', 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(graph) }} />
-      <Header />
+      <Header bookHref={bookHref} />
       <main id="main" className="bg-white text-ink">
-        {hero ? <CaseHero crumbs={crumbs} h1={p.h1} lead={lead} extra={heroExtra} media={hero} /> : <header className={`bg-paper pt-[96px] md:pt-[128px] print:py-12 ${photo ? '' : 'pb-14 md:pb-20'}`}>
+        {hero ? <CaseHero crumbs={crumbs} h1={p.h1} lead={lead} extra={heroExtra} media={hero} /> : <header className={`${backdropHost} bg-paper pt-[96px] md:pt-[128px] print:py-12 ${photo ? '' : 'pb-14 md:pb-20'}`}>
+          {drop && <Backdrop name={drop.name} className={drop.className} sizes="(min-width: 1024px) 60vw, 50vw" />}
           <div className={wrap}>
             <Breadcrumb items={crumbs} />
             <h1 className="mt-7 max-w-[13em] text-balance text-[clamp(42px,6.6vw,104px)] font-head leading-[0.96]">{keepHyphens(p.h1)}</h1>
-            {lead && <p className="t-lead mt-7 max-w-[42em] text-[#3D3D3D]">{lead}</p>}
+            {lead && <p className="t-lead mt-7 max-w-[42em] text-[#3D3D3D]">{keepHyphens(lead)}</p>}
             {heroExtra}
             {photo && (
               <div className="relative mt-10 h-[240px] overflow-hidden sm:h-[380px] md:mt-14 lg:h-[520px] print:hidden">
@@ -111,19 +134,20 @@ export default function SubPage({ page: p, lead, ld = [], pageType = 'WebPage', 
         {children}
         {cta && (
           <div className="print:hidden">
-            <FinalCta />
+            <FinalCta copy={finalCopy} />
           </div>
         )}
       </main>
-      <Footer />
+      <Footer bookHref={bookHref} />
     </>
   )
 }
 
 // 左に見出し、右に本文の1段
-export function Block({ id, title, children, tint = false }: { id?: string; title: string; children: ReactNode; tint?: boolean }) {
+export function Block({ id, title, children, tint = false, backdrop }: { backdrop?: ReactNode; id?: string; title: string; children: ReactNode; tint?: boolean }) {
   return (
-    <section id={id} className={`py-14 md:py-24 print:break-inside-avoid print:py-9 ${tint ? 'bg-paper' : 'bg-white'}`}>
+    <section id={id} className={`py-14 md:py-24 print:break-inside-avoid print:py-9 ${tint ? 'bg-paper' : 'bg-white'} ${backdrop ? backdropHost : ''}`}>
+      {backdrop}
       <div className={`${wrap} grid gap-7 lg:grid-cols-12`}>
         <h2 className="text-balance text-[clamp(28px,3.1vw,46px)] font-head leading-[1.02] lg:col-span-4">{title}</h2>
         <div className="text-[17px] leading-[1.65] text-[#2B2B2A] lg:col-span-8">{children}</div>

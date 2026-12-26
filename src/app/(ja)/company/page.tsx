@@ -38,7 +38,9 @@ const rows: { label: string; value: string; href?: string }[] = [
 const products = [
   { href: '/clinic', name: 'バズクル', note: '美容クリニック向けの成果報酬型集客' },
   { href: '/group-casting', name: 'グループキャスティング割', note: '宿泊施設・レジャー施設・自治体向けの観光PR' },
-  { href: '/japan-launch', name: 'Japan Launch', note: '海外ブランドの日本上陸支援（日本語）' },
+  { href: '/japan-launch', name: 'Japan Launch', note: '海外ブランドの日本マーケティング支援（日本語）' },
+  { href: '/why-faise', name: 'なぜFaiseか', note: '向き不向き、進め方、公開している実績' },
+  { href: '/industries/beauty-cosmetics-brand', name: '美容・コスメブランド', note: '化粧品・美容EC向けのマーケティング支援' },
 ]
 
 const jsonLd = {

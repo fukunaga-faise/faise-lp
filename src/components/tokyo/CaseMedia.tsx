@@ -1,9 +1,9 @@
 import Image from 'next/image'
 
 // 事例の主役の画像。どの画像も切らずに、もとの縦横比のまま見せる。
-// 実物：Luxora・Rappoel Clinic・Cyspera（商品は実物の写真、背景は撮影イメージ）・ゲーム機型バッテリー（Makuake のメイン画像）。
+// 実物：Luxora・Rappoel Clinic・Cyspera（代表から受け取った商品写真、2026-12-25）・ゲーム機型バッテリー（Makuake のメイン画像）。
 // ほかはクライアント名が非公開なのでイメージ画像を使い、下に注記を添える。
-type Media = { src: string; w: number; h: number; alt: string; note?: string; bg?: string }
+type Media = { src: string; w: number; h: number; alt: string; note?: string; bg?: string; cover?: boolean }
 const ILLUSTRATIVE = 'Illustrative image. Client is confidential.'
 const caseMedia: Record<string, Media> = {
   luxora: { src: '/images/tokyo/luxora-store-home.webp', w: 1673, h: 940, alt: 'Luxora online store design with the headline Doctor-Developed Skincare above a row of skincare products', bg: 'bg-white' },
@@ -11,7 +11,7 @@ const caseMedia: Record<string, Media> = {
   'power-station': { src: '/images/tokyo/power-station.webp', w: 1536, h: 1024, alt: 'A portable power station on a wooden table at a lakeside campsite at sunset', note: ILLUSTRATIVE },
   // 資料にない数字（表示回数・クリック・CVR・いいね数）とグラフを消し、実績の2つの数字だけ入れてある
   'k-beauty-viral-reels': { src: '/images/tokyo/qoo10-campaign.webp', w: 1671, h: 941, alt: 'Illustration of a K-beauty campaign on Qoo10 Japan: the marketplace on a laptop, a skincare Reel on a phone and a street screen', note: ILLUSTRATIVE },
-  'skincare-launch': { src: '/images/tokyo/cyspera-scene.webp', w: 1536, h: 1024, alt: 'Cyspera Intensive Pigment Corrector, a white tube with a red line, on a stone stand in soft sunlight' },
+  'skincare-launch': { src: '/images/tokyo/cyspera-original.webp', w: 901, h: 448, alt: 'A tube of Cyspera Original+ pigment corrector next to its box, with white orchids behind', cover: true },
   'gaming-power-bank': { src: '/images/tokyo/gaming-key-visual.webp', w: 1548, h: 871, alt: 'The Makuake campaign’s main image: a power bank shaped like a retro game console, with 100 built-in games', bg: 'bg-[#070823]' },
 }
 
@@ -31,9 +31,9 @@ export default function CaseMedia({ slug, sizes, hero = false, className = '' }:
   if (slug === 'seoul-clinic-japanese-patients') return <div className={className}><Clinic sizes={sizes} priority={hero} /></div>
   const m = caseMedia[slug]
   return (
-    // 冒頭では、横長の画像の上下を画像と同じ地色で埋めて、列の高さいっぱいに見せる
-    <figure className={`${hero && m.bg ? `lg:flex lg:h-full lg:flex-col lg:justify-center ${m.bg}` : ''} ${className}`}>
-      <Image src={m.src} alt={m.alt} width={m.w} height={m.h} sizes={sizes} quality={88} priority={hero} className="h-auto w-full" />
+    // cover：冒頭の列の高さに合わせて広げる（左右の背景だけが少し切れる）。bg のある画像は、冒頭では横長の画像の上下を画像と同じ地色で埋めて、列の高さいっぱいに見せる
+    <figure className={`${hero && m.bg ? `lg:flex lg:h-full lg:flex-col lg:justify-center ${m.bg}` : ''} ${hero && m.cover ? 'lg:h-full' : ''} ${className}`}>
+      <Image src={m.src} alt={m.alt} width={m.w} height={m.h} sizes={sizes} quality={88} priority={hero} className={`h-auto w-full ${hero && m.cover ? 'lg:h-full lg:object-cover' : ''}`} />
       {m.note && <figcaption className="px-5 pb-4 pt-2.5 text-[14px] text-mute md:px-10 lg:px-0">{m.note}</figcaption>}
     </figure>
   )

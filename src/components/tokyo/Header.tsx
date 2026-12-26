@@ -7,7 +7,8 @@ import { BOOK_HREF, CTA, LP_PATH, nav } from '@/lib/faise-tokyo'
 import Logo from './Logo'
 
 // 固定ヘッダー。予約ボタンはスクロール中もスマホでも常に見える（画面下の固定ボタンは置かず、本文を隠さない）
-export default function Header() {
+// bookHref：サービス一覧ページだけ、同じページのフォーム（#book）へ進める
+export default function Header({ bookHref = BOOK_HREF }: { bookHref?: string }) {
   const [open, setOpen] = useState(false)
   useEffect(() => {
     if (!open) return
@@ -42,7 +43,7 @@ export default function Header() {
             </ul>
           </nav>
           <div className="flex items-center gap-2 md:gap-5">
-            <TrackedAnchor href={BOOK_HREF} ctaId="header_book" ctaText={CTA.contact} placement="header" lpEvent="header_book_call_click" className="inline-flex min-h-[44px] items-center gap-1.5 whitespace-nowrap bg-ink px-2.5 min-[360px]:px-4 text-[14px] min-[360px]:text-[15px] font-semibold tracking-[-0.02em] text-white transition-colors hover:bg-accent md:px-5 md:text-[16px]">
+            <TrackedAnchor href={bookHref} ctaId="header_book" ctaText={CTA.contact} placement="header" lpEvent="header_book_call_click" className="inline-flex min-h-[44px] items-center gap-1.5 whitespace-nowrap bg-ink px-2.5 min-[360px]:px-4 text-[14px] min-[360px]:text-[15px] font-semibold tracking-[-0.02em] text-white transition-colors hover:bg-accent md:px-5 md:text-[16px]">
               {CTA.contact} <span aria-hidden="true" className="hidden min-[360px]:inline">↗</span>
             </TrackedAnchor>
             <button type="button" onClick={() => setOpen((v) => !v)} aria-expanded={open} aria-controls="site-menu" aria-label={open ? 'Close menu' : 'Open menu'} className="-mr-3 inline-flex h-11 w-11 flex-col items-center justify-center gap-[7px] lg:hidden">

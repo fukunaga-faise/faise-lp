@@ -72,6 +72,7 @@ const L = {
   faq: { ja: 'よくあるご質問', en: 'Frequently asked questions' },
   guides: { ja: '関連する記事', en: 'Related articles' },
   others: { ja: 'ほかのサービス', en: 'Other services' },
+  flow: { ja: 'ご依頼から開始までの流れ', en: 'From inquiry to start' },
   titleSuffix: { ja: '｜対応内容と実績 | 株式会社Faise', en: ' | Services | Faise Inc.' },
 }
 
@@ -201,6 +202,18 @@ export default function ServiceView({ slug, lang }: { slug: string; lang: Lang }
               </span>
             </Link>
           )}
+
+          <section className="mt-12">
+            <h2 className="border-l-[3px] border-brand pl-4 text-[clamp(19px,2.6vw,24px)] font-medium leading-[1.6]">{L.flow[lang]}</h2>
+            <ol className="mt-5 divide-y divide-[#ecebe7] border-y border-[#ecebe7]">
+              {s.flow[lang].map((step, i) => (
+                <li key={step.title} className="grid gap-2 py-5 sm:grid-cols-[160px_1fr]">
+                  <p className="text-[15px] font-medium text-brand">{String(i + 1).padStart(2, '0')}　{step.title}</p>
+                  <p className="text-[15px] leading-[1.9] text-[#444]">{step.body}</p>
+                </li>
+              ))}
+            </ol>
+          </section>
 
           <section className="mt-12">
             <h2 className="border-l-[3px] border-brand pl-4 text-[clamp(19px,2.6vw,24px)] font-medium leading-[1.6]">{L.when[lang]}</h2>
