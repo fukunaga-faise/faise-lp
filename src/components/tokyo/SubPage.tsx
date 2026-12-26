@@ -61,6 +61,10 @@ const heroPhoto: Record<string, Photo> = {
   [`${LP_PATH}/services/japan-ads-management`]: photos.crew,
   [`${LP_PATH}/services/japan-pr-crowdfunding`]: photos.gadget,
   [`${LP_PATH}/services/amazon-japan-rakuten`]: photos.power,
+  [`${LP_PATH}/services/japan-market-entry-strategy`]: photos.desk,
+  [`${LP_PATH}/services/social-media-marketing-japan`]: photos.social,
+  [`${LP_PATH}/industries/k-beauty-cosmetics-marketing`]: photos.creator,
+  [`${LP_PATH}/grow-sales-in-japan`]: photos.shop,
   '/en/agency-partners': photos.tower,
 }
 
@@ -74,6 +78,10 @@ const heroBackdrop: Record<string, { name: BackdropName; className: string }> = 
   [`${LP_PATH}/services/japan-ads-management`]: { name: 'waves', className: `${HERO_RIGHT} lg:opacity-40 [mask-image:linear-gradient(to_right,transparent,black_30%)]` },
   [`${LP_PATH}/services/japan-pr-crowdfunding`]: { name: 'fuji', className: `${HERO_RIGHT} lg:opacity-90` },
   [`${LP_PATH}/services/amazon-japan-rakuten`]: { name: 'pine', className: `${HERO_RIGHT} lg:opacity-60` },
+  [`${LP_PATH}/services/japan-market-entry-strategy`]: { name: 'fuji', className: `${HERO_RIGHT} lg:opacity-70` },
+  [`${LP_PATH}/services/social-media-marketing-japan`]: { name: 'sakura', className: `${HERO_RIGHT} lg:opacity-50` },
+  [`${LP_PATH}/industries/k-beauty-cosmetics-marketing`]: { name: 'sakura', className: `${HERO_RIGHT} lg:opacity-55` },
+  [`${LP_PATH}/grow-sales-in-japan`]: { name: 'waves', className: `${HERO_RIGHT} lg:opacity-40` },
 }
 
 // 事例ページの冒頭：左に見出し、右に画面の端まで届く大きな画像。画像は切らない

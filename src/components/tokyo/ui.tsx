@@ -70,7 +70,7 @@ function FLink({ href, children }: { href: string; children: ReactNode }) {
 export function Footer({ bookHref = BOOK_HREF }: { bookHref?: string }) {
   const groups = [
     { h: 'Company', l: [['Work', CASES_PATH], ['Services', SERVICES_PATH], ['How we work', WAYS_HREF], ['About', `${LP_PATH}/about`], ['Founder', `${LP_PATH}/founder`], ['Agency partners', AGENCY_PATH]] },
-    { h: 'Learn', l: [['Insights', GUIDES_PATH], ['FAQ', `${LP_PATH}/faq`], ['Creator marketing in Japan', `${LP_PATH}/influencer-marketing`], ['3-minute overview', `${LP_PATH}/overview`], ['Reviews & reputation', `${LP_PATH}/reviews`]] },
+    { h: 'Learn', l: [['Insights', GUIDES_PATH], ['FAQ', `${LP_PATH}/faq`], ['Market entry strategy', `${SERVICES_PATH}/japan-market-entry-strategy`], ['Social media in Japan', `${SERVICES_PATH}/social-media-marketing-japan`], ['K-beauty & cosmetics', `${LP_PATH}/industries/k-beauty-cosmetics-marketing`], ['Grow sales in Japan', `${LP_PATH}/grow-sales-in-japan`], ['Creator marketing in Japan', `${LP_PATH}/influencer-marketing`], ['3-minute overview', `${LP_PATH}/overview`], ['Reviews & reputation', `${LP_PATH}/reviews`]] },
     { h: 'Contact', l: [[CTA.contact, bookHref], [CONTACT_EMAIL, `mailto:${CONTACT_EMAIL}`], ['Haruto on LinkedIn', FOUNDER_LINKEDIN_URL], ['Faise on LinkedIn', COMPANY_LINKEDIN_URL]] },
   ]
   return (

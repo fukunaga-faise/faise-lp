@@ -2,6 +2,7 @@ import type { CSSProperties } from 'react'
 import type { Metadata } from 'next'
 import Image, { getImageProps } from 'next/image'
 import { BRANDS_SUPPORTED, AGENCY_PATH, BOOK_HREF, BRAND, BRAND_LINE, CTA, IMG, LP_PATH, SERVICES_PATH, agencyTeaser, capabilities, clients, ENTRY_NOTE, faq, final, founder, founderVideo, hero, lpMeta, plans, ways, workItem, type Work } from '@/lib/faise-tokyo'
+import { GROW_SALES_PATH, KBEAUTY_PATH, coreServices, whoWeAreNot, whoWeHelp } from '@/lib/phase1-pages'
 import { FOUNDER_ID, FOUNDER_LINKEDIN_URL, ORG_ID, SITE_URL } from '@/lib/site'
 import TrackedAnchor from '@/components/TrackedAnchor'
 import { photos, type Photo } from '@/lib/tokyo-photos'
@@ -54,8 +55,16 @@ const jsonLd = {
   ],
 }
 
-const TOP_FAQ = [4, 0, 14, 15, 16, 6, 12] // 先に見せる7問：日本語・海外から・販売実績なし・Makuake のみ・担当範囲・費用・成果の測り方
-const faqTop = TOP_FAQ.map((i) => faq[i])
+const TOP_FAQ_Q = [
+  'Is Faise Japan a distributor?',
+  'Do you buy or hold inventory?',
+  'Do we need to speak Japanese?',
+  'Can we work with you from overseas, without a Japanese subsidiary?',
+  'We have no sales in Japan yet. Can we still talk?',
+  'How much does it cost to work with Faise?',
+  'What do you handle, and what stays with us?',
+]
+const faqTop = TOP_FAQ_Q.map((q) => faq.find((f) => f.q === q)!)
 const faqRest = faq.filter((f) => !faqTop.includes(f))
 
 const pad2 = (n: number) => String(n).padStart(2, '0')
@@ -154,6 +163,7 @@ function FounderSection() {
             </ul>
           </div>
           {founderVideo && <VideoPlayer video={founderVideo} event="founder_video_play" className="mt-8 aspect-video" />}
+          <p className="mt-4 max-w-[36em] text-[16px] leading-[1.5] text-mute">Haruto spent seven years growing up in the United States, then built his marketing career in Japan at Sony and Katana.</p>
           <div className="mt-6 flex flex-wrap items-center gap-x-7 gap-y-3">
             <Button id="founder_book" placement="founder" lpEvent="founder_book_call_click" tone="ink" arrow>{CTA.contact}</Button>
             <TextLink href={`${LP_PATH}/founder`} id="founder_profile" placement="founder">Founder profile</TextLink>
@@ -206,6 +216,33 @@ function ServicesSection() {
             <TextLink href={SERVICES_PATH} id="cap_all" placement="capabilities" className="mt-2">All services in detail</TextLink>
           </li>
         </ul>
+        <div className="mt-12 grid gap-10 border-t border-line pt-10 lg:grid-cols-12">
+          <div className="lg:col-span-5">
+            <h3 className="text-[22px] font-bold tracking-[-0.02em]">Ten core services</h3>
+            <ol className="mt-4 space-y-2 text-[16px] leading-[1.45]">
+              {coreServices.map((s, i) => (
+                <li key={s.title}>
+                  <span className="mr-2 text-mute">{String(i + 1).padStart(2, '0')}</span>
+                  <TrackedAnchor href={s.href} ctaId={`core_${i + 1}`} ctaText={s.title} placement="capabilities" className="underline decoration-ink/25 underline-offset-4 hover:decoration-accent">{s.title}</TrackedAnchor>
+                </li>
+              ))}
+            </ol>
+          </div>
+          <div className="lg:col-span-7">
+            <h3 className="text-[22px] font-bold tracking-[-0.02em]">Who we help</h3>
+            <ul className="mt-4 grid gap-2 text-[16px] leading-[1.45] sm:grid-cols-2">
+              {whoWeHelp.map((t) => <li key={t}>{t}</li>)}
+            </ul>
+            <h3 className="mt-8 text-[22px] font-bold tracking-[-0.02em]">Who we are not</h3>
+            <ul className="mt-4 space-y-2 text-[16px] leading-[1.45] text-mute">
+              {whoWeAreNot.map((t) => <li key={t}>{t}</li>)}
+            </ul>
+            <p className="mt-6 flex flex-wrap gap-x-6 gap-y-2">
+              <TextLink href={KBEAUTY_PATH} id="cap_kbeauty" placement="capabilities">K-beauty and cosmetics</TextLink>
+              <TextLink href={GROW_SALES_PATH} id="cap_grow" placement="capabilities">Already selling in Japan</TextLink>
+            </p>
+          </div>
+        </div>
       </div>
     </section>
   )
