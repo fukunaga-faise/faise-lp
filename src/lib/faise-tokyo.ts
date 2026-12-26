@@ -38,7 +38,7 @@ export const lpMeta = {
   description:
     'Grow your sales in Japan with a Tokyo-based team specializing in Japanese creators, paid media, and e-commerce optimization for global consumer brands.',
   definition:
-    'Faise Japan is a Tokyo-based, founder-led marketing team for overseas consumer brands. It grows sales in Japan through local creators, paid media and e-commerce optimization, and works with clients in English. The brand keeps its product, inventory and sales channels; Faise runs the marketing.',
+    'Faise Japan is a Tokyo-based Japan marketing and business growth partner for overseas consumer brands. It executes marketing in Japan; brands keep their products, inventory and pricing. The team works with clients in English.',
 }
 
 export const nav = [
@@ -188,7 +188,7 @@ const S = {
   ecom: { label: 'E-commerce & localization', href: `${SERVICES_PATH}/japanese-localization` },
   paid: { label: 'Paid media', href: `${SERVICES_PATH}/japan-ads-management` },
   creators: { label: 'Creator & influencer marketing', href: INFLUENCER_PATH },
-  social: { label: 'Social media management', href: `${SERVICES_PATH}#social` },
+  social: { label: 'Social media management', href: `${SERVICES_PATH}/social-media-marketing-japan` },
   launch: { label: 'Press, PR & crowdfunding', href: `${SERVICES_PATH}/japan-pr-crowdfunding` },
 }
 export const cases: CaseStudy[] = [
@@ -394,12 +394,12 @@ export const founderExperience = {
 export type Capability = { num: string; id: string; title: string; body: string; href: string; result?: { text: string; href: string } }
 // トップと3分資料に出す短い一覧。詳しい中身（すること・実績・リンク）はサービス一覧ページの serviceSections（tokyo-pages.ts）に置く
 export const capabilities: Capability[] = [
-  { num: '01', id: 'strategy', title: 'Market Strategy', body: 'Market research, positioning, channel selection and a go-to-market plan for Japan.', href: `${SERVICES_PATH}#strategy` },
+  { num: '01', id: 'strategy', title: 'Market Strategy', body: 'Market research, positioning, channel selection and a go-to-market plan for Japan.', href: `${SERVICES_PATH}/japan-market-entry-strategy` },
   { num: '02', id: 'creators', title: 'Influencer Marketing', body: 'Creator casting, gifting, ambassadors, campaign management and content licensing.', href: INFLUENCER_PATH, result: { text: '50M+ views', href: casePath('power-station') } },
   { num: '03', id: 'paid-media', title: 'Paid Media', body: 'Meta, Google and TikTok campaigns, tested and optimized for CPA and ROAS.', href: `${SERVICES_PATH}/japan-ads-management`, result: { text: '28% lower CPA', href: casePath('power-station') } },
   { num: '04', id: 'creative', title: 'Creative Production', body: 'Japanese-first concepts, short-form video, UGC, photography and ad creatives.', href: `${SERVICES_PATH}#creative`, result: { text: '100M+ views on 7 Reels', href: casePath('k-beauty-viral-reels') } },
   { num: '05', id: 'ecommerce', title: 'E-commerce & Localization', body: 'Stores, product pages and landing pages in Japanese, improved for conversion.', href: `${SERVICES_PATH}/japanese-localization`, result: { text: '10× monthly sales', href: casePath('luxora') } },
-  { num: '06', id: 'social', title: 'Social Media', body: 'Content planning, production, publishing and reporting for your Japanese accounts.', href: `${SERVICES_PATH}#social`, result: { text: 'About 4× the Japanese patients', href: casePath('seoul-clinic-japanese-patients') } },
+  { num: '06', id: 'social', title: 'Social Media', body: 'Content planning, production, publishing and reporting for your Japanese accounts.', href: `${SERVICES_PATH}/social-media-marketing-japan`, result: { text: 'About 4× the Japanese patients', href: casePath('seoul-clinic-japanese-patients') } },
   { num: '07', id: 'launch', title: 'PR & Product Launch', body: 'Makuake campaigns, press releases and the marketing that follows the launch.', href: `${SERVICES_PATH}/japan-pr-crowdfunding`, result: { text: '¥32.4M raised on Makuake', href: casePath('translation-earbuds') } },
 ]
 
@@ -457,9 +457,10 @@ export const agency = {
 }
 
 export const faq = [
+  { q: 'Is Faise Japan a distributor?', a: 'No. Faise Japan is a marketing execution partner. You keep your products, inventory and pricing. We do not buy stock or act as an exclusive distributor or reseller.' },
+  { q: 'Do you buy or hold inventory?', a: 'No. We are a marketing team, not a distributor or reseller, so we don’t buy stock. That means your brand, your margins and your sales channels stay 100% under your control.' },
   { q: 'Can we work with you from overseas, without a Japanese subsidiary?', a: 'Yes. We work with your team directly, in English, wherever you are based. How you import and sell in Japan depends on your product and channels. We can work alongside the partners you already have, or introduce trusted specialists in Japan for import, certification and logistics.' },
   { q: 'Can you work with our existing Japanese distributor?', a: 'Yes. Your distributor keeps sales and logistics, and we run the marketing alongside them. We agree at the start who approves what, so messaging and pricing stay consistent.' },
-  { q: 'Do you buy or hold inventory?', a: 'No. We are a marketing team, not a distributor or reseller, so we don’t buy stock. That means your brand, your margins and your sales channels stay 100% under your control.' },
   { q: 'Can you work with our existing Shopify or Amazon Japan store?', a: 'Yes. We can start with the store you already have. We review its traffic, pages and ads first, then decide with you what to fix before spending more on acquisition.' },
   { q: 'Do we need to speak Japanese?', a: 'No. Calls, messages and reports are in English. The work itself, from creator briefs to product pages, is done in Japanese.' },
   { q: 'Who will manage our account?', a: 'Haruto Fukunaga, our founder, leads your strategy and is your direct contact. A team in Tokyo handles creators, creative, media and e-commerce.' },
@@ -467,7 +468,7 @@ export const faq = [
   { q: 'Are creator fees and advertising costs included?', a: 'No. They are quoted separately, along with product samples, shipping and substantial production costs, so you can see what goes to us and what goes into the market.' },
   { q: 'Can we start with a one-time project?', a: 'Yes. You can book a single service, such as a creator campaign, a Japanese product page, a press release or ad management. Each project is scoped and quoted on its own.' },
   { q: 'How soon can we launch our first campaign?', a: 'We plan the first tests within the first 30 days. Timing depends on account access, product samples, approvals and any product claims that need checking.' },
-  { q: 'Do you support beauty and skincare brands?', a: 'Yes, it is one of our main categories. We write with Japan’s advertising rules in mind, including the PMD Act for cosmetics and the law on misleading representations. When a claim or product classification needs formal review, we work with a qualified specialist to get it checked.' },
+  { q: 'Do you support beauty and skincare brands?', a: 'Yes, it is one of our main categories. We write with Japan’s advertising rules in mind, including the PMD Act for cosmetics and the law on misleading representations. When a claim or product classification needs formal review, we work with a qualified specialist to get it checked. Details are on the K-beauty and cosmetics marketing page.' },
   { q: 'Can you work as a white-label partner?', a: 'Yes. We work behind international agencies on creator campaigns, localized creative and paid media in Japan. Agency work is quoted per project.' },
   { q: 'How do you measure performance?', a: 'We set KPIs with you in the first month, such as revenue, cost per acquisition, conversion rate and return on ad spend. We report views and followers too, as supporting numbers.' },
   { q: 'What happens after the first three months?', a: 'We review the results together and plan the next 90 days. You can continue or change the scope. Renewal terms are written in your proposal.' },
