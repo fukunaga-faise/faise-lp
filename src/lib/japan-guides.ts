@@ -7044,6 +7044,264 @@ export const japanGuides: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'gong-cha-japan-success-case',
+    goal: 'cases',
+    title: 'How Gong cha Won in Japan: Lessons for Overseas Brands',
+    h1: 'How Gong cha won in Japan: post-boom repositioning, digital UX, and retail lessons for overseas brands',
+    description:
+      'Taiwanese tea café brand Gong cha entered Japan in 2015, survived the end of the 2019 tapioca boom, and grew to 200+ stores and 30.12 million annual visits. Faise Japan breaks down five reusable Japan market entry lessons from public press releases and interviews.',
+    lead: 'When Japan’s 2019 tapioca boom faded during COVID-19, many bubble-tea chains shrank or exited. Taiwanese tea brand Gong cha did the opposite: it grew to more than 200 stores and 30.12 million annual customer visits in Japan. Here is how it built durable demand.',
+    note: 'Faise Inc. has no relationship, involvement, or affiliation with Gong cha or Gong cha Japan Co., Ltd.',
+    summary: [
+      'Entered Tokyo’s Harajuku–Omotesando district in **September 2015** and scaled past **200 stores in Japan** by its 2025 10th anniversary.',
+      'Annual customer visits rose roughly **1.7× from 2019 to 2024**, reaching **30.12 million**, with a stated target of **60 million by 2028**.',
+      'Sustained growth by anchoring as an **everyday specialty tea café**, removing ordering friction via **LINE mobile order & kiosks**, and adding **Seven-Eleven bottled tea** with Kirin Beverage.',
+    ],
+    summaryVariant: 'cards',
+    closing: {
+      title: 'Key takeaways',
+      items: [
+        'Anchor in a durable category, not a passing fad — Reclaiming its identity as an everyday specialty tea café let Gong cha keep growing after the 2019 tapioca boom ended.',
+        'Build repeat behavior into the product itself — Adjustable sweetness, ice levels, and toppings turn a one-time novelty into a personalized daily habit.',
+        'Remove queue and language friction digitally — Five-language self-order kiosks (~100 stores) and LINE-linked mobile ordering serve both Japanese regulars and inbound tourists.',
+        'Capture first-party loyalty early — Unifying stamps into the My Gong cha program generated over 550,000 sign-ups within two weeks of launch.',
+        'Use convenience stores for nationwide brand trial — Partnering with Kirin Beverage for Seven-Eleven exclusive PET bottles (21,956 stores) introduces the brand far beyond café trade areas.',
+      ],
+    },
+    published: '2026-12-26',
+    updated: '2026-12-26',
+    cover: { type: 'typographic' },
+    thumbnail: {
+      src: '/images/guide/en/thumbs/gong-cha-japan-success-case.jpg',
+      alt: 'Gong cha storefront inside a Japanese shopping mall with illuminated Gong cha signage, menu boards, and orderly red stanchions',
+      credit: 'Photo: KKPCW / Wikimedia Commons (CC BY-SA 4.0)',
+      sourceLabel: 'Wikimedia Commons',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Gong_cha_iias_Kasugai.jpg',
+    },
+    sections: [
+      {
+        h2: '1. Overview: from a 2015 Harajuku debut to 200+ stores and 30.12 million annual visits',
+        gist: 'Gong cha’s Japan trajectory shows how an overseas consumer brand can turn a wave of viral attention into a multi-year repeat business.',
+        body: [
+          'Gong cha originated in Kaohsiung, Taiwan, in 2006, inspired by the historical tradition of presenting rare, high-quality tea to the emperor. After opening its first overseas store in Hong Kong in 2009, the brand expanded across Asia, Oceania, and North America, reaching roughly 1,000 stores globally by 2015.',
+          'To enter Japan, Gong cha Japan Co., Ltd. was established on March 25, 2015, and opened its first Japanese store in Tokyo’s Harajuku–Omotesando area on September 27, 2015. The opening release emphasized fresh Taiwanese tea leaves such as Alishan oolong, strict brewing standards—including discarding brewed tea after four hours—and customizable sweetness, ice, and toppings at everyday café prices.',
+          'During Japan’s 2019 tapioca boom, peak lines stretched up to three hours and accelerated store openings. When the boom subsided and COVID-19 hit in 2020–2021, sales dropped sharply, yet the brand rebuilt momentum: it reached 100 domestic stores in 2021 and surpassed 200 stores in Japan by its 10th anniversary in 2025, alongside more than 2,000 stores across roughly 30 countries worldwide.',
+        ],
+        facts: {
+          items: [
+            {
+              value: 'Sept 27, 2015',
+              label: 'First Japan store opened in Harajuku–Omotesando (21 indoor seats, 8 outdoor)',
+              source: 'Gong cha Japan PR TIMES (2015)',
+              href: 'https://prtimes.jp/main/html/rd/p/000000001.000014867.html',
+            },
+            {
+              value: '200+ stores',
+              label: 'Japan store network at the 2025 10th anniversary (up from 100 in 2021)',
+              source: 'Gong cha Japan Brand Story',
+              href: 'https://www.gongcha.co.jp/brand/',
+            },
+            {
+              value: '30.12M visits',
+              label: 'Annual Japan store visits in 2024 (~1.7× vs. 2019); 2028 target is 60M',
+              source: 'Gong cha Japan PR TIMES (2025)',
+              href: 'https://prtimes.jp/main/html/rd/p/000000319.000048503.html',
+            },
+            {
+              value: '550,000+ members',
+              label: 'My Gong cha loyalty registrations within 2 weeks of its May 2025 launch',
+              source: 'Gong cha Japan PR TIMES (2025)',
+              href: 'https://prtimes.jp/main/html/rd/p/000000319.000048503.html',
+            },
+          ],
+        },
+      },
+      {
+        h2: '2. The four phases of Gong cha’s Japan expansion (2015–2026)',
+        gist: 'Public timelines and executive interviews show a clear sequence: flagship validation in Tokyo, regional hub expansion, post-boom repositioning, and omnichannel scale.',
+        body: [
+          'For overseas brands studying [how to enter the Japanese market](/en/faise-japan/guide/japan-market-entry), Gong cha’s decade in Japan is useful precisely because it was not a smooth straight line. Like many foreign lifestyle and beverage brands—including [Blue Bottle Coffee](/en/faise-japan/guide/blue-bottle-coffee-japan-success-case)—it started with a single culturally visible Tokyo neighborhood before scaling nationwide.',
+          'What sets Gong cha apart is how it handled the post-hype trough. In a June 2025 PRESIDENT Online essay, President Jun Tsunoda (who joined in 2021 after leading Subway Japan) described arriving when the tapioca boom had ended and pandemic restrictions had pushed sales down. Rather than chasing another short-term dessert trend, leadership consolidated headquarters teams onto one floor in Shinbashi and aligned the organization around a single identity: a specialty tea café brand.',
+        ],
+        steps: [
+          {
+            title: 'Phase 1 (2015): Flagship entry in Harajuku–Omotesando',
+            text: 'Established Gong cha Japan Co., Ltd. (March 2015) and launched a 29-seat flagship near Meiji-Jingumae Station (September 2015) with opening-week giveaways for the first 100 guests per day.',
+          },
+          {
+            title: 'Phase 2 (2018–2021): Regional hubs and 100-store milestone',
+            text: 'Expanded into Osaka, Nagoya, and Fukuoka in 2018, leveraged the 2019 tapioca boom to accelerate store openings, and reached 100 domestic stores in 2021.',
+          },
+          {
+            title: 'Phase 3 (2021–2024): Post-boom reset as an everyday tea café',
+            text: 'Re-aligned internal positioning around brewed specialty tea rather than tapioca sweets, filling the whitespace in Japan’s coffee-heavy café market and lifting annual visits ~1.7× between 2019 and 2024.',
+          },
+          {
+            title: 'Phase 4 (2024–2026): Omnichannel trial, digital UX, and concept stores',
+            text: 'Launched Kirin Beverage × Seven-Eleven bottled teas (2024 onward), rolled out 5-language kiosks, LINE mobile order, My Gong cha (550,000+ sign-ups in two weeks), and new Harajuku/Omiya/Akihabara concept stores (2025).',
+          },
+        ],
+        table: {
+          caption: 'How Gong cha Japan evolved from the 2019 boom era to its 2024–2026 growth model (based on public releases and CEO essay)',
+          head: ['Dimension', '2019 boom-era perception', '2024–2026 operating model'],
+          rows: [
+            ['Brand positioning', 'Seen by many consumers as a trendy tapioca / dessert shop', 'Explicitly positioned as an everyday specialty tea café ("お茶しよう")'],
+            ['Primary traffic driver', 'Viral queues (up to 3-hour waits at peak)', 'Repeat visits (30.12M/year in 2024) + U22 youth pricing + seasonal teas'],
+            ['Ordering & queue UX', 'In-person counter ordering', '5-language self-order kiosks (~100 stores) + LINE-notified mobile order'],
+            ['Customer retention', 'Paper stamp cards / ad-hoc repeat visits', 'Unified My Gong cha digital loyalty ("Leaf Program", 550K+ in 2 weeks)'],
+            ['Store format', 'Standard counter-led tea shops', 'Standard shops plus "Gong cha Red" concept stores with merch & food'],
+            ['Off-premise trial', 'Storefront visits only', 'Seven-Eleven exclusive PET bottles via Kirin Beverage (21,956 stores)'],
+          ],
+        },
+        image: {
+          src: '/images/guide/en/gong-cha-japan-success-case/kanayama-storefront.jpg',
+          alt: 'Gong cha Japan storefront at Asunal Kanayama facing a commercial walkway, with Mobile Order QR signage and separate order and pickup lanes',
+          caption: 'A Gong cha storefront in Japan (Asunal Kanayama) showing clear order/pickup lanes and Mobile Order signage—designed to keep high-footfall queues moving smoothly.',
+          width: 1600,
+          height: 1205,
+          creditText: 'Photo: HQA02330 / Wikimedia Commons (CC BY-SA 4.0, resized)',
+          creditUrl: 'https://commons.wikimedia.org/wiki/File:Gong-cha-Asunal-Kanayama.jpg',
+          licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
+        },
+      },
+      {
+        h2: '3. Why Gong cha kept growing after the tapioca boom ended',
+        gist: 'Four structural choices stand out from public disclosures: category whitespace, habit-forming customization, frictionless digital UX, and nationwide convenience-store trial.',
+        body: [
+          'First, Gong cha leaned into genuine category whitespace. As President Tsunoda noted in PRESIDENT Online, Japan has an abundance of coffee-led café chains but far fewer everyday specialty tea café chains. By framing its brand around Japan’s familiar everyday phrase "ocha shiyou" ("let’s grab tea / hang out over tea") and maintaining strict tea-brewing quality at accessible prices, Gong cha avoided being boxed into a one-season dessert fad.',
+          'Second, product customization turned first-time buyers into habitual regulars. From its 2015 debut, Gong cha offered around 20 tea-based drinks—milk teas, straight teas, and fruit teas—paired with selectable sweetness, ice levels, and toppings such as pearls, aloe, or milk foam. In a market where [Japanese consumer behavior](/en/faise-japan/guide/japanese-consumer-behavior-overseas-brands) rewards personal fit and detail, letting customers dial in "my exact order" encourages repeat visits and natural social-media sharing.',
+          'Third, Gong cha systematically removed operational friction. In its May 2025 10th-anniversary release, the company reported deploying 5-language self-order kiosks across roughly 100 stores nationwide alongside smartphone mobile ordering that sends pickup alerts directly via LINE. It also unified paper and digital points into the My Gong cha fan program on May 15, 2025—attracting roughly 200,000 registrations on day one and surpassing 550,000 members by May 28.',
+          'Fourth, Gong cha extended brand discovery far beyond its 200+ cafés. Starting in 2024, Gong cha partnered with Kirin Beverage to release ready-to-drink (RTD) PET-bottle teas exclusively at Seven-Eleven stores across Japan (21,956 stores as of July 2026). Limited-time releases such as *Gong cha Alishan Oolong Grape Tea Ade* (400ml, ¥188 excl. tax, September 2026) let millions of convenience-store shoppers taste the brand for the first time at a low price point.',
+        ],
+        flow: {
+          items: [
+            {
+              title: 'Mass trial (CVS)',
+              text: 'Kirin Beverage × Seven-Eleven PET bottles introduce Gong cha across 21,956 stores.',
+            },
+            {
+              title: 'Café discovery',
+              text: 'Mall, station-area, and concept stores turn curiosity into a freshly brewed cup.',
+            },
+            {
+              title: 'Personalization',
+              text: 'Sweetness, ice, and topping choices build an individual repeat "my order."',
+            },
+            {
+              title: 'Digital retention',
+              text: 'LINE mobile order, 5-language kiosks, My Gong cha, and U22 discounts lock in habit.',
+            },
+          ],
+        },
+        image: {
+          src: '/images/guide/en/gong-cha-japan-success-case/customized-milk-tea.jpg',
+          alt: 'A Gong cha iced chocolate milk tea with milk foam and tapioca pearls resting on a Japanese receipt listing Syrup Regular, Ice Zero, Pearl, and Milk foam',
+          caption: 'A Gong cha drink with its Japanese order receipt showing itemized customization (Syrup/Regular, Ice/Zero, Pearl, Milk foam)—a core driver of repeat ordering.',
+          width: 1600,
+          height: 2125,
+          creditText: 'Photo: Coffeenigai / Wikimedia Commons (CC0, resized)',
+          creditUrl: 'https://commons.wikimedia.org/wiki/File:%E8%B2%A2%E8%8C%B6%E3%83%BB%E6%B0%97%E3%81%8C%E5%88%A9%E3%81%8F%E3%82%BF%E3%83%94%E3%82%AA%E3%82%AB%EF%BC%88%E5%B9%B9%E5%BC%A5%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%AB%E3%83%BB%E5%B9%B9%E5%BC%A5%E3%82%A2%E3%83%AC%E3%83%B3%E3%82%B8%EF%BC%89.jpg',
+          licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/deed.en',
+        },
+      },
+      {
+        h2: '4. Five reusable lessons for overseas brands entering or scaling in Japan',
+        gist: 'You do not need 200 retail stores to apply Gong cha’s playbook. The same principles apply directly to D2C, beauty, consumer goods, and e-commerce brands.',
+        body: [
+          'Most overseas brands reading this are not opening brick-and-mortar cafés. Yet Gong cha’s post-boom survival and growth highlight five strategic rules that apply equally to skincare, cosmetics, gadgets, food, and lifestyle brands planning [marketing in Japan](/en/faise-japan/guide/marketing-in-japan).',
+          'In particular, notice how Gong cha paired strong product fundamentals with Japanese-native digital infrastructure (LINE notifications, localized concept messaging, and convenience-store distribution). Translating a global brand book is rarely enough; durable growth comes from [localizing your brand positioning and customer journey for Japan](/en/faise-japan/guide/localize-brand-japan).',
+        ],
+        lessons: {
+          items: [
+            {
+              title: '1. Define your category beyond the initial viral hook',
+              text: 'Viral attention (like a boom or hit SKU) opens the door, but lasting revenue requires an everyday category role that still makes sense 24 months later.',
+            },
+            {
+              title: '2. Pair a visible flagship moment with operational discipline',
+              text: 'Harajuku–Omotesando gave Gong cha cultural credibility, while strict tea-freshness standards and repeatable store operations made franchise expansion possible.',
+            },
+            {
+              title: '3. Meet Japanese customers on LINE and remove purchase friction',
+              text: 'Integrating mobile order alerts and loyalty with LINE—Japan’s default messaging app—reduces drop-off and turns casual visitors into reachable repeat buyers.',
+            },
+            {
+              title: '4. Build structured loyalty and youth-acquisition loops',
+              text: 'Programs like My Gong cha (550,000+ sign-ups in two weeks) and ENJOY U22 discounts systematically refresh the customer base instead of relying solely on paid acquisition.',
+            },
+            {
+              title: '5. Create a low-friction mass-trial tier',
+              text: 'Just as Seven-Eleven PET bottles let non-visitors sample Gong cha for ¥188, D2C brands can use trial sizes, marketplaces, or retail pop-ups to widen top-of-funnel discovery.',
+            },
+          ],
+        },
+        checklist: {
+          title: 'Pre-launch & post-hype durability checklist for overseas marketing leaders',
+          items: [
+            'Can you state your everyday category role in Japan in one sentence without relying on a temporary trend?',
+            'Does your initial Tokyo or online launch build proof that supports your next channel (retail, marketplaces, or franchise partners)?',
+            'Have you designed a low-friction first purchase (trial SKU, starter set, or flagship hero item) for skeptical Japanese first-time buyers?',
+            'Is LINE or another Japan-native CRM loop built into your post-purchase flow to capture repeat buyers?',
+            'Do you have a seasonal calendar (limited-edition flavors, colors, or bundles) to give existing customers a reason to return every quarter?',
+          ],
+        },
+        callout: {
+          kind: 'point',
+          title: 'Why many overseas brands stall in Year 2 in Japan',
+          text: 'Initial PR or influencer buzz can create a launch spike, but without clear everyday positioning, localized UX, and a repeat-purchase loop (such as LINE CRM or seasonal drops), acquisition costs climb as soon as the novelty wears off.',
+        },
+      },
+      {
+        h2: '5. How Faise Japan helps overseas brands build durable growth in Japan',
+        gist: 'Faise Japan supports overseas consumer brands as a Tokyo-based marketing partner—from positioning and localization to creators, paid media, PR, and e-commerce.',
+        body: [
+          'Faise Inc. had no involvement in Gong cha’s Japan expansion. Our team at [Faise Japan](/en/faise-japan/services) works with overseas consumer brands—including beauty and skincare, gadgets, lifestyle, and D2C companies—that hold their own products, inventory, and sales channels and want a dedicated Tokyo marketing team to build sustainable demand.',
+          'Depending on your stage, we support [Japanese brand localization](/en/faise-japan/services/japanese-localization), [Japanese influencer and creator campaigns](/en/faise-japan/influencer-marketing) backed by a network of 5,000+ domestic creators, [paid social and search ads](/en/faise-japan/services/japan-ads-management), [PR and crowdfunding launches](/en/faise-japan/services/japan-pr-crowdfunding), and [Amazon Japan and Rakuten growth](/en/faise-japan/services/amazon-japan-rakuten).',
+          'You can review verified client outcomes on our [case studies page](/en/faise-japan/case-studies)—including [Cyspera (Swiss skincare, 10,000+ units sold in six months)](/en/faise-japan/case-studies/skincare-launch) and [Luxora (10× monthly e-commerce revenue in 12 months)](/en/faise-japan/case-studies/luxora). Import licensing, inventory purchasing, and exclusive distribution remain outside our scope, and we coordinate with specialist partners where needed.',
+        ],
+        callout: {
+          kind: 'tip',
+          title: 'Planning a Japan launch—or rebuilding momentum after an initial spike?',
+          text: 'If you want to position your overseas brand for durable repeat demand in Japan—across localization, creators, paid media, PR, or e-commerce—[book a free consultation with our Tokyo-based team](https://www.faise-inc.com/en/faise-japan#book).',
+        },
+      },
+      {
+        h2: 'Sources & photo credits',
+        body: [
+          'This independent case study was compiled strictly from the following public primary sources (verified December 26, 2026). Faise Inc. has no relationship, involvement, or affiliation with Gong cha or Gong cha Japan Co., Ltd.; all trademarks belong to their respective owners.',
+          'Gong cha Japan Co., Ltd. (Sept 3, 2015): [Taiwanese tea specialty brand "Gong cha" grand opening in Harajuku–Omotesando on Sept 27](https://prtimes.jp/main/html/rd/p/000000001.000014867.html) (PR TIMES)',
+          'Gong cha Japan Official Website: [Brand Story & Japan expansion timeline](https://www.gongcha.co.jp/brand/) and [Company Profile](https://www.gongcha.co.jp/company/)',
+          'Gong cha Japan Co., Ltd. (May 28, 2025): [10th Anniversary in Japan — "New Chapter Gong cha", 30.12M annual visits, concept stores, 5-language kiosks, LINE mobile order, and My Gong cha](https://prtimes.jp/main/html/rd/p/000000319.000048503.html) (PR TIMES)',
+          'Jun Tsunoda, President of Gong cha Japan (June 27, 2025): [Why Gong cha surged after the tapioca boom ended](https://president.jp/articles/-/98418) (PRESIDENT Online)',
+          'Gong cha Japan Co., Ltd. & Kirin Beverage Co., Ltd. (Sept 15, 2026): [Seven-Eleven exclusive PET bottle tea launch and 2024 partnership overview (21,956 stores as of July 2026)](https://prtimes.jp/main/html/rd/p/000000431.000048503.html) (PR TIMES)',
+          'Photos (all Wikimedia Commons, free commercial licenses, no AI-generated images): Thumbnail by [KKPCW / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gong_cha_iias_Kasugai.jpg) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), resized); Body 1 by [HQA02330 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gong-cha-Asunal-Kanayama.jpg) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), resized); Body 2 by [Coffeenigai / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E8%B2%A2%E8%8C%B6%E3%83%BB%E6%B0%97%E3%81%8C%E5%88%A9%E3%81%8F%E3%82%BF%E3%83%94%E3%82%AA%E3%82%AB%EF%BC%88%E5%B9%B9%E5%BC%A5%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%AB%E3%83%BB%E5%B9%B9%E5%BC%A5%E3%82%A2%E3%83%AC%E3%83%B3%E3%82%B8%EF%BC%89.jpg) ([CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), resized).',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'When and where did Gong cha first enter Japan?',
+        a: 'Gong cha Japan Co., Ltd. was established on March 25, 2015, and opened its first Japanese store in Tokyo’s Harajuku–Omotesando district on September 27, 2015, near Meiji-Jingumae and Harajuku stations.',
+      },
+      {
+        q: 'Why did Gong cha keep growing after Japan’s 2019 tapioca boom ended?',
+        a: 'According to Gong cha Japan’s 10th-anniversary press release and President Jun Tsunoda’s 2025 PRESIDENT Online essay, the company deliberately repositioned itself away from being a temporary tapioca or sweets shop and back to its core identity as an everyday specialty tea café—backed by customizable orders, digital queue reduction, loyalty programs, and convenience-store bottled teas.',
+      },
+      {
+        q: 'How many Gong cha stores and annual customers are in Japan?',
+        a: 'Gong cha’s official brand story reports reaching 100 Japanese stores in 2021 and surpassing 200 stores in Japan by its 10th anniversary in 2025. Its May 2025 press release reported 30.12 million annual customer visits in 2024 (about 1.7× the 2019 level) and set a target of 60 million annual visits by 2028.',
+      },
+      {
+        q: 'How does Gong cha use Seven-Eleven and digital ordering in Japan?',
+        a: 'Since 2024, Gong cha has partnered with Kirin Beverage to sell ready-to-drink PET-bottle teas exclusively at Seven-Eleven stores nationwide (21,956 stores as of July 2026) to drive mass trial. In its cafés, it deployed 5-language self-order kiosks across roughly 100 stores, LINE-notified mobile ordering, and the My Gong cha loyalty program (550,000+ members in its first two weeks).',
+      },
+      {
+        q: 'Was Faise Japan involved in Gong cha’s Japan expansion?',
+        a: 'No. Faise Inc. has no relationship, involvement, or affiliation with Gong cha or Gong cha Japan Co., Ltd. This article is an independent analysis based solely on public press releases and published interviews. Overseas brands looking for Japan marketing support can book a consultation on the Faise Japan page.',
+      },
+    ],
+  },
 ]
 
 export const japanGuideBySlug = (slug: string) => japanGuides.find((g) => g.slug === slug)
