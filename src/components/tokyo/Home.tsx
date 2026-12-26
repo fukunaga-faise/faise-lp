@@ -1,8 +1,8 @@
 import type { CSSProperties } from 'react'
 import type { Metadata } from 'next'
 import Image, { getImageProps } from 'next/image'
-import { BRANDS_SUPPORTED, AGENCY_PATH, BOOK_HREF, BRAND, BRAND_LINE, CTA, IMG, LP_PATH, SERVICES_PATH, agencyTeaser, capabilities, clients, ENTRY_NOTE, faq, final, founder, founderVideo, hero, lpMeta, plans, ways, workItem, type Work } from '@/lib/faise-tokyo'
-import { GROW_SALES_PATH, KBEAUTY_PATH, coreServices, whoWeAreNot, whoWeHelp } from '@/lib/phase1-pages'
+import { BRANDS_SUPPORTED, AGENCY_PATH, BOOK_HREF, BRAND, BRAND_LINE, CTA, IMG, LP_PATH, SERVICES_PATH, agencyTeaser, clients, ENTRY_NOTE, faq, final, founder, founderVideo, hero, lpMeta, plans, ways, workItem, type Work } from '@/lib/faise-tokyo'
+import { coreServices, whoWeAre, whoWeHelp } from '@/lib/phase1-pages'
 import { FOUNDER_ID, FOUNDER_LINKEDIN_URL, ORG_ID, SITE_URL } from '@/lib/site'
 import TrackedAnchor from '@/components/TrackedAnchor'
 import { photos, type Photo } from '@/lib/tokyo-photos'
@@ -175,7 +175,7 @@ function FounderSection() {
   )
 }
 
-// ---- 提供内容：カラー写真つきの4列×2段（7件と、一覧ページへのリンク）。クリエイティブと EC は実際の制作物、ほかは仕事の場面のイメージ写真
+// ---- 提供内容：10のコアサービスをカラー写真つきの5列×2段で見せる。クリエイティブと EC は実際の制作物、ほかは仕事の場面のイメージ写真
 const visuals: Record<string, { photo?: Photo; work?: string; pos?: string }> = {
   strategy: { photo: photos.desk },
   creators: { photo: photos.creator },
@@ -184,6 +184,9 @@ const visuals: Record<string, { photo?: Photo; work?: string; pos?: string }> = 
   ecommerce: { work: 'store-list', pos: 'object-center sm:object-left' },
   social: { photo: photos.social },
   launch: { photo: photos.earbuds },
+  brand: { photo: photos.studio },
+  localization: { photo: photos.storePage },
+  'white-label': { photo: photos.dusk },
 }
 // サービスの写真（一覧ページと共用）
 export function ServiceVisual({ id, className = '', sizes }: { id: string; className?: string; sizes: string }) {
@@ -195,53 +198,72 @@ function ServicesSection() {
   return (
     <section id="services" className={`bg-white ${pad}`}>
       <div className={wrap}>
-        <Head jp="サービス">Services</Head>
-        <ul className="mt-8 grid gap-x-6 gap-y-6 sm:grid-cols-2 sm:gap-y-10 md:mt-10 lg:grid-cols-4">
-          {capabilities.map((c) => (
-            <li key={c.id} className="grid grid-cols-[112px_1fr] items-start gap-x-4 sm:block">
-              <ServiceVisual id={c.id} className="aspect-square sm:aspect-[16/10]" sizes="(min-width: 1024px) 24vw, (min-width: 640px) 48vw, 112px" />
+        <div className="flex flex-wrap items-end justify-between gap-x-10 gap-y-3">
+          <div>
+            <Head jp="サービス">Services</Head>
+            <p className="mt-4 text-[17px] leading-[1.45] text-mute md:text-[19px]">Ten core services, run by one team in Tokyo.</p>
+          </div>
+          <TextLink href={SERVICES_PATH} id="cap_all" placement="capabilities">All services in detail</TextLink>
+        </div>
+        <ul className="mt-8 grid gap-x-5 gap-y-6 sm:grid-cols-2 sm:gap-y-10 md:mt-10 lg:grid-cols-5 lg:gap-y-12">
+          {coreServices.map((s) => (
+            <li key={s.id} className="grid grid-cols-[112px_1fr] items-start gap-x-4 sm:block">
+              <ServiceVisual id={s.id} className="aspect-square sm:aspect-[16/10] lg:aspect-[4/3]" sizes="(min-width: 1024px) 19vw, (min-width: 640px) 48vw, 112px" />
               <div>
-                <h3 className="text-[20px] font-bold leading-[1.15] tracking-[-0.025em] sm:mt-4 md:text-[23px]">
-                  <TrackedAnchor href={c.href} ctaId={`cap_${c.id}`} ctaText={c.title} placement="capabilities" className="underline-offset-4 hover:text-accent-deep hover:underline">{c.title}</TrackedAnchor>
+                <h3 className="text-balance text-[20px] font-bold leading-[1.15] tracking-[-0.025em] sm:mt-4 xl:text-[21px]">
+                  <TrackedAnchor href={s.href} ctaId={`cap_${s.id}`} ctaText={s.title} placement="capabilities" className="underline-offset-4 hover:text-accent-deep hover:underline">{keepHyphens(s.title)}</TrackedAnchor>
                 </h3>
-                <p className="mt-1.5 max-w-[32em] text-[15px] leading-[1.45] text-mute sm:text-[16px]">{keepHyphens(c.body)}</p>
-                {c.result && (
-                  <TrackedAnchor href={c.result.href} ctaId={`cap_result_${c.id}`} ctaText={c.result.text} placement="capabilities" className="inline-block py-1.5 text-[15px] font-semibold text-accent-deep underline decoration-accent/40 underline-offset-[5px] hover:decoration-accent">{c.result.text}</TrackedAnchor>
+                <p className="mt-1.5 max-w-[32em] text-[15px] leading-[1.45] text-mute">{keepHyphens(s.body)}</p>
+                {s.result && (
+                  <TrackedAnchor href={s.result.href} ctaId={`cap_result_${s.id}`} ctaText={s.result.text} placement="capabilities" className="inline-block py-1.5 text-[15px] font-semibold text-accent-deep underline decoration-accent/40 underline-offset-[5px] hover:decoration-accent">{s.result.text}</TrackedAnchor>
                 )}
               </div>
             </li>
           ))}
-          <li className="sm:self-end">
-            <p className="max-w-[16em] text-[17px] leading-[1.45] text-mute">See what each service includes and the results behind it.</p>
-            <TextLink href={SERVICES_PATH} id="cap_all" placement="capabilities" className="mt-2">All services in detail</TextLink>
-          </li>
         </ul>
-        <div className="mt-12 grid gap-10 border-t border-line pt-10 lg:grid-cols-12">
-          <div className="lg:col-span-5">
-            <h3 className="text-[22px] font-bold tracking-[-0.02em]">Ten core services</h3>
-            <ol className="mt-4 space-y-2 text-[16px] leading-[1.45]">
-              {coreServices.map((s, i) => (
-                <li key={s.title}>
-                  <span className="mr-2 text-mute">{String(i + 1).padStart(2, '0')}</span>
-                  <TrackedAnchor href={s.href} ctaId={`core_${i + 1}`} ctaText={s.title} placement="capabilities" className="underline decoration-ink/25 underline-offset-4 hover:decoration-accent">{s.title}</TrackedAnchor>
-                </li>
-              ))}
-            </ol>
-          </div>
-          <div className="lg:col-span-7">
-            <h3 className="text-[22px] font-bold tracking-[-0.02em]">Who we help</h3>
-            <ul className="mt-4 grid gap-2 text-[16px] leading-[1.45] sm:grid-cols-2">
-              {whoWeHelp.map((t) => <li key={t}>{t}</li>)}
-            </ul>
-            <h3 className="mt-8 text-[22px] font-bold tracking-[-0.02em]">Who we are not</h3>
-            <ul className="mt-4 space-y-2 text-[16px] leading-[1.45] text-mute">
-              {whoWeAreNot.map((t) => <li key={t}>{t}</li>)}
-            </ul>
-            <p className="mt-6 flex flex-wrap gap-x-6 gap-y-2">
-              <TextLink href={KBEAUTY_PATH} id="cap_kbeauty" placement="capabilities">K-beauty and cosmetics</TextLink>
-              <TextLink href={GROW_SALES_PATH} id="cap_grow" placement="capabilities">Already selling in Japan</TextLink>
-            </p>
-          </div>
+      </div>
+    </section>
+  )
+}
+
+// ---- 対象企業と立ち位置：「できること」の後、「契約の形」の前。業種は写真のタイル、段階は文字、最後に「何ではないか」
+const industryPhoto: Record<string, Photo> = { kbeauty: photos.crew, d2c: photos.shop, gadgets: photos.gadget }
+function WhoWeHelpSection() {
+  return (
+    <section id="who-we-help" aria-label="Who we help" className={`bg-paper ${pad} ${backdropHost}`}>
+      <Backdrop name="fuji" className="right-0 top-0 hidden w-[44%] opacity-50 md:block lg:w-[52%]" />
+      <div className={wrap}>
+        <Head jp="対象企業">{whoWeHelp.h2}</Head>
+        <p className="mt-4 max-w-[34em] text-[17px] leading-[1.45] text-mute md:text-[19px]">{whoWeHelp.lead}</p>
+        <ul className="mt-8 grid gap-3 md:mt-10 md:grid-cols-3 md:gap-5">
+          {whoWeHelp.industries.map((x) => (
+            <li key={x.id}>
+              <TrackedAnchor href={x.href} ctaId={`who_${x.id}`} ctaText={x.title} placement="who_we_help" className="on-dark group relative isolate flex h-[200px] flex-col justify-end overflow-hidden bg-ink p-5 text-white md:h-[300px] md:p-6 lg:h-[340px]">
+                <span className="absolute inset-0 -z-20 grayscale transition duration-500 group-hover:scale-[1.03] group-hover:grayscale-0 group-focus-visible:grayscale-0 motion-reduce:transform-none"><PhotoFill p={industryPhoto[x.id]} sizes="(min-width: 768px) 32vw, 100vw" decorative /></span>
+                <span aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-t from-ink/95 via-ink/45 to-transparent" />
+                <span className="flex items-end justify-between gap-4 text-[clamp(24px,2.1vw,32px)] font-bold leading-[1.08] tracking-[-0.03em]">{x.title}<span aria-hidden="true" className="text-[22px] leading-none transition-transform group-hover:translate-x-1 motion-reduce:transform-none">→</span></span>
+                <span className="mt-2 max-w-[24em] text-[15px] leading-[1.4] text-white/85 md:text-[16px]">{x.body}</span>
+              </TrackedAnchor>
+            </li>
+          ))}
+        </ul>
+        <ul className="mt-10 grid gap-x-5 gap-y-8 md:mt-12 md:grid-cols-3">
+          {whoWeHelp.stages.map((x) => (
+            <li key={x.id} className="flex flex-col border-t-2 border-ink pt-5">
+              <h3 className="text-[22px] font-bold leading-[1.1] tracking-[-0.03em] lg:text-[26px]">{x.title}</h3>
+              <p className="mt-2.5 max-w-[28em] text-[16px] leading-[1.5] text-mute">{x.body}</p>
+              <div className="mt-auto pt-2"><TextLink href={x.href} id={`who_${x.id}`} placement="who_we_help">{x.cta}</TextLink></div>
+            </li>
+          ))}
+        </ul>
+        <div className="mt-12 grid gap-x-5 gap-y-7 border-t border-line pt-10 md:mt-16 md:grid-cols-3 md:pt-12">
+          <h3 className="max-w-[11em] text-balance font-head text-[clamp(28px,2.6vw,40px)] leading-[1.02]">{keepHyphens(whoWeAre.h3)}</h3>
+          {whoWeAre.not.map((n) => (
+            <div key={n.title}>
+              <p className="text-[19px] font-bold leading-[1.2] tracking-[-0.025em] text-accent-deep lg:text-[21px]">{keepHyphens(n.title)}</p>
+              <p className="mt-2 max-w-[28em] text-[16px] leading-[1.5]">{keepHyphens(n.body)}</p>
+            </div>
+          ))}
         </div>
       </div>
     </section>
@@ -373,6 +395,7 @@ export default function Home() {
         <Testimonials />
         <ServicesSection />
         <CreatorNetwork />
+        <WhoWeHelpSection />
         <WaysSection />
         <FounderSection />
         <FaqSection />

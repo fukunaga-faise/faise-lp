@@ -21,6 +21,9 @@ export const photos = {
   power: { src: P('scene-power'), alt: 'A man filming friends at a campsite at dusk', pos: 'object-[50%_60%]' },
   gadget: { src: P('scene-gadget'), alt: 'Two travellers talking at a small coffee shop in Tokyo', pos: 'object-[60%_40%]' },
   earbuds: { src: '/images/tokyo/ai-earbuds.webp', alt: 'Wireless translation earbuds in their charging case, next to a phone with a Japanese app screen', pos: 'object-[35%_50%]' },
+  studio: { src: P('step-brand'), alt: 'A film crew shooting a skincare product against a red backdrop', pos: 'object-[50%_35%]' },
+  storePage: { src: P('step-growth'), alt: 'A person working on a product page on a laptop, with Tokyo Tower outside the window', pos: 'object-[50%_55%]' },
+  dusk: { src: P('step-strategy'), alt: 'Tokyo Tower and the city at dusk', pos: 'object-[50%_45%]' },
 } satisfies Record<string, Photo>
 
 // 事例ページの「The situation in Japan」に添えるイメージ写真。注記を必ず出す

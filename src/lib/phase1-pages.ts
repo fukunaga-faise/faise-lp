@@ -257,30 +257,42 @@ export const growSalesPage: DedicatedPage = {
 
 export const dedicatedEnPages = [marketEntryPage, socialPage, kbeautyPage, growSalesPage]
 
-export const coreServices = [
-  { title: 'Japan market research & market entry strategy', href: MARKET_ENTRY_PATH },
-  { title: 'Brand marketing', href: MARKET_ENTRY_PATH },
-  { title: 'Localization', href: svc('japanese-localization') },
-  { title: 'Influencer marketing', href: INFLUENCER_PATH },
-  { title: 'SNS marketing', href: SOCIAL_PATH },
-  { title: 'Creative & ad production', href: svc('japan-ads-management') },
-  { title: 'Digital ads management', href: svc('japan-ads-management') },
-  { title: 'E-commerce marketing & CVR optimization', href: svc('japanese-localization') },
-  { title: 'Makuake & crowdfunding support', href: svc('japan-pr-crowdfunding') },
-  { title: 'White-label support for overseas agencies', href: AGENCY_PATH },
+// トップの Services：10のコアサービス。写真は Home.tsx の visuals（id で対応）。result は faise-tokyo.ts の capabilities にある公開済みの実績だけ
+export type CoreService = { id: string; title: string; body: string; href: string; result?: { text: string; href: string } }
+export const coreServices: CoreService[] = [
+  { id: 'strategy', title: 'Market Research & Entry Strategy', body: 'Market and competitor research, channel selection and a go-to-market plan for Japan.', href: MARKET_ENTRY_PATH },
+  { id: 'brand', title: 'Brand Marketing', body: 'Positioning and messaging that give Japanese buyers a reason to choose you.', href: MARKET_ENTRY_PATH },
+  { id: 'localization', title: 'Localization', body: 'Stores, product pages and landing pages written for Japanese shoppers.', href: svc('japanese-localization') },
+  { id: 'creators', title: 'Influencer Marketing', body: 'Creator casting, gifting, ambassadors, campaign management and content licensing.', href: INFLUENCER_PATH, result: { text: '50M+ views', href: casePath('power-station') } },
+  { id: 'social', title: 'Social Media Marketing', body: 'Content planning, production, publishing and reporting for your Japanese accounts.', href: SOCIAL_PATH, result: { text: 'About 4× the Japanese patients', href: casePath('seoul-clinic-japanese-patients') } },
+  { id: 'creative', title: 'Creative & Ad Production', body: 'Japanese-first concepts, short-form video, UGC, photography and ad creatives.', href: `${SERVICES_PATH}#creative`, result: { text: '100M+ views on 7 Reels', href: casePath('k-beauty-viral-reels') } },
+  { id: 'paid-media', title: 'Digital Ads Management', body: 'Meta, Google and TikTok campaigns, tested and optimized for CPA and ROAS.', href: svc('japan-ads-management'), result: { text: '28% lower CPA', href: casePath('power-station') } },
+  { id: 'ecommerce', title: 'E-commerce & CVR Optimization', body: 'Your own store, Amazon Japan and Rakuten, improved to turn more visits into sales.', href: svc('amazon-japan-rakuten'), result: { text: '10× monthly sales', href: casePath('luxora') } },
+  { id: 'launch', title: 'Makuake & Crowdfunding', body: 'Makuake campaigns, press releases and the marketing that follows the launch.', href: svc('japan-pr-crowdfunding'), result: { text: '¥32.4M raised on Makuake', href: casePath('translation-earbuds') } },
+  { id: 'white-label', title: 'White-Label for Agencies', body: 'Japan execution under your agency’s name, for your own clients.', href: AGENCY_PATH },
 ]
 
-export const whoWeHelp = [
-  'Overseas brands entering Japan',
-  'Overseas brands already selling in Japan that want to grow revenue',
-  'Korean beauty and cosmetics manufacturers',
-  'Western D2C brands',
-  'Overseas gadget and consumer electronics manufacturers',
-  'Overseas marketing agencies that need a Japan execution partner',
-  'Trading companies and distributors evaluating Japan expansion',
-]
+// トップの Who we help。industries は写真つき、stages は文字だけ
+export const whoWeHelp = {
+  h2: 'Who we help',
+  lead: 'Overseas consumer brands at any stage in Japan, and the agencies and trading companies that work with them.',
+  industries: [
+    { id: 'kbeauty', title: 'K-beauty & cosmetics', body: 'Korean beauty and cosmetics manufacturers', href: KBEAUTY_PATH },
+    { id: 'd2c', title: 'Western D2C brands', body: 'Brands from the US and Europe that sell direct to consumers', href: svc('japanese-localization') },
+    { id: 'gadgets', title: 'Gadgets & electronics', body: 'Overseas gadget and consumer electronics manufacturers', href: svc('japan-pr-crowdfunding') },
+  ],
+  stages: [
+    { id: 'entering', title: 'Entering Japan', body: 'Overseas brands preparing a first launch, and trading companies and distributors evaluating Japan expansion.', cta: 'Plan your market entry', href: MARKET_ENTRY_PATH },
+    { id: 'selling', title: 'Already selling in Japan', body: 'Overseas brands whose sales in Japan have slowed, or that want to grow revenue faster.', cta: 'Grow your sales in Japan', href: GROW_SALES_PATH },
+    { id: 'agencies', title: 'Overseas agencies', body: 'Marketing agencies that need a white-label execution partner in Japan for their clients.', cta: 'Partner with us', href: AGENCY_PATH },
+  ],
+}
 
-export const whoWeAreNot = [
-  'We are not a distributor or reseller. We do not buy or hold inventory.',
-  'We are not an influencer-only agency. Creators are one part of a full Japan marketing program.',
-]
+// 立ち位置。「在庫を持つ販売代理店ではない」「インフルエンサー専業ではない」は検索と AI の誤認を防ぐために必ず残す
+export const whoWeAre = {
+  h3: 'A full-funnel marketing partner in Japan.',
+  not: [
+    { title: 'Not a distributor or reseller', body: 'We do not buy or hold inventory. You keep your products, stock and pricing.' },
+    { title: 'Not an influencer-only agency', body: 'Creators are one part of a full Japan marketing program, from strategy and localization to ads and e-commerce.' },
+  ],
+}
