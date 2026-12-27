@@ -7302,6 +7302,271 @@ export const japanGuides: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'online-advertising-japan-overseas-brands',
+    goal: 'promote',
+    title: 'Online Advertising in Japan for Overseas Brands: Platforms, Setup and a First Paid Test',
+    h1: 'Online advertising in Japan: which platforms to use, what changed in 2026, and how to run a first paid test',
+    description:
+      'Online advertising in Japan for overseas brands: how Google, YouTube, LY Ads (LINE and Yahoo! JAPAN), Meta, TikTok and Amazon/Rakuten marketplace ads differ, what changed with LY Ads in 2026, account setup, ad rules and a 90-day first-test plan.',
+    lead: 'Online advertising in Japan works best when you split the job: search and marketplace ads capture shoppers already looking, while social and video ads create demand. Fix the Japanese page first, then test one or two platforms.',
+    summary: [
+      'Internet advertising reached **¥4,045.9 billion in 2025**, 50.2% of all advertising spend in Japan, and video ads passed ¥1 trillion for the first time (Dentsu, March 2026).',
+      '**LINE Ads and Yahoo! JAPAN Display Ads became LY Ads Display Ads in April 2026**, and LINE Ads delivery ended on October 26, 2026. Older guides that list “LINE Ads” as a separate buy are out of date.',
+      'Match the platform to the job: **Google and LY Ads search** for existing demand, **Amazon and Rakuten ads** for marketplace shoppers, **Meta, TikTok, YouTube and LY Ads display** for discovery.',
+      'Keep **ad accounts, pixels and data in your company’s name**, check claims before launch (cosmetics, stealth marketing labels), and judge the test on cost per order, not clicks.',
+    ],
+    summaryVariant: 'cards',
+    cta: {
+      title: 'Planning paid media for your Japan launch?',
+      body: 'Tell us your product, where you sell in Japan and what you have tried so far. Our Tokyo team will reply within 2 business days with the channels and creative we would test first.',
+    },
+    published: '2026-12-27',
+    updated: '2026-12-27',
+    cover: { type: 'typographic' },
+    thumbnail: {
+      src: '/images/guide/en/thumbs/online-advertising-japan-overseas-brands.jpg',
+      alt: 'Night view of a wide Tokyo street intersection with traffic lights, cars and illuminated signs along the road',
+      credit: 'Photo: Acres of Film / Pexels (cropped)',
+      sourceLabel: 'Pexels',
+      sourceUrl: 'https://www.pexels.com/photo/vibrant-night-traffic-on-tokyo-streets-31373154/',
+    },
+    sections: [
+      {
+        h2: '1. How big is online advertising in Japan, and why does it matter for your plan?',
+        gist: 'Online media now takes more than half of all advertising spend in Japan, and video and social formats are growing fastest. That makes Japanese creative and platform choice central to a launch budget.',
+        body: [
+          '**Online advertising is now the largest part of Japan’s advertising market.** Dentsu reported that internet advertising expenditures reached ¥4,045.9 billion in 2025, up 10.8% year on year, and accounted for 50.2% of total advertising expenditures in Japan, the first time the share passed half.',
+          'Within internet media spend, video advertising grew 21.8% to ¥1,027.5 billion and social advertising grew 18.7% to ¥1,306.7 billion. Short vertical video and social placements are where Japanese media money is moving, so creative built for those formats matters.',
+          'Search still matters for conversion: performance-based paid search was the largest single segment, at 38.7% of internet advertising media expenditures. Many overseas brands therefore combine search ads that capture demand with social and video ads that create it. For the wider channel picture, see [marketing in Japan](/en/faise-japan/guide/marketing-in-japan).',
+        ],
+        facts: {
+          caption: 'Japan online advertising in 2025 (Dentsu, March 2026)',
+          items: [
+            { value: '¥4,045.9bn', label: 'Internet advertising expenditures, up 10.8% year on year', source: 'Dentsu', href: 'https://www.dentsu.co.jp/en/news/release/2026/0305-011007.html' },
+            { value: '50.2%', label: 'Internet share of total advertising expenditures in Japan', source: 'Dentsu', href: 'https://www.dentsu.co.jp/en/news/release/2026/0305-011007.html' },
+            { value: '¥1,027.5bn', label: 'Video advertising, up 21.8%; first time above ¥1 trillion', source: 'Dentsu', href: 'https://www.dentsu.co.jp/en/news/release/2026/0305-011007.html' },
+            { value: '¥1,306.7bn', label: 'Social advertising, up 18.7%; 39.5% of internet media spend', source: 'Dentsu', href: 'https://www.dentsu.co.jp/en/news/release/2026/0305-011007.html' },
+          ],
+        },
+      },
+      {
+        h2: '2. Which advertising platforms should an overseas brand consider in Japan?',
+        gist: 'Choose by shopper intent and audience age. Search and marketplace ads reach people already looking; social, video and display ads introduce your brand to people who are not.',
+        body: [
+          'Japan has the global platforms you already know, plus LY Corporation’s LINE and Yahoo! JAPAN inventory and the ad systems inside Amazon Japan and Rakuten. Product names and features change, so confirm details on each platform’s official pages before you plan.',
+        ],
+        table: {
+          caption: 'Main online advertising options in Japan for overseas consumer brands',
+          head: ['Platform', 'Main placements', 'Best suited to', 'Notes for overseas brands'],
+          rows: [
+            ['Google Ads (Search, YouTube, Display)', 'Google search results, YouTube, Google Display Network', 'Capturing searches for your category or brand; YouTube video for discovery', 'Target Japan as the location and write ads in Japanese. Google’s Japan verification page says an authorized representative’s photo ID can be issued in any country.'],
+            ['LY Ads Search Ads (formerly Yahoo! JAPAN Ads Search Ads)', 'Yahoo! JAPAN search results', 'Reaching Yahoo! JAPAN search users with keyword ads', 'A separate platform and buy from Google Ads, even though Yahoo! JAPAN’s organic results use Google’s index.'],
+            ['LY Ads Display Ads (LINE + Yahoo! JAPAN display)', 'LINE app, Yahoo! JAPAN pages and partner sites', 'Broad reach and retargeting across LINE and Yahoo! JAPAN audiences', 'Formed in April 2026 by integrating LINE Ads and Yahoo! JAPAN Display Ads. Confirm account eligibility and billing for a company outside Japan.'],
+            ['Meta ads (Instagram, Facebook)', 'Instagram and Facebook feeds, Stories, Reels', 'Visual discovery for beauty, fashion, lifestyle and D2C products', 'Instagram was used by 54.8% of people aged 13–79 and 82.6% of people in their 20s (MIC, FY2025 survey).'],
+            ['TikTok ads', 'TikTok in-feed and other video placements', 'Short-form video discovery, especially younger audiences', 'TikTok was used by 36.7% of people overall, 67.9% of teens and 61.5% of people in their 20s (MIC, FY2025 survey).'],
+            ['Amazon Sponsored Products / Sponsored Brands', 'Amazon.co.jp search results and product detail pages', 'Shoppers comparing products inside Amazon', 'Self-service, cost-per-click ads for sellers and vendors on Amazon.'],
+            ['Rakuten RPP (search-linked ads)', 'Rakuten Ichiba search results and other Rakuten placements', 'Rakuten Ichiba shoppers', 'Cost-per-click; products registered in the store’s RMS are selected automatically. For stores on Rakuten Ichiba.'],
+          ],
+        },
+      },
+      {
+        h2: '3. What changed in 2026: LINE Ads and Yahoo! JAPAN Ads became LY Ads',
+        gist: 'Since April 2026, LINE and Yahoo! JAPAN display advertising is sold through one platform, LY Ads. Plan LINE and Yahoo! JAPAN reach together, not as two separate buys.',
+        body: [
+          'In September 2025, LY Corporation announced it would integrate LINE Ads and Yahoo! JAPAN Display Ads into “LY Ads Display Ads” and rename Yahoo! JAPAN Ads to “LY Ads.” LY Ads Display Ads started in April 2026, and LINE Ads delivery to Japan ended on October 26, 2026.',
+          'This matters for planning. LY Corporation’s November 2026 media guide reports about 100 million monthly active LINE users (as of June 30, 2026) and says LINE and Yahoo! JAPAN together cover more than 80% of Japan’s population. LINE is mainly a messaging app, but its ad inventory is now bought through LY Ads Display Ads.',
+          'Search is separate: Yahoo! JAPAN’s organic results come from Google’s index, but LY Ads Search Ads are a separate platform from Google Ads. Decide whether a LY Ads search account is worth running alongside Google Ads.',
+        ],
+        callout: {
+          kind: 'caution',
+          title: 'Check older guides and proposals',
+          text: 'A media plan or agency proposal written before 2026 may still list “LINE Ads” and “Yahoo! Display Ads” as separate products. Ask how the plan maps to LY Ads Display Ads today, and who will own the account.',
+        },
+      },
+      {
+        h2: '4. How do Japanese platform audiences differ by age?',
+        gist: 'Start from your buyer’s age. LINE and YouTube reach most age groups, Instagram is strongest in the 20s and 30s, and TikTok is strongest among teens and people in their 20s.',
+        body: [
+          'The Ministry of Internal Affairs and Communications (MIC) FY2025 survey (published June 2026, 1,800 respondents) is a useful starting point for matching platforms to audiences.',
+        ],
+        table: {
+          caption: 'Usage rate of major social media and video services in Japan, FY2025 (MIC)',
+          head: ['Service', 'All ages', 'Teens', '20s', '30s', '40s', '60s'],
+          rows: [
+            ['LINE', '92.9%', '96.4%', '97.7%', '97.9%', '96.6%', '92.0%'],
+            ['YouTube', '81.5%', '95.0%', '96.3%', '94.0%', '91.6%', '72.6%'],
+            ['Instagram', '54.8%', '69.3%', '82.6%', '76.6%', '67.1%', '36.1%'],
+            ['X (Twitter)', '44.7%', '56.4%', '73.4%', '67.7%', '57.0%', '24.8%'],
+            ['TikTok', '36.7%', '67.9%', '61.5%', '44.7%', '42.6%', '21.2%'],
+            ['Facebook', '27.0%', '14.3%', '23.4%', '37.4%', '38.9%', '22.6%'],
+          ],
+        },
+        callout: {
+          kind: 'tip',
+          title: 'Usage is not the same as ad performance',
+          text: 'A high usage rate shows where people spend time, not where your ads will sell. Use the table to shortlist platforms, then let a small test with Japanese creative decide where budget goes.',
+        },
+      },
+      {
+        h2: '5. What should you prepare before spending on ads in Japan?',
+        gist: 'Prepare the Japanese landing page, claims, tracking and account ownership before launch. Paid traffic sent to a page that Japanese shoppers do not trust is expensive to waste.',
+        body: [
+          'Japanese shoppers often compare prices, read reviews and check who the seller is before buying from an unfamiliar brand. If the landing page is a direct translation, lacks Japanese reviews or hides shipping and returns information, more ad spend rarely fixes it. See [localizing your brand for Japan](/en/faise-japan/guide/localize-brand-japan) for the page basics.',
+          'Account ownership is easy to overlook. Ask any partner to set up ad accounts, pixels and analytics under your company’s ownership, with your team as admin, so you keep your data if you change partners.',
+        ],
+        image: {
+          src: '/images/guide/en/online-advertising-japan-overseas-brands/smartphone-shopping-app.jpg',
+          alt: 'Close-up of hands holding a smartphone and browsing an online shopping app with product listings',
+          caption: 'Paid clicks end on a product page or marketplace listing. Check that the Japanese page answers price, reviews, shipping and returns before you scale spend.',
+          width: 1600,
+          height: 1067,
+          creditText: 'Photo: V H / Pexels',
+          creditUrl: 'https://www.pexels.com/photo/close-up-of-online-shopping-on-a-smartphone-35765454/',
+          licenseUrl: 'https://www.pexels.com/license/',
+        },
+        checklist: {
+          title: 'Pre-launch checklist for paid ads in Japan',
+          items: [
+            'Is the landing page or marketplace listing written in natural Japanese, with price, shipping, delivery time and returns easy to find?',
+            'Are product claims checked against Japanese rules for your category (for example, cosmetics claims)?',
+            'Are ad accounts, pixels and analytics owned by your company, with your team as admin?',
+            'Is conversion tracking set up for purchases, not only clicks, including marketplace sales where measurable?',
+            'Do you know which Japanese sales events (for example, marketplace sales periods) fall inside your test window?',
+            'Is there a plan for Japanese customer questions that ads will generate?',
+          ],
+        },
+      },
+      {
+        h2: '6. How should you run a first paid test in Japan? A 90-day plan',
+        gist: 'Use the first month to prepare, the second to test a small number of platforms and creatives, and the third to move budget to what produces orders.',
+        body: [
+          'A first test should answer three questions: which message Japanese buyers respond to, which platform brings orders at an acceptable cost, and whether the page converts. Keep the variables few so results are readable.',
+        ],
+        steps: [
+          { title: 'Days 1–30: Prepare', text: 'Fix the Japanese page, check claims, set up tracking, open accounts in your company’s name, and write Japanese ad copy and short video concepts.' },
+          { title: 'Days 31–60: Test small', text: 'Run one demand-capture channel (search or marketplace ads) and one discovery channel (Meta, TikTok, YouTube or LY Ads display), each with a few creative variations.' },
+          { title: 'Days 61–90: Keep what sells', text: 'Compare cost per order and conversion rate by platform and creative, move budget to the winners, and plan the next creative batch.' },
+        ],
+        flow: {
+          caption: 'From first click to repeat purchase',
+          items: [
+            { title: 'Ad', text: 'Japanese creative matched to the platform' },
+            { title: 'Page or listing', text: 'Localized page with reviews and clear terms' },
+            { title: 'Purchase', text: 'Tracked as an order, not just a click' },
+            { title: 'Retention', text: 'LINE, email or marketplace follow-up' },
+          ],
+        },
+        image: {
+          src: '/images/guide/en/online-advertising-japan-overseas-brands/laptop-performance-charts.jpg',
+          alt: 'Laptop on a desk showing financial-style charts and graphs, with printed charts and a notebook beside it',
+          caption: 'Review a Japan ad test by cost per order and conversion rate for each platform and creative, not by clicks alone.',
+          width: 1600,
+          height: 1067,
+          creditText: 'Photo: Tima Miroshnichenko / Pexels',
+          creditUrl: 'https://www.pexels.com/photo/graph-displayed-on-laptop-screen-7567486/',
+          licenseUrl: 'https://www.pexels.com/license/',
+        },
+      },
+      {
+        h2: '7. Marketplace ads: Amazon Japan and Rakuten',
+        gist: 'If you sell on Amazon Japan or Rakuten Ichiba, marketplace ads reach shoppers who are already comparing products, and they work best with strong Japanese listings.',
+        body: [
+          'Amazon describes Sponsored Products as self-service, cost-per-click ads for individual listings in search results and on product detail pages, and recommends them as a starting point for new advertisers. Sponsored Brands ads can show a custom headline, brand logo and several products.',
+          'On Rakuten Ichiba, the search-linked ad product RPP is cost-per-click and for stores on the marketplace. Rakuten says products registered in the store’s RMS are selected automatically and shown in search results and other placements, without separate creative submission.',
+          'Marketplace ads amplify a listing; they do not replace it. Titles, images, reviews and price still decide whether a click becomes an order. See [selling on Amazon Japan](/en/faise-japan/guide/sell-on-amazon-japan), [selling on Rakuten Ichiba](/en/faise-japan/guide/sell-on-rakuten-japan) and [Amazon Japan vs Rakuten](/en/faise-japan/guide/amazon-japan-vs-rakuten-for-overseas-brands).',
+        ],
+      },
+      {
+        h2: '8. Which Japanese advertising rules should overseas brands check?',
+        gist: 'Two rules come up often: hidden advertising must be labeled, and cosmetics claims are limited. Check claims before creative production, not after ads are rejected.',
+        body: [
+          'Since October 1, 2023, stealth marketing has violated Japan’s Act against Unjustifiable Premiums and Misleading Representations. The Consumer Affairs Agency explains that the rule targets the advertiser, including ads it asks influencers to post, when consumers cannot tell the content is advertising. If you boost creator content as paid ads, make the relationship clear. See our guide to [influencer disclosure rules in Japan](/en/faise-japan/guide/influencer-disclosure-rules-japan).',
+          'For beauty and cosmetics, claims allowed in your home market may need rewriting for Japan. See [launching a beauty or skincare brand in Japan](/en/faise-japan/guide/launch-beauty-brand-japan). This is general information, not legal advice; confirm with platform ad review rules and a qualified specialist.',
+        ],
+        callout: {
+          kind: 'point',
+          title: 'Creative is part of compliance',
+          text: 'Ad review, claims and disclosure labels are easier to handle when Japanese copy is written for Japan from the start, rather than translated from a global campaign at the end.',
+        },
+      },
+      {
+        h2: '9. Should you run Japan ads in-house or with a local partner?',
+        gist: 'In-house teams can run global platforms, but Japanese copy, creative and LY Ads or marketplace operations often need local knowledge. Choose based on who will produce and review Japanese creative every month.',
+        body: [
+          'Running ads is only part of the work. Someone has to write Japanese ad copy, produce vertical video, check claims, read results and brief the next creative batch. If your team cannot do that in Japanese, a local partner can fill the gap.',
+          'When comparing partners, ask who owns the accounts, how media spend and fees are separated, how often new creative is produced, and whether reports come in English. See [choosing a marketing agency in Japan](/en/faise-japan/guide/choose-marketing-agency-japan) for a broader checklist. Overseas agencies serving clients in Japan can also use a [white-label Japan execution partner](/en/agency-partners).',
+        ],
+        table: {
+          caption: 'Questions to ask before appointing a Japan paid media partner',
+          head: ['Question', 'Why it matters'],
+          rows: [
+            ['Will ad accounts and pixels be in our company’s name?', 'Keeps data and history if you change partners'],
+            ['Is media spend billed separately from the management fee?', 'Shows what goes to the platforms and what goes to the partner'],
+            ['Who writes and produces Japanese creative, and how often?', 'Creative refresh drives social and video performance'],
+            ['How are claims and disclosure checked before launch?', 'Reduces rejected ads and compliance risk'],
+            ['Which metrics will reports show, and in which language?', 'Lets headquarters judge cost per order, not just clicks'],
+          ],
+        },
+      },
+      {
+        h2: '10. How Faise Japan supports paid media for overseas brands',
+        gist: 'Faise Japan is a Tokyo-based marketing partner for overseas consumer brands, covering ad creative, paid media, localization, creators and e-commerce.',
+        body: [
+          'Faise Japan makes ad creatives for Japanese buyers in-house and runs Meta, Google and TikTok campaigns in Japan, within the agreed channel scope. Our [paid media and creative service](/en/faise-japan/services/japan-ads-management) includes short-form video, still ads and creator content reused as ads. Media spend is separate from our fee.',
+          'For a portable power station brand from mainland China, [creator-led ads brought CPA down by 28%](/en/faise-japan/case-studies/power-station) compared with the brand’s previous ads. For [Luxora](/en/faise-japan/case-studies/luxora), a Japanese online beauty store, work on the purchase flow, messaging, advertising and retention helped conversion rise from 0.65% to 3.03%.',
+          'Paid media usually works together with [Japanese localization](/en/faise-japan/services/japanese-localization), [social media marketing](/en/faise-japan/services/social-media-marketing-japan) and [Amazon Japan and Rakuten marketing](/en/faise-japan/services/amazon-japan-rakuten). More results are on our [case studies page](/en/faise-japan/case-studies).',
+        ],
+        callout: {
+          kind: 'tip',
+          title: 'Want a second opinion on your Japan ad plan?',
+          text: 'Share your current ads, landing page and target customer, and our Tokyo team will suggest which platforms and creative to test first. [Book a free consultation with Faise Japan](https://www.faise-inc.com/en/faise-japan#book).',
+        },
+      },
+      {
+        h2: 'Sources & photo credits',
+        body: [
+          'Figures and platform facts in this guide come from the following primary and official sources (checked December 27, 2026). Platform names, features and account rules change; confirm current details on each platform’s official pages.',
+          'Dentsu Inc. (March 5, 2026): [2025 Advertising Expenditures in Japan: Detailed Analysis of Expenditures on Internet Advertising Media](https://www.dentsu.co.jp/en/news/release/2026/0305-011007.html)',
+          'Ministry of Internal Affairs and Communications, Institute for Information and Communications Policy (June 2026): [FY2025 Survey on Usage Time of Information and Communications Media and Information Behavior (Japanese)](https://www.soumu.go.jp/main_content/001079141.pdf), Table 5-1-1',
+          'LY Corporation (September 25, 2025): [Integration of ad platforms](https://global-marketing.yahoo-net.jp/information/20250925)',
+          'LY Corporation (October 26, 2026): [Notice on completion of LINE Ads delivery suspension (Japanese)](https://www.lycbiz.com/jp/news/line-ads/20261026/)',
+          'LY Corporation (updated November 16, 2026): [LY Corporation Media Guide (English PDF)](https://www.lycbiz.com/sites/default/files/media/jp/download/LY_Corporation_MediaGuide_EN.pdf)',
+          'Google: [Document requirements for advertiser verification – Japan](https://support.google.com/adspolicy/answer/9872280?hl=en&co=GENIE.CountryCode%3DJP)',
+          'Amazon Ads: [Getting started with sponsored ads (Japanese)](https://advertising.amazon.com/ja-jp/library/guides/getting-started-with-sponsored-ads)',
+          'Rakuten: [Search-linked ads (RPP) (Japanese)](https://maker-showroom.rakuten.co.jp/solution/service/search/)',
+          'Consumer Affairs Agency: [Stealth marketing becomes a violation of the Act against Unjustifiable Premiums and Misleading Representations from October 1, 2023 (Japanese)](https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing/)',
+          'Photos (all Pexels, free to use under the [Pexels license](https://www.pexels.com/license/); no AI-generated images): Thumbnail by [Acres of Film / Pexels](https://www.pexels.com/photo/vibrant-night-traffic-on-tokyo-streets-31373154/) (cropped to 16:9); Body 1 by [V H / Pexels](https://www.pexels.com/photo/close-up-of-online-shopping-on-a-smartphone-35765454/); Body 2 by [Tima Miroshnichenko / Pexels](https://www.pexels.com/photo/graph-displayed-on-laptop-screen-7567486/).',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What is the best way to advertise online in Japan as an overseas brand?',
+        a: 'There is no single best platform. A common approach is to fix the Japanese landing page first, then combine one demand-capture channel (Google or LY Ads search, or Amazon/Rakuten marketplace ads) with one discovery channel (Meta, TikTok, YouTube or LY Ads display), and move budget to whatever produces orders at an acceptable cost.',
+      },
+      {
+        q: 'Can I still run LINE Ads in Japan?',
+        a: 'LINE Ads and Yahoo! JAPAN Display Ads were integrated into LY Ads Display Ads in April 2026, and LINE Ads delivery ended on October 26, 2026. LINE ad placements are now bought through LY Ads Display Ads.',
+      },
+      {
+        q: 'Do I need separate ads for Google and Yahoo! JAPAN?',
+        a: 'Yahoo! JAPAN’s organic results use Google’s index, but LY Ads Search Ads are a separate advertising platform from Google Ads. If Yahoo! JAPAN search users matter for your category, consider testing LY Ads search alongside Google Ads.',
+      },
+      {
+        q: 'Can an overseas company open ad accounts in Japan?',
+        a: 'Google’s Japan advertiser verification page says an authorized representative’s government-issued photo ID can be issued in any country. For LY Ads and other platforms, confirm eligibility, billing and invoicing for a company outside Japan, or work through a Japan-based partner. Keep accounts in your company’s name.',
+      },
+      {
+        q: 'How much does online advertising cost in Japan?',
+        a: 'Costs depend on the platform, category, competition and creative. Instead of relying on generic benchmarks, set a test budget, track cost per order by platform and creative, and compare proposals that separate media spend, management fees and creative production.',
+      },
+      {
+        q: 'Do influencer posts used as ads need labels in Japan?',
+        a: 'If content is advertising and consumers cannot tell, it can fall under Japan’s stealth marketing rule, which has applied since October 1, 2023 and targets the advertiser. Make paid relationships clear when boosting creator content. This is general information, not legal advice.',
+      },
+    ],
+  },
 ]
 
 export const japanGuideBySlug = (slug: string) => japanGuides.find((g) => g.slug === slug)
