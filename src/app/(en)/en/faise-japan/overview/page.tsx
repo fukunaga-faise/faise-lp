@@ -1,5 +1,6 @@
 import LeadForm, { overviewForm } from '@/components/tokyo/LeadForm'
 import SubPage, { Block, Lines, LinkRows, Stats, Steps, caseLinks, subPageMetadata } from '@/components/tokyo/SubPage'
+import { TextLink } from '@/components/tokyo/ui'
 import { capabilities, challenges, founder, lpMeta, model, plans, results, ways } from '@/lib/faise-tokyo'
 import { pages } from '@/lib/tokyo-pages'
 
@@ -43,6 +44,9 @@ export default function Page() {
             {p}
           </p>
         ))}
+        <TextLink href={pages.reviews.path} id="overview_reviews" placement="overview" className="mt-6">
+          What you can verify
+        </TextLink>
       </Block>
     </SubPage>
   )

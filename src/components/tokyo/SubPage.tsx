@@ -104,6 +104,8 @@ export default function SubPage({ page: p, lead, ld = [], pageType = 'WebPage', 
   const crumbs = [{ name: BRAND, path: LP_PATH }, ...(p.parent ? [p.parent] : []), { name: p.crumb, path: p.path }]
   const photo = heroPhoto[p.path]
   const drop = heroBackdrop[p.path]
+  // 下層ページに問い合わせフォームがあるときは、ヘッダーの Get in Touch を同じページのフォームへ進める
+  const formHref = bookHref ?? (cta ? '#book' : undefined)
   const graph = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -115,7 +117,7 @@ export default function SubPage({ page: p, lead, ld = [], pageType = 'WebPage', 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(graph) }} />
-      <Header bookHref={bookHref} />
+      <Header bookHref={formHref} />
       <main id="main" className="bg-white text-ink">
         {hero ? <CaseHero crumbs={crumbs} h1={p.h1} lead={lead} extra={heroExtra} media={hero} /> : <header className={`${backdropHost} bg-paper pt-[96px] md:pt-[128px] print:py-12 ${photo ? '' : 'pb-14 md:pb-20'}`}>
           {drop && <Backdrop name={drop.name} className={drop.className} sizes="(min-width: 1024px) 60vw, 50vw" />}
@@ -138,7 +140,7 @@ export default function SubPage({ page: p, lead, ld = [], pageType = 'WebPage', 
           </div>
         )}
       </main>
-      <Footer bookHref={bookHref} />
+      <Footer bookHref={formHref} />
     </>
   )
 }

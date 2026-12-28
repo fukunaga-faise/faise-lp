@@ -5,7 +5,7 @@ import Backdrop, { backdropHost } from '@/components/tokyo/Backdrop'
 import { ServiceVisual, WaysSection } from '@/components/tokyo/Home'
 import { Button, FaqRows, TextLink, keepHyphens, wrap } from '@/components/tokyo/ui'
 import TrackedAnchor from '@/components/TrackedAnchor'
-import { CTA, capabilities, plans, workItem } from '@/lib/faise-tokyo'
+import { AGENCY_PATH, CTA, capabilities, plans, workItem } from '@/lib/faise-tokyo'
 import { pages, serviceSections, servicesFaq, servicesIntro, type ServiceSection } from '@/lib/tokyo-pages'
 import { GROW_SALES_PATH, KBEAUTY_PATH } from '@/lib/phase1-pages'
 import { ORG_ID, SITE_URL } from '@/lib/site'
@@ -133,6 +133,7 @@ export default function Page() {
           <p className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
             <TextLink href={KBEAUTY_PATH} id="svc_kbeauty" placement="services">K-beauty and cosmetics marketing</TextLink>
             <TextLink href={GROW_SALES_PATH} id="svc_grow" placement="services">Already selling in Japan</TextLink>
+            <TextLink href={AGENCY_PATH} id="svc_agency" placement="services" lpEvent="agency_partner_click">Agency partnerships</TextLink>
           </p>
           <Button href={BOOK} id="services_hero" placement="services_hero" arrow className="mt-8 w-full sm:w-auto">{CTA.strategy}</Button>
         </>

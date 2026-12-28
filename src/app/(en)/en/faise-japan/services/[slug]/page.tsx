@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation'
 import SubPage, { Block, LinkRows, Lines, Steps, faqLd, subPageMetadata } from '@/components/tokyo/SubPage'
 import { FaqRows, TextLink } from '@/components/tokyo/ui'
 import { INFLUENCER_PATH, WAYS_HREF } from '@/lib/faise-tokyo'
+import { GROW_SALES_PATH } from '@/lib/phase1-pages'
 import { serviceDetail, serviceDetails, serviceLinks } from '@/lib/tokyo-pages'
 import { ORG_ID, SITE_URL } from '@/lib/site'
 
@@ -49,7 +50,10 @@ export default function Page({ params }: { params: { slug: string } }) {
         <FaqRows items={s.faq} />
       </Block>
       <Block title="Related services" tint={!s.proof}>
-        <LinkRows items={serviceLinks.filter((l) => l.href === INFLUENCER_PATH || s.related.some((r) => l.href.endsWith(`/${r}`)))} />
+        <LinkRows items={[
+          ...serviceLinks.filter((l) => l.href === INFLUENCER_PATH || s.related.some((r) => l.href.endsWith(`/${r}`))),
+          ...(s.slug === 'amazon-japan-rakuten' ? [{ title: 'Already selling in Japan', body: 'Start here when sales in Japan are live but growth is slow.', href: GROW_SALES_PATH }] : []),
+        ]} />
       </Block>
     </SubPage>
   )

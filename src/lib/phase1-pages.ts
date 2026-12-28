@@ -10,6 +10,7 @@ export type DedicatedPage = PageMeta & {
   doesNot: string[]
   steps: { title: string; body: string }[]
   notes?: string[]
+  mapping?: { symptom: string; action: string; related: string; href: string }[]
   proofs: { text: string; href: string }[]
   faq: { q: string; a: string }[]
   related: { title: string; body?: string; href: string }[]
@@ -231,6 +232,12 @@ export const growSalesPage: DedicatedPage = {
   ],
   notes: [
     'Common stalls we see on the current site: traffic without purchases, overseas ads that underperform in Japan, social that does not drive sales, and influencer views without measurable revenue.',
+  ],
+  mapping: [
+    { symptom: 'Your Japanese site gets traffic, but few purchases.', action: 'Review the store, product pages and conversion before spending more on acquisition.', related: 'Luxora: conversion from 0.65% to 3.03%', href: casePath('luxora') },
+    { symptom: 'Your overseas ads underperform in Japan.', action: 'Test Japanese creatives and creator-led ads against the ads you already run.', related: 'Portable power station: 28% lower CPA', href: casePath('power-station') },
+    { symptom: 'You already sell on Amazon Japan or Rakuten and sales are flat.', action: 'Review listings, ads and Japanese pages, then improve them. You keep the account and the inventory.', related: 'Amazon Japan and Rakuten marketing', href: svc('amazon-japan-rakuten') },
+    { symptom: 'Your local social accounts or influencer campaigns are not driving sales.', action: 'Rewrite Japanese pages and connect creators, social and ads to a page that can convert.', related: 'Japanese localization and conversion', href: svc('japanese-localization') },
   ],
   proofs: [
     { text: 'Luxora: monthly e-commerce revenue from ¥3M to ¥30M in 12 months; conversion rate from 0.65% to 3.03%', href: casePath('luxora') },
