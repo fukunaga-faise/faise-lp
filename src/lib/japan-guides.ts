@@ -3173,7 +3173,7 @@ export const japanGuides: Guide[] = [
         gist: 'Don’t send paid traffic to a page Japanese shoppers don’t trust. For the online store Luxora, purchases per visit rose from 0.65% to 3.03%, and monthly sales from ¥3M to ¥30M in 12 months.',
         body: [
           'The most expensive mistake is sending paid traffic to a page that Japanese shoppers don’t trust. When we worked with the online store [Luxora](/en/faise-japan/case-studies/luxora), the share of visits that ended in a purchase rose from 0.65% to 3.03%. Monthly sales grew from ¥3M to ¥30M in 12 months.',
-          'So check your page against the list below first. The table after it shows why: the same ad budget buys far more orders on a page that convinces people. Its click price is a round number for the arithmetic, not a quote.',
+          'So check your page against the list below first. The table after it shows why: the same ad budget buys far more orders on a page that convinces people. Its click price is a round number for the arithmetic, not a quote. For the checks shoppers make before they order, see [Japanese consumer behavior for overseas brands](/en/faise-japan/guide/japanese-consumer-behavior-overseas-brands).',
         ],
         table: {
           caption: 'What 1,000 clicks buy at an example price of ¥100 a click',
@@ -3294,7 +3294,7 @@ export const japanGuides: Guide[] = [
         photos: [{ key: 'strategyMeeting' }],
         body: [
           'We are a Tokyo team that plans and runs marketing in Japan for overseas brands: strategy, localization, social media, creators, PR, ads and e-commerce. You keep the product, the stock and the sales channels. We work in English with you and in Japanese with the market.',
-          'We have supported more than 40 product launches in Japan and work with more than 5,000 Japanese creators. If Japan looks like a poor fit for your product, we say so before you spend. If you are comparing partners, read [how to choose a marketing agency in Japan](/en/faise-japan/guide/choose-marketing-agency-japan) first, or [tell us about your product](/en/faise-japan#book).',
+          'We have supported more than 40 product launches in Japan and work with more than 5,000 Japanese creators. If Japan looks like a poor fit for your product, we say so before you spend. If you are comparing partners, read [how to choose a marketing agency in Japan](/en/faise-japan/guide/choose-marketing-agency-japan) first, or [tell us about your product](/en/faise-japan#book). Overseas agencies that need a Japan execution partner for their own clients can use our [white-label Japan marketing support](/en/agency-partners).',
         ],
       },
     ],
@@ -3328,7 +3328,7 @@ export const japanGuides: Guide[] = [
       body: 'Send us the same brief you send the others. We’ll reply within 2 business days and tell you if another type of firm would suit you better.',
     },
     published: '2026-11-23',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/choose-marketing-agency-japan.jpg',
@@ -3510,7 +3510,7 @@ export const japanGuides: Guide[] = [
           'We are the second row of the first table: a small Tokyo team for overseas brands that need strategy, brand marketing, localization, creators, ads and e-commerce from one partner. You talk to us in English, and we do the work in Japanese. You keep your product, stock and sales channels.',
           '**A good fit:** consumer brands in beauty, gadgets and lifestyle that are entering Japan or want to grow sales here.',
           '**Not a good fit:** national television campaigns, brands looking for an importer or a wholesaler, and companies that want a guaranteed sales figure. For import and certification, we can discuss external partners.',
-          'You can see [how we work](/en/faise-japan#how-we-work) and [our case studies](/en/faise-japan/case-studies). If you are still building a shortlist, [send us your brief](/en/faise-japan#book) and score us with the same sheet.',
+          'You can see [how we work](/en/faise-japan#how-we-work) and [our case studies](/en/faise-japan/case-studies). If you are still building a shortlist, [send us your brief](/en/faise-japan#book) and score us with the same sheet. If you are an overseas agency and need a white-label Japan execution partner for a client, see [agency partnerships](/en/agency-partners).',
         ],
       },
     ],
@@ -4473,7 +4473,7 @@ export const japanGuides: Guide[] = [
         h2: '5. Create demand: reviews, creators and ads',
         photos: [{ key: 'homeCreator' }],
         body: [
-          'Japanese shoppers read reviews and product pages closely before they buy. A new store with no reviews and no traffic rarely sells, however well it is built. A public hardware example that started with a Makuake demand test is [how EcoFlow won in Japan](/en/faise-japan/guide/ecoflow-japan-success-case). The usual way to start the loop is to combine three things:',
+          'Japanese shoppers read reviews and product pages closely before they buy. A new store with no reviews and no traffic rarely sells, however well it is built. For the checks shoppers make before they order, see [Japanese consumer behavior for overseas brands](/en/faise-japan/guide/japanese-consumer-behavior-overseas-brands). A public hardware example that started with a Makuake demand test is [how EcoFlow won in Japan](/en/faise-japan/guide/ecoflow-japan-success-case). The usual way to start the loop is to combine three things:',
         ],
         list: [
           'Content from Japanese creators on Instagram, TikTok, YouTube and X, which introduces the product and sends interested people to the store.',

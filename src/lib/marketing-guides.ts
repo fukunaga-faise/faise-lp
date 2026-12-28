@@ -1207,11 +1207,11 @@ export const marketingGuides: MarketingGuide[] = [
   {
     slug: 'kleiner-feigling-japan-success-case',
     ctaTopic: 'overseas',
-    title: 'クライナーとは？ドイツの酒が日本で広がった理由',
-    seoTitle: 'クライナーとは？ドイツの酒が日本で広がった理由',
-    h1: 'クライナーとは？ドイツの酒が日本で広がった理由',
+    title: 'クライナーの日本上陸の成功事例｜海外ブランドが学べるマーケティング戦略',
+    seoTitle: 'クライナーの日本上陸の成功事例｜海外ブランドが学べるマーケティング戦略',
+    h1: 'クライナーの日本上陸の成功事例｜海外ブランドが学べるマーケティング戦略',
     description:
-      'クライナー（Kleiner Feigling）は、ドイツ生まれの20mlのショットリキュールです。2017年の日本上陸から、クラブ・バーや小売へ広がった経緯を、公式情報と報道をもとに整理します。',
+      'クライナー（Kleiner Feigling）の日本上陸の成功事例です。2017年の上陸からクラブ・バー、小売へ広がった経緯を公開情報で整理し、海外ブランドが学べるマーケティング戦略（商品選び、販路の順番、シーン提案、コラボ）を解説します。株式会社Faiseはクライナーとは関係がありません。',
     eyecatch: '/images/guide/kleiner-feigling-japan-success-case.jpg',
     category: '海外ブランドの日本上陸 成功事例',
     lead: [
@@ -1236,7 +1236,7 @@ export const marketingGuides: MarketingGuide[] = [
       ],
     },
     published: '2026-12-11',
-    updated: '2026-12-14',
+    updated: '2026-12-28',
     sections: [
       {
         h2: 'クライナーとは？日本上陸までの基本情報',
@@ -1403,6 +1403,7 @@ export const marketingGuides: MarketingGuide[] = [
             ],
           },
           { t: 'quote', text: '日本のどの場面で、誰に、どう楽しまれる商品かを先に決め、その場面がある場所から順番に広げる。' },
+          { t: 'p', text: '教訓のうち、日本での見せ方や「いつ、どこで使うか」の言葉は[Japan Launch](/japan-launch)のローカライズと重なります。好きなコンテンツや人との接点づくりは[SNS運用](/services/sns)、買える場所へ広がったあとの集客は[広告運用](/services/digital-ads)のページで、Faiseが担う範囲を説明しています。株式会社Faiseはクライナーおよび株式会社シトラムとは関係がなく、日本での展開に関わっていません。' },
         ],
       },
       {
@@ -1995,10 +1996,11 @@ export const marketingGuides: MarketingGuide[] = [
   // ───────────────────────────────────────────────────────────────
   {
     slug: 'anker-japan-success-case',
-    title: 'Anker（アンカー）はなぜ日本で成功した？中国発ガジェットブランドの日本上陸と、海外ブランドが学べる5つのポイント',
-    h1: 'Anker（アンカー）はなぜ日本で成功した？中国発ガジェットブランドの日本上陸と、海外ブランドが学べる5つのポイント',
+    title: 'Anker（アンカー）の日本上陸の成功事例｜海外ブランドが学べるマーケティング戦略',
+    seoTitle: 'Anker（アンカー）の日本上陸の成功事例｜海外ブランドが学べるマーケティング戦略',
+    h1: 'Anker（アンカー）の日本上陸の成功事例｜海外ブランドが学べるマーケティング戦略',
     description:
-      'モバイルバッテリーなどで知られる「Anker（アンカー）」が、2013年の日本法人設立から、Amazonを軸にどう日本で広がったのかを、日経クロストレンド・公式サイト・上場関連資料など公開情報をもとに整理。販路を絞る、レビューを開発に戻す、カスタマーサポートを自社で持つなど、海外ブランドの日本上陸に置き換えられる5つのポイントを解説します。',
+      'Anker（アンカー）の日本上陸の成功事例です。2013年の日本法人設立からAmazonを軸に広がった経緯を公開情報で整理し、海外ブランドが学べるマーケティング戦略（販路を絞る、レビューを開発に戻す、サポート、小さく試す、店舗の順番）を解説します。株式会社FaiseはAnkerとは関係がありません。',
     eyecatch: '/images/guide/anker-japan-success-case.jpg',
     category: '海外ブランドの日本上陸 成功事例',
     lead: [
@@ -2022,7 +2024,7 @@ export const marketingGuides: MarketingGuide[] = [
       ],
     },
     published: '2026-12-16',
-    updated: '2026-12-16',
+    updated: '2026-12-28',
     sections: [
       {
         h2: 'Ankerとは？日本で指名買いされるガジェットブランドの基本情報',
@@ -2219,6 +2221,7 @@ export const marketingGuides: MarketingGuide[] = [
             ],
           },
           { t: 'p', text: '関連する事例は、[Yogibo（ヨギボー）の日本での広がり](/guide/yogibo-japan-success-case)や、[クライナーの日本での広がり](/guide/kleiner-feigling-japan-success-case)でも解説しています。進め方の全体像は、[海外ブランドの日本上陸マーケティング](/guide/overseas-brand-japan-launch-marketing)をご覧ください。' },
+          { t: 'p', text: '販路を絞ったあとの集客は[広告運用](/services/digital-ads)、レビューや口コミの土台になる発信は[SNS運用](/services/sns)、日本上陸全体の進め方は[Japan Launch](/japan-launch)で説明しています。株式会社FaiseはAnkerおよびアンカー・ジャパン株式会社とは関係がありません。' },
         ],
       },
       {
@@ -3393,10 +3396,11 @@ export const marketingGuides: MarketingGuide[] = [
   {
     slug: 'blue-bottle-coffee-japan-success-case',
     ctaTopic: 'overseas',
-    title: 'ブルーボトルコーヒーはなぜ日本で広がった？日本上陸の成功事例と、海外ブランドが学べる5つのポイント',
-    h1: 'ブルーボトルコーヒーはなぜ日本で広がった？日本上陸の成功事例と、海外ブランドが学べる5つのポイント',
+    title: 'ブルーボトルコーヒーの日本上陸の成功事例｜海外ブランドが学べるマーケティング戦略',
+    seoTitle: 'ブルーボトルコーヒーの日本上陸の成功事例｜海外ブランドが学べるマーケティング戦略',
+    h1: 'ブルーボトルコーヒーの日本上陸の成功事例｜海外ブランドが学べるマーケティング戦略',
     description:
-      '米国発のスペシャルティコーヒー「ブルーボトルコーヒー」が、2015年の清澄白河での日本1号店からどう広がったのかを、公式のプレスリリースや創業者・元日本代表のインタビューなど公開情報で整理。味の軸を変えない、ライセンスではなく子会社、話題づくりより深く伝えるなど、海外ブランドが日本上陸で学べる5つのポイントを解説します。',
+      'ブルーボトルコーヒーの日本上陸の成功事例です。2015年の清澄白河での日本1号店から広がった経緯を公開情報で整理し、海外ブランドが学べるマーケティング戦略（味の軸、子会社での進出、深く伝える発信、街との関係、日本に合わせた届け方）を解説します。株式会社Faiseはブルーボトルコーヒーとは関係がありません。',
     eyecatch: '/images/guide/blue-bottle-coffee-japan-success-case.jpg',
     category: '海外ブランドの日本上陸 成功事例',
     lead: [
@@ -3420,7 +3424,7 @@ export const marketingGuides: MarketingGuide[] = [
       ],
     },
     published: '2026-12-20',
-    updated: '2026-12-20',
+    updated: '2026-12-28',
     sections: [
       {
         h2: 'ブルーボトルコーヒーとは？日本で広がったスペシャルティコーヒーの基本情報',
@@ -3653,6 +3657,7 @@ export const marketingGuides: MarketingGuide[] = [
             ],
           },
           { t: 'p', text: 'ほかの海外ブランドの事例は、[クライナー](/guide/kleiner-feigling-japan-success-case)、[Yogibo](/guide/yogibo-japan-success-case)、[Anker](/guide/anker-japan-success-case)、[コカレロ](/guide/cocalero-japan-success-case)で解説しています。日本上陸の全体像は[海外ブランドの日本上陸マーケティング](/guide/overseas-brand-japan-launch-marketing)をご覧ください。' },
+          { t: 'p', text: '深く伝える発信の土台は[SNS運用](/services/sns)、体験のあとに日常でも触れてもらうための集客は[広告運用](/services/digital-ads)、日本上陸全体の進め方は[Japan Launch](/japan-launch)で説明しています。株式会社FaiseはブルーボトルコーヒーおよびBlue Bottle Coffee Japan合同会社とは関係がありません。' },
         ],
       },
       {
