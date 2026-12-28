@@ -97,3 +97,13 @@ Scores are our own judgment: Original /25, Buyer fit /20, Evidence /20, Usable /
 - Planned: improve japan-market-entry (first open item in the queue; it has no linked sources). New guide: skipped.
 - Blocked: the sandbox could not open www.jetro.go.jp, www.meti.go.jp, www.customs.go.jp or www.mhlw.go.jp (DNS failure, not in the allowed network domains). The evidence rule allows only pages opened and read that day, so no source could be added and the guide could not honestly improve. Nothing was changed on the site.
 - To fix: allow those hosts (plus www.caa.go.jp and www.soumu.go.jp) in the environment's network settings. Queue is unchanged.
+
+## 2026-12-27 (JST, Sun) — scheduled run: no guide published (same block as 12-26)
+- Planned: improve japan-market-entry (first open queue item). New guide: skipped.
+- Blocked: WebFetch could not resolve www.jetro.go.jp or www.meti.go.jp (not in the environment's allowed network domains). No source could be opened today, so nothing was changed on the site. Queue is unchanged.
+- To fix: allow www.jetro.go.jp, www.meti.go.jp, www.customs.go.jp, www.mhlw.go.jp, www.caa.go.jp, www.soumu.go.jp in the environment's network settings.
+
+## 2026-12-28 (JST, Mon) — scheduled run: no guide published (same block as 12-26 and 12-27)
+- Planned: improve japan-market-entry (first open queue item). New guide: skipped.
+- Blocked: WebFetch could not resolve www.jetro.go.jp or www.meti.go.jp (not in the environment's allowed network domains). No source could be opened today, so nothing was changed on the site. Queue is unchanged.
+- To fix: allow www.jetro.go.jp, www.meti.go.jp, www.customs.go.jp, www.mhlw.go.jp, www.caa.go.jp, www.soumu.go.jp in the environment's network settings.

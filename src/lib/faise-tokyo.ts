@@ -451,7 +451,7 @@ export const agencyTeaser = { h: 'For international agencies', cta: 'Explore Age
 
 export const agency = {
   h2: 'Need a local team for your clients in Japan?',
-  body: 'We partner with international agencies to deliver Japanese creator campaigns, localized creative, and paid media execution under their own brand.',
+  body: 'Faise Japan is a white-label Japan execution partner for overseas agencies. We run Japanese creator campaigns, localized creative, paid media and product pages in Tokyo, under your agency’s name or as your named Tokyo partner. Your client stays yours. We sign an NDA on request, work with you in English, and quote each project in writing. We do not buy stock or act as a distributor.',
   items: ['White-label execution', 'English communication and reporting', 'Local creator sourcing', 'Flexible project support', 'Client relationship protection'],
   cta: 'Explore Agency Partnerships',
 }

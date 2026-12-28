@@ -403,7 +403,7 @@ export const japanGuides: Guide[] = [
       ],
     },
     published: '2026-12-16',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/anker-japan-success-case.jpg',
@@ -577,7 +577,7 @@ export const japanGuides: Guide[] = [
       {
         h2: '8. Five lessons at a glance',
         body: [
-          'Each lesson becomes a question you can ask about your own product before launching in Japan.',
+          'Each lesson becomes a question you can ask about your own product before launching in Japan. For a later hardware brand that tested Japan demand on Makuake before wider retail, see [how EcoFlow won in Japan](/en/faise-japan/guide/ecoflow-japan-success-case).',
         ],
         lessons: {
           items: [
@@ -2828,7 +2828,7 @@ export const japanGuides: Guide[] = [
       ],
     },
     published: '2026-11-12',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/launch-beauty-brand-japan.jpg',
@@ -2938,7 +2938,7 @@ export const japanGuides: Guide[] = [
       {
         h2: '5. How do Japanese beauty buyers decide what to try?',
         body: [
-          '**Short answer: they research. Ingredients, texture, how a product fits their routine and what other people say all matter before a first purchase.**',
+          '**Short answer: they research. Ingredients, texture, how a product fits their routine and what other people say all matter before a first purchase.** A public example of that proof-first path is [how Korean cosmetics and VT Cosmetics grew in Japan](/en/faise-japan/guide/korean-cosme-japan-success-case).',
           'Japanese beauty shoppers often discover products through creators they trust on Instagram, TikTok and YouTube, and many read reviews closely, including on review platforms such as @cosme. For a new overseas brand, the first goal is credible proof.',
           'Because claims are limited, content that **shows** works better than content that **promises**: how the texture spreads, how much to use, when in the routine it goes, and how it feels after a week.',
         ],
@@ -3116,7 +3116,7 @@ export const japanGuides: Guide[] = [
       body: 'Tell us what you sell, who buys it and whether you already sell in Japan. We’ll reply within 2 business days with where we would start.',
     },
     published: '2026-11-23',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/marketing-in-japan.jpg',
@@ -3175,7 +3175,7 @@ export const japanGuides: Guide[] = [
         gist: 'Don’t send paid traffic to a page Japanese shoppers don’t trust. For the online store Luxora, purchases per visit rose from 0.65% to 3.03%, and monthly sales from ¥3M to ¥30M in 12 months.',
         body: [
           'The most expensive mistake is sending paid traffic to a page that Japanese shoppers don’t trust. When we worked with the online store [Luxora](/en/faise-japan/case-studies/luxora), the share of visits that ended in a purchase rose from 0.65% to 3.03%. Monthly sales grew from ¥3M to ¥30M in 12 months.',
-          'So check your page against the list below first. The table after it shows why: the same ad budget buys far more orders on a page that convinces people. Its click price is a round number for the arithmetic, not a quote.',
+          'So check your page against the list below first. The table after it shows why: the same ad budget buys far more orders on a page that convinces people. Its click price is a round number for the arithmetic, not a quote. For the checks shoppers make before they order, see [Japanese consumer behavior for overseas brands](/en/faise-japan/guide/japanese-consumer-behavior-overseas-brands).',
         ],
         table: {
           caption: 'What 1,000 clicks buy at an example price of ¥100 a click',
@@ -3231,7 +3231,7 @@ export const japanGuides: Guide[] = [
       {
         h2: 'Where to sell',
         body: [
-          'Choose one or two places to sell. Each one you add needs its own page, stock, customer support and reviews.',
+          'Choose one or two places to sell. Each one you add needs its own page, stock, customer support and reviews. For a beauty example of reviews, creators and later retail in Japan, see [how Korean cosmetics won in Japan](/en/faise-japan/guide/korean-cosme-japan-success-case).',
           '[Amazon Japan](/en/faise-japan/guide/sell-on-amazon-japan) suits products people already search for by type. [Rakuten Ichiba](/en/faise-japan/guide/sell-on-rakuten-japan) suits brands that can run a shop page and join its sales events. Qoo10 is strong for beauty among younger shoppers. Your own store gives you the customer data, but you have to bring every visitor yourself. [Makuake](/en/faise-japan/guide/makuake-japan-launch) tests a new product before a wider launch.',
           'For fees and entry rules side by side, use our [comparison of Japanese sales channels](/en/faise-japan/guide/japan-ecommerce-channels-comparison).',
         ],
@@ -3296,7 +3296,7 @@ export const japanGuides: Guide[] = [
         photos: [{ key: 'strategyMeeting' }],
         body: [
           'We are a Tokyo team that plans and runs marketing in Japan for overseas brands: strategy, localization, social media, creators, PR, ads and e-commerce. You keep the product, the stock and the sales channels. We work in English with you and in Japanese with the market.',
-          'We have supported more than 40 product launches in Japan and work with more than 5,000 Japanese creators. If Japan looks like a poor fit for your product, we say so before you spend. If you are comparing partners, read [how to choose a marketing agency in Japan](/en/faise-japan/guide/choose-marketing-agency-japan) first, or [tell us about your product](/en/faise-japan#book).',
+          'We have supported more than 40 product launches in Japan and work with more than 5,000 Japanese creators. If Japan looks like a poor fit for your product, we say so before you spend. If you are comparing partners, read [how to choose a marketing agency in Japan](/en/faise-japan/guide/choose-marketing-agency-japan) first, or [tell us about your product](/en/faise-japan#book). Overseas agencies that need a Japan execution partner for their own clients can use our [white-label Japan marketing support](/en/agency-partners).',
         ],
       },
     ],
@@ -3330,7 +3330,7 @@ export const japanGuides: Guide[] = [
       body: 'Send us the same brief you send the others. We’ll reply within 2 business days and tell you if another type of firm would suit you better.',
     },
     published: '2026-11-23',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/choose-marketing-agency-japan.jpg',
@@ -3512,7 +3512,7 @@ export const japanGuides: Guide[] = [
           'We are the second row of the first table: a small Tokyo team for overseas brands that need strategy, brand marketing, localization, creators, ads and e-commerce from one partner. You talk to us in English, and we do the work in Japanese. You keep your product, stock and sales channels.',
           '**A good fit:** consumer brands in beauty, gadgets and lifestyle that are entering Japan or want to grow sales here.',
           '**Not a good fit:** national television campaigns, brands looking for an importer or a wholesaler, and companies that want a guaranteed sales figure. For import and certification, we can discuss external partners.',
-          'You can see [how we work](/en/faise-japan#how-we-work) and [our case studies](/en/faise-japan/case-studies). If you are still building a shortlist, [send us your brief](/en/faise-japan#book) and score us with the same sheet.',
+          'You can see [how we work](/en/faise-japan#how-we-work) and [our case studies](/en/faise-japan/case-studies). If you are still building a shortlist, [send us your brief](/en/faise-japan#book) and score us with the same sheet. If you are an overseas agency and need a white-label Japan execution partner for a client, see [agency partnerships](/en/agency-partners).',
         ],
       },
     ],
@@ -4416,7 +4416,7 @@ export const japanGuides: Guide[] = [
       'A store does not create demand by itself. Japanese creator content, reviews and ads that send buyers to the store decide whether a launch sells.',
     ],
     published: '2026-12-14',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: { src: '/images/guide/en/thumbs/japan-ecommerce-market-entry.jpg', alt: 'A shopper in a Tokyo apartment opening a delivery box' },
     sections: [
@@ -4475,7 +4475,7 @@ export const japanGuides: Guide[] = [
         h2: '5. Create demand: reviews, creators and ads',
         photos: [{ key: 'homeCreator' }],
         body: [
-          'Japanese shoppers read reviews and product pages closely before they buy. A new store with no reviews and no traffic rarely sells, however well it is built. The usual way to start the loop is to combine three things:',
+          'Japanese shoppers read reviews and product pages closely before they buy. A new store with no reviews and no traffic rarely sells, however well it is built. For the checks shoppers make before they order, see [Japanese consumer behavior for overseas brands](/en/faise-japan/guide/japanese-consumer-behavior-overseas-brands). A public hardware example that started with a Makuake demand test is [how EcoFlow won in Japan](/en/faise-japan/guide/ecoflow-japan-success-case). The usual way to start the loop is to combine three things:',
         ],
         list: [
           'Content from Japanese creators on Instagram, TikTok, YouTube and X, which introduces the product and sends interested people to the store.',
@@ -7302,6 +7302,553 @@ export const japanGuides: Guide[] = [
       {
         q: 'Was Faise Japan involved in Gong cha’s Japan expansion?',
         a: 'No. Faise Inc. has no relationship, involvement, or affiliation with Gong cha or Gong cha Japan Co., Ltd. This article is an independent analysis based solely on public press releases and published interviews. Overseas brands looking for Japan marketing support can book a consultation on the Faise Japan page.',
+      },
+    ],
+  },
+  {
+    slug: 'online-advertising-japan-overseas-brands',
+    goal: 'promote',
+    title: 'Online Advertising in Japan for Overseas Brands: Platforms, Setup and a First Paid Test',
+    h1: 'Online advertising in Japan: which platforms to use, what changed in 2026, and how to run a first paid test',
+    description:
+      'Online advertising in Japan for overseas brands: how Google, YouTube, LY Ads (LINE and Yahoo! JAPAN), Meta, TikTok and Amazon/Rakuten marketplace ads differ, what changed with LY Ads in 2026, account setup, ad rules and a 90-day first-test plan.',
+    lead: 'Online advertising in Japan works best when you split the job: search and marketplace ads capture shoppers already looking, while social and video ads create demand. Fix the Japanese page first, then test one or two platforms.',
+    summary: [
+      'Internet advertising reached **¥4,045.9 billion in 2025**, 50.2% of all advertising spend in Japan, and video ads passed ¥1 trillion for the first time (Dentsu, March 2026).',
+      '**LINE Ads and Yahoo! JAPAN Display Ads became LY Ads Display Ads in April 2026**, and LINE Ads delivery ended on October 26, 2026. Older guides that list “LINE Ads” as a separate buy are out of date.',
+      'Match the platform to the job: **Google and LY Ads search** for existing demand, **Amazon and Rakuten ads** for marketplace shoppers, **Meta, TikTok, YouTube and LY Ads display** for discovery.',
+      'Keep **ad accounts, pixels and data in your company’s name**, check claims before launch (cosmetics, stealth marketing labels), and judge the test on cost per order, not clicks.',
+    ],
+    summaryVariant: 'cards',
+    cta: {
+      title: 'Planning paid media for your Japan launch?',
+      body: 'Tell us your product, where you sell in Japan and what you have tried so far. Our Tokyo team will reply within 2 business days with the channels and creative we would test first.',
+    },
+    published: '2026-12-27',
+    updated: '2026-12-27',
+    cover: { type: 'typographic' },
+    thumbnail: {
+      src: '/images/guide/en/thumbs/online-advertising-japan-overseas-brands.jpg',
+      alt: 'Night view of a wide Tokyo street intersection with traffic lights, cars and illuminated signs along the road',
+      credit: 'Photo: Acres of Film / Pexels (cropped)',
+      sourceLabel: 'Pexels',
+      sourceUrl: 'https://www.pexels.com/photo/vibrant-night-traffic-on-tokyo-streets-31373154/',
+    },
+    sections: [
+      {
+        h2: '1. How big is online advertising in Japan, and why does it matter for your plan?',
+        gist: 'Online media now takes more than half of all advertising spend in Japan, and video and social formats are growing fastest. That makes Japanese creative and platform choice central to a launch budget.',
+        body: [
+          '**Online advertising is now the largest part of Japan’s advertising market.** Dentsu reported that internet advertising expenditures reached ¥4,045.9 billion in 2025, up 10.8% year on year, and accounted for 50.2% of total advertising expenditures in Japan, the first time the share passed half.',
+          'Within internet media spend, video advertising grew 21.8% to ¥1,027.5 billion and social advertising grew 18.7% to ¥1,306.7 billion. Short vertical video and social placements are where Japanese media money is moving, so creative built for those formats matters.',
+          'Search still matters for conversion: performance-based paid search was the largest single segment, at 38.7% of internet advertising media expenditures. Many overseas brands therefore combine search ads that capture demand with social and video ads that create it. For the wider channel picture, see [marketing in Japan](/en/faise-japan/guide/marketing-in-japan).',
+        ],
+        facts: {
+          caption: 'Japan online advertising in 2025 (Dentsu, March 2026)',
+          items: [
+            { value: '¥4,045.9bn', label: 'Internet advertising expenditures, up 10.8% year on year', source: 'Dentsu', href: 'https://www.dentsu.co.jp/en/news/release/2026/0305-011007.html' },
+            { value: '50.2%', label: 'Internet share of total advertising expenditures in Japan', source: 'Dentsu', href: 'https://www.dentsu.co.jp/en/news/release/2026/0305-011007.html' },
+            { value: '¥1,027.5bn', label: 'Video advertising, up 21.8%; first time above ¥1 trillion', source: 'Dentsu', href: 'https://www.dentsu.co.jp/en/news/release/2026/0305-011007.html' },
+            { value: '¥1,306.7bn', label: 'Social advertising, up 18.7%; 39.5% of internet media spend', source: 'Dentsu', href: 'https://www.dentsu.co.jp/en/news/release/2026/0305-011007.html' },
+          ],
+        },
+      },
+      {
+        h2: '2. Which advertising platforms should an overseas brand consider in Japan?',
+        gist: 'Choose by shopper intent and audience age. Search and marketplace ads reach people already looking; social, video and display ads introduce your brand to people who are not.',
+        body: [
+          'Japan has the global platforms you already know, plus LY Corporation’s LINE and Yahoo! JAPAN inventory and the ad systems inside Amazon Japan and Rakuten. Product names and features change, so confirm details on each platform’s official pages before you plan.',
+        ],
+        table: {
+          caption: 'Main online advertising options in Japan for overseas consumer brands',
+          head: ['Platform', 'Main placements', 'Best suited to', 'Notes for overseas brands'],
+          rows: [
+            ['Google Ads (Search, YouTube, Display)', 'Google search results, YouTube, Google Display Network', 'Capturing searches for your category or brand; YouTube video for discovery', 'Target Japan as the location and write ads in Japanese. Google’s Japan verification page says an authorized representative’s photo ID can be issued in any country.'],
+            ['LY Ads Search Ads (formerly Yahoo! JAPAN Ads Search Ads)', 'Yahoo! JAPAN search results', 'Reaching Yahoo! JAPAN search users with keyword ads', 'A separate platform and buy from Google Ads, even though Yahoo! JAPAN’s organic results use Google’s index.'],
+            ['LY Ads Display Ads (LINE + Yahoo! JAPAN display)', 'LINE app, Yahoo! JAPAN pages and partner sites', 'Broad reach and retargeting across LINE and Yahoo! JAPAN audiences', 'Formed in April 2026 by integrating LINE Ads and Yahoo! JAPAN Display Ads. Confirm account eligibility and billing for a company outside Japan.'],
+            ['Meta ads (Instagram, Facebook)', 'Instagram and Facebook feeds, Stories, Reels', 'Visual discovery for beauty, fashion, lifestyle and D2C products', 'Instagram was used by 54.8% of people aged 13–79 and 82.6% of people in their 20s (MIC, FY2025 survey).'],
+            ['TikTok ads', 'TikTok in-feed and other video placements', 'Short-form video discovery, especially younger audiences', 'TikTok was used by 36.7% of people overall, 67.9% of teens and 61.5% of people in their 20s (MIC, FY2025 survey).'],
+            ['Amazon Sponsored Products / Sponsored Brands', 'Amazon.co.jp search results and product detail pages', 'Shoppers comparing products inside Amazon', 'Self-service, cost-per-click ads for sellers and vendors on Amazon.'],
+            ['Rakuten RPP (search-linked ads)', 'Rakuten Ichiba search results and other Rakuten placements', 'Rakuten Ichiba shoppers', 'Cost-per-click; products registered in the store’s RMS are selected automatically. For stores on Rakuten Ichiba.'],
+          ],
+        },
+      },
+      {
+        h2: '3. What changed in 2026: LINE Ads and Yahoo! JAPAN Ads became LY Ads',
+        gist: 'Since April 2026, LINE and Yahoo! JAPAN display advertising is sold through one platform, LY Ads. Plan LINE and Yahoo! JAPAN reach together, not as two separate buys.',
+        body: [
+          'In September 2025, LY Corporation announced it would integrate LINE Ads and Yahoo! JAPAN Display Ads into “LY Ads Display Ads” and rename Yahoo! JAPAN Ads to “LY Ads.” LY Ads Display Ads started in April 2026, and LINE Ads delivery to Japan ended on October 26, 2026.',
+          'This matters for planning. LY Corporation’s November 2026 media guide reports about 100 million monthly active LINE users (as of June 30, 2026) and says LINE and Yahoo! JAPAN together cover more than 80% of Japan’s population. LINE is mainly a messaging app, but its ad inventory is now bought through LY Ads Display Ads.',
+          'Search is separate: Yahoo! JAPAN’s organic results come from Google’s index, but LY Ads Search Ads are a separate platform from Google Ads. Decide whether a LY Ads search account is worth running alongside Google Ads.',
+        ],
+        callout: {
+          kind: 'caution',
+          title: 'Check older guides and proposals',
+          text: 'A media plan or agency proposal written before 2026 may still list “LINE Ads” and “Yahoo! Display Ads” as separate products. Ask how the plan maps to LY Ads Display Ads today, and who will own the account.',
+        },
+      },
+      {
+        h2: '4. How do Japanese platform audiences differ by age?',
+        gist: 'Start from your buyer’s age. LINE and YouTube reach most age groups, Instagram is strongest in the 20s and 30s, and TikTok is strongest among teens and people in their 20s.',
+        body: [
+          'The Ministry of Internal Affairs and Communications (MIC) FY2025 survey (published June 2026, 1,800 respondents) is a useful starting point for matching platforms to audiences.',
+        ],
+        table: {
+          caption: 'Usage rate of major social media and video services in Japan, FY2025 (MIC)',
+          head: ['Service', 'All ages', 'Teens', '20s', '30s', '40s', '60s'],
+          rows: [
+            ['LINE', '92.9%', '96.4%', '97.7%', '97.9%', '96.6%', '92.0%'],
+            ['YouTube', '81.5%', '95.0%', '96.3%', '94.0%', '91.6%', '72.6%'],
+            ['Instagram', '54.8%', '69.3%', '82.6%', '76.6%', '67.1%', '36.1%'],
+            ['X (Twitter)', '44.7%', '56.4%', '73.4%', '67.7%', '57.0%', '24.8%'],
+            ['TikTok', '36.7%', '67.9%', '61.5%', '44.7%', '42.6%', '21.2%'],
+            ['Facebook', '27.0%', '14.3%', '23.4%', '37.4%', '38.9%', '22.6%'],
+          ],
+        },
+        callout: {
+          kind: 'tip',
+          title: 'Usage is not the same as ad performance',
+          text: 'A high usage rate shows where people spend time, not where your ads will sell. Use the table to shortlist platforms, then let a small test with Japanese creative decide where budget goes.',
+        },
+      },
+      {
+        h2: '5. What should you prepare before spending on ads in Japan?',
+        gist: 'Prepare the Japanese landing page, claims, tracking and account ownership before launch. Paid traffic sent to a page that Japanese shoppers do not trust is expensive to waste.',
+        body: [
+          'Japanese shoppers often compare prices, read reviews and check who the seller is before buying from an unfamiliar brand. If the landing page is a direct translation, lacks Japanese reviews or hides shipping and returns information, more ad spend rarely fixes it. See [localizing your brand for Japan](/en/faise-japan/guide/localize-brand-japan) for the page basics.',
+          'Account ownership is easy to overlook. Ask any partner to set up ad accounts, pixels and analytics under your company’s ownership, with your team as admin, so you keep your data if you change partners.',
+        ],
+        image: {
+          src: '/images/guide/en/online-advertising-japan-overseas-brands/smartphone-shopping-app.jpg',
+          alt: 'Close-up of hands holding a smartphone and browsing an online shopping app with product listings',
+          caption: 'Paid clicks end on a product page or marketplace listing. Check that the Japanese page answers price, reviews, shipping and returns before you scale spend.',
+          width: 1600,
+          height: 1067,
+          creditText: 'Photo: V H / Pexels',
+          creditUrl: 'https://www.pexels.com/photo/close-up-of-online-shopping-on-a-smartphone-35765454/',
+          licenseUrl: 'https://www.pexels.com/license/',
+        },
+        checklist: {
+          title: 'Pre-launch checklist for paid ads in Japan',
+          items: [
+            'Is the landing page or marketplace listing written in natural Japanese, with price, shipping, delivery time and returns easy to find?',
+            'Are product claims checked against Japanese rules for your category (for example, cosmetics claims)?',
+            'Are ad accounts, pixels and analytics owned by your company, with your team as admin?',
+            'Is conversion tracking set up for purchases, not only clicks, including marketplace sales where measurable?',
+            'Do you know which Japanese sales events (for example, marketplace sales periods) fall inside your test window?',
+            'Is there a plan for Japanese customer questions that ads will generate?',
+          ],
+        },
+      },
+      {
+        h2: '6. How should you run a first paid test in Japan? A 90-day plan',
+        gist: 'Use the first month to prepare, the second to test a small number of platforms and creatives, and the third to move budget to what produces orders.',
+        body: [
+          'A first test should answer three questions: which message Japanese buyers respond to, which platform brings orders at an acceptable cost, and whether the page converts. Keep the variables few so results are readable.',
+        ],
+        steps: [
+          { title: 'Days 1–30: Prepare', text: 'Fix the Japanese page, check claims, set up tracking, open accounts in your company’s name, and write Japanese ad copy and short video concepts.' },
+          { title: 'Days 31–60: Test small', text: 'Run one demand-capture channel (search or marketplace ads) and one discovery channel (Meta, TikTok, YouTube or LY Ads display), each with a few creative variations.' },
+          { title: 'Days 61–90: Keep what sells', text: 'Compare cost per order and conversion rate by platform and creative, move budget to the winners, and plan the next creative batch.' },
+        ],
+        flow: {
+          caption: 'From first click to repeat purchase',
+          items: [
+            { title: 'Ad', text: 'Japanese creative matched to the platform' },
+            { title: 'Page or listing', text: 'Localized page with reviews and clear terms' },
+            { title: 'Purchase', text: 'Tracked as an order, not just a click' },
+            { title: 'Retention', text: 'LINE, email or marketplace follow-up' },
+          ],
+        },
+        image: {
+          src: '/images/guide/en/online-advertising-japan-overseas-brands/laptop-performance-charts.jpg',
+          alt: 'Laptop on a desk showing financial-style charts and graphs, with printed charts and a notebook beside it',
+          caption: 'Review a Japan ad test by cost per order and conversion rate for each platform and creative, not by clicks alone.',
+          width: 1600,
+          height: 1067,
+          creditText: 'Photo: Tima Miroshnichenko / Pexels',
+          creditUrl: 'https://www.pexels.com/photo/graph-displayed-on-laptop-screen-7567486/',
+          licenseUrl: 'https://www.pexels.com/license/',
+        },
+      },
+      {
+        h2: '7. Marketplace ads: Amazon Japan and Rakuten',
+        gist: 'If you sell on Amazon Japan or Rakuten Ichiba, marketplace ads reach shoppers who are already comparing products, and they work best with strong Japanese listings.',
+        body: [
+          'Amazon describes Sponsored Products as self-service, cost-per-click ads for individual listings in search results and on product detail pages, and recommends them as a starting point for new advertisers. Sponsored Brands ads can show a custom headline, brand logo and several products.',
+          'On Rakuten Ichiba, the search-linked ad product RPP is cost-per-click and for stores on the marketplace. Rakuten says products registered in the store’s RMS are selected automatically and shown in search results and other placements, without separate creative submission.',
+          'Marketplace ads amplify a listing; they do not replace it. Titles, images, reviews and price still decide whether a click becomes an order. See [selling on Amazon Japan](/en/faise-japan/guide/sell-on-amazon-japan), [selling on Rakuten Ichiba](/en/faise-japan/guide/sell-on-rakuten-japan) and [Amazon Japan vs Rakuten](/en/faise-japan/guide/amazon-japan-vs-rakuten-for-overseas-brands).',
+        ],
+      },
+      {
+        h2: '8. Which Japanese advertising rules should overseas brands check?',
+        gist: 'Two rules come up often: hidden advertising must be labeled, and cosmetics claims are limited. Check claims before creative production, not after ads are rejected.',
+        body: [
+          'Since October 1, 2023, stealth marketing has violated Japan’s Act against Unjustifiable Premiums and Misleading Representations. The Consumer Affairs Agency explains that the rule targets the advertiser, including ads it asks influencers to post, when consumers cannot tell the content is advertising. If you boost creator content as paid ads, make the relationship clear. See our guide to [influencer disclosure rules in Japan](/en/faise-japan/guide/influencer-disclosure-rules-japan).',
+          'For beauty and cosmetics, claims allowed in your home market may need rewriting for Japan. See [launching a beauty or skincare brand in Japan](/en/faise-japan/guide/launch-beauty-brand-japan). This is general information, not legal advice; confirm with platform ad review rules and a qualified specialist.',
+        ],
+        callout: {
+          kind: 'point',
+          title: 'Creative is part of compliance',
+          text: 'Ad review, claims and disclosure labels are easier to handle when Japanese copy is written for Japan from the start, rather than translated from a global campaign at the end.',
+        },
+      },
+      {
+        h2: '9. Should you run Japan ads in-house or with a local partner?',
+        gist: 'In-house teams can run global platforms, but Japanese copy, creative and LY Ads or marketplace operations often need local knowledge. Choose based on who will produce and review Japanese creative every month.',
+        body: [
+          'Running ads is only part of the work. Someone has to write Japanese ad copy, produce vertical video, check claims, read results and brief the next creative batch. If your team cannot do that in Japanese, a local partner can fill the gap.',
+          'When comparing partners, ask who owns the accounts, how media spend and fees are separated, how often new creative is produced, and whether reports come in English. See [choosing a marketing agency in Japan](/en/faise-japan/guide/choose-marketing-agency-japan) for a broader checklist. Overseas agencies serving clients in Japan can also use a [white-label Japan execution partner](/en/agency-partners).',
+        ],
+        table: {
+          caption: 'Questions to ask before appointing a Japan paid media partner',
+          head: ['Question', 'Why it matters'],
+          rows: [
+            ['Will ad accounts and pixels be in our company’s name?', 'Keeps data and history if you change partners'],
+            ['Is media spend billed separately from the management fee?', 'Shows what goes to the platforms and what goes to the partner'],
+            ['Who writes and produces Japanese creative, and how often?', 'Creative refresh drives social and video performance'],
+            ['How are claims and disclosure checked before launch?', 'Reduces rejected ads and compliance risk'],
+            ['Which metrics will reports show, and in which language?', 'Lets headquarters judge cost per order, not just clicks'],
+          ],
+        },
+      },
+      {
+        h2: '10. How Faise Japan supports paid media for overseas brands',
+        gist: 'Faise Japan is a Tokyo-based marketing partner for overseas consumer brands, covering ad creative, paid media, localization, creators and e-commerce.',
+        body: [
+          'Faise Japan makes ad creatives for Japanese buyers in-house and runs Meta, Google and TikTok campaigns in Japan, within the agreed channel scope. Our [paid media and creative service](/en/faise-japan/services/japan-ads-management) includes short-form video, still ads and creator content reused as ads. Media spend is separate from our fee.',
+          'For a portable power station brand from mainland China, [creator-led ads brought CPA down by 28%](/en/faise-japan/case-studies/power-station) compared with the brand’s previous ads. For [Luxora](/en/faise-japan/case-studies/luxora), a Japanese online beauty store, work on the purchase flow, messaging, advertising and retention helped conversion rise from 0.65% to 3.03%.',
+          'Paid media usually works together with [Japanese localization](/en/faise-japan/services/japanese-localization), [social media marketing](/en/faise-japan/services/social-media-marketing-japan) and [Amazon Japan and Rakuten marketing](/en/faise-japan/services/amazon-japan-rakuten). More results are on our [case studies page](/en/faise-japan/case-studies).',
+        ],
+        callout: {
+          kind: 'tip',
+          title: 'Want a second opinion on your Japan ad plan?',
+          text: 'Share your current ads, landing page and target customer, and our Tokyo team will suggest which platforms and creative to test first. [Book a free consultation with Faise Japan](https://www.faise-inc.com/en/faise-japan#book).',
+        },
+      },
+      {
+        h2: 'Sources & photo credits',
+        body: [
+          'Figures and platform facts in this guide come from the following primary and official sources (checked December 27, 2026). Platform names, features and account rules change; confirm current details on each platform’s official pages.',
+          'Dentsu Inc. (March 5, 2026): [2025 Advertising Expenditures in Japan: Detailed Analysis of Expenditures on Internet Advertising Media](https://www.dentsu.co.jp/en/news/release/2026/0305-011007.html)',
+          'Ministry of Internal Affairs and Communications, Institute for Information and Communications Policy (June 2026): [FY2025 Survey on Usage Time of Information and Communications Media and Information Behavior (Japanese)](https://www.soumu.go.jp/main_content/001079141.pdf), Table 5-1-1',
+          'LY Corporation (September 25, 2025): [Integration of ad platforms](https://global-marketing.yahoo-net.jp/information/20250925)',
+          'LY Corporation (October 26, 2026): [Notice on completion of LINE Ads delivery suspension (Japanese)](https://www.lycbiz.com/jp/news/line-ads/20261026/)',
+          'LY Corporation (updated November 16, 2026): [LY Corporation Media Guide (English PDF)](https://www.lycbiz.com/sites/default/files/media/jp/download/LY_Corporation_MediaGuide_EN.pdf)',
+          'Google: [Document requirements for advertiser verification – Japan](https://support.google.com/adspolicy/answer/9872280?hl=en&co=GENIE.CountryCode%3DJP)',
+          'Amazon Ads: [Getting started with sponsored ads (Japanese)](https://advertising.amazon.com/ja-jp/library/guides/getting-started-with-sponsored-ads)',
+          'Rakuten: [Search-linked ads (RPP) (Japanese)](https://maker-showroom.rakuten.co.jp/solution/service/search/)',
+          'Consumer Affairs Agency: [Stealth marketing becomes a violation of the Act against Unjustifiable Premiums and Misleading Representations from October 1, 2023 (Japanese)](https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing/)',
+          'Photos (all Pexels, free to use under the [Pexels license](https://www.pexels.com/license/); no AI-generated images): Thumbnail by [Acres of Film / Pexels](https://www.pexels.com/photo/vibrant-night-traffic-on-tokyo-streets-31373154/) (cropped to 16:9); Body 1 by [V H / Pexels](https://www.pexels.com/photo/close-up-of-online-shopping-on-a-smartphone-35765454/); Body 2 by [Tima Miroshnichenko / Pexels](https://www.pexels.com/photo/graph-displayed-on-laptop-screen-7567486/).',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What is the best way to advertise online in Japan as an overseas brand?',
+        a: 'There is no single best platform. A common approach is to fix the Japanese landing page first, then combine one demand-capture channel (Google or LY Ads search, or Amazon/Rakuten marketplace ads) with one discovery channel (Meta, TikTok, YouTube or LY Ads display), and move budget to whatever produces orders at an acceptable cost.',
+      },
+      {
+        q: 'Can I still run LINE Ads in Japan?',
+        a: 'LINE Ads and Yahoo! JAPAN Display Ads were integrated into LY Ads Display Ads in April 2026, and LINE Ads delivery ended on October 26, 2026. LINE ad placements are now bought through LY Ads Display Ads.',
+      },
+      {
+        q: 'Do I need separate ads for Google and Yahoo! JAPAN?',
+        a: 'Yahoo! JAPAN’s organic results use Google’s index, but LY Ads Search Ads are a separate advertising platform from Google Ads. If Yahoo! JAPAN search users matter for your category, consider testing LY Ads search alongside Google Ads.',
+      },
+      {
+        q: 'Can an overseas company open ad accounts in Japan?',
+        a: 'Google’s Japan advertiser verification page says an authorized representative’s government-issued photo ID can be issued in any country. For LY Ads and other platforms, confirm eligibility, billing and invoicing for a company outside Japan, or work through a Japan-based partner. Keep accounts in your company’s name.',
+      },
+      {
+        q: 'How much does online advertising cost in Japan?',
+        a: 'Costs depend on the platform, category, competition and creative. Instead of relying on generic benchmarks, set a test budget, track cost per order by platform and creative, and compare proposals that separate media spend, management fees and creative production.',
+      },
+      {
+        q: 'Do influencer posts used as ads need labels in Japan?',
+        a: 'If content is advertising and consumers cannot tell, it can fall under Japan’s stealth marketing rule, which has applied since October 1, 2023 and targets the advertiser. Make paid relationships clear when boosting creator content. This is general information, not legal advice.',
+      },
+    ],
+  },
+  {
+    slug: 'pop-mart-japan-success-case',
+    goal: 'cases',
+    title: 'How POP MART Won in Japan: Lessons for Overseas Brands',
+    h1: 'How POP MART won in Japan: LABUBU, Japan-only products, and a step-by-step retail rollout',
+    description:
+      'How POP MART, the China-born art toy brand behind LABUBU, grew in Japan from an online store and a limited-time shop in 2020 to its first permanent store in Harajuku in 2022 and stores across Japan by 2026. Five lessons for overseas brands, based on public sources.',
+    lead: 'If you have walked through Harajuku, Shibuya or a Japanese airport recently, you have probably seen LABUBU, the pointy-eared character from the China-born art toy brand POP MART, clipped to someone’s bag. POP MART did not open with a flagship store. It started in Japan in 2020 with an online store, a limited-time shop and a Japan-only product, and opened its first permanent Japanese store almost two years later. This case study traces that path through public press releases and turns it into lessons you can reuse.',
+    note: 'Faise Inc. has no relationship, involvement, or affiliation with POP MART or POP MART JAPAN Co., Ltd.',
+    summary: [
+      'POP MART JAPAN was founded in **July 2020**, and sales in Japan began on **August 7, 2020** through the official online store and a limited-time shop at Shibuya Loft.',
+      'The first permanent store in Japan, **POP MART Harajuku**, opened on **July 16, 2022**, after about two years of pop-ups and ROBO SHOP vending machines.',
+      'From public sources, five patterns stand out: **Japan-only products**, a **staged channel rollout**, **stores and pop-ups designed as experiences**, **several characters rather than one**, and **official social accounts as the place for release news**.',
+    ],
+    summaryVariant: 'cards',
+    closing: {
+      title: 'Key takeaways',
+      items: [
+        'Give Japanese shoppers a Japan-only reason to buy — POP MART launched in Japan with “LABUBU Maneki-neko”, its first Japan-exclusive product, and kept releasing Japan-only designs and collaborations.',
+        'Stage your channels before committing to a flagship — Online store and limited-time shop (2020), vending machines and pop-ups (2021), then the first permanent store in Harajuku (2022).',
+        'Make stores and pop-ups worth a visit — Character-themed displays, photo spots, artist signing events and an exhibition gave fans reasons to come beyond buying.',
+        'Use the hero character as a doorway, not the whole brand — POP MART says its Osaka LUCUA SOUTH store uses LABUBU so that visitors also discover its many other characters.',
+        'Tell fans where to find release and entry news — Limited-edition purchase details and lottery-based entry rules were announced through official social accounts and, later, the official LINE account.',
+      ],
+    },
+    published: '2026-12-28',
+    updated: '2026-12-28',
+    cover: { type: 'typographic' },
+    thumbnail: {
+      src: '/images/guide/en/thumbs/pop-mart-japan-success-case.jpg',
+      alt: 'POP MART store in an airport terminal, with illuminated POP MART signs, character displays and a ROBO SHOP vending machine beside the entrance',
+      credit: 'Photo: Bahnfrend / Wikimedia Commons (CC BY-SA 4.0)',
+      sourceLabel: 'Wikimedia Commons',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Pop_Mart_Sydney_Domestic_Airport_Store,_2026_(01).jpg',
+    },
+    sections: [
+      {
+        h2: '1. What is POP MART, and when did it enter Japan?',
+        gist: 'POP MART is a Beijing-based designer toy brand founded in 2010. Its Japanese subsidiary was set up in July 2020, and sales in Japan started on August 7, 2020.',
+        body: [
+          '**POP MART is a designer toy and collectible figure brand based in Beijing, China, founded in 2010.** Its Japanese press releases describe it as working with artists, mainly from Asia, to create collectible items built around trading figures. Characters such as MOLLY, created with Hong Kong designer Kenny Wong, are among those the company highlights.',
+          'Much of the range comes as a **blind box** (ブラインドボックス): a sealed box whose contents are unknown until you open it. POP MART JAPAN describes the format as part of the fun of collecting, similar to Japan’s capsule toy machines (gacha).',
+          'LABUBU (ラブブ) is the character most overseas readers will recognize. The 2020 launch release calls LABUBU a character from picture books by the designer Kasing Lung. A December 2024 release describes LABUBU as a group of elves within the IP (intellectual property, meaning the character franchise) called THE MONSTERS.',
+          'POP MART JAPAN Co., Ltd. was established in July 2020 as a joint venture between Milestone Inc. and Beijing Pop Mart Cultural & Creative Corp., Ltd., according to the July 31, 2020 release. The company’s corporate overview gives the founding date as July 1, 2020. On August 7, 2020, the official Japanese online store opened, together with a limited-time shop, “POP MART@Shibuya Loft”, which ran until August 24.',
+        ],
+        facts: {
+          caption: 'POP MART in Japan: key facts from public sources',
+          items: [
+            { value: '2010', label: 'POP MART founded in Beijing, China', source: 'POP MART JAPAN press release (July 2022)', href: 'https://prtimes.jp/main/html/rd/p/000000007.000062707.html' },
+            { value: 'July 1, 2020', label: 'POP MART JAPAN Co., Ltd. established', source: 'POP MART corporate overview', href: 'https://www.popmart.com/jp/help/corporate-overview' },
+            { value: 'Aug 7, 2020', label: 'Official Japan online store and limited-time shop at Shibuya Loft open', source: 'POP MART JAPAN press release (July 2020)', href: 'https://prtimes.jp/main/html/rd/p/000000001.000062707.html' },
+            { value: 'July 16, 2022', label: 'First permanent store in Japan, POP MART Harajuku, opens', source: 'POP MART JAPAN press release (July 2022)', href: 'https://prtimes.jp/main/html/rd/p/000000007.000062707.html' },
+          ],
+        },
+      },
+      {
+        h2: '2. How did POP MART roll out in Japan? A timeline from 2020 to 2026',
+        gist: 'Public releases show a sequence: online and limited-time retail first, then vending machines and pop-ups, then a permanent Harajuku store, then stores in other cities, an airport and regional shopping centers.',
+        body: [
+          '**POP MART began selling in Japan without a permanent store.** For overseas brands planning [how to enter the Japanese market](/en/faise-japan/guide/japan-market-entry), the order of channels is a useful part of this case.',
+          'In 2021, POP MART JAPAN added ROBO SHOP vending machines and pop-up stores, including a ROBO SHOP at DiverCity Tokyo Plaza in Odaiba (April) and pop-ups at Shibuya PARCO and MAGNET by SHIBUYA109 (October). An October 2021 release said the company would keep actively rolling out pop-up stores and ROBO SHOP machines.',
+          'On July 16, 2022, POP MART opened “POP MART Harajuku”, which it called its first store in Japan (日本一号店) and described as its full-scale entry into Japan. The store used designs inspired by Harajuku, included booths themed on MOLLY and SKULLPANDA, and carried about 200 products. To mark the opening, limited items, including products not yet released in China, were released over three consecutive weeks.',
+        ],
+        steps: [
+          { title: 'July–August 2020: Online store and a limited-time shop', text: 'POP MART JAPAN is founded. On August 7, the official Japan online store and “POP MART@Shibuya Loft” (until August 24) open, with the Japan-only “LABUBU Maneki-neko”.' },
+          { title: '2021: Vending machines and pop-ups', text: 'ROBO SHOP vending machines in Odaiba and elsewhere, and pop-up stores in Shibuya. The company says it will keep expanding both formats.' },
+          { title: 'July 16, 2022: First permanent store in Harajuku', text: 'POP MART Harajuku opens with about 200 products and limited items released over three weeks.' },
+          { title: '2024: Osaka and character-led events', text: 'Stores open at Daimaru Umeda (October) and DiverCity Tokyo Plaza (November). A Japan-only “YUKI Japanese-style” series is released, and LABUBU is selected for the Yahoo! Search Awards 2024 in the “next breakout product” category.' },
+          { title: '2025: Airport, street store and character pop-ups', text: 'Stores open at Aeon LakeTown mori (May) and Narita Airport Terminal 2 (June), the brand’s first airport store in Japan. “LABUBU MINI MARKET”, described as Japan’s first LABUBU specialty store, opens as a pop-up at Tokyo Solamachi (July), and a street-level store opens in Osaka Namba (September).' },
+          { title: '2026: Regional cities and exhibitions', text: 'Stores open in Fukuoka (January), Naha, Okinawa (July) and Hiroshima (August). “THE MONSTERS 10th Anniversary Exhibition Tokyo” runs at Azabudai Hills from June 11. More stores follow in Ikebukuro, Urasoe (Okinawa) and Osaka’s LUCUA SOUTH later in 2026.' },
+        ],
+        image: {
+          src: '/images/guide/en/pop-mart-japan-success-case/pop-mart-storefront.jpg',
+          alt: 'POP MART storefront with a large character statue seated outside the entrance and POP MART signage above the windows',
+          caption: 'A POP MART storefront with a large character figure outside. The photo shows a store in Zhenjiang, China, not a store in Japan.',
+          width: 1600,
+          height: 1200,
+          creditText: 'Photo: Zhou Guanhuai / Wikimedia Commons (CC0, resized)',
+          creditUrl: 'https://commons.wikimedia.org/wiki/File:Pop_Mart_Store.jpg',
+          licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/deed.en',
+        },
+      },
+      {
+        h2: '3. Why did POP MART catch on in Japan? Five patterns in the public record',
+        gist: 'POP MART has not published a single official explanation of its Japan growth. Reading its releases in order, five recurring choices stand out.',
+        body: [
+          '**The public record points to Japan-only products, a staged rollout, experiential retail, a portfolio of characters, and clear official channels for news.** These are our reading of the releases, not statements by POP MART about why it succeeded.',
+        ],
+        quote: 'From August 7 (Friday), we will release POP MART’s first Japan-exclusive product on the official Japan online store and at “POP MART@Shibuya Loft”. (POP MART JAPAN press release, July 31, 2020; our translation)',
+      },
+      {
+        h2: '4. Lesson 1: Launch with a Japan-only product',
+        gist: 'POP MART’s first day of sales in Japan included its first Japan-exclusive product, and Japan-only releases continued in later years.',
+        body: [
+          'The product was “LABUBU Maneki-neko”, a LABUBU designed around the maneki-neko, the beckoning cat that Japanese shops display as a good-luck charm. A brand new to Japan chose a familiar Japanese symbol for its first local exclusive.',
+          'Japan-focused releases continued. In August 2024, POP MART released the “YUKI Japanese-style series”, a blind box series in which the character YUKI takes the form of Japanese motifs such as konpeito sugar candies, wind chimes, daruma dolls and Mount Fuji. In November 2025, Japan-exclusive collaboration items between SKULLPANDA and the Japanese music group XG were sold first at a pop-up at Shibuya TSUTAYA.',
+          'For your own brand, a Japan-only color, design, bundle or collaboration gives Japanese shoppers a reason to buy locally rather than through overseas resellers. It also gives local media and creators something new to talk about. This is part of [localizing a brand for Japan](/en/faise-japan/guide/localize-brand-japan), not only translating packaging.',
+        ],
+        callout: {
+          kind: 'point',
+          title: 'The point',
+          text: 'A Japan-only product signals that the brand made something for Japanese customers. Ask what local motif, partner or format could make your product feel made for Japan.',
+        },
+      },
+      {
+        h2: '5. Lesson 2: Stage your channels before opening a flagship',
+        gist: 'POP MART spent about two years selling through an online store, limited-time shops, pop-ups and vending machines before opening its first permanent store in Japan.',
+        body: [
+          'A permanent store is a large fixed commitment. POP MART’s releases show a lighter sequence first: the online store and a limited-time shop at Shibuya Loft (August 7–24) in 2020, then ROBO SHOP vending machines and pop-up stores in busy shopping areas in 2021. Only in 2022 did the permanent Harajuku store open.',
+          'After Harajuku, stores spread to Osaka (2024–2025), Narita Airport Terminal 2 (June 2025, described as its first airport store in Japan), Fukuoka (January 2026), Okinawa (July 2026) and Hiroshima (August 2026).',
+          'Your channels will differ, but the logic carries over. Many overseas consumer brands can test demand through their own online store, marketplaces or a short pop-up before committing to long retail leases. Our guide to [Japan e-commerce channels](/en/faise-japan/guide/japan-ecommerce-channels-comparison) compares the main online options.',
+        ],
+        flow: {
+          caption: 'POP MART’s channel sequence in Japan, as shown in public releases',
+          items: [
+            { title: 'Online store + limited-time shop', text: 'August 2020, Shibuya Loft' },
+            { title: 'Vending machines + pop-ups', text: '2021, Odaiba, Shibuya and others' },
+            { title: 'First permanent store', text: 'July 2022, Harajuku' },
+            { title: 'Other cities and an airport', text: '2024–2026, Osaka, Narita, Fukuoka, Okinawa, Hiroshima' },
+          ],
+        },
+        image: {
+          src: '/images/guide/en/pop-mart-japan-success-case/roboshop-vending-machine.jpg',
+          alt: 'Yellow POP MART ROBO SHOP vending machine stocked with boxed figures, standing in a shopping mall corridor',
+          caption: 'A POP MART ROBO SHOP vending machine. POP MART JAPAN used ROBO SHOP machines as one of its early sales points in Japan. The photo shows a machine in Cerritos, California, not in Japan.',
+          width: 1600,
+          height: 1600,
+          creditText: 'Photo: Thelabubucollector / Wikimedia Commons (CC BY 4.0, resized)',
+          creditUrl: 'https://commons.wikimedia.org/wiki/File:Pop_Mart_Vending_Machine_in_Cerritos,_California.jpg',
+          licenseUrl: 'https://creativecommons.org/licenses/by/4.0',
+        },
+      },
+      {
+        h2: '6. Lesson 3: Make stores and pop-ups places to experience',
+        gist: 'POP MART’s Japanese stores and events repeatedly offered displays, photo spots, artist appearances and exhibitions, not only shelves of products.',
+        body: [
+          'The Harajuku store release described booths inspired by MOLLY and SKULLPANDA. In July 2025, the pop-up “LABUBU MINI MARKET” at Tokyo Solamachi, described as Japan’s first LABUBU specialty store, offered products and novelties available only there, plus a photo spot. In 2024, the designer of AZURA, TWO CLOUDS, visited Japan for a signing event at the AZURA pop-up shop in Shibuya PARCO.',
+          'In June 2026, “THE MONSTERS 10th Anniversary Exhibition Tokyo” opened at Azabudai Hills Gallery. It traced ten years of THE MONSTERS and Kasing Lung’s work, with an immersive area, original artwork and past figures.',
+          'For overseas brands, the lesson is to give people a reason to visit, photograph and share, even if your product is sold mainly online. A pop-up, a sampling event or a well-designed product page can play a similar role. [Social media marketing in Japan](/en/faise-japan/services/social-media-marketing-japan) works better when there is something visual to share.',
+        ],
+      },
+      {
+        h2: '7. Lesson 4: Let the hero character open the door to the rest of the range',
+        gist: 'LABUBU drew wide attention in Japan, while POP MART also promoted other characters and said it wants LABUBU visitors to discover its other IPs.',
+        body: [
+          'In December 2024, POP MART JAPAN announced that LABUBU had been selected for the Yahoo! Search Awards 2024 in the “next breakout product” category. The award is based on search terms whose average daily searches rose the most compared with the previous year. The same release said LABUBU’s popularity had accelerated through social media posts by well-known influencers.',
+          'POP MART did not rely on LABUBU alone in Japan. Releases in 2024 described AZURA as popular in Japan and YUKI as having a loyal following there. In September 2025, POP MART opened its first DIMOO pop-up shop in Japan, in Omotesando.',
+          'A November 2026 release for the Osaka LUCUA SOUTH store makes the approach explicit. The store’s main visual uses LABUBU, and the company says this is intended to lead customers who visit because of LABUBU to discover LABUBU and the many other IPs POP MART offers. The same store uses a SKULLPANDA display to show a more artistic side of designer toys.',
+        ],
+        callout: {
+          kind: 'tip',
+          title: 'How to read this',
+          text: 'A breakout product can bring people in, but a planned next step, such as another product line, series or character, helps turn that attention into a broader customer base. Decide in advance what you will introduce to shoppers who arrive for your hero product.',
+        },
+      },
+      {
+        h2: '8. Lesson 5: Tell fans where to find release and entry news',
+        gist: 'POP MART JAPAN repeatedly directed customers to its official social accounts, and later its official LINE account, for details on limited items, entry rules and campaigns.',
+        body: [
+          'The Harajuku opening release said that details on how to buy limited items and receive gifts would be posted on the official Instagram and Twitter (now X) accounts. Later store releases asked customers to check official social accounts for lottery-based entry restrictions.',
+          'For some pop-ups, entry was managed by advance lottery through the official LINE account. The November 2025 SKULLPANDA pop-up at Shibuya TSUTAYA, for example, required advance lottery entry, with the lottery page published on the official LINE account.',
+          'When products are limited or entry rules change, telling customers exactly where to look keeps them connected before they visit. If you work with influencers in Japan, make sure paid or gifted posts are clearly labeled as advertising under Japan’s stealth marketing rules; see our guide to [influencer disclosure rules in Japan](/en/faise-japan/guide/influencer-disclosure-rules-japan).',
+        ],
+      },
+      {
+        h2: '9. What can overseas brands reuse from POP MART’s Japan story?',
+        gist: 'Start by deciding what you will offer first in Japan, where people will find it, and what they will experience, then plan the next step.',
+        body: [
+          'Most overseas brands are not selling collectible toys, and few will open stores. The reusable part is the order of decisions: a local reason to buy, a low-commitment first channel, an experience worth sharing, a follow-up product, and a clear place for news.',
+          'Other overseas brands took different routes into Japan. Compare this case with [Gong cha](/en/faise-japan/guide/gong-cha-japan-success-case), which also opened its first Japanese store in Harajuku, and with [Blue Bottle Coffee](/en/faise-japan/guide/blue-bottle-coffee-japan-success-case). For broader context on channels, see [marketing in Japan](/en/faise-japan/guide/marketing-in-japan).',
+        ],
+        table: {
+          caption: 'Applying POP MART’s Japan patterns to your own brand',
+          head: ['Pattern', 'What POP MART did in Japan (public sources)', 'Question for your brand'],
+          rows: [
+            ['Japan-only products', '“LABUBU Maneki-neko” at launch; YUKI Japanese-style series; SKULLPANDA × XG Japan-exclusive items', 'What could we offer that is only, or first, available in Japan?'],
+            ['Channel sequence', 'Online store and limited-time shop, then vending machines and pop-ups, then Harajuku', 'What is our first sales channel, and what comes next?'],
+            ['Experiential retail', 'Character-themed booths, photo spots, signing events, an anniversary exhibition', 'Why would someone visit, photograph or share our brand?'],
+            ['Portfolio of characters', 'LABUBU alongside AZURA, YUKI, DIMOO and SKULLPANDA', 'What do we introduce after our hero product?'],
+            ['News channels', 'Release and entry details posted on official social accounts and LINE', 'Do customers know where to find our latest news?'],
+          ],
+        },
+        checklist: {
+          title: 'Checklist before your Japan launch',
+          items: [
+            'We can say in one sentence which product we will introduce first in Japan, and why.',
+            'We have considered a Japan-only or Japan-first product, design or collaboration.',
+            'We have chosen a first sales channel and the channel that follows it.',
+            'We have planned something to experience or share beyond the product itself.',
+            'We know which product or line we will introduce to customers who come for our hero product.',
+            'We have official accounts ready to publish release dates and purchase information.',
+            'If we work with influencers, paid or gifted posts will be labeled as advertising.',
+          ],
+        },
+        callout: {
+          kind: 'caution',
+          title: 'Do not copy the case directly',
+          text: 'POP MART sells a portfolio of characters through its own stores, pop-ups and vending machines. The same sequence or Japan-only products may not fit every category. Blind boxes hide the contents until opened, so describe the format factually rather than encouraging speculative buying. The number of POP MART stores in Japan could not be confirmed from public sources, so this article does not state one. Points described as our reading are interpretations, not reasons published by the brand.',
+        },
+      },
+      {
+        h2: '10. How Faise Japan can help overseas brands grow in Japan',
+        gist: 'Faise Japan is a Tokyo-based marketing and growth partner for overseas consumer brands. The brand keeps its products, inventory and sales channels, and Faise Japan runs the marketing.',
+        body: [
+          'Faise Inc. had no involvement in POP MART’s expansion in Japan. [Faise Japan](/en/faise-japan/services) works with overseas consumer brands, including beauty, gadgets, lifestyle and D2C companies, that want a local team to build demand in Japan.',
+          'Depending on your stage, support can include [Japan market entry strategy](/en/faise-japan/services/japan-market-entry-strategy), [Japanese localization](/en/faise-japan/services/japanese-localization), [influencer and creator campaigns](/en/faise-japan/influencer-marketing), [social media marketing](/en/faise-japan/services/social-media-marketing-japan), [paid ads management](/en/faise-japan/services/japan-ads-management), [PR and crowdfunding](/en/faise-japan/services/japan-pr-crowdfunding), and [Amazon Japan and Rakuten growth](/en/faise-japan/services/amazon-japan-rakuten). You can see examples of this work on our [case studies page](/en/faise-japan/case-studies), including [a portable power station creator campaign](/en/faise-japan/case-studies/power-station) and [Cyspera, a Swiss skincare brand](/en/faise-japan/case-studies/skincare-launch).',
+          'Faise Japan does not buy inventory or act as a distributor. If you already have a distributor or retail partner in Japan, we can support the marketing while sales stay with them.',
+        ],
+        table: {
+          caption: 'Where the POP MART lessons meet Faise Japan’s support',
+          head: ['Lesson from the case', 'How Faise Japan can help'],
+          rows: [
+            ['Japan-only reason to buy', 'Japan market research, positioning and localization of messaging for Japanese customers'],
+            ['Experience and buzz', 'Creator and influencer campaigns, social media content, PR and paid media'],
+            ['Channel sequence', 'E-commerce and marketplace marketing, and marketing support for retail expansion'],
+            ['Roles', 'The brand keeps its products, inventory and pricing; Faise Japan executes marketing in Japan'],
+          ],
+        },
+        callout: {
+          kind: 'tip',
+          title: 'Planning how your brand will launch, or grow, in Japan?',
+          text: 'If you are deciding which product to introduce first, which channels to use and how to make your brand worth sharing in Japan, [book a free consultation with our Tokyo-based team](https://www.faise-inc.com/en/faise-japan#book). Faise Japan can help you turn lessons like these into a practical launch and growth plan.',
+        },
+      },
+      {
+        h2: 'Sources & photo credits',
+        body: [
+          'This independent case study is based only on the public sources below, checked on December 28, 2026 (JST). Faise Inc. has no relationship, involvement, or affiliation with POP MART or POP MART JAPAN Co., Ltd. All trademarks belong to their respective owners.',
+          'POP MART JAPAN Co., Ltd. (July 31, 2020): [POP MART establishes its Japanese subsidiary; official Japan online store and “POP MART@Shibuya Loft” open August 7](https://prtimes.jp/main/html/rd/p/000000001.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (April 1, 2021): [Large ROBO SHOP vending machine arrives in Odaiba from April 10](https://prtimes.jp/main/html/rd/p/000000002.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (September 29, 2021): [Pop-up stores open in Shibuya on October 1 and 2; new ROBO SHOP location](https://prtimes.jp/main/html/rd/p/000000006.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (July 11, 2022): [First store in Japan, “POP MART Harajuku”, opens July 16, 2022](https://prtimes.jp/main/html/rd/p/000000007.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (July 10, 2024): [AZURA pop-up shop at Shibuya PARCO from July 19, with designer signing event](https://prtimes.jp/main/html/rd/p/000000012.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (August 20, 2024): [New “YUKI” release in a Japan-exclusive design](https://prtimes.jp/main/html/rd/p/000000013.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (October 8, 2024): [Umeda Daimaru store opens October 12](https://prtimes.jp/main/html/rd/p/000000014.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (November 5, 2024): [DiverCity store opens November 9](https://prtimes.jp/main/html/rd/p/000000015.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (December 11, 2024): [LABUBU selected for the Yahoo! Search Awards 2024, “next breakout product” category](https://prtimes.jp/main/html/rd/p/000000017.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (April 30, 2025): [Aeon LakeTown mori store opens May 3](https://prtimes.jp/main/html/rd/p/000000020.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (June 11, 2025): [Narita Airport Terminal 2 store opens June 28](https://prtimes.jp/main/html/rd/p/000000021.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (July 17, 2025): [Pop-up shop “LABUBU MINI MARKET” opens at Tokyo Solamachi on July 18](https://prtimes.jp/main/html/rd/p/000000022.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (September 4, 2025): [POP MART Osaka Namba store opens September 6](https://prtimes.jp/main/html/rd/p/000000023.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (September 17, 2025): [DIMOO “The Missing Day” pop-up shop opens in Omotesando on September 19](https://prtimes.jp/main/html/rd/p/000000024.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (November 10, 2025): [Japan-exclusive collaboration items with XG released first at a pop-up](https://prtimes.jp/main/html/rd/p/000000027.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (January 15, 2026): [Fukuoka PARCO store opens January 31](https://prtimes.jp/main/html/rd/p/000000032.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (May 11, 2026): [Exhibition tracing ten years of THE MONSTERS and Kasing Lung arrives in Tokyo on June 11](https://prtimes.jp/main/html/rd/p/000000035.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (July 10, 2026): [POP MART arrives in Okinawa](https://prtimes.jp/main/html/rd/p/000000038.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (August 7, 2026): [POP MART arrives in the Chugoku–Shikoku region, Hiroshima PARCO](https://prtimes.jp/main/html/rd/p/000000039.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (October 2, 2026): [POP MART Ikebukuro PARCO store reopens after relocation and expansion](https://prtimes.jp/main/html/rd/p/000000041.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (October 23, 2026): [New store at Urasoe Nishikaigan PARCO CITY, Okinawa](https://prtimes.jp/main/html/rd/p/000000042.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (October 30, 2026): [POP MART LUCUA SOUTH store opens in Osaka](https://prtimes.jp/main/html/rd/p/000000043.000062707.html) (PR TIMES, Japanese)',
+          'POP MART: [Corporate overview and legal notice (POP MART JAPAN Co., Ltd.)](https://www.popmart.com/jp/help/corporate-overview) (Japanese)',
+          'Photos (all Wikimedia Commons, free commercial licenses, no AI-generated images; none shows a store in Japan): Thumbnail by [Bahnfrend / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pop_Mart_Sydney_Domestic_Airport_Store,_2026_(01).jpg) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), resized; Sydney, Australia); Body 1 by [Zhou Guanhuai / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pop_Mart_Store.jpg) ([CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), resized; Zhenjiang, China); Body 2 by [Thelabubucollector / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pop_Mart_Vending_Machine_in_Cerritos,_California.jpg) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0), resized; Cerritos, California).',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Is POP MART a Japanese brand?',
+        a: 'No. POP MART is a Chinese brand. POP MART JAPAN’s press releases describe it as a designer toy brand based in Beijing, founded in 2010. Its Japanese subsidiary, POP MART JAPAN Co., Ltd., was established in July 2020.',
+      },
+      {
+        q: 'When did POP MART enter Japan?',
+        a: 'Sales in Japan began in 2020. On August 7, 2020, POP MART opened its official Japan online store and a limited-time shop at Shibuya Loft. Its first permanent store in Japan, POP MART Harajuku, opened on July 16, 2022.',
+      },
+      {
+        q: 'Why did POP MART and LABUBU become popular in Japan?',
+        a: 'POP MART has not published a single official explanation. From its public releases, recurring patterns include Japan-only products starting with “LABUBU Maneki-neko”, a staged rollout from online and temporary retail to permanent stores, experiential stores and pop-ups, several characters beyond LABUBU, and official social and LINE accounts for release news. In December 2024, LABUBU was selected for the Yahoo! Search Awards 2024 in the “next breakout product” category.',
+      },
+      {
+        q: 'What is LABUBU?',
+        a: 'LABUBU is a character sold by POP MART. The 2020 launch release describes LABUBU as a picture-book character by the designer Kasing Lung, and a 2024 release describes LABUBU as a group of elves within the IP called THE MONSTERS. In 2020, “LABUBU Maneki-neko” was released as POP MART’s first Japan-exclusive product.',
+      },
+      {
+        q: 'What is a blind box?',
+        a: 'A blind box is a sealed package whose contents are unknown until it is opened. POP MART JAPAN describes blind boxes as products where you cannot tell which character is inside until you open them, and as part of the fun of collecting.',
+      },
+      {
+        q: 'Was Faise Japan involved in POP MART’s expansion in Japan?',
+        a: 'No. Faise Inc. has no relationship, involvement, or affiliation with POP MART or POP MART JAPAN Co., Ltd. This article is an independent analysis based only on public sources. Overseas brands looking for Japan marketing support can book a consultation on the Faise Japan page.',
       },
     ],
   },
