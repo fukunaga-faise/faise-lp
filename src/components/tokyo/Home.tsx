@@ -163,7 +163,6 @@ function FounderSection() {
             </ul>
           </div>
           {founderVideo && <VideoPlayer video={founderVideo} event="founder_video_play" className="mt-8 aspect-video" />}
-          <p className="mt-4 max-w-[36em] text-[16px] leading-[1.5] text-mute">Haruto spent seven years growing up in the United States, then built his marketing career in Japan at Sony and Katana.</p>
           <div className="mt-6 flex flex-wrap items-center gap-x-7 gap-y-3">
             <Button id="founder_book" placement="founder" lpEvent="founder_book_call_click" tone="ink" arrow>{CTA.contact}</Button>
             <TextLink href={`${LP_PATH}/founder`} id="founder_profile" placement="founder">Founder profile</TextLink>
