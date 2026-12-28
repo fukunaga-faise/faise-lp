@@ -493,6 +493,7 @@ export const inquirySteps = [
 
 export const company = [
   { k: 'Company', v: 'Faise Inc. (株式会社Faise)' },
+  { k: 'Corporate Number (Japan)', v: '2010701048839' },
   { k: 'Brand', v: 'Faise Japan' },
   { k: 'Founded', v: 'December 2025' },
   { k: 'Address', v: '4-18-25 Oi, Shinagawa-ku, Tokyo 140-0014, Japan' },
