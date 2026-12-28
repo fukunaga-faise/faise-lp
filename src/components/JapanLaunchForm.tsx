@@ -81,7 +81,7 @@ export default function JapanLaunchForm({ lang }: { lang: Lang }) {
   )
 
   return (
-    <form ref={root} onSubmit={submit} onFocus={onStart} className="grid gap-4 rounded-sm bg-white p-5 shadow-[0_24px_60px_-36px_rgba(20,24,92,0.6)] sm:grid-cols-2 sm:p-8 md:p-10">
+    <form id="form-japan-launch" ref={root} onSubmit={submit} onFocus={onStart} className="grid gap-4 rounded-sm bg-white p-5 shadow-[0_24px_60px_-36px_rgba(20,24,92,0.6)] sm:grid-cols-2 sm:p-8 md:p-10">
       {text('name', 'text', true, undefined, 'name')}
       {text('company', 'text', true, undefined, 'organization')}
       {text('email', 'email', true, 'name@brand.com', 'email')}

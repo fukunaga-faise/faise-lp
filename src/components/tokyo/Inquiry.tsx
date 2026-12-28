@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
+import { scrollInquiryFormIntoView } from '@/lib/inquiry-scroll'
 import LeadForm, { InquirySteps, contactForm } from './LeadForm'
 
 // 最終セクションのご相談フォーム。#book・#scan・#video-review（旧リンク）のどれから来ても同じフォームが開く。
@@ -14,11 +15,23 @@ export default function Inquiry() {
     document.addEventListener('click', onClick)
     return () => document.removeEventListener('click', onClick)
   }, [])
+  useEffect(() => {
+    const go = () => {
+      // ハッシュ移動の直後はブラウザの着地を待ってから、スマホだけフォーム位置へ合わせる
+      window.setTimeout(scrollInquiryFormIntoView, 50)
+    }
+    go()
+    window.addEventListener('hashchange', go)
+    return () => window.removeEventListener('hashchange', go)
+  }, [])
 
   return (
     <div>
-      <h3 id="contact-form-title" className="t-h3 mb-5">Tell us about your brand</h3>
+      <h3 id="contact-form-title" className="t-h3 mb-5 scroll-mt-20">Tell us about your brand</h3>
       <InquirySteps className="mb-7" />
+      <p className="mb-6 text-[15px] leading-[1.55] text-mute">
+        Name and work email are enough. If Japan status, budget, or timing is still undecided, leave those blank. A short note about your brand helps if you have one.
+      </p>
       {plan && (
         <p className="mb-7 flex items-center justify-between gap-4 border-l-4 border-accent bg-white px-4 py-2 text-[15px]">
           <span>You’re asking about: <strong className="font-semibold">{plan}</strong></span>
