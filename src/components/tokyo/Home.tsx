@@ -166,6 +166,7 @@ function FounderSection() {
           <div className="mt-6 flex flex-wrap items-center gap-x-7 gap-y-3">
             <Button id="founder_book" placement="founder" lpEvent="founder_book_call_click" tone="ink" arrow>{CTA.contact}</Button>
             <TextLink href={`${LP_PATH}/founder`} id="founder_profile" placement="founder">Founder profile</TextLink>
+            <TextLink href={`${LP_PATH}/reviews`} id="founder_reviews" placement="founder">What you can verify</TextLink>
             <TextLink href={FOUNDER_LINKEDIN_URL} id="founder_linkedin" placement="founder">LinkedIn</TextLink>
           </div>
         </div>
@@ -385,7 +386,7 @@ export default function Home() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <Header />
+      <Header bookHref="#book" />
       <main id="main" className="bg-paper text-ink">
         <HeroSection />
         <ClientLogos />
@@ -400,7 +401,7 @@ export default function Home() {
         <FaqSection />
         <FinalCta />
       </main>
-      <Footer />
+      <Footer bookHref="#book" />
     </>
   )
 }

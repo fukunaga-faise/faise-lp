@@ -41,6 +41,21 @@ export default function DedicatedPageView({ page }: { page: DedicatedPage }) {
           </p>
         ))}
       </Block>
+      {page.mapping && (
+        <Block title="From the stall to the next step">
+          <ul className="border-t-2 border-ink">
+            {page.mapping.map((m) => (
+              <li key={m.symptom} className="border-b border-line py-5">
+                <p className="text-[18px] font-semibold leading-[1.35] text-ink">{m.symptom}</p>
+                <p className="mt-2 text-[16px] leading-[1.55] text-mute">{m.action}</p>
+                <Link href={m.href} className="mt-2 inline-block text-[16px] font-medium underline decoration-ink/35 underline-offset-4 hover:decoration-accent">
+                  {m.related}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </Block>
+      )}
       <Block title="Published results">
         <ul className="border-t-2 border-ink">
           {page.proofs.map((p) => (

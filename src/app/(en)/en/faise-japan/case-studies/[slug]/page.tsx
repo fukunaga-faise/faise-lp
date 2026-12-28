@@ -7,7 +7,7 @@ import SubPage, { Block, Lines, LinkRows, Steps, caseLinks, subPageMetadata } fr
 import { Button, TextLink, wrap } from '@/components/tokyo/ui'
 import Zoom from '@/components/tokyo/Zoom'
 import { caseDepth } from '@/lib/case-depth'
-import { BOOK_HREF, CASES_PATH, CTA, GUIDES_PATH, caseBySlug, casePath, cases, makuake, workItem, type CaseStudy } from '@/lib/faise-tokyo'
+import { BOOK_HREF, CASES_PATH, CTA, GUIDES_PATH, LP_PATH, caseBySlug, casePath, cases, makuake, workItem, type CaseStudy } from '@/lib/faise-tokyo'
 import type { PageMeta } from '@/lib/tokyo-pages'
 import { ORG_ID, SITE_URL } from '@/lib/site'
 import { situationPhotos } from '@/lib/tokyo-photos'
@@ -142,7 +142,7 @@ export default function Page({ params }: { params: { slug: string } }) {
           </TextLink>
         ))}
         <div className={c.role ? 'mt-10' : ''}>
-          <LinkRows items={c.services.map((s) => ({ title: s.label, body: 'How this service works', href: s.href }))} />
+          <LinkRows items={[...c.services.map((s) => ({ title: s.label, body: 'How this service works', href: s.href })), { title: 'What you can verify', body: 'Company registration, our founder and named results.', href: `${LP_PATH}/reviews` }]} />
         </div>
       </Block>
       <Block title="Read next">

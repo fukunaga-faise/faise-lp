@@ -24,7 +24,7 @@ const jsonLd = {
       '@type': ['Organization', 'ProfessionalService'],
       '@id': ORG_ID,
       name: '株式会社Faise',
-      alternateName: 'Faise Inc.',
+      alternateName: ['Faise Inc.', 'Faise Japan'],
       url: SITE_URL,
       logo: `${SITE_URL}/logo-mark.png`,
       email: CONTACT_EMAIL,

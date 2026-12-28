@@ -2,7 +2,7 @@ import Image from 'next/image'
 import SubPage, { Block, LinkRows, Stats, Steps, subPageMetadata } from '@/components/tokyo/SubPage'
 import { TextLink, wrap } from '@/components/tokyo/ui'
 import VideoPlayer from '@/components/tokyo/VideoPlayer'
-import { IMG, founder, founderExperience, founderVideo } from '@/lib/faise-tokyo'
+import { IMG, casePath, founder, founderExperience, founderVideo } from '@/lib/faise-tokyo'
 import { pages } from '@/lib/tokyo-pages'
 import { COMPANY_LINKEDIN_URL, FOUNDER_ID, FOUNDER_LINKEDIN_URL, ORG_ID, PRTIMES_COMPANY_URL, SITE_URL } from '@/lib/site'
 
@@ -43,9 +43,25 @@ export default function Page() {
         <div className="mt-9">
           <Stats items={founderExperience.stats} />
         </div>
-        <p className="mt-8 text-mute">{founderExperience.media}</p>
+        <p className="mt-8 text-mute">
+          Covered by{' '}
+          <a href="https://www.bloomberg.com/news/features/2024-05-23/review-new-immersive-fort-tokyo-theme-park-makes-you-star-of-the-show" target="_blank" rel="noopener" className="underline decoration-ink/35 underline-offset-4 hover:text-accent-deep hover:decoration-accent">
+            Bloomberg
+          </a>
+          , South China Morning Post and The Japan Times.
+        </p>
       </Block>
-      <Block title="Where to find us" tint>
+      <Block title="Faise Japan results" tint>
+        <p className="mb-8 max-w-[40em] text-mute">These are Faise client results. The Immersive Fort Tokyo figures above are from Haruto’s work at Katana, not Faise client results.</p>
+        <LinkRows
+          items={[
+            { title: 'Cyspera', body: '10,000+ skincare units sold in Japan within six months.', href: casePath('skincare-launch') },
+            { title: 'Luxora', body: 'Monthly e-commerce revenue from ¥3M to ¥30M in 12 months.', href: casePath('luxora') },
+            { title: pages.reviews.crumb, body: pages.reviews.h1, href: pages.reviews.path },
+          ]}
+        />
+      </Block>
+      <Block title="Where to find us">
         <div className="flex flex-col items-start gap-2">
           <TextLink href={COMPANY_LINKEDIN_URL} id="company_linkedin" placement="founder_page">Faise Inc. on LinkedIn</TextLink>
           <TextLink href={PRTIMES_COMPANY_URL} id="prtimes" placement="founder_page">Press releases on PR TIMES (Japanese)</TextLink>

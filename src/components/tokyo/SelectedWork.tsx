@@ -1,5 +1,5 @@
 import TrackedAnchor from '@/components/TrackedAnchor'
-import { CASES_PATH, USD_NOTE, casePath, workTiles, type WorkTile } from '@/lib/faise-tokyo'
+import { CASES_PATH, LP_PATH, USD_NOTE, casePath, workTiles, type WorkTile } from '@/lib/faise-tokyo'
 import { CaseTile } from './CaseMedia'
 import Rail from './Rail'
 import { Head, TextLink, keepHyphens, pad, wrap } from './ui'
@@ -43,6 +43,10 @@ export default function SelectedWork() {
           </li>
         </Rail>
         <p className="mt-7 max-w-[52em] text-[14px] leading-[1.5] text-mute">{USD_NOTE}</p>
+        <p className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
+          <TextLink href={`${LP_PATH}/reviews`} id="work_reviews" placement="selected_work">What you can verify</TextLink>
+          <TextLink href={`${LP_PATH}/overview`} id="work_overview" placement="selected_work">3-minute overview</TextLink>
+        </p>
       </div>
     </section>
   )
