@@ -402,7 +402,7 @@ export const japanGuides: Guide[] = [
       ],
     },
     published: '2026-12-16',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/anker-japan-success-case.jpg',
@@ -576,7 +576,7 @@ export const japanGuides: Guide[] = [
       {
         h2: '8. Five lessons at a glance',
         body: [
-          'Each lesson becomes a question you can ask about your own product before launching in Japan.',
+          'Each lesson becomes a question you can ask about your own product before launching in Japan. For a later hardware brand that tested Japan demand on Makuake before wider retail, see [how EcoFlow won in Japan](/en/faise-japan/guide/ecoflow-japan-success-case).',
         ],
         lessons: {
           items: [
@@ -2826,7 +2826,7 @@ export const japanGuides: Guide[] = [
       ],
     },
     published: '2026-11-12',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/launch-beauty-brand-japan.jpg',
@@ -2936,7 +2936,7 @@ export const japanGuides: Guide[] = [
       {
         h2: '5. How do Japanese beauty buyers decide what to try?',
         body: [
-          '**Short answer: they research. Ingredients, texture, how a product fits their routine and what other people say all matter before a first purchase.**',
+          '**Short answer: they research. Ingredients, texture, how a product fits their routine and what other people say all matter before a first purchase.** A public example of that proof-first path is [how Korean cosmetics and VT Cosmetics grew in Japan](/en/faise-japan/guide/korean-cosme-japan-success-case).',
           'Japanese beauty shoppers often discover products through creators they trust on Instagram, TikTok and YouTube, and many read reviews closely, including on review platforms such as @cosme. For a new overseas brand, the first goal is credible proof.',
           'Because claims are limited, content that **shows** works better than content that **promises**: how the texture spreads, how much to use, when in the routine it goes, and how it feels after a week.',
         ],
@@ -3114,7 +3114,7 @@ export const japanGuides: Guide[] = [
       body: 'Tell us what you sell, who buys it and whether you already sell in Japan. We’ll reply within 2 business days with where we would start.',
     },
     published: '2026-11-23',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/marketing-in-japan.jpg',
@@ -3229,7 +3229,7 @@ export const japanGuides: Guide[] = [
       {
         h2: 'Where to sell',
         body: [
-          'Choose one or two places to sell. Each one you add needs its own page, stock, customer support and reviews.',
+          'Choose one or two places to sell. Each one you add needs its own page, stock, customer support and reviews. For a beauty example of reviews, creators and later retail in Japan, see [how Korean cosmetics won in Japan](/en/faise-japan/guide/korean-cosme-japan-success-case).',
           '[Amazon Japan](/en/faise-japan/guide/sell-on-amazon-japan) suits products people already search for by type. [Rakuten Ichiba](/en/faise-japan/guide/sell-on-rakuten-japan) suits brands that can run a shop page and join its sales events. Qoo10 is strong for beauty among younger shoppers. Your own store gives you the customer data, but you have to bring every visitor yourself. [Makuake](/en/faise-japan/guide/makuake-japan-launch) tests a new product before a wider launch.',
           'For fees and entry rules side by side, use our [comparison of Japanese sales channels](/en/faise-japan/guide/japan-ecommerce-channels-comparison).',
         ],
@@ -4414,7 +4414,7 @@ export const japanGuides: Guide[] = [
       'A store does not create demand by itself. Japanese creator content, reviews and ads that send buyers to the store decide whether a launch sells.',
     ],
     published: '2026-12-14',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: { src: '/images/guide/en/thumbs/japan-ecommerce-market-entry.jpg', alt: 'A shopper in a Tokyo apartment opening a delivery box' },
     sections: [
@@ -4473,7 +4473,7 @@ export const japanGuides: Guide[] = [
         h2: '5. Create demand: reviews, creators and ads',
         photos: [{ key: 'homeCreator' }],
         body: [
-          'Japanese shoppers read reviews and product pages closely before they buy. A new store with no reviews and no traffic rarely sells, however well it is built. The usual way to start the loop is to combine three things:',
+          'Japanese shoppers read reviews and product pages closely before they buy. A new store with no reviews and no traffic rarely sells, however well it is built. A public hardware example that started with a Makuake demand test is [how EcoFlow won in Japan](/en/faise-japan/guide/ecoflow-japan-success-case). The usual way to start the loop is to combine three things:',
         ],
         list: [
           'Content from Japanese creators on Instagram, TikTok, YouTube and X, which introduces the product and sends interested people to the store.',
