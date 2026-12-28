@@ -7567,6 +7567,288 @@ export const japanGuides: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'pop-mart-japan-success-case',
+    goal: 'cases',
+    title: 'How POP MART Won in Japan: Lessons for Overseas Brands',
+    h1: 'How POP MART won in Japan: LABUBU, Japan-only products, and a step-by-step retail rollout',
+    description:
+      'How POP MART, the China-born art toy brand behind LABUBU, grew in Japan from an online store and a limited-time shop in 2020 to its first permanent store in Harajuku in 2022 and stores across Japan by 2026. Five lessons for overseas brands, based on public sources.',
+    lead: 'If you have walked through Harajuku, Shibuya or a Japanese airport recently, you have probably seen LABUBU, the pointy-eared character from the China-born art toy brand POP MART, clipped to someone’s bag. POP MART did not open with a flagship store. It started in Japan in 2020 with an online store, a limited-time shop and a Japan-only product, and opened its first permanent Japanese store almost two years later. This case study traces that path through public press releases and turns it into lessons you can reuse.',
+    note: 'Faise Inc. has no relationship, involvement, or affiliation with POP MART or POP MART JAPAN Co., Ltd.',
+    summary: [
+      'POP MART JAPAN was founded in **July 2020**, and sales in Japan began on **August 7, 2020** through the official online store and a limited-time shop at Shibuya Loft.',
+      'The first permanent store in Japan, **POP MART Harajuku**, opened on **July 16, 2022**, after about two years of pop-ups and ROBO SHOP vending machines.',
+      'From public sources, five patterns stand out: **Japan-only products**, a **staged channel rollout**, **stores and pop-ups designed as experiences**, **several characters rather than one**, and **official social accounts as the place for release news**.',
+    ],
+    summaryVariant: 'cards',
+    closing: {
+      title: 'Key takeaways',
+      items: [
+        'Give Japanese shoppers a Japan-only reason to buy — POP MART launched in Japan with “LABUBU Maneki-neko”, its first Japan-exclusive product, and kept releasing Japan-only designs and collaborations.',
+        'Stage your channels before committing to a flagship — Online store and limited-time shop (2020), vending machines and pop-ups (2021), then the first permanent store in Harajuku (2022).',
+        'Make stores and pop-ups worth a visit — Character-themed displays, photo spots, artist signing events and an exhibition gave fans reasons to come beyond buying.',
+        'Use the hero character as a doorway, not the whole brand — POP MART says its Osaka LUCUA SOUTH store uses LABUBU so that visitors also discover its many other characters.',
+        'Tell fans where to find release and entry news — Limited-edition purchase details and lottery-based entry rules were announced through official social accounts and, later, the official LINE account.',
+      ],
+    },
+    published: '2026-12-28',
+    updated: '2026-12-28',
+    cover: { type: 'typographic' },
+    thumbnail: {
+      src: '/images/guide/en/thumbs/pop-mart-japan-success-case.jpg',
+      alt: 'POP MART store in an airport terminal, with illuminated POP MART signs, character displays and a ROBO SHOP vending machine beside the entrance',
+      credit: 'Photo: Bahnfrend / Wikimedia Commons (CC BY-SA 4.0)',
+      sourceLabel: 'Wikimedia Commons',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Pop_Mart_Sydney_Domestic_Airport_Store,_2026_(01).jpg',
+    },
+    sections: [
+      {
+        h2: '1. What is POP MART, and when did it enter Japan?',
+        gist: 'POP MART is a Beijing-based designer toy brand founded in 2010. Its Japanese subsidiary was set up in July 2020, and sales in Japan started on August 7, 2020.',
+        body: [
+          '**POP MART is a designer toy and collectible figure brand based in Beijing, China, founded in 2010.** Its Japanese press releases describe it as working with artists, mainly from Asia, to create collectible items built around trading figures. Characters such as MOLLY, created with Hong Kong designer Kenny Wong, are among those the company highlights.',
+          'Much of the range comes as a **blind box** (ブラインドボックス): a sealed box whose contents are unknown until you open it. POP MART JAPAN describes the format as part of the fun of collecting, similar to Japan’s capsule toy machines (gacha).',
+          'LABUBU (ラブブ) is the character most overseas readers will recognize. The 2020 launch release calls LABUBU a character from picture books by the designer Kasing Lung. A December 2024 release describes LABUBU as a group of elves within the IP (intellectual property, meaning the character franchise) called THE MONSTERS.',
+          'POP MART JAPAN Co., Ltd. was established in July 2020 as a joint venture between Milestone Inc. and Beijing Pop Mart Cultural & Creative Corp., Ltd., according to the July 31, 2020 release. The company’s corporate overview gives the founding date as July 1, 2020. On August 7, 2020, the official Japanese online store opened, together with a limited-time shop, “POP MART@Shibuya Loft”, which ran until August 24.',
+        ],
+        facts: {
+          caption: 'POP MART in Japan: key facts from public sources',
+          items: [
+            { value: '2010', label: 'POP MART founded in Beijing, China', source: 'POP MART JAPAN press release (July 2022)', href: 'https://prtimes.jp/main/html/rd/p/000000007.000062707.html' },
+            { value: 'July 1, 2020', label: 'POP MART JAPAN Co., Ltd. established', source: 'POP MART corporate overview', href: 'https://www.popmart.com/jp/help/corporate-overview' },
+            { value: 'Aug 7, 2020', label: 'Official Japan online store and limited-time shop at Shibuya Loft open', source: 'POP MART JAPAN press release (July 2020)', href: 'https://prtimes.jp/main/html/rd/p/000000001.000062707.html' },
+            { value: 'July 16, 2022', label: 'First permanent store in Japan, POP MART Harajuku, opens', source: 'POP MART JAPAN press release (July 2022)', href: 'https://prtimes.jp/main/html/rd/p/000000007.000062707.html' },
+          ],
+        },
+      },
+      {
+        h2: '2. How did POP MART roll out in Japan? A timeline from 2020 to 2026',
+        gist: 'Public releases show a sequence: online and limited-time retail first, then vending machines and pop-ups, then a permanent Harajuku store, then stores in other cities, an airport and regional shopping centers.',
+        body: [
+          '**POP MART began selling in Japan without a permanent store.** For overseas brands planning [how to enter the Japanese market](/en/faise-japan/guide/japan-market-entry), the order of channels is a useful part of this case.',
+          'In 2021, POP MART JAPAN added ROBO SHOP vending machines and pop-up stores, including a ROBO SHOP at DiverCity Tokyo Plaza in Odaiba (April) and pop-ups at Shibuya PARCO and MAGNET by SHIBUYA109 (October). An October 2021 release said the company would keep actively rolling out pop-up stores and ROBO SHOP machines.',
+          'On July 16, 2022, POP MART opened “POP MART Harajuku”, which it called its first store in Japan (日本一号店) and described as its full-scale entry into Japan. The store used designs inspired by Harajuku, included booths themed on MOLLY and SKULLPANDA, and carried about 200 products. To mark the opening, limited items, including products not yet released in China, were released over three consecutive weeks.',
+        ],
+        steps: [
+          { title: 'July–August 2020: Online store and a limited-time shop', text: 'POP MART JAPAN is founded. On August 7, the official Japan online store and “POP MART@Shibuya Loft” (until August 24) open, with the Japan-only “LABUBU Maneki-neko”.' },
+          { title: '2021: Vending machines and pop-ups', text: 'ROBO SHOP vending machines in Odaiba and elsewhere, and pop-up stores in Shibuya. The company says it will keep expanding both formats.' },
+          { title: 'July 16, 2022: First permanent store in Harajuku', text: 'POP MART Harajuku opens with about 200 products and limited items released over three weeks.' },
+          { title: '2024: Osaka and character-led events', text: 'Stores open at Daimaru Umeda (October) and DiverCity Tokyo Plaza (November). A Japan-only “YUKI Japanese-style” series is released, and LABUBU is selected for the Yahoo! Search Awards 2024 in the “next breakout product” category.' },
+          { title: '2025: Airport, street store and character pop-ups', text: 'Stores open at Aeon LakeTown mori (May) and Narita Airport Terminal 2 (June), the brand’s first airport store in Japan. “LABUBU MINI MARKET”, described as Japan’s first LABUBU specialty store, opens as a pop-up at Tokyo Solamachi (July), and a street-level store opens in Osaka Namba (September).' },
+          { title: '2026: Regional cities and exhibitions', text: 'Stores open in Fukuoka (January), Naha, Okinawa (July) and Hiroshima (August). “THE MONSTERS 10th Anniversary Exhibition Tokyo” runs at Azabudai Hills from June 11. More stores follow in Ikebukuro, Urasoe (Okinawa) and Osaka’s LUCUA SOUTH later in 2026.' },
+        ],
+        image: {
+          src: '/images/guide/en/pop-mart-japan-success-case/pop-mart-storefront.jpg',
+          alt: 'POP MART storefront with a large character statue seated outside the entrance and POP MART signage above the windows',
+          caption: 'A POP MART storefront with a large character figure outside. The photo shows a store in Zhenjiang, China, not a store in Japan.',
+          width: 1600,
+          height: 1200,
+          creditText: 'Photo: Zhou Guanhuai / Wikimedia Commons (CC0, resized)',
+          creditUrl: 'https://commons.wikimedia.org/wiki/File:Pop_Mart_Store.jpg',
+          licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/deed.en',
+        },
+      },
+      {
+        h2: '3. Why did POP MART catch on in Japan? Five patterns in the public record',
+        gist: 'POP MART has not published a single official explanation of its Japan growth. Reading its releases in order, five recurring choices stand out.',
+        body: [
+          '**The public record points to Japan-only products, a staged rollout, experiential retail, a portfolio of characters, and clear official channels for news.** These are our reading of the releases, not statements by POP MART about why it succeeded.',
+        ],
+        quote: 'From August 7 (Friday), we will release POP MART’s first Japan-exclusive product on the official Japan online store and at “POP MART@Shibuya Loft”. (POP MART JAPAN press release, July 31, 2020; our translation)',
+      },
+      {
+        h2: '4. Lesson 1: Launch with a Japan-only product',
+        gist: 'POP MART’s first day of sales in Japan included its first Japan-exclusive product, and Japan-only releases continued in later years.',
+        body: [
+          'The product was “LABUBU Maneki-neko”, a LABUBU designed around the maneki-neko, the beckoning cat that Japanese shops display as a good-luck charm. A brand new to Japan chose a familiar Japanese symbol for its first local exclusive.',
+          'Japan-focused releases continued. In August 2024, POP MART released the “YUKI Japanese-style series”, a blind box series in which the character YUKI takes the form of Japanese motifs such as konpeito sugar candies, wind chimes, daruma dolls and Mount Fuji. In November 2025, Japan-exclusive collaboration items between SKULLPANDA and the Japanese music group XG were sold first at a pop-up at Shibuya TSUTAYA.',
+          'For your own brand, a Japan-only color, design, bundle or collaboration gives Japanese shoppers a reason to buy locally rather than through overseas resellers. It also gives local media and creators something new to talk about. This is part of [localizing a brand for Japan](/en/faise-japan/guide/localize-brand-japan), not only translating packaging.',
+        ],
+        callout: {
+          kind: 'point',
+          title: 'The point',
+          text: 'A Japan-only product signals that the brand made something for Japanese customers. Ask what local motif, partner or format could make your product feel made for Japan.',
+        },
+      },
+      {
+        h2: '5. Lesson 2: Stage your channels before opening a flagship',
+        gist: 'POP MART spent about two years selling through an online store, limited-time shops, pop-ups and vending machines before opening its first permanent store in Japan.',
+        body: [
+          'A permanent store is a large fixed commitment. POP MART’s releases show a lighter sequence first: the online store and a limited-time shop at Shibuya Loft (August 7–24) in 2020, then ROBO SHOP vending machines and pop-up stores in busy shopping areas in 2021. Only in 2022 did the permanent Harajuku store open.',
+          'After Harajuku, stores spread to Osaka (2024–2025), Narita Airport Terminal 2 (June 2025, described as its first airport store in Japan), Fukuoka (January 2026), Okinawa (July 2026) and Hiroshima (August 2026).',
+          'Your channels will differ, but the logic carries over. Many overseas consumer brands can test demand through their own online store, marketplaces or a short pop-up before committing to long retail leases. Our guide to [Japan e-commerce channels](/en/faise-japan/guide/japan-ecommerce-channels-comparison) compares the main online options.',
+        ],
+        flow: {
+          caption: 'POP MART’s channel sequence in Japan, as shown in public releases',
+          items: [
+            { title: 'Online store + limited-time shop', text: 'August 2020, Shibuya Loft' },
+            { title: 'Vending machines + pop-ups', text: '2021, Odaiba, Shibuya and others' },
+            { title: 'First permanent store', text: 'July 2022, Harajuku' },
+            { title: 'Other cities and an airport', text: '2024–2026, Osaka, Narita, Fukuoka, Okinawa, Hiroshima' },
+          ],
+        },
+        image: {
+          src: '/images/guide/en/pop-mart-japan-success-case/roboshop-vending-machine.jpg',
+          alt: 'Yellow POP MART ROBO SHOP vending machine stocked with boxed figures, standing in a shopping mall corridor',
+          caption: 'A POP MART ROBO SHOP vending machine. POP MART JAPAN used ROBO SHOP machines as one of its early sales points in Japan. The photo shows a machine in Cerritos, California, not in Japan.',
+          width: 1600,
+          height: 1600,
+          creditText: 'Photo: Thelabubucollector / Wikimedia Commons (CC BY 4.0, resized)',
+          creditUrl: 'https://commons.wikimedia.org/wiki/File:Pop_Mart_Vending_Machine_in_Cerritos,_California.jpg',
+          licenseUrl: 'https://creativecommons.org/licenses/by/4.0',
+        },
+      },
+      {
+        h2: '6. Lesson 3: Make stores and pop-ups places to experience',
+        gist: 'POP MART’s Japanese stores and events repeatedly offered displays, photo spots, artist appearances and exhibitions, not only shelves of products.',
+        body: [
+          'The Harajuku store release described booths inspired by MOLLY and SKULLPANDA. In July 2025, the pop-up “LABUBU MINI MARKET” at Tokyo Solamachi, described as Japan’s first LABUBU specialty store, offered products and novelties available only there, plus a photo spot. In 2024, the designer of AZURA, TWO CLOUDS, visited Japan for a signing event at the AZURA pop-up shop in Shibuya PARCO.',
+          'In June 2026, “THE MONSTERS 10th Anniversary Exhibition Tokyo” opened at Azabudai Hills Gallery. It traced ten years of THE MONSTERS and Kasing Lung’s work, with an immersive area, original artwork and past figures.',
+          'For overseas brands, the lesson is to give people a reason to visit, photograph and share, even if your product is sold mainly online. A pop-up, a sampling event or a well-designed product page can play a similar role. [Social media marketing in Japan](/en/faise-japan/services/social-media-marketing-japan) works better when there is something visual to share.',
+        ],
+      },
+      {
+        h2: '7. Lesson 4: Let the hero character open the door to the rest of the range',
+        gist: 'LABUBU drew wide attention in Japan, while POP MART also promoted other characters and said it wants LABUBU visitors to discover its other IPs.',
+        body: [
+          'In December 2024, POP MART JAPAN announced that LABUBU had been selected for the Yahoo! Search Awards 2024 in the “next breakout product” category. The award is based on search terms whose average daily searches rose the most compared with the previous year. The same release said LABUBU’s popularity had accelerated through social media posts by well-known influencers.',
+          'POP MART did not rely on LABUBU alone in Japan. Releases in 2024 described AZURA as popular in Japan and YUKI as having a loyal following there. In September 2025, POP MART opened its first DIMOO pop-up shop in Japan, in Omotesando.',
+          'A November 2026 release for the Osaka LUCUA SOUTH store makes the approach explicit. The store’s main visual uses LABUBU, and the company says this is intended to lead customers who visit because of LABUBU to discover LABUBU and the many other IPs POP MART offers. The same store uses a SKULLPANDA display to show a more artistic side of designer toys.',
+        ],
+        callout: {
+          kind: 'tip',
+          title: 'How to read this',
+          text: 'A breakout product can bring people in, but a planned next step, such as another product line, series or character, helps turn that attention into a broader customer base. Decide in advance what you will introduce to shoppers who arrive for your hero product.',
+        },
+      },
+      {
+        h2: '8. Lesson 5: Tell fans where to find release and entry news',
+        gist: 'POP MART JAPAN repeatedly directed customers to its official social accounts, and later its official LINE account, for details on limited items, entry rules and campaigns.',
+        body: [
+          'The Harajuku opening release said that details on how to buy limited items and receive gifts would be posted on the official Instagram and Twitter (now X) accounts. Later store releases asked customers to check official social accounts for lottery-based entry restrictions.',
+          'For some pop-ups, entry was managed by advance lottery through the official LINE account. The November 2025 SKULLPANDA pop-up at Shibuya TSUTAYA, for example, required advance lottery entry, with the lottery page published on the official LINE account.',
+          'When products are limited or entry rules change, telling customers exactly where to look keeps them connected before they visit. If you work with influencers in Japan, make sure paid or gifted posts are clearly labeled as advertising under Japan’s stealth marketing rules; see our guide to [influencer disclosure rules in Japan](/en/faise-japan/guide/influencer-disclosure-rules-japan).',
+        ],
+      },
+      {
+        h2: '9. What can overseas brands reuse from POP MART’s Japan story?',
+        gist: 'Start by deciding what you will offer first in Japan, where people will find it, and what they will experience, then plan the next step.',
+        body: [
+          'Most overseas brands are not selling collectible toys, and few will open stores. The reusable part is the order of decisions: a local reason to buy, a low-commitment first channel, an experience worth sharing, a follow-up product, and a clear place for news.',
+          'Other overseas brands took different routes into Japan. Compare this case with [Gong cha](/en/faise-japan/guide/gong-cha-japan-success-case), which also opened its first Japanese store in Harajuku, and with [Blue Bottle Coffee](/en/faise-japan/guide/blue-bottle-coffee-japan-success-case). For broader context on channels, see [marketing in Japan](/en/faise-japan/guide/marketing-in-japan).',
+        ],
+        table: {
+          caption: 'Applying POP MART’s Japan patterns to your own brand',
+          head: ['Pattern', 'What POP MART did in Japan (public sources)', 'Question for your brand'],
+          rows: [
+            ['Japan-only products', '“LABUBU Maneki-neko” at launch; YUKI Japanese-style series; SKULLPANDA × XG Japan-exclusive items', 'What could we offer that is only, or first, available in Japan?'],
+            ['Channel sequence', 'Online store and limited-time shop, then vending machines and pop-ups, then Harajuku', 'What is our first sales channel, and what comes next?'],
+            ['Experiential retail', 'Character-themed booths, photo spots, signing events, an anniversary exhibition', 'Why would someone visit, photograph or share our brand?'],
+            ['Portfolio of characters', 'LABUBU alongside AZURA, YUKI, DIMOO and SKULLPANDA', 'What do we introduce after our hero product?'],
+            ['News channels', 'Release and entry details posted on official social accounts and LINE', 'Do customers know where to find our latest news?'],
+          ],
+        },
+        checklist: {
+          title: 'Checklist before your Japan launch',
+          items: [
+            'We can say in one sentence which product we will introduce first in Japan, and why.',
+            'We have considered a Japan-only or Japan-first product, design or collaboration.',
+            'We have chosen a first sales channel and the channel that follows it.',
+            'We have planned something to experience or share beyond the product itself.',
+            'We know which product or line we will introduce to customers who come for our hero product.',
+            'We have official accounts ready to publish release dates and purchase information.',
+            'If we work with influencers, paid or gifted posts will be labeled as advertising.',
+          ],
+        },
+        callout: {
+          kind: 'caution',
+          title: 'Do not copy the case directly',
+          text: 'POP MART sells a portfolio of characters through its own stores, pop-ups and vending machines. The same sequence or Japan-only products may not fit every category. Blind boxes hide the contents until opened, so describe the format factually rather than encouraging speculative buying. The number of POP MART stores in Japan could not be confirmed from public sources, so this article does not state one. Points described as our reading are interpretations, not reasons published by the brand.',
+        },
+      },
+      {
+        h2: '10. How Faise Japan can help overseas brands grow in Japan',
+        gist: 'Faise Japan is a Tokyo-based marketing and growth partner for overseas consumer brands. The brand keeps its products, inventory and sales channels, and Faise Japan runs the marketing.',
+        body: [
+          'Faise Inc. had no involvement in POP MART’s expansion in Japan. [Faise Japan](/en/faise-japan/services) works with overseas consumer brands, including beauty, gadgets, lifestyle and D2C companies, that want a local team to build demand in Japan.',
+          'Depending on your stage, support can include [Japan market entry strategy](/en/faise-japan/services/japan-market-entry-strategy), [Japanese localization](/en/faise-japan/services/japanese-localization), [influencer and creator campaigns](/en/faise-japan/influencer-marketing), [social media marketing](/en/faise-japan/services/social-media-marketing-japan), [paid ads management](/en/faise-japan/services/japan-ads-management), [PR and crowdfunding](/en/faise-japan/services/japan-pr-crowdfunding), and [Amazon Japan and Rakuten growth](/en/faise-japan/services/amazon-japan-rakuten). You can see examples of this work on our [case studies page](/en/faise-japan/case-studies), including [a portable power station creator campaign](/en/faise-japan/case-studies/power-station) and [Cyspera, a Swiss skincare brand](/en/faise-japan/case-studies/skincare-launch).',
+          'Faise Japan does not buy inventory or act as a distributor. If you already have a distributor or retail partner in Japan, we can support the marketing while sales stay with them.',
+        ],
+        table: {
+          caption: 'Where the POP MART lessons meet Faise Japan’s support',
+          head: ['Lesson from the case', 'How Faise Japan can help'],
+          rows: [
+            ['Japan-only reason to buy', 'Japan market research, positioning and localization of messaging for Japanese customers'],
+            ['Experience and buzz', 'Creator and influencer campaigns, social media content, PR and paid media'],
+            ['Channel sequence', 'E-commerce and marketplace marketing, and marketing support for retail expansion'],
+            ['Roles', 'The brand keeps its products, inventory and pricing; Faise Japan executes marketing in Japan'],
+          ],
+        },
+        callout: {
+          kind: 'tip',
+          title: 'Planning how your brand will launch, or grow, in Japan?',
+          text: 'If you are deciding which product to introduce first, which channels to use and how to make your brand worth sharing in Japan, [book a free consultation with our Tokyo-based team](https://www.faise-inc.com/en/faise-japan#book). Faise Japan can help you turn lessons like these into a practical launch and growth plan.',
+        },
+      },
+      {
+        h2: 'Sources & photo credits',
+        body: [
+          'This independent case study is based only on the public sources below, checked on December 28, 2026 (JST). Faise Inc. has no relationship, involvement, or affiliation with POP MART or POP MART JAPAN Co., Ltd. All trademarks belong to their respective owners.',
+          'POP MART JAPAN Co., Ltd. (July 31, 2020): [POP MART establishes its Japanese subsidiary; official Japan online store and “POP MART@Shibuya Loft” open August 7](https://prtimes.jp/main/html/rd/p/000000001.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (April 1, 2021): [Large ROBO SHOP vending machine arrives in Odaiba from April 10](https://prtimes.jp/main/html/rd/p/000000002.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (September 29, 2021): [Pop-up stores open in Shibuya on October 1 and 2; new ROBO SHOP location](https://prtimes.jp/main/html/rd/p/000000006.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (July 11, 2022): [First store in Japan, “POP MART Harajuku”, opens July 16, 2022](https://prtimes.jp/main/html/rd/p/000000007.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (July 10, 2024): [AZURA pop-up shop at Shibuya PARCO from July 19, with designer signing event](https://prtimes.jp/main/html/rd/p/000000012.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (August 20, 2024): [New “YUKI” release in a Japan-exclusive design](https://prtimes.jp/main/html/rd/p/000000013.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (October 8, 2024): [Umeda Daimaru store opens October 12](https://prtimes.jp/main/html/rd/p/000000014.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (November 5, 2024): [DiverCity store opens November 9](https://prtimes.jp/main/html/rd/p/000000015.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (December 11, 2024): [LABUBU selected for the Yahoo! Search Awards 2024, “next breakout product” category](https://prtimes.jp/main/html/rd/p/000000017.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (April 30, 2025): [Aeon LakeTown mori store opens May 3](https://prtimes.jp/main/html/rd/p/000000020.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (June 11, 2025): [Narita Airport Terminal 2 store opens June 28](https://prtimes.jp/main/html/rd/p/000000021.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (July 17, 2025): [Pop-up shop “LABUBU MINI MARKET” opens at Tokyo Solamachi on July 18](https://prtimes.jp/main/html/rd/p/000000022.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (September 4, 2025): [POP MART Osaka Namba store opens September 6](https://prtimes.jp/main/html/rd/p/000000023.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (September 17, 2025): [DIMOO “The Missing Day” pop-up shop opens in Omotesando on September 19](https://prtimes.jp/main/html/rd/p/000000024.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (November 10, 2025): [Japan-exclusive collaboration items with XG released first at a pop-up](https://prtimes.jp/main/html/rd/p/000000027.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (January 15, 2026): [Fukuoka PARCO store opens January 31](https://prtimes.jp/main/html/rd/p/000000032.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (May 11, 2026): [Exhibition tracing ten years of THE MONSTERS and Kasing Lung arrives in Tokyo on June 11](https://prtimes.jp/main/html/rd/p/000000035.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (July 10, 2026): [POP MART arrives in Okinawa](https://prtimes.jp/main/html/rd/p/000000038.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (August 7, 2026): [POP MART arrives in the Chugoku–Shikoku region, Hiroshima PARCO](https://prtimes.jp/main/html/rd/p/000000039.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (October 2, 2026): [POP MART Ikebukuro PARCO store reopens after relocation and expansion](https://prtimes.jp/main/html/rd/p/000000041.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (October 23, 2026): [New store at Urasoe Nishikaigan PARCO CITY, Okinawa](https://prtimes.jp/main/html/rd/p/000000042.000062707.html) (PR TIMES, Japanese)',
+          'POP MART JAPAN Co., Ltd. (October 30, 2026): [POP MART LUCUA SOUTH store opens in Osaka](https://prtimes.jp/main/html/rd/p/000000043.000062707.html) (PR TIMES, Japanese)',
+          'POP MART: [Corporate overview and legal notice (POP MART JAPAN Co., Ltd.)](https://www.popmart.com/jp/help/corporate-overview) (Japanese)',
+          'Photos (all Wikimedia Commons, free commercial licenses, no AI-generated images; none shows a store in Japan): Thumbnail by [Bahnfrend / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pop_Mart_Sydney_Domestic_Airport_Store,_2026_(01).jpg) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), resized; Sydney, Australia); Body 1 by [Zhou Guanhuai / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pop_Mart_Store.jpg) ([CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), resized; Zhenjiang, China); Body 2 by [Thelabubucollector / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pop_Mart_Vending_Machine_in_Cerritos,_California.jpg) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0), resized; Cerritos, California).',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Is POP MART a Japanese brand?',
+        a: 'No. POP MART is a Chinese brand. POP MART JAPAN’s press releases describe it as a designer toy brand based in Beijing, founded in 2010. Its Japanese subsidiary, POP MART JAPAN Co., Ltd., was established in July 2020.',
+      },
+      {
+        q: 'When did POP MART enter Japan?',
+        a: 'Sales in Japan began in 2020. On August 7, 2020, POP MART opened its official Japan online store and a limited-time shop at Shibuya Loft. Its first permanent store in Japan, POP MART Harajuku, opened on July 16, 2022.',
+      },
+      {
+        q: 'Why did POP MART and LABUBU become popular in Japan?',
+        a: 'POP MART has not published a single official explanation. From its public releases, recurring patterns include Japan-only products starting with “LABUBU Maneki-neko”, a staged rollout from online and temporary retail to permanent stores, experiential stores and pop-ups, several characters beyond LABUBU, and official social and LINE accounts for release news. In December 2024, LABUBU was selected for the Yahoo! Search Awards 2024 in the “next breakout product” category.',
+      },
+      {
+        q: 'What is LABUBU?',
+        a: 'LABUBU is a character sold by POP MART. The 2020 launch release describes LABUBU as a picture-book character by the designer Kasing Lung, and a 2024 release describes LABUBU as a group of elves within the IP called THE MONSTERS. In 2020, “LABUBU Maneki-neko” was released as POP MART’s first Japan-exclusive product.',
+      },
+      {
+        q: 'What is a blind box?',
+        a: 'A blind box is a sealed package whose contents are unknown until it is opened. POP MART JAPAN describes blind boxes as products where you cannot tell which character is inside until you open them, and as part of the fun of collecting.',
+      },
+      {
+        q: 'Was Faise Japan involved in POP MART’s expansion in Japan?',
+        a: 'No. Faise Inc. has no relationship, involvement, or affiliation with POP MART or POP MART JAPAN Co., Ltd. This article is an independent analysis based only on public sources. Overseas brands looking for Japan marketing support can book a consultation on the Faise Japan page.',
+      },
+    ],
+  },
 ]
 
 export const japanGuideBySlug = (slug: string) => japanGuides.find((g) => g.slug === slug)
