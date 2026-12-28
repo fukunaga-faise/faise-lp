@@ -102,3 +102,8 @@ Scores are our own judgment: Original /25, Buyer fit /20, Evidence /20, Usable /
 - Planned: improve japan-market-entry (first open queue item). New guide: skipped.
 - Blocked: WebFetch could not resolve www.jetro.go.jp or www.meti.go.jp (not in the environment's allowed network domains). No source could be opened today, so nothing was changed on the site. Queue is unchanged.
 - To fix: allow www.jetro.go.jp, www.meti.go.jp, www.customs.go.jp, www.mhlw.go.jp, www.caa.go.jp, www.soumu.go.jp in the environment's network settings.
+
+## 2026-12-28 (JST, Mon) — scheduled run: no guide published (same block as 12-26 and 12-27)
+- Planned: improve japan-market-entry (first open queue item). New guide: skipped.
+- Blocked: WebFetch could not resolve www.jetro.go.jp or www.meti.go.jp (not in the environment's allowed network domains). No source could be opened today, so nothing was changed on the site. Queue is unchanged.
+- To fix: allow www.jetro.go.jp, www.meti.go.jp, www.customs.go.jp, www.mhlw.go.jp, www.caa.go.jp, www.soumu.go.jp in the environment's network settings.
