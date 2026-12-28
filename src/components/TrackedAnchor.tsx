@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import type { ReactNode } from 'react'
 import { trackContactClick, trackCtaClick, trackLpEvent, type LpEvent } from '@/lib/analytics'
+import { isBookHash, scrollInquiryFormIntoView } from '@/lib/inquiry-scroll'
 
 type Props = {
   href: string
@@ -42,6 +43,11 @@ export default function TrackedAnchor({ href, className, children, ctaId = 'cta'
       try {
         sessionStorage.setItem(LAST_CTA_KEY, `${placement} / ${ctaId}`)
       } catch {}
+    }
+    // すでに #book にいるとき、同じハッシュへのクリックでは hashchange が起きない
+    const hash = href.includes('#') ? `#${href.split('#')[1]}` : ''
+    if (isBookHash(hash) && window.location.hash === hash) {
+      window.setTimeout(scrollInquiryFormIntoView, 50)
     }
   }
 

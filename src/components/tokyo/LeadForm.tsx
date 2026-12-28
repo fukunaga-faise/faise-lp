@@ -256,6 +256,7 @@ export default function LeadForm({ def, extra = {}, labelledBy }: { def: FormDef
   return (
     <form
       ref={root}
+      id={`form-${def.id}`}
       onSubmit={submit}
       onFocus={() => {
         if (started.current) return

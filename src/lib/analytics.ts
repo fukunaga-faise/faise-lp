@@ -46,6 +46,20 @@ function safeEvent(event: string, params: Record<string, string>) {
   }
 }
 
+// React Strict Mode の二重実行や、同じ操作の連続クリックで同じイベントが重ならないようにする
+const recentEvents = new Map<string, number>()
+function recentlySent(key: string, windowMs: number) {
+  const now = Date.now()
+  const prev = recentEvents.get(key) ?? 0
+  if (now - prev < windowMs) return true
+  recentEvents.set(key, now)
+  return false
+}
+
+function formNameOf(form_name: string) {
+  return clip(form_name, 40)
+}
+
 function pagePath() {
   return typeof window === 'undefined' ? '' : window.location.pathname
 }
@@ -86,7 +100,16 @@ export function trackLpEvent(event: LpEvent, params: Record<string, string> = {}
 }
 
 export function trackGenerateLead(params: LeadParams) {
-  safeEvent('generate_lead', params)
+  const form_name = formNameOf(params.form_name)
+  if (!form_name) return
+  const page = clip(params.lead_source_page || pagePath(), 200)
+  if (recentlySent(`generate_lead|${form_name}|${page}`, 1500)) return
+  safeEvent('generate_lead', {
+    form_name,
+    lead_source_page: page,
+    lead_category: clip(params.lead_category, 40),
+    lead_language: clip(params.lead_language, 8),
+  })
 }
 
 export function trackCtaClick(params: CtaClickParams) {
@@ -99,11 +122,21 @@ export function trackCtaClick(params: CtaClickParams) {
 }
 
 export function trackFormOpen(form_name: string) {
-  safeEvent('form_open', { form_name: clip(form_name, 40), page_path: pagePath() })
+  const name = formNameOf(form_name)
+  if (!name) return
+  const path = pagePath()
+  if (recentlySent(`form_open|${name}|${path}`, 800)) return
+  safeEvent('form_open', { form_name: name, page_path: path, event_source: 'site' })
 }
 
 export function trackFormStart(form_name: string) {
-  safeEvent('form_start', { form_name: clip(form_name, 40), page_path: pagePath() })
+  const name = formNameOf(form_name)
+  if (!name) return
+  const path = pagePath()
+  // 同じフォーム表示での二重送信を防ぐ。モーダルを閉じて開き直したあとは、呼び出し側が再度呼べるよう間隔を短くする
+  if (recentlySent(`form_start|${name}|${path}`, 800)) return
+  // event_source=site は、GA4 拡張計測の form_start（form_name が空になりやすい）と区別するための印
+  safeEvent('form_start', { form_name: name, page_path: path, event_source: 'site' })
 }
 
 export function trackContactClick(params: ContactClickParams) {
