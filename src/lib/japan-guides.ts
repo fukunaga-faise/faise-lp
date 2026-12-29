@@ -2378,7 +2378,7 @@ export const japanGuides: Guide[] = [
         photos: [{ key: 'onlineCart' }],
         body: [
           'You do not need every channel on day one. Pick one or two where your buyers already shop, learn from them, and add channels once you have reviews and a sales record.',
-          'Each channel has its own rules and fees, so check the official seller pages before you commit. Our detailed guides cover each one. For a side-by-side look at Amazon Japan, Rakuten, Qoo10, Yahoo! Shopping, Makuake and your own store, see [Japan e-commerce and crowdfunding channels compared](/en/faise-japan/guide/japan-ecommerce-channels-comparison).',
+          'Each channel has its own rules and fees, so check the official seller pages before you commit. Our detailed guides cover each one. For a side-by-side look at Amazon Japan, Rakuten, Qoo10, Yahoo! Shopping, Makuake and your own store, see [Japan e-commerce and crowdfunding channels compared](/en/faise-japan/guide/japan-ecommerce-channels-comparison). For a step-by-step plan to enter the Japan ecommerce market, read [Japan ecommerce market entry](/en/faise-japan/guide/japan-ecommerce-market-entry).',
         ],
         table: {
           caption: 'Common first channels for overseas consumer brands',
@@ -4402,112 +4402,227 @@ export const japanGuides: Guide[] = [
   {
     slug: 'japan-ecommerce-market-entry',
     goal: 'sell',
-    title: 'Best Way to Enter the Japan Ecommerce Market',
-    h1: 'The best way to enter the Japan ecommerce market',
-    description:
-      'The best way for an overseas brand to enter the Japan ecommerce market: the main routes (your own Japanese store, Amazon Japan, Rakuten, a crowdfunding launch), how to choose one, what to prepare first (import, certification, Japanese content, support) and why demand creation matters more than the storefront.',
-    lead: 'There is no single best way into Japanese e-commerce. The right one fits your product, your import and certification status, and whoever will run it in Japanese every day. This guide helps you choose the first channel.',
-    summary: [
-      'The best way to enter Japanese ecommerce is to start with one or two channels you can run well, in natural Japanese, rather than listing everywhere at once.',
-      'The four main routes are your own Japanese online store, Amazon Japan, Rakuten Ichiba and a crowdfunding launch in Japan. They can be combined, usually in stages.',
-      'Before any store opens, settle three things: who imports the stock, whether your product needs Japanese certification, and who answers customers in Japanese.',
-      'A store does not create demand by itself. Japanese creator content, reviews and ads that send buyers to the store decide whether a launch sells.',
-    ],
+    title: 'Japan Ecommerce Market Entry: How Overseas Brands Start Selling Online',
+    h1: 'Japan ecommerce market entry: how overseas brands can start selling online',
+    description: 'How to enter the Japan ecommerce market as an overseas brand: choose a first sales channel, set up importing and delivery, launch a 90-day pilot, and decide when to scale. Updated with official METI data.',
+    lead: 'For most overseas consumer brands, the practical way into Japan’s ecommerce market is a focused pilot: one or two hero products, one primary sales channel and a Japanese-language page. Agree before launch on what results would justify adding inventory and more channels.',
+    summary: ['Match your first channel to how Japanese shoppers are likely to discover your product.', 'Decide who imports, who sells, who ships and who handles returns before opening a store.', 'Calculate your margin per order, including fees, fulfillment, returns and customer acquisition.', 'Run a 90-day pilot and expand only when conversion and order economics hold up.'],
+    summaryVariant: 'cards',
+    cta: {
+      title: 'Planning your first online sales in Japan?',
+      body: 'Send us your product, current markets and preferred launch timing. We will help you work out which channel to pilot and what to prepare before the first order.',
+    },
     published: '2026-12-14',
-    updated: '2026-12-28',
-    cover: { type: 'typographic' },
-    thumbnail: { src: '/images/guide/en/thumbs/japan-ecommerce-market-entry.jpg', alt: 'A shopper in a Tokyo apartment opening a delivery box' },
+    updated: '2026-12-29',
+    cover: {
+      type: 'typographic',
+    },
+    thumbnail: {
+      src: '/images/guide/en/thumbs/japan-ecommerce-market-entry.jpg',
+      alt: 'Hands resting on a plain brown cardboard delivery box on a beige surface',
+      credit: 'Photo: Ron Lach / Pexels (cropped)',
+      sourceLabel: 'Pexels',
+      sourceUrl: 'https://www.pexels.com/photo/9594416/',
+    },
     sections: [
       {
-        h2: '1. The short answer: start small, in Japanese, and build demand',
-        gist: 'Start with one channel that fits your product. Make everything around it properly Japanese. Add more once the pages and reviews are in place.',
-        photos: [{ key: 'platformPhone' }],
-        body: [
-          'Japan ecommerce market entry is the process of getting an overseas brand’s products in front of Japanese shoppers through online channels: your own store, a marketplace or a crowdfunding project. The best way to do it is usually staged: pick the first channel that fits your product, make everything around it genuinely Japanese, and add channels once pages and reviews are in place.',
-          'Brands that struggle tend to do the opposite. They list on every marketplace with a translated English page, no reviews and no plan to bring buyers. Opening a store is the easy part. What decides results is the work around it.',
-        ],
-      },
-      {
-        h2: '2. The four main routes into Japanese ecommerce',
-        gist: 'Most brands choose from four routes: Amazon, Rakuten, their own store or crowdfunding. You can also work through a local partner.',
-        photos: [{ key: 'twoParcels' }],
-
-        table: {
-          caption: 'A rough comparison of the main routes',
-          head: ['Route', 'Best for', 'What it asks of you'],
-          rows: [
-            ['Your own Japanese online store', 'Brands that want control of the brand story, pricing and customer data', 'Japanese site and content, payment and delivery set-up, and your own traffic from creators and ads'],
-            ['Amazon Japan', 'Products that people find by searching, with clear specifications', 'A Japanese listing, an importer of record if you use Amazon fulfillment, early reviews and advertising'],
-            ['Rakuten Ichiba', 'Brands that want their own shop inside a Japanese mall, with campaigns and events', 'Japanese-language operations, logistics to Japanese customers and compliance with Japanese law'],
-            ['A crowdfunding launch in Japan', 'A new product with a story, tested before a full launch', 'A Japanese project page, support and delivery in Japan during the project, and screening by the platform'],
+        h2: '1. How big is the Japan ecommerce market for your product category?',
+        body: ['Japan’s consumer ecommerce market reached **¥27.6 trillion in 2025**, up 5.5% from the previous year, according to the [Ministry of Economy, Trade and Industry](https://www.meti.go.jp/press/2026/10/20261021001.html). Of this, merchandise ecommerce was ¥15.8233 trillion.', '**Category differences.** Electronics brands will compete with detailed specifications and reviews online. If your category still sells mainly in stores, plan links from online campaigns to pop-ups or retail shelves.', 'Shipping orders directly from abroad can be a useful first test with limited inventory. METI estimated that Japanese consumers spent ¥455.3 billion in 2025 on cross-border purchases from businesses in the United States and China combined.', 'Before choosing a channel, search for your product category in Japanese on a search engine and on Amazon Japan. Record competing prices and recurring questions in reviews. Our [Japanese consumer behavior guide](/en/faise-japan/guide/japanese-consumer-behavior-overseas-brands) covers the checks shoppers make before buying an unfamiliar overseas brand.'],
+        facts: {
+          caption: 'Japan consumer ecommerce in 2025 (METI)',
+          items: [
+            {
+              value: '9.80%',
+              label: 'Share of merchandise sales made online',
+              source: 'METI, October 2026',
+              href: 'https://www.meti.go.jp/press/2026/10/20261021001.html',
+            },
+            {
+              value: '43.08%',
+              label: 'Online share for household appliances, AV equipment, PCs and peripherals',
+              source: 'METI, October 2026',
+              href: 'https://www.meti.go.jp/press/2026/10/20261021001.html',
+            },
+            {
+              value: '31.73%',
+              label: 'Online share for household goods, furniture and interior products',
+              source: 'METI, October 2026',
+              href: 'https://www.meti.go.jp/press/2026/10/20261021001.html',
+            },
           ],
         },
-        body: [
-          'Most overseas consumer brands choose from these four, alone or in combination. We cover the marketplace routes in detail in How to sell on Amazon Japan as an overseas brand and How to sell on Rakuten Ichiba as an overseas brand. If you would rather work through a local partner than sell directly, see [how to find a distributor or importer in Japan](/en/faise-japan/guide/find-distributor-in-japan).',
-        ],
       },
       {
-        h2: '3. How to choose your first channel',
-        body: ['Answer these questions in order. The first channel is usually clear after the third.'],
-        ordered: true,
-        list: [
-          'Is the product ready to be sold legally in Japan? Electrical products may need PSE marking, wireless devices need Giteki certification, and cosmetics and food have their own rules. If certification is not done, nothing else can start.',
-          'Does it sell by search or by story? Products people already search for by type suit Amazon. Products that need explaining, such as a new category, suit your own store, Rakuten shop pages or a crowdfunding launch.',
-          'Who will run it every day in Japanese? Pages, customer messages, orders, returns and campaigns all need a Japanese-speaking owner, in-house or at a partner.',
-          'How will buyers find you? If the answer is only that the store exists, add creator content and ads to the plan before you choose.',
-        ],
+        h2: '2. Which Japanese ecommerce channel should you start with?',
+        body: ['**Choose the first channel based on how customers will discover your product.** A product people already search for needs a different starting point from a product that requires explanation. The table below is our planning guidance; for fees and eligibility details, see the separate [Japan e-commerce and crowdfunding channels comparison](/en/faise-japan/guide/japan-ecommerce-channels-comparison).', '**Selling without a Japanese subsidiary.** Starting without a Japanese subsidiary is possible in some cases, but eligibility depends on the platform and on where your company is registered. Rakuten, for example, runs a [portal inviting overseas merchants](https://www.rakuten.co.jp/ec/sellonjapan/) to sell on Rakuten Ichiba. Confirm your own eligibility with each platform before committing to a launch date.', 'Read the detailed guides for [selling on Amazon Japan](/en/faise-japan/guide/sell-on-amazon-japan), [selling on Rakuten Ichiba](/en/faise-japan/guide/sell-on-rakuten-japan) and [launching on Makuake](/en/faise-japan/guide/makuake-japan-launch). If you are torn between marketplaces, our [Amazon Japan vs Rakuten comparison](/en/faise-japan/guide/amazon-japan-vs-rakuten-for-overseas-brands) helps narrow the choice.'],
+        table: {
+          caption: 'Choosing a first channel by launch situation',
+          head: ['Your situation', 'First channel to consider', 'What the pilot should teach you'],
+          rows: [
+            ['Shoppers already search for this product type', 'Amazon Japan', 'Whether your listing and price win against alternatives'],
+            ['You want a branded shop and promotions inside a Japanese mall', 'Rakuten Ichiba', 'Whether your team can manage the shop and repeat purchases'],
+            ['New beauty brand supported by social content', 'Qoo10 Japan', 'Whether social content leads to marketplace sales'],
+            ['New product that needs a story', 'Makuake crowdfunding', 'Whether Japanese backers will pay, and why'],
+            ['Existing audience or direct-to-consumer brand', 'Your own Japanese online store', 'Whether acquisition and repeat sales are profitable'],
+          ],
+        },
       },
       {
-        h2: '4. What to prepare before the store goes live',
-        photos: [{ key: 'laptopDesk' }],
-        body: ['Whichever route you choose, these four items come first:'],
+        h2: '3. Who should sell, import and deliver your products?',
+        body: ['**Settle the operating model before you choose a logistics provider.** The sales channel tells you where customers buy. The operating model tells you who owns the customer relationship, who is responsible for imports and who keeps the margin.', '**Import and product checks.** According to [Japan Customs](https://www.customs.go.jp/english/summary/import.htm), imported goods must be declared and receive an import permit. A person living abroad who needs to carry out customs procedures must first designate a [Customs Procedure Agent](https://www.customs.go.jp/english/c-answer_e/sonota/9601_e.htm) in Japan.', 'Check product rules before producing packaging or shipping stock. Electrical products may need the PSE safety mark, and wireless devices need giteki (技適), the Japanese technical conformity mark; see our [PSE and giteki guide](/en/faise-japan/guide/pse-giteki-japan). Cosmetics and skincare have separate requirements, covered in [launching a beauty brand in Japan](/en/faise-japan/guide/launch-beauty-brand-japan).', 'If you prefer a local seller, read [how to find a distributor or importer in Japan](/en/faise-japan/guide/find-distributor-in-japan) and compare [license, marketing-only and distributor models](/en/faise-japan/guide/exclusive-license-vs-marketing-only-japan). When making that comparison, decide how much control you need over pricing and customer relationships.'],
+        table: {
+          caption: 'Three operating models for selling online in Japan',
+          head: ['Model', 'How it works', 'Main trade-off'],
+          rows: [
+            ['Ship cross-border to each customer', 'Customers order from your overseas or marketplace store and receive parcels from abroad', 'Less inventory committed in Japan; longer delivery and more complicated returns'],
+            ['Sell directly from stock in Japan', 'Your company imports and holds stock, fulfilling orders itself or through a fulfillment service', 'More control over pricing and data; you take on importing, inventory and local support'],
+            ['Sell through a Japanese distributor', 'A Japanese importer or distributor buys or represents your products', 'Local infrastructure from the start; less direct control over channels, pricing and customer data'],
+          ],
+        },
+        image: {
+          src: '/images/guide/en/japan-ecommerce-market-entry/fulfillment-warehouse.jpg',
+          alt: 'Aisle of shelves stocked with books inside an online retail fulfillment warehouse',
+          caption: 'Decide where inventory will sit, and how returns will be handled, before sending stock to Japan. Photo taken in a fulfillment warehouse in Spain.',
+          width: 1600,
+          height: 989,
+          creditText: 'Photo: Álvaro Ibáñez / Wikimedia Commons (CC BY 2.0, resized)',
+          creditUrl: 'https://commons.wikimedia.org/wiki/File:Amazon_Espa%C3%B1a_por_dentro_(16).jpg',
+          licenseUrl: 'https://creativecommons.org/licenses/by/2.0',
+        },
+        callout: {
+          kind: 'caution',
+          title: 'Confirm regulations for your product',
+          text: 'This guide is general information, not legal advice. Rules change and depend on the exact product, so confirm the requirements for your product with a specialist or the relevant Japanese authority before you launch.',
+        },
+      },
+      {
+        h2: '4. How do you set a Japanese price that leaves a profit?',
+        body: ['**Work backwards from the price a Japanese customer will pay, and subtract every cost of getting one order to that customer.** Converting your home-market price into yen usually misses costs. Use your own quotes for freight, duties, storage and returns rather than a generic estimate.', 'Platform costs differ in structure. [Amazon Japan](https://sell.amazon.co.jp/en/pricing) lists an Individual plan at ¥100 per unit sold and a Professional plan at ¥4,900 per month, plus referral fees that it says are mostly between 5% and 15.4%, depending on the category. Fulfillment is charged separately.', '[Makuake](https://www.makuake.co.jp/4307/) charges a fee of 20% excluding tax on the amount raised, with no initial fee; payment processing is included. For a crowdfunding pilot, also budget for manufacturing, shipping rewards and the marketing that brings people to the project page.', 'Separate one-time setup costs, such as compliance checks, Japanese pages, photography and the first inventory shipment, from recurring costs like platform fees, support and advertising. Set a spending limit for the pilot in advance; our [Japan market entry cost guide](/en/faise-japan/guide/japan-market-entry-cost) covers the broader budget.'],
+        flow: {
+          caption: 'Building a per-order margin estimate',
+          items: [
+            {
+              title: 'Japanese selling price',
+              text: 'What the customer pays, separating consumption tax',
+            },
+            {
+              title: 'Landed product cost',
+              text: 'Product, freight, duties and import handling',
+            },
+            {
+              title: 'Selling and delivery costs',
+              text: 'Platform fees, fulfillment, shipping and returns',
+            },
+            {
+              title: 'Customer acquisition',
+              text: 'Advertising, creators and promotions per order',
+            },
+            {
+              title: 'Contribution per order',
+              text: 'What remains to cover setup and fixed costs',
+            },
+          ],
+        },
+      },
+      {
+        h2: '5. What must your Japanese product page show before launch?',
+        body: ['**Write the Japanese product page around the questions a first-time buyer will ask.** Explain who the product is for, how to use it, its size in metric units, what is in the box, and when it will arrive. A direct translation of your home-market page often leaves these questions unanswered.', 'Japan’s [Act on Specified Commercial Transactions](https://www.no-trouble.caa.go.jp/what/mailorder/) (特定商取引法, often shortened to tokushoho) sets out information that mail-order advertisements must include, as explained by the Consumer Affairs Agency. The [Ministry of Finance](https://www.mof.go.jp/tax_policy/summary/consumption/sougakuhyoji_gaiyou.htm) also requires taxable businesses showing prices to consumers to display the total price including consumption tax.', '**Returns.** Under the same law, a mail-order customer can withdraw or cancel within eight days from receiving the goods and return them at the customer’s shipping cost, unless the seller has displayed its own return terms in advance. Publish your terms before launch, and prepare a return address and process that your support team can actually use.', 'Run a test order on a mobile phone from the first click through checkout and delivery tracking. For more detail, see [how to localize your brand for Japan](/en/faise-japan/guide/localize-brand-japan) and [customer support in Japan](/en/faise-japan/guide/customer-support-japan-overseas-brands).'],
+        checklist: {
+          title: 'Pre-launch checklist for a Japanese online store or listing',
+          items: ['Japanese title, description, specifications and images checked by a native reviewer', 'Product claims checked against Japanese rules for the category', 'Tax-inclusive price, shipping charges and other buyer costs', 'Payment timing and methods, and expected delivery timing', 'Seller name, address and telephone number', 'Return and cancellation terms', 'Japanese customer support and warranty contact', 'Tracking for product views, add-to-cart and completed orders'],
+        },
+        image: {
+          src: '/images/guide/en/japan-ecommerce-market-entry/online-checkout.jpg',
+          alt: 'A person’s hands holding a payment card while using a laptop to shop online',
+          caption: 'Check the full buying journey, from the product page to payment confirmation, before sending paid traffic.',
+          width: 1600,
+          height: 1067,
+          creditText: 'Photo: Bogdan Hoyaux / European Commission / Wikimedia Commons (CC BY 4.0, resized)',
+          creditUrl: 'https://commons.wikimedia.org/wiki/File:P059743-366398.jpg',
+          licenseUrl: 'https://creativecommons.org/licenses/by/4.0',
+        },
+      },
+      {
+        h2: '6. How do you run a 90-day Japan ecommerce pilot?',
+        body: ['**Treat the first 90 days as a structured test with a decision at the end.** The schedule below is a suggested plan. Regulated products may need a longer preparation period before this timeline starts.', '**Finding the first buyers.** Plan demand generation at the same time as the store, because a new listing has no Japanese sales history or reviews. Marketplace and search ads can reach people already looking for the product, while creator content and social ads introduce the brand to others. See [online advertising in Japan](/en/faise-japan/guide/online-advertising-japan-overseas-brands).', 'For [Cyspera, a Swiss skincare brand](/en/faise-japan/case-studies/skincare-launch), Faise Japan handled positioning and localization, the Japanese online store, advertising and creators, while Cyspera handled shipping. Cyspera sold more than 10,000 units in Japan within six months of launch.', 'Other products start elsewhere: for [AI translation earbuds](/en/faise-japan/case-studies/translation-earbuds), we combined a Makuake pre-sale that raised ¥32.4 million with Japanese Instagram content and a localized store. For a [Korean beauty brand selling on Qoo10](/en/faise-japan/case-studies/k-beauty-viral-reels), we appointed a creator as ambassador and planned a following social media series.'],
         steps: [
-          { title: 'Import and logistics', text: 'Stock sent into Japan needs an importer of record. Many overseas brands work with a Japanese partner for this rather than setting up their own entity. Decide between shipping from abroad and holding stock in Japan.' },
-          { title: 'Certification and rules', text: 'Check PSE, Giteki, cosmetics and food requirements early, and check every product claim against Japanese advertising rules.' },
-          { title: 'Japanese content', text: 'Product pages, images and a brand story written for Japanese buyers, with full specifications, prices including consumption tax and clear policies. See How to localize your brand for Japan.' },
-          { title: 'Customer support and returns', text: 'Fast, polite support in Japanese and a clear returns policy. These affect reviews as much as the product does.' },
+          {
+            title: 'Days 1–30: Prepare',
+            text: 'Choose one or two hero products, confirm import and compliance arrangements, publish the Japanese pages and place a test order.',
+          },
+          {
+            title: 'Days 31–60: Launch and learn',
+            text: 'Open the primary channel with creator content, social media and a limited paid test, sending campaigns to the same main product page.',
+          },
+          {
+            title: 'Days 61–90: Improve and decide',
+            text: 'Improve pages where visitors leave, review margin, returns and repeat purchases, and decide whether to expand, adjust or stop.',
+          },
         ],
-        callout: { kind: 'caution', title: 'Regulations', text: REG_NOTE },
+        callout: {
+          kind: 'point',
+          title: 'Label sponsored content',
+          text: 'Since October 1, 2023, stealth marketing has been regulated under Japan’s Act against Unjustifiable Premiums and Misleading Representations, according to the [Consumer Affairs Agency](https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing/). Make paid or sponsored creator posts clearly identifiable as advertising, and rely on genuine customer feedback for reviews. See [influencer disclosure rules in Japan](/en/faise-japan/guide/influencer-disclosure-rules-japan).',
+        },
       },
       {
-        h2: '5. Create demand: reviews, creators and ads',
-        photos: [{ key: 'homeCreator' }],
-        body: [
-          'Japanese shoppers read reviews and product pages closely before they buy. A new store with no reviews and no traffic rarely sells, however well it is built. For the checks shoppers make before they order, see [Japanese consumer behavior for overseas brands](/en/faise-japan/guide/japanese-consumer-behavior-overseas-brands). A public hardware example that started with a Makuake demand test is [how EcoFlow won in Japan](/en/faise-japan/guide/ecoflow-japan-success-case). The usual way to start the loop is to combine three things:',
-        ],
-        list: [
-          'Content from Japanese creators on Instagram, TikTok, YouTube and X, which introduces the product and sends interested people to the store.',
-          'Genuine early reviews from real buyers. Never offer rewards in exchange for reviews.',
-          'Paid ads that reuse the best creator content and Japanese creatives, with sponsored posts clearly disclosed under Japan’s stealth marketing rules.',
-        ],
+        h2: '7. When should you add another channel or scale up?',
+        body: ['**Add a channel when the first one shows repeatable sales at an acceptable margin and your team can support more volume.** Diagnose the weak point before increasing the budget. Low sales can come from too few visitors, an unconvincing page or delivery problems, and each needs a different fix.', '**Improving an existing store.** If you already sell in Japan, fixing conversion may come before opening another storefront. For [Luxora, a Japanese skincare and cosmetics online store](/en/faise-japan/case-studies/luxora), we worked on the purchase flow, messaging, advertising and retention. Its conversion rate rose from 0.65% to 3.03%.', 'When you expand, give each new channel a specific job, keep prices consistent and assign one owner to inventory. A public hardware example that began with crowdfunding is [how EcoFlow won in Japan](/en/faise-japan/guide/ecoflow-japan-success-case).'],
+        table: {
+          caption: 'Pilot diagnostics: what to check and what to do',
+          head: ['What you observe', 'Likely area to investigate', 'Next action'],
+          rows: [
+            ['Few visitors reach the product page', 'Discovery and traffic', 'Test new search terms, creator content or ad messages'],
+            ['Visitors arrive but few add to cart', 'Offer, price, product explanation or trust', 'Rewrite the page, add usage images and clarify the value'],
+            ['Shoppers add to cart but do not pay', 'Shipping charges, delivery time or checkout', 'Review checkout, payment options and how costs are displayed'],
+            ['Orders arrive but profit is low', 'Fees, fulfillment, discounts or acquisition cost', 'Adjust price, bundles or channel mix'],
+          ],
+        },
       },
       {
-        h2: '6. Common mistakes to avoid',
-        body: [],
-        list: [
-          'Listing a translated English page instead of Japanese copy written for Japanese buyers.',
-          'Opening several channels at once without the people to run them.',
-          'Setting different prices on different channels so that one undercuts the others.',
-          'Skipping certification checks until after the stock is produced.',
-          'Treating the store as the finish line instead of the start of the demand work.',
-        ],
+        h2: '8. Should you run Japan ecommerce yourself or hire a local partner?',
+        body: ['**Run the pilot in-house if you have Japanese-speaking staff who can manage listings, campaigns and customer questions every day.** A local partner is an alternative when headquarters cannot follow those tasks closely. Compare selection criteria in [how to choose a marketing agency in Japan](/en/faise-japan/guide/choose-marketing-agency-japan).', 'Whichever route you choose, agree in writing who owns the seller accounts, inventory, creative assets and customer data. Ask which pilot tasks each candidate covers and which remain with logistics or regulatory specialists.'],
       },
       {
-        h2: '7. How Faise Japan helps',
-        gist: 'We run your marketing in Japan from Tokyo: localization, creators, ads and marketplaces. You keep the product, the stock and the sales channels, and you talk to us in English.',
-        body: [
-          'Faise Japan is a Tokyo-based marketing team for overseas brands. One bilingual team handles Japanese creators, localization, PR and crowdfunding, paid media, and Amazon, Rakuten and online store marketing. We run your marketing in Japan, and you keep the product, inventory and sales channels. If you need help with logistics, import or certification, we can discuss external partners. In our network are more than 5,000 Japanese influencers with 90M+ combined followers, and we have supported 40+ product launches in Japan.',
-          'For [Cyspera, a Swiss skincare brand](/en/faise-japan/case-studies/skincare-launch), we led the Japan launch, covering localization, the Japanese online store, ads and influencers, and sold more than 10,000 units within six months of launch. For marketplace work, see [Amazon Japan and Rakuten](/en/faise-japan/services/amazon-japan-rakuten). If you already sell in Japan and growth is slow, start with [grow sales in Japan](/en/faise-japan/grow-sales-in-japan). If you are not sure which channel fits, [contact us](/en/faise-japan#book).',
-        ],
-        caseStudy: true,
+        h2: '9. How can Faise Japan support your Japan ecommerce launch?',
+        body: ['Faise Japan is the Tokyo-based marketing and business growth partner of Faise Inc. for overseas consumer brands. One team covers market research, brand positioning, localization, creators, social media, ad creative, paid media and ecommerce conversion. You keep your products, inventory and pricing, and we work with you in English.', 'Depending on your stage, start with [Japan market entry strategy](/en/faise-japan/services/japan-market-entry-strategy), [Amazon Japan and Rakuten marketing](/en/faise-japan/services/amazon-japan-rakuten), [Japanese localization](/en/faise-japan/services/japanese-localization) or [PR and crowdfunding](/en/faise-japan/services/japan-pr-crowdfunding). Overseas agencies that need a local execution team can also work with our [white-label partner team](/en/agency-partners).'],
+        callout: {
+          kind: 'tip',
+          title: 'Planning a Japan ecommerce pilot?',
+          text: 'Tell us which products you want to launch, where you sell them today and whether you already have stock or a partner in Japan. Faise Japan will discuss a first channel and a pilot plan with you. [Book a free consultation on your Japan ecommerce launch](https://www.faise-inc.com/en/faise-japan#book).',
+        },
+      },
+      {
+        h2: 'Sources & photo credits',
+        body: ['Sources checked December 29, 2026. Platform fees and rules change, so confirm current details before launch.', 'Ministry of Economy, Trade and Industry: [Results of the FY2025 E-Commerce Market Survey](https://www.meti.go.jp/press/2026/10/20261021001.html) (October 21, 2026; updated November 11, 2026) and [full report PDF](https://www.meti.go.jp/files/000006536.pdf)', 'Japan Customs: [Import Procedures](https://www.customs.go.jp/english/summary/import.htm) and [FAQ 9601, Customs Procedure Agent](https://www.customs.go.jp/english/c-answer_e/sonota/9601_e.htm)', 'Consumer Affairs Agency: [Mail-order sales under the Act on Specified Commercial Transactions](https://www.no-trouble.caa.go.jp/what/mailorder/) and [stealth marketing regulation](https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing/)', 'Ministry of Finance: [Overview of total price display](https://www.mof.go.jp/tax_policy/summary/consumption/sougakuhyoji_gaiyou.htm)', 'Amazon Japan: [Selling plans, referral fees and fulfillment costs](https://sell.amazon.co.jp/en/pricing)', 'Rakuten Ichiba: [Portal for overseas merchants](https://www.rakuten.co.jp/ec/sellonjapan/)', 'Makuake, Inc.: [Notice of fee revision for project creators](https://www.makuake.co.jp/4307/)', 'Photos (no AI-generated images): Thumbnail by [Ron Lach / Pexels](https://www.pexels.com/photo/9594416/), [Pexels License](https://www.pexels.com/license/), cropped; warehouse by [Álvaro Ibáñez / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Amazon_Espa%C3%B1a_por_dentro_%2816%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), resized; online checkout by [Bogdan Hoyaux / European Commission / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:P059743-366398.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), resized. The use of these photos does not imply endorsement by the photographers or by the European Commission.'],
       },
     ],
+    closing: {
+      title: 'Key takeaways',
+      items: ['Start with a small product range on one primary channel.', 'Settle importing, delivery, returns and account ownership before launch.', 'Measure contribution per order, then use the pilot to decide your next step.'],
+      variant: 'cards',
+    },
     faq: [
-      { q: 'What is the best way to enter the Japan ecommerce market?', a: 'Start with one or two channels that fit your product and that you can run well in Japanese, then add more. The main routes are your own Japanese online store, Amazon Japan, Rakuten Ichiba and a crowdfunding launch. Import, certification, Japanese content and demand creation matter more than which storefront you pick.' },
-      { q: 'Do we need a Japanese company to sell online in Japan?', a: 'Not to start. Many overseas brands begin with a Japanese partner that acts as importer and seller, or ship to Japanese customers from abroad. Each marketplace has its own conditions for overseas sellers, so check them before you apply.' },
-      { q: 'Should an overseas brand start with Amazon Japan or Rakuten?', a: 'It depends on the product and your team. Amazon suits products people find by searching and that have clear specifications. Rakuten suits brands that want their own shop and campaigns and can operate in Japanese. Many brands start with one marketplace plus their own store.' },
-      { q: 'How do we get our first sales on a Japanese ecommerce channel?', a: 'Bring buyers to the page. Content from Japanese creators, genuine early reviews and ads that reuse the best creator posts are the usual combination. A store on its own rarely produces sales.' },
-      { q: 'Can Faise Japan run our Japan ecommerce launch?', a: 'Yes. We are a Tokyo-based marketing agency that runs Japanese listings, Amazon, Rakuten and online store operations, creators and ads. You keep the store accounts and the inventory. To start, send us a message through the contact form on the Faise Japan page. We reply within 2 business days.' },
+      {
+        q: 'What is the best way to enter the Japan ecommerce market?',
+        a: 'For most overseas consumer brands, a focused pilot is the practical approach: start with one or two products on one primary channel, prepare a Japanese product page and bring in visitors through content and ads. Expand after reviewing conversion, margin, returns and customer feedback.',
+      },
+      {
+        q: 'Can a foreign company sell products online in Japan without a Japanese subsidiary?',
+        a: 'Some channels accept overseas sellers; Rakuten Ichiba, for example, invites overseas merchants to sell there. Each platform sets its own conditions. If you are based abroad and need to carry out customs procedures in Japan, check the requirement to designate a Customs Procedure Agent.',
+      },
+      {
+        q: 'Should an overseas brand start with Amazon Japan or Rakuten?',
+        a: 'Amazon Japan is usually a suitable starting point for products people find by searching and compare by specifications. Rakuten Ichiba suits brands that want to build their own shop inside a Japanese mall and can manage Japanese store content and promotions.',
+      },
+      {
+        q: 'How much does it cost to start selling online in Japan?',
+        a: 'Costs depend on the channel, product and fulfillment setup. Budget for setup, inventory and importing, platform fees, delivery and returns, and marketing. For example, Amazon Japan lists a Professional selling plan at ¥4,900 per month plus referral fees, with fulfillment charged separately.',
+      },
+      {
+        q: 'Does Faise Japan buy inventory or act as a distributor?',
+        a: 'No. Faise Japan provides marketing and ecommerce growth support for overseas brands. Brands keep their products, inventory and pricing. Importing, logistics and certification arrangements should be agreed separately with the appropriate providers.',
+      },
     ],
   },
   {
