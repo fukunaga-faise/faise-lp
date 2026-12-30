@@ -45,7 +45,7 @@ const SKIP = new Set(['ctaText', 'className', 'id', 'src', 'srcSet', 'sizes', 's
 function value(v: unknown, l: ZhLocale, k = ''): unknown {
   if (typeof v === 'string') {
     if (k === 'href' || k === 'path' || k === 'url') return zhHref(v, l)
-    return SKIP.has(k) || k.startsWith('data-') || v.startsWith('/') || v.startsWith('#') || v.startsWith('http') ? v : tr(v, l)
+    return SKIP.has(k) || (k.startsWith('data-') && k !== 'data-label') || v.startsWith('/') || v.startsWith('#') || v.startsWith('http') ? v : tr(v, l)
   }
   if (isValidElement(v)) return node(v, l)
   if (Array.isArray(v)) return v.some(isValidElement) ? kids(v as ReactNode, l) : v.map((x) => value(x, l, k))
