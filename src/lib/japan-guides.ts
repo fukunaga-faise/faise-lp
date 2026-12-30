@@ -3866,7 +3866,7 @@ export const japanGuides: Guide[] = [
         body: [
           'When an overseas brand launches in Japan, the first instinct is often to translate the existing English storefront, keep the same product photography and run the same performance ads. That saves time in week one, but it creates quiet friction on every screen that follows.',
           'Japanese consumers are generally careful, comparison-oriented buyers. Before ordering from an unfamiliar overseas brand, they check whether the Japanese reads naturally, whether the price already includes consumption tax, who handles returns in Japan and whether real Japanese users have posted about the product.',
-          'If any of those signals are missing, shoppers rarely complain — they simply leave the page. **Good localization removes that unspoken doubt** before a buyer has to ask. For the broader launch sequence around channel selection and partners, see [How to enter the Japanese market](/en/faise-japan/guide/japan-market-entry). To understand how shoppers decide before they buy, see [Japanese consumer behavior for overseas brands](/en/faise-japan/guide/japanese-consumer-behavior-overseas-brands).',
+          'If any of those signals are missing, shoppers rarely complain — they simply leave the page. **Good localization removes that unspoken doubt** before a buyer has to ask. For the broader launch sequence around channel selection and partners, see [How to enter the Japanese market](/en/faise-japan/guide/japan-market-entry). To understand how shoppers decide before they buy, see [Japanese consumer behavior for overseas brands](/en/faise-japan/guide/japanese-consumer-behavior-overseas-brands). For a detailed example, see [how IKEA adapted its products and service for Japan](/en/faise-japan/guide/ikea-japan-success-case).',
         ],
         facts: {
           caption: 'Three Japan baseline rules and market facts to plan around',
@@ -7961,6 +7961,326 @@ export const japanGuides: Guide[] = [
       {
         q: 'Was Faise Japan involved in POP MART’s expansion in Japan?',
         a: 'No. Faise Inc. has no relationship, involvement, or affiliation with POP MART or POP MART JAPAN Co., Ltd. This article is an independent analysis based only on public sources. Overseas brands looking for Japan marketing support can book a consultation on the Faise Japan page.',
+      },
+    ],
+  },
+  {
+    slug: 'ikea-japan-success-case',
+    goal: 'cases',
+    title: 'How IKEA Won in Japan: Lessons for Overseas Brands',
+    h1: 'How IKEA won in Japan: why it left in 1986 and what changed when it returned in 2006',
+    description: 'IKEA left Japan in 1986 and returned in 2006 after visiting more than 100 homes in Tokyo. Compare its two Japan market entry strategies and see how your brand can test product fit, service and delivery.',
+    lead: 'IKEA succeeded in Japan on its second attempt by studying how people lived, narrowing its product range and adding delivery and support. Its first attempt, which ended in 1986, had translated the brand\'s marketing into Japanese while keeping the same standardized offer.',
+    note: 'Faise Inc. has no relationship, involvement, or affiliation with IKEA or IKEA Japan K.K. This case study is based on public sources.',
+    summary: [
+      'IKEA\'s first stay in Japan ran from **1974 to 1986**. Shoppers liked the design, but sizes and self-service clashed with daily life.',
+      'Before reopening in **2006**, IKEA visited **more than 100 homes in Tokyo** and adapted its range, showrooms and delivery.',
+      'A smaller brand can copy the method: **observe real use, launch a focused range, and fix problems found after purchase.**',
+    ],
+    summaryVariant: 'cards',
+    closing: {
+      title: 'What to take from IKEA\'s two attempts in Japan',
+      items: [
+        'Test the product in customers\' homes, even when early reactions to the design are favorable.',
+        'Give local partners and staff a way to influence the product, range and service.',
+        'Budget for delivery and after-sales support, and keep learning from customers after launch.',
+      ],
+      variant: 'cards',
+    },
+    cta: {
+      title: 'Does your product fit life in Japan?',
+      body: 'Tell us which products you want to sell in Japan and what you already know about your buyers. Faise Japan will help you plan a focused launch test, from positioning to Japanese product pages and ads.',
+    },
+    published: '2026-12-30',
+    updated: '2026-12-30',
+    cover: {
+      type: 'typographic',
+    },
+    thumbnail: {
+      src: '/images/guide/en/thumbs/ikea-japan-success-case.jpg',
+      alt: 'Self-service area inside the IKEA Sendai store in Japan, with flat-packed furniture and boxes on display',
+      credit: 'Photo: Kirakiraouji / Wikimedia Commons, CC BY-SA 3.0 (cropped)',
+      sourceLabel: 'Wikimedia Commons',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:IKEA-Sendai-_Japan02.JPG',
+      licenseLabel: 'CC BY-SA 3.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0',
+    },
+    sections: [
+      {
+        h2: '1. Why did IKEA leave Japan in 1986?',
+        body: [
+          '**IKEA\'s first Japanese business ended in 1986 after several difficulties, including limited capital and limited understanding of how Japanese customers lived.** IKEA is a Swedish home furnishing company founded by Ingvar Kamprad in 1943. Since 1953 it has used flat packs, which let customers carry furniture home and assemble it themselves ([IKEA heritage](https://www.ikea.com/jp/ja/this-is-ikea/about-us/our-heritage-pubad29a981/)).',
+          'In 1974, a Japanese franchise holder opened small IKEA Corners inside department stores such as Tokyu and Meitetsu. Newspaper ads, subway posters and a Japanese catalogue supported the launch, according to the [IKEA Museum\'s account of the first attempt](https://ikeamuseum.com/en/explore/the-story-of-ikea/too-big-in-japan/).',
+          '**Customers responded to the design but often found the furniture too bulky.** The export manager at the time recalled that people liked the shape of the KONTIKI easy chair, but that it was far too big. Many city residents also relied on public transport, which made large flat packs difficult to take home.',
+          'The franchise holder had warned early on that some adaptation to Japanese living conditions might be needed. IKEA declined at the time because its strategy was to replicate the same concept and range. IKEA took over the Japanese business itself in 1983, and all of its Japanese retail sites closed in 1986.',
+        ],
+        callout: {
+          kind: 'point',
+          title: 'A translated campaign is not the same as a localized offer',
+          text: 'IKEA already had Japanese advertising and a Japanese catalogue in the 1970s. What stayed unchanged was the product range and the way customers were expected to receive and assemble the furniture.',
+        },
+      },
+      {
+        h2: '2. How did IKEA prepare for its return to Japan?',
+        body: [
+          '**IKEA spent several years preparing before it reopened in Japan.** IKEA Japan was founded in July 2002, and its first store in this new period opened in Funabashi, Chiba, on April 24, 2006 ([IKEA Japan](https://prtimes.jp/main/html/rd/p/000000402.000065734.html)). The [IKEA Museum](https://ikeamuseum.com/en/explore/the-story-of-ikea/retail-revival-in-japan/) says an opening had originally been planned for around 2005, but Kamprad urged the team not to rush.',
+          'IKEA hired Tommy Kullberg, a business advisor who had lived in Japan since 1988; he became CEO of IKEA Japan. It also recruited people who knew both Swedish and Japanese culture to work with local employees.',
+          'Before the launch, the team made more than 100 home visits in Tokyo. They visited people living alone, families with children, young urban couples and suburban households, measuring rooms and looking inside wardrobes and kitchens. IKEA also studied more than 40,000 photographs from Japanese homes.',
+        ],
+        image: {
+          src: '/images/guide/en/ikea-japan-success-case/measuring-for-home.jpg',
+          alt: 'Measuring tape and a pen lying on top of an architectural floor plan on a wooden table',
+          caption: 'Illustrative stock photo. Before returning to Japan, IKEA measured rooms in customers\' homes to understand how its furniture would be used.',
+          width: 1600,
+          height: 1068,
+          creditText: 'Photo: Anete Lusina / Pexels (resized)',
+          creditUrl: 'https://www.pexels.com/photo/instruments-prepared-for-measurements-in-house-4792479/',
+          licenseUrl: 'https://www.pexels.com/license/',
+        },
+      },
+      {
+        h2: '3. What did IKEA change between its first and second attempts?',
+        body: [
+          '**IKEA kept its core idea of affordable furniture but changed the range, the displays and the service around it.** The IKEA Museum describes low ceilings, residents who did not like drilling into walls, and a large need for smart organization and storage ([IKEA Museum](https://ikeamuseum.com/en/explore/the-story-of-ikea/retail-revival-in-japan/)).',
+          'The first store in 2006 offered a filtered selection from IKEA\'s usual 10,000 products, with fewer three-seater sofas and huge wardrobes. A few years later, the Japanese range was down to 7,500 products, and some bookcases and wardrobes had been made shorter.',
+        ],
+        table: {
+          caption: 'IKEA in Japan: 1974–1986 compared with the return from 2006',
+          head: [
+            'Area',
+            'First attempt (1974–1986)',
+            'Second attempt (from 2006)',
+          ],
+          rows: [
+            [
+              'Operating model',
+              'Started with a Japanese franchise holder; IKEA took over in 1983',
+              'IKEA Japan founded in 2002 to run the business',
+            ],
+            [
+              'Customer research',
+              'Local partner\'s suggestion to adapt was declined',
+              'More than 100 home visits in Tokyo; more than 40,000 photographs studied',
+            ],
+            [
+              'Product range',
+              'Same range strategy as other markets',
+              'Filtered selection from the usual 10,000 products, later 7,500',
+            ],
+            [
+              'Product presentation',
+              'Department store corners and Japanese catalogues',
+              'Around 70 room settings customized to Japanese conditions at opening',
+            ],
+            [
+              'Delivery and assembly',
+              'Customers were expected to carry and assemble products',
+              'Delivery offered for smaller and larger items; most customers requested delivery and assembly help',
+            ],
+            [
+              'In-store service',
+              'Do-it-yourself concept conflicted with expectations of service',
+              'More employees than in other countries, though some global service practices remained',
+            ],
+          ],
+        },
+      },
+      {
+        h2: '4. How did IKEA show its products and expand its sales channels?',
+        body: [
+          '**At its 2006 opening, IKEA displayed furniture in rooms sized like Japanese homes.** Swedish and Japanese interior decorators built around 70 room settings, including 4.5-tatami rooms. A tatami (畳) mat is a traditional Japanese floor mat, and room size in Japan is often expressed in tatami units ([IKEA Museum](https://ikeamuseum.com/en/explore/the-story-of-ikea/retail-revival-in-japan/)).',
+          'Not every presentation choice worked immediately. The decorators initially painted the walls in bright colors, then repainted them white and beige, and later brought back brighter colors once consumers were used to them. The pre-launch billboard campaign also drew criticism: some people read messages about staying at home as encouraging people not to go to work.',
+          'After the Funabashi opening, which drew 35,000 visitors on its first day, IKEA added stores and then digital channels. The milestones below come from [IKEA Japan\'s official timeline](https://www.ikea.com/jp/ja/files/pdf/cb/14/cb145554/ikea_japan_timeline_20th_a3_jp.pdf) and the [IKEA Museum](https://ikeamuseum.com/en/explore/the-story-of-ikea/retail-revival-in-japan/).',
+        ],
+        steps: [
+          {
+            title: 'April 2006: customer support, then the first store',
+            text: 'The customer support center opened on April 3. IKEA Tokyo-Bay in Funabashi followed on April 24.',
+          },
+          {
+            title: '2006–2014: more large stores across Japan',
+            text: 'Yokohama opened in September 2006, followed by stores in other regions, including Fukuoka in 2012 and Sendai in 2014.',
+          },
+          {
+            title: '2017: online store',
+            text: 'IKEA Japan launched its online store on April 21, 2017.',
+          },
+          {
+            title: '2020–2026: city stores, pop-ups and more locations',
+            text: 'IKEA released its app and opened its first Japanese city store in Harajuku in 2020. It began expanding pop-ups nationwide in 2021, and IKEA Okayama opened in April 2026.',
+          },
+        ],
+      },
+      {
+        h2: '5. What did IKEA learn after the 2006 launch?',
+        body: [
+          '**Even after years of research, IKEA had to correct problems that appeared once customers started using the products.** Early on, many items were returned because furniture would not fit through narrow doorways or into small lifts. IKEA responded with measuring instructions for customers and changed some assembly instructions ([IKEA Museum](https://ikeamuseum.com/en/explore/the-story-of-ikea/retail-revival-in-japan/)).',
+          'For example, some wardrobes had to be assembled while standing, because customers could not always lift them upright afterward. IKEA also tried to present self-assembly as a warm family activity. According to the museum, though, the do-it-yourself concept did not catch on in Japan, even though resistance was lower than in 1974.',
+          'IKEA Japan says it continues regular home visits in each area and reflects what it learns in store displays. It also acted on customer feedback for the RÅSKOG utility cart: launched in 2012, the cart gained a more compact size in 2018 ([IKEA Japan, March 2026](https://prtimes.jp/main/html/rd/p/000000402.000065734.html)). The same release reported 14 stores and about 800 pickup locations across Japan as of March 2026.',
+        ],
+        image: {
+          src: '/images/guide/en/ikea-japan-success-case/ikea-harajuku-bedroom.jpg',
+          alt: 'Several beds and mattresses displayed in a furniture showroom at the former IKEA Harajuku store',
+          caption: 'Bed display at IKEA Harajuku, photographed in July 2020. IKEA Harajuku was the company\'s first city store in Japan and closed in February 2026.',
+          width: 1600,
+          height: 1045,
+          creditText: 'Photo: Real Estate Japan / Wikimedia Commons (CC BY 2.0, resized)',
+          creditUrl: 'https://commons.wikimedia.org/wiki/File:IKEA_Harajuku_Tokyo_(50064990872).jpg',
+          licenseUrl: 'https://creativecommons.org/licenses/by/2.0',
+        },
+      },
+      {
+        h2: '6. Five lessons for your own Japan market entry strategy',
+        body: [
+          '**The reusable part of this story is IKEA\'s process of observing, selecting and adjusting.** Our reading of the public record is that awareness alone did not solve the problems of the first attempt. Japanese media were interested from the beginning, yet the offer still did not fit customers\' circumstances.',
+          'The same questions apply outside furniture. A cosmetics brand can check how much storage space a bottle needs, while a gadget brand can watch someone unbox and set up a device. See [Japanese consumer behavior](/en/faise-japan/guide/japanese-consumer-behavior-overseas-brands) for more on how shoppers evaluate unfamiliar overseas brands.',
+        ],
+        lessons: {
+          caption: 'From IKEA\'s experience to your launch plan',
+          items: [
+            {
+              title: 'Observe how customers use the product',
+              text: 'Watch Japanese customers use your product or a competing one in their normal setting, and record where they hesitate.',
+            },
+            {
+              title: 'Act on feedback from local partners',
+              text: 'Agree before launch on who reviews local feedback and who at headquarters can approve changes.',
+            },
+            {
+              title: 'Launch with a focused range',
+              text: 'Choose the products whose size, price and use fit Japan first, instead of bringing your entire catalogue.',
+            },
+            {
+              title: 'Market the complete customer experience',
+              text: 'Include delivery, setup and support in your offer, and show these details on Japanese product pages and in ads.',
+            },
+            {
+              title: 'Treat returns and questions as research',
+              text: 'Group customer questions and return reasons every week during the pilot, and fix the product page or the product itself.',
+            },
+          ],
+        },
+        table: {
+          caption: 'Applying the lessons by product category',
+          head: [
+            'Category',
+            'What to test with Japanese users',
+            'What to show on the Japanese product page',
+          ],
+          rows: [
+            [
+              'Furniture and home goods',
+              'Fit within the room, entryway and storage space',
+              'Dimensions in a familiar Japanese room, package size, delivery and assembly options',
+            ],
+            [
+              'Beauty and cosmetics',
+              'Packaging, quantity, storage and daily routine',
+              'Product size, how to use it, and approved product information',
+            ],
+            [
+              'Gadgets and electronics',
+              'Setup, storage, compatibility and charging',
+              'Japanese setup steps, included accessories and support contacts',
+            ],
+          ],
+        },
+      },
+      {
+        h2: '7. How can a smaller overseas brand run a similar Japan pilot?',
+        body: [
+          '**You do not need to open stores or spend years preparing to test whether your product fits Japan.** The 90-day plan and budget checklist below are our suggestions for a smaller brand; IKEA\'s public accounts do not provide a launch budget you could reuse.',
+          'If you work with a distributor, make sure the agreement gives you access to sales data, reviews and customer feedback. Our guides on [finding a distributor in Japan](/en/faise-japan/guide/find-distributor-in-japan) and [choosing between a license, a distributor and marketing-only support](/en/faise-japan/guide/exclusive-license-vs-marketing-only-japan) cover those decisions.',
+        ],
+        flow: {
+          caption: 'A suggested 90-day Japan fit pilot',
+          items: [
+            {
+              title: 'Days 1–30: observe',
+              text: 'Interview or observe Japanese users, review competitors and select a few products.',
+            },
+            {
+              title: 'Days 31–45: adapt',
+              text: 'Create Japanese product pages, photos in Japanese settings, ads and support answers.',
+            },
+            {
+              title: 'Days 46–75: sell',
+              text: 'Launch through one or two channels and record sales, questions and returns.',
+            },
+            {
+              title: 'Days 76–90: decide',
+              text: 'Keep, change or drop each product before adding channels or inventory.',
+            },
+          ],
+        },
+        checklist: {
+          title: 'Before you approve a Japan pilot budget',
+          items: [
+            'Customer research and a review of competing products',
+            'Changes to product size, packaging, accessories or instructions',
+            'Japanese copy, photos and video showing the product in use',
+            'Social media, creators, PR and paid ads for the first channel',
+            'Channel fees, delivery, setup, returns and Japanese-language customer support',
+            'Decision criteria for sales, margin and feedback before expanding',
+          ],
+        },
+        callout: {
+          kind: 'caution',
+          title: 'Do not copy IKEA\'s channel sequence directly',
+          text: 'IKEA returned with large physical stores in 2006 and added an online store in Japan in 2017. A new overseas brand today may find it more practical to begin online, through a marketplace, its own store or crowdfunding. Choose channels based on your product, resources and customers.',
+        },
+      },
+      {
+        h2: '8. How can Faise Japan help you adapt and launch your brand?',
+        body: [
+          'Faise Inc. had no involvement in IKEA\'s business in Japan. [Faise Japan](/en/faise-japan/services), the Tokyo-based team of Faise Inc., is a comprehensive marketing and business growth partner covering market research, brand marketing, localization, creators, social media, creative production, paid ads, e-commerce and crowdfunding. You keep your products, inventory and pricing.',
+          'We can start with [Japan market entry strategy](/en/faise-japan/services/japan-market-entry-strategy), then connect [Japanese localization](/en/faise-japan/services/japanese-localization), [social media marketing](/en/faise-japan/services/social-media-marketing-japan) and [Amazon Japan and Rakuten marketing](/en/faise-japan/services/amazon-japan-rakuten). Overseas agencies can use our [white-label support](/en/agency-partners).',
+          '**Examples from our own, separate work.** For [AI translation earbuds launched on Makuake](/en/faise-japan/case-studies/translation-earbuds), we ran a pre-sale, a Japanese Instagram account and a localized store together; the campaign raised ¥32.4M from 630 backers. For [Luxora](/en/faise-japan/case-studies/luxora), a Japanese skincare and cosmetics online store, we worked on purchase flow, messaging, advertising and retention.',
+          'For next steps, read our guides to [entering the Japanese market step by step](/en/faise-japan/guide/japan-market-entry), [localizing your brand for Japan](/en/faise-japan/guide/localize-brand-japan) and [Japan ecommerce market entry](/en/faise-japan/guide/japan-ecommerce-market-entry). You can also compare [how Anker won in Japan](/en/faise-japan/guide/anker-japan-success-case) and [how EcoFlow won in Japan](/en/faise-japan/guide/ecoflow-japan-success-case).',
+          'If you are unsure which products or messages to adapt, or an earlier attempt in Japan stalled, we can help you design a pilot that connects research, localized content, marketing and sales. [Book a free consultation with our Tokyo-based team about your Japan launch or relaunch](https://www.faise-inc.com/en/faise-japan#book).',
+        ],
+      },
+      {
+        h2: 'Sources & photo credits',
+        list: [
+          'IKEA Museum: [The first attempt on the Japanese market — Too big in Japan](https://ikeamuseum.com/en/explore/the-story-of-ikea/too-big-in-japan/)',
+          'IKEA Museum: [Story of the second try to make it in Japan — Retail revival in Japan](https://ikeamuseum.com/en/explore/the-story-of-ikea/retail-revival-in-japan/)',
+          'IKEA Japan: [IKEA history and heritage](https://www.ikea.com/jp/ja/this-is-ikea/about-us/our-heritage-pubad29a981/) (Japanese)',
+          'IKEA Japan (March 2026): [IKEA Japan timeline for its 20th anniversary](https://www.ikea.com/jp/ja/files/pdf/cb/14/cb145554/ikea_japan_timeline_20th_a3_jp.pdf) (PDF, Japanese)',
+          'IKEA Japan (March 31, 2026): [IKEA Japan 20th anniversary press release](https://prtimes.jp/main/html/rd/p/000000402.000065734.html) (PR TIMES, Japanese)',
+          'Photo: Kirakiraouji / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IKEA-Sendai-_Japan02.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.en). Cropped and resized; the adapted image is available under the same license.',
+          'Photo: Real Estate Japan / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IKEA_Harajuku_Tokyo_%2850064990872%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Resized.',
+          'Photo: Anete Lusina / [Pexels](https://www.pexels.com/photo/instruments-prepared-for-measurements-in-house-4792479/), [Pexels License](https://www.pexels.com/license/). Resized.',
+        ],
+        body: [
+          'Sources were checked on December 30, 2026 (JST). Faise Inc. has no relationship, involvement, or affiliation with IKEA or IKEA Japan K.K. All trademarks belong to their respective owners.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Why did IKEA leave Japan in 1986?',
+        a: 'The IKEA Museum cites several factors, from a lack of capital to a lack of insight into Japanese society. Customers often found the furniture too bulky, and carrying and assembling it themselves did not match their expectations.',
+      },
+      {
+        q: 'When did IKEA return to Japan?',
+        a: 'IKEA Japan was founded in July 2002, and IKEA Tokyo-Bay opened in Funabashi, Chiba, on April 24, 2006. IKEA Japan reported 35,000 visitors on the opening day.',
+      },
+      {
+        q: 'Is IKEA a Japanese brand?',
+        a: 'No. IKEA is a Swedish home furnishing company founded by Ingvar Kamprad in 1943. IKEA Japan K.K., founded in 2002, operates its business in Japan.',
+      },
+      {
+        q: 'How did IKEA adapt its products to Japan?',
+        a: 'After visiting Japanese homes, IKEA offered fewer large sofas and wardrobes and reduced the height of some products. It also adapted its showrooms and offered home delivery, and it kept making changes after launch.',
+      },
+      {
+        q: 'What can a smaller overseas brand learn from IKEA in Japan?',
+        a: 'A smaller brand can observe how Japanese customers use similar products, launch a limited selection and test delivery and support before scaling. A short online or crowdfunding pilot can provide much of this feedback without opening a physical store.',
+      },
+      {
+        q: 'Was Faise Japan involved in IKEA\'s Japan expansion?',
+        a: 'No. Faise Inc. has no relationship, involvement, or affiliation with IKEA or IKEA Japan K.K. This article is an independent analysis of public sources.',
       },
     ],
   },
