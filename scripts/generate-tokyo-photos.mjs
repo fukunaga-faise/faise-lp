@@ -13,7 +13,7 @@ const BW = ' Black and white high-contrast documentary photograph, deep blacks, 
 // サービス紹介・利用シーン用。クライアントの制作物ではないので、商品の外観が分かる写り方にはしない
 const COLOR = ' Full natural colour editorial photograph, true skin tones, soft realistic light, lived-in contemporary Tokyo setting, 35mm look, fine detail. No legible text, no letters. Any product is unlabelled and generic.' + END
 const L = '1536x1024'
-// Hero（hero-samurai / hero-samurai-m）は、依頼主が選んだ画像の左側と赤い円の裏側だけを描き足したもの。ここでは作らない
+// Hero（hero-dryer / maiko / kabuki / ninja）は、最初の hero-samurai の街並みに人物と商品だけを載せ替えたもの。hero-samurai は依頼主が選んだ画像の左側と赤い円の裏側だけを描き足したもの。ここでは作らない
 const images = [
   ['city', L, 'Shibuya scramble crossing in Tokyo at night just after rain, seen from a slightly elevated viewpoint, dozens of pedestrians, some with umbrellas, crossing the striped crosswalk, wet reflections, tall buildings with large glowing screens softly out of focus. No recognisable faces.' + BW],
   ['tower', L, 'Tokyo skyline at night with Tokyo Tower on the right third, seen from a high floor. Left half very dark and empty. Everything is black and white except Tokyo Tower itself, which glows in saturated pure red.' + BW],

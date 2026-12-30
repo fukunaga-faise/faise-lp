@@ -210,7 +210,7 @@ export const dict: Record<string, string> = {
   "Faise Japan helps overseas brands that already sell in Japan and want faster growth. We start from the store, listings and ads you have, find where buyers drop off, and run the marketing. You keep inventory, pricing and sales channels.": "Faise Japan 協助已在日本銷售、希望加快成長的海外品牌。我們從您現有的商店、商品頁與廣告開始，找出顧客流失的環節，再執行行銷。庫存、定價與銷售通路都由您掌握。",
   "Privacy policy": "隱私權政策",
   "Japan market entry strategy for overseas brands by Faise Japan": "Faise Japan 為海外品牌規劃的日本市場進入策略",
-  "A samurai in red and black armor wearing headphones at Shibuya crossing, with the same headphones on a giant red street screen": "澀谷路口，一位身穿紅黑鎧甲的武士戴著耳機，紅色大型街頭螢幕上也出現同一款耳機",
+  "A samurai in red and black armor drying his long hair at Shibuya crossing, with the same hair dryer on a giant red street screen": "澀谷路口，一位身穿紅黑鎧甲的武士正在吹乾長髮，紅色大型街頭螢幕上也出現同一款吹風機",
   "Yes. One published case is a Korean beauty brand that had no awareness in Japan. We appointed an ambassador and planned seven Instagram Reels as one launch. The Reels reached 100M+ views, and the brand ranked #3 overall on Qoo10 Japan.": "會。其中一個公開案例，是在日本毫無知名度的韓國美妝品牌。我們選定品牌大使，並將七支 Instagram Reels 規劃成一次完整的上市活動。這些 Reels 突破 1 億次觀看，品牌也登上日本 Qoo10 綜合排名第 3。",
   "Marketing agency in Japan": "日本的行銷公司",
   "3 guides": "3 篇文章",

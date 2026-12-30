@@ -197,10 +197,11 @@ body {
 .font-zh .t-h2 { font-size: clamp(2.125rem, 4.3vw, 4.125rem); line-height: 1.2; }
 .font-zh .t-h3 { line-height: 1.35; }
 .font-zh .t-num { letter-spacing: -0.035em; line-height: 1; }
-.font-zh .hero-title { font-size: calc(var(--d) * 0.158); line-height: 1.12; padding-top: calc(var(--top) + var(--d) * 0.3); }
+.font-zh .hero-title { font-size: calc(var(--d) * 0.14); line-height: 1.12; padding-top: calc(var(--top) + var(--d) * 0.3); }
+@media (min-width: 1481px) { .font-zh .hero-stage { --d: calc(var(--hh) * 1.04 + var(--side) * 1.05); } }
 .font-zh h1:not(.hero-title), .font-zh h2, .font-zh h3 { line-height: 1.22 !important; }
 .font-zh h1, .font-zh h2, .font-zh h3 { word-break: auto-phrase; text-wrap: balance; }
-@media (min-width: 640px) { .font-zh .hero-title { font-size: calc(var(--hh) * 0.172); padding-top: calc(var(--hh) * 0.22); } }
+@media (min-width: 640px) { .font-zh .hero-title { font-size: calc(var(--hh) * 0.16); padding-top: calc(var(--hh) * 0.22); } }
 
 /* スマホでも表のまま見せる、小さい表（英語ガイド） */
 .guide-table-compact caption { caption-side: top; text-align: left; }

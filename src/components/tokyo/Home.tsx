@@ -1,6 +1,7 @@
 import type { CSSProperties } from 'react'
 import type { Metadata } from 'next'
 import Image, { getImageProps } from 'next/image'
+import HeroSlides from './HeroSlides'
 import { BRANDS_SUPPORTED, AGENCY_PATH, BOOK_HREF, BRAND, BRAND_LINE, CTA, IMG, LP_PATH, SERVICES_PATH, agencyTeaser, clients, ENTRY_NOTE, faq, final, founder, founderVideo, hero, lpMeta, plans, ways, workItem, type Work } from '@/lib/faise-tokyo'
 import { coreServices, whoWeAre, whoWeHelp } from '@/lib/phase1-pages'
 import { FOUNDER_ID, FOUNDER_LINKEDIN_URL, ORG_ID, SITE_URL } from '@/lib/site'
@@ -83,6 +84,12 @@ function Pic({ w, className = '', priority = false, sizes, pos = 'object-top' }:
 function HeroSection() {
   const common = { alt: photos.hero.alt, sizes: '100vw', priority: true, quality: 55 }
   const { props: pc } = getImageProps({ ...common, src: photos.hero.src, width: 2103, height: 1402 })
+  // 1枚目（侍）と街並みの位置がぴったり同じ写真。スマホ用はその右側を切り出したもの。すべて AI 生成の架空の人物・商品
+  const slides = ['maiko', 'kabuki', 'ninja'].map((k) => {
+    const { props: w } = getImageProps({ ...common, src: `/images/tokyo/photo/hero-${k}.webp`, width: 2103, height: 1402 })
+    const { props: m } = getImageProps({ ...common, src: `/images/tokyo/photo/hero-${k}-m.webp`, width: 1122, height: 1402 })
+    return { src: m.src, srcSet: m.srcSet, wide: w.srcSet }
+  })
   const { props: sp } = getImageProps({ ...common, src: photos.heroMobile.src, width: 1122, height: 1402 })
   return (
     <section className="bg-white pt-16 md:pt-[72px]">
@@ -91,7 +98,8 @@ function HeroSection() {
           <source media="(min-width: 640px)" srcSet={pc.srcSet} sizes="100vw" />
           <img {...sp} alt={photos.hero.alt} className="hero-photo absolute inset-0 h-full w-full object-cover" />
         </picture>
-        <div className={`${wrap} relative h-full`}>
+        <HeroSlides slides={slides} />
+        <div className={`${wrap} pointer-events-none relative h-full`}>
           <span aria-hidden="true" className="hero-disc absolute rounded-full" />
           <h1 className="hero-title relative text-white">
             <span className="block">Grow your</span> <span className="block">brand in</span> <span className="block">Japan.</span>
