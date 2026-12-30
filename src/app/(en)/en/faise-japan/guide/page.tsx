@@ -7,6 +7,7 @@ import GuideCardPhoto from '@/components/guide/GuideCardPhoto'
 import { goalPhoto, guideGoals, guidePhoto, guidesFor } from '@/lib/guide-goals'
 import { GUIDE_BASE, japanGuides } from '@/lib/japan-guides'
 import { SITE_URL } from '@/lib/site'
+import { zhAlternates } from '@/lib/zh-paths'
 
 const title = 'Guides to Marketing and Selling in Japan for Overseas Brands | Faise Japan'
 const description =
@@ -16,7 +17,7 @@ const OG = '/og/faise-japan.jpg'
 export const metadata: Metadata = {
   title,
   description,
-  alternates: { canonical: GUIDE_BASE },
+  alternates: { canonical: GUIDE_BASE, languages: zhAlternates(GUIDE_BASE) },
   openGraph: { title, description, type: 'website', locale: 'en_US', url: `${SITE_URL}${GUIDE_BASE}`, siteName: BRAND, images: [{ url: OG, width: 1200, height: 630, alt: title }] },
   twitter: { card: 'summary_large_image', title, description, images: [OG] },
 }

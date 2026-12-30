@@ -5,6 +5,9 @@ import Link from 'next/link'
 import { contactContext, trackFormOpen, trackFormStart, trackGenerateLead, trackLpEvent, type LpEvent } from '@/lib/analytics'
 import { LAST_CTA_KEY } from '@/components/TrackedAnchor'
 import { CTA, LP_PATH, inquirySteps } from '@/lib/faise-tokyo'
+import { useZh } from '@/lib/zh/context'
+import { zhDef, zhFormText, zhSteps } from '@/lib/zh/form'
+import { zhHref } from '@/lib/zh-paths'
 
 // 英語サイトの問い合わせフォーム（ご相談・代理店・記事・資料請求）を、項目の定義だけ変えて1つの部品で作る。
 // 送信先は既存の /api/contact（Resend で通知）。ハニーポット・二重送信の防止・入力保持・流入元の送付は以前のフォームから引き継ぐ。
@@ -29,11 +32,11 @@ export type FormDef = {
   thanks: { title: string; body: string; link?: { label: string; href: string } }
 }
 
-// 画面の文言。中国語ページは zh-form.ts の文言を渡す
+// 画面の文言。中国語ページでは zh/form.ts の文言に替わる
 export type FormText = {
   required: string; choose: string; emailEmpty: string; urlEmpty: string; emailBad: string; urlBad: string
   optional: string; chooseOne: string; failed: string; network: string; sending: string; hp: string; next: string; lang: string
-  privacy: [string, string, string]
+  privacy: [string, string, string]; pdfNote: string; replyNote: string
 }
 const EN_TEXT: FormText = {
   required: 'Please fill this in.', choose: 'Please choose one.', emailEmpty: 'Please enter your work email.', urlEmpty: 'Please enter a web address.',
@@ -41,7 +44,7 @@ const EN_TEXT: FormText = {
   optional: '(optional)', chooseOne: 'Choose one', sending: 'Sending…', hp: 'Leave this field empty', next: 'What happens next', lang: 'en',
   failed: 'Your message was not sent. Please check the fields and try again, or email fukunaga@faise-inc.com.',
   network: 'We couldn’t reach our server. Please check your connection and try again. Your answers are still here.',
-  privacy: ['See our ', 'privacy policy', '.'],
+  privacy: ['See our ', 'privacy policy', '.'], pdfNote: 'We’ll also email you the link. ', replyNote: 'We reply within 2 business days. ',
 }
 
 const FULL_NAME: Field = { name: 'name', label: 'Full name', type: 'text', required: true, autoComplete: 'name', half: true }
@@ -110,7 +113,10 @@ function check(f: Field, raw: string, t: FormText) {
 }
 
 // 送信後の流れ。ご相談フォームの見出しのすぐ下に置く（スマホは縦、PC は横に3つ）
-export function InquirySteps({ className = '', steps = inquirySteps, label = EN_TEXT.next }: { className?: string; steps?: { title: string; body?: string }[]; label?: string }) {
+export function InquirySteps({ className = '' }: { className?: string }) {
+  const zh = useZh()
+  const steps = zh ? zhSteps(zh) : inquirySteps
+  const label = zh ? zhFormText(zh).next : EN_TEXT.next
   return (
     <ol aria-label={label} className={`grid gap-x-5 gap-y-3 border-y border-line py-5 sm:grid-cols-3 ${className}`}>
       {steps.map((s, i) => (
@@ -123,7 +129,10 @@ export function InquirySteps({ className = '', steps = inquirySteps, label = EN_
   )
 }
 
-export default function LeadForm({ def, extra = {}, labelledBy, t = EN_TEXT }: { t?: FormText; def: FormDef; extra?: Record<string, string>; labelledBy?: string }) {
+export default function LeadForm({ def: enDef, extra = {}, labelledBy }: { def: FormDef; extra?: Record<string, string>; labelledBy?: string }) {
+  const zh = useZh()
+  const t = zh ? zhFormText(zh) : EN_TEXT
+  const def = zh ? zhDef(enDef, zh) : enDef
   const [v, setV] = useState<Record<string, string>>({})
   const [errs, setErrs] = useState<Record<string, string>>({})
   const [hp, setHp] = useState('') // スパム対策のハニーポット（人には見えない）
@@ -300,8 +309,8 @@ export default function LeadForm({ def, extra = {}, labelledBy, t = EN_TEXT }: {
           {status === 'loading' ? t.sending : def.submit}
         </button>
         <p className="mt-4 text-[14px] leading-[1.6] text-mute">
-          {def.id === 'overview_pdf' ? 'We’ll also email you the link. ' : def.id === 'agency_partner' ? 'We reply within 2 business days. ' : ''}{t.privacy[0]}
-          <Link href={`${LP_PATH}/privacy`} className="underline underline-offset-2 hover:text-ink">
+          {def.id === 'overview_pdf' ? t.pdfNote : def.id === 'agency_partner' ? t.replyNote : ''}{t.privacy[0]}
+          <Link href={zh ? zhHref(`${LP_PATH}/privacy`, zh) : `${LP_PATH}/privacy`} className="underline underline-offset-2 hover:text-ink">
             {t.privacy[1]}
           </Link>
           {t.privacy[2]}

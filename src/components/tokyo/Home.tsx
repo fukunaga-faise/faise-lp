@@ -80,9 +80,8 @@ function Pic({ w, className = '', priority = false, sizes, pos = 'object-top' }:
 }
 
 // ---- ヒーロー：モノクロの渋谷に赤だけ。赤い円（CSS）と見出し（HTML）を写真に重ねる。PC とスマホで構図の違う写真を使う
-export function HeroSection({ t }: { t?: { h1: string[]; lead: string; sub: string; alt: string; contact: string } }) {
-  const alt = t?.alt ?? photos.hero.alt
-  const common = { alt, sizes: '100vw', priority: true, quality: 55 }
+function HeroSection() {
+  const common = { alt: photos.hero.alt, sizes: '100vw', priority: true, quality: 55 }
   const { props: pc } = getImageProps({ ...common, src: photos.hero.src, width: 2103, height: 1402 })
   const { props: sp } = getImageProps({ ...common, src: photos.heroMobile.src, width: 1122, height: 1402 })
   return (
@@ -90,12 +89,12 @@ export function HeroSection({ t }: { t?: { h1: string[]; lead: string; sub: stri
       <div className="hero-stage relative overflow-hidden bg-ink">
         <picture>
           <source media="(min-width: 640px)" srcSet={pc.srcSet} sizes="100vw" />
-          <img {...sp} alt={alt} className="hero-photo absolute inset-0 h-full w-full object-cover" />
+          <img {...sp} alt={photos.hero.alt} className="hero-photo absolute inset-0 h-full w-full object-cover" />
         </picture>
         <div className={`${wrap} relative h-full`}>
           <span aria-hidden="true" className="hero-disc absolute rounded-full" />
           <h1 className="hero-title relative text-white">
-            {t ? t.h1.map((l) => <span key={l} className="block">{l}</span>) : <><span className="block">Grow your</span> <span className="block">brand in</span> <span className="block">Japan.</span></>}
+            <span className="block">Grow your</span> <span className="block">brand in</span> <span className="block">Japan.</span>
           </h1>
         </div>
       </div>
@@ -103,10 +102,10 @@ export function HeroSection({ t }: { t?: { h1: string[]; lead: string; sub: stri
       <div className="on-dark bg-ink text-white">
         <div className={`${wrap} flex flex-col gap-3.5 py-4 sm:min-h-[106px] sm:flex-row sm:items-center sm:justify-between sm:gap-8 sm:py-4`}>
           <p className="text-[15px] leading-[1.4] tracking-[-0.01em] text-white/80 min-[380px]:text-[16px] md:text-[18px]">
-            <span className="block text-[17px] font-semibold min-[380px]:text-[19px] tracking-[-0.025em] text-white md:text-[23px]">{t?.lead ?? hero.lead}</span>
-            {keepHyphens(t?.sub ?? hero.sub)}
+            <span className="block text-[17px] font-semibold min-[380px]:text-[19px] tracking-[-0.025em] text-white md:text-[23px]">{hero.lead}</span>
+            {keepHyphens(hero.sub)}
           </p>
-          <Button id="hero_book" placement="hero" lpEvent="hero_book_call_click" arrow className="shrink-0" href={t ? '#book' : undefined}>{t?.contact ?? CTA.contact}</Button>
+          <Button id="hero_book" placement="hero" lpEvent="hero_book_call_click" arrow className="shrink-0">{CTA.contact}</Button>
         </div>
       </div>
     </section>
@@ -115,10 +114,10 @@ export function HeroSection({ t }: { t?: { h1: string[]; lead: string; sub: stri
 
 // ---- クライアントのロゴ。端から端まで横に流れ続ける。同じ並びを4回つなげ、半分（2回分）進むと元の位置に重なるので、つなぎ目が見えない。
 // 読み上げは1回分だけ。カーソルを乗せると止まり、動きを減らす設定の人には止めて折り返して見せる
-export function ClientLogos({ t }: { t?: { h2: string; sub: string } }) {
+function ClientLogos() {
   return (
     <section id="clients" aria-labelledby="clients-title" className="overflow-hidden border-b border-line bg-white py-7 md:py-9">
-      <h2 id="clients-title" className="text-center text-[15px] font-semibold leading-none">{t?.h2 ?? 'Our clients'} <span className="font-normal text-mute">/ {t?.sub ?? BRANDS_SUPPORTED}</span></h2>
+      <h2 id="clients-title" className="text-center text-[15px] font-semibold leading-none">Our clients <span className="font-normal text-mute">/ {BRANDS_SUPPORTED}</span></h2>
       <div className="faise-anim mt-6 flex w-max [animation:faiseMarqueeL_55s_linear_infinite] hover:[animation-play-state:paused] motion-reduce:w-auto">
         {[0, 1, 2, 3].map((n) => (
           <ul key={n} aria-hidden={n > 0 || undefined} className={`flex shrink-0 items-center ${n ? 'motion-reduce:hidden' : 'motion-reduce:w-full motion-reduce:flex-wrap motion-reduce:justify-center motion-reduce:gap-y-6'}`}>
@@ -191,10 +190,10 @@ const visuals: Record<string, { photo?: Photo; work?: string; pos?: string }> = 
   'white-label': { photo: photos.dusk },
 }
 // サービスの写真（一覧ページと共用）
-export function ServiceVisual({ id, className = '', sizes, decorative = false }: { id: string; className?: string; sizes: string; decorative?: boolean }) {
+export function ServiceVisual({ id, className = '', sizes }: { id: string; className?: string; sizes: string }) {
   const t = visuals[id]
   const w = t.work ? workItem(t.work) : undefined
-  return w ? <Pic w={decorative ? { ...w, alt: '' } : w} sizes={sizes} pos={t.pos} className={className} /> : <div className={`relative overflow-hidden ${className}`}><PhotoFill p={t.photo!} sizes={sizes} decorative={decorative} /></div>
+  return w ? <Pic w={w} sizes={sizes} pos={t.pos} className={className} /> : <div className={`relative overflow-hidden ${className}`}><PhotoFill p={t.photo!} sizes={sizes} /></div>
 }
 function ServicesSection() {
   return (
