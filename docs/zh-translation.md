@@ -13,6 +13,8 @@ A new English page that is not a guide must also be added to `src/lib/zh/pages.t
 
 If a string in the dictionary is wrong, edit its right-hand side in `dict.ts` or `dict-guides.ts`. Translations whose English no longer exists do no harm; leave them.
 
+Articles written only for Taiwan or only for Hong Kong live in `src/lib/zh/local-guides.ts`, already in Chinese, with their slugs in `zhLocalSlugs`. They have no English version, are not translated, and must not be copied to the other market.
+
 ## Writing rules
 - Write natural Taiwan Mandarin in Traditional characters. Hong Kong wording is made automatically by `terms.ts` (for example 行銷→營銷, 網紅→KOL). Add a pair there only when a Taiwan word reads wrong in Hong Kong, and check that it does not change other words.
 - Translate the meaning, not the word order. Calm and short, no hype, no slogans that English does not have.

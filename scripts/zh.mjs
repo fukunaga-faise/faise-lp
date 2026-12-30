@@ -97,13 +97,27 @@ if (cmd === 'sync') {
       pages++
       const raw = read(file)
       const z = body(raw)
-      if (tags(e) !== tags(z)) errs.push(`${l}/${f}: 英語版と構成が違う`)
+      // 中国語だけの記事のカードは、英語版にないので除いて比べる
+      if (tags(e) !== tags(z.replace(/<li data-zh-local="">[\s\S]*?<\/li>/g, ''))) errs.push(`${l}/${f}: 英語版と構成が違う`)
       for (const t of new Set(texts(z))) if (sentence(t) && !KEEP.has(t.replace(/&amp;/g, '&'))) errs.push(`${l}/${f}: 英語のまま: ${t.slice(0, 100)}`)
       if (/\{\d+\}|¦/.test(texts(z).join('\n'))) errs.push(`${l}/${f}: {n} や ¦ が表に出ている`)
       const title = raw.match(/<title>([^<]*)</)?.[1] ?? ''
       if (!/[\u4e00-\u9fff]/.test(title)) errs.push(`${l}/${f}: タイトルが中国語でない: ${title}`)
       if (!raw.includes(`rel="canonical" href="https://www.faise-inc.com/${l}/${f.slice(0, -5)}"`)) errs.push(`${l}/${f}: canonical が違う`)
     }
+  }
+  // 中国語だけの記事：片方の地域にだけあり、英語が残らず、ほかの言語への hreflang を持たないこと
+  const local = [...read(SLUGS).matchAll(/^ {2}(tw|hk): \[([^\]]*)\]/gm)].flatMap((m) => [...m[2].matchAll(/'([^']+)'/g)].map((x) => [m[1], x[1]]))
+  for (const [l, slug] of local) {
+    const at = (x) => `${APP}/${x}/faise-japan/guide/${slug}.html`
+    if (!fs.existsSync(at(`zh-${l}`))) { errs.push(`zh-${l}/${slug}: ページがない`); continue }
+    for (const x of ['en', l === 'tw' ? 'zh-hk' : 'zh-tw']) if (fs.existsSync(at(x))) errs.push(`${x}/${slug}: 出てはいけない言語にある`)
+    const raw = read(at(`zh-${l}`))
+    for (const t of new Set(texts(body(raw)))) if (sentence(t)) errs.push(`zh-${l}/${slug}: 英語のまま: ${t.slice(0, 100)}`)
+    if (!raw.includes(`rel="canonical" href="https://www.faise-inc.com/zh-${l}/faise-japan/guide/${slug}"`)) errs.push(`zh-${l}/${slug}: canonical が違う`)
+    if (/<link rel="alternate" hrefLang/i.test(raw)) errs.push(`zh-${l}/${slug}: 余計な hreflang がある`)
+    if (!read(`${APP}/zh-${l}/faise-japan/guide.html`).includes(`/guide/${slug}"`)) errs.push(`zh-${l}/${slug}: 一覧にない`)
+    pages++
   }
   for (const x of errs) console.log(x)
   console.log(`英語 ${en.length} ページ / 中国語 ${pages} ページ / 問題 ${errs.length} 件`)

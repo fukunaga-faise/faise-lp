@@ -1,3 +1,9 @@
+// 中国語だけの記事の slug（本文は local-guides.ts）。その地域のページにだけ出る
+export const zhLocalSlugs = {
+  tw: ['taiwan-brand-makuake-launch'],
+  hk: ['bud-fund-japan-market'],
+}
+
 // 中国語に訳したガイド記事の slug。訳し終えたものだけをここに足すと、中国語の URL が公開される
 export const zhGuides: string[] = [
   'cocalero-japan-success-case',

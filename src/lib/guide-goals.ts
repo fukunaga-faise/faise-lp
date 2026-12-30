@@ -1,5 +1,7 @@
 // 英語ガイドの一覧を「読む人の目的」で分ける。並び順・見出し・予備の写真はここだけを直す。
 // 記事側（japan-guides.ts）は goal を1つ書く。書き忘れても slug から推測し、写真が無ければ予備の写真を入れるので、一覧は崩れない。
+import type { ZhLocale } from './zh-paths'
+import { zhLocalGuides } from './zh/local-guides'
 import { japanGuides, type Guide, type GuideGoal, type GuideThumbnail } from './japan-guides'
 
 export const guideGoals: { id: GuideGoal; pick: string; title: string; text: string; start: string }[] = [
@@ -46,10 +48,10 @@ export function guidePhoto(g: Guide): GuideThumbnail {
   return { src: `/images/guide/en/thumbs/pool-${goal}-${n + 1}.jpg`, alt: POOL_ALT[goal][n] }
 }
 
-// 目的ごとの記事。最初に読む1本を先頭に置き、残りは新しい順
-export function guidesFor(id: GuideGoal): Guide[] {
+// 目的ごとの記事。最初に読む1本を先頭に置き、残りは新しい順。l を渡すと、その地域の中国語だけの記事も入れる
+export function guidesFor(id: GuideGoal, l?: ZhLocale): Guide[] {
   const start = guideGoals.find((x) => x.id === id)!.start
-  return japanGuides.filter((g) => goalOf(g) === id).sort((a, b) => Number(b.slug === start) - Number(a.slug === start) || b.published.localeCompare(a.published))
+  return [...(l ? zhLocalGuides[l] : []), ...japanGuides].filter((g) => goalOf(g) === id).sort((a, b) => Number(b.slug === start) - Number(a.slug === start) || b.published.localeCompare(a.published))
 }
 
 // 記事の下に出す次の記事。同じ目的を先に、足りなければほかの目的の最初の1本

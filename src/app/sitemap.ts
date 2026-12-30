@@ -25,7 +25,7 @@ function absAlternates(path: string) {
 }
 function chinese(lastModified: Date): Entry[] {
   return ZH_LOCALES.flatMap((l) =>
-    zhPagePaths().map((p) => ({ url: `${SITE_URL}/zh-${l}/${p}`, lastModified, changeFrequency: 'monthly' as const, priority: p === 'faise-japan' ? 0.8 : 0.6, alternates: { languages: absAlternates(`/zh-${l}/${p}`) } })),
+    zhPagePaths(l).map((p) => ({ url: `${SITE_URL}/zh-${l}/${p}`, lastModified, changeFrequency: 'monthly' as const, priority: p === 'faise-japan' ? 0.8 : 0.6, alternates: { languages: absAlternates(`/zh-${l}/${p}`) } })),
   )
 }
 

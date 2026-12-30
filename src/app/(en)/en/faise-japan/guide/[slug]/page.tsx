@@ -1,4 +1,5 @@
-import { zhAlternates } from '@/lib/zh-paths'
+import { zhAlternates, type ZhLocale } from '@/lib/zh-paths'
+import { zhLocalGuide } from '@/lib/zh/local-guides'
 import { Fragment, type ReactNode } from 'react'
 import type { Metadata } from 'next'
 import Link from 'next/link'
@@ -60,8 +61,12 @@ export function generateStaticParams() {
   return japanGuides.map((g) => ({ slug: g.slug }))
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
-  const g = japanGuideBySlug(params.slug)
+// params.l は中国語ページからだけ渡される。その地域だけの記事（zh/local-guides.ts）も引く
+type Params = { params: { slug: string; l?: ZhLocale } }
+const guideFor = ({ slug, l }: Params['params']) => zhLocalGuide(slug, l) ?? japanGuideBySlug(slug)
+
+export function generateMetadata({ params }: Params): Metadata {
+  const g = guideFor(params)
   if (!g) return {}
   const path = `${GUIDE_BASE}/${g.slug}`
   const cover = guideCoverAsset(g)
@@ -107,7 +112,7 @@ const gistText = (t: string) => {
 }
 
 // 出典の節は、見出しごと閉じておく。並びと番号は変えない
-const isSources = (s: GuideSection) => /^(\d+\.\s*)?sources/i.test(s.h2) && !!s.list
+const isSources = (s: GuideSection) => /^(\d+\.\s*)?(sources|資料來源)/i.test(s.h2) && !!s.list
 
 function NoteBox({ c }: { c: NonNullable<GuideSection['callout']> }) {
   return <Callout tone="ninja" kind={c.kind} title={c.title} text={c.text ? inline(c.text) : undefined} items={c.items?.map((li) => inline(li))} />
@@ -174,13 +179,13 @@ function visiblePlain(g: Guide) {
   })
 }
 
-export default function JapanGuidePage({ params }: { params: { slug: string } }) {
-  const g = japanGuideBySlug(params.slug)
+export default function JapanGuidePage({ params }: Params) {
+  const g = guideFor(params)
   if (!g) notFound()
   const url = `${SITE_URL}${GUIDE_BASE}/${g.slug}`
   const others = nextGuides(g)
   const cover = guideCoverAsset(g)
-  const minutes = readingMinutes(visiblePlain(g), 'en')
+  const minutes = readingMinutes(visiblePlain(g), zhLocalGuide(g.slug, params.l) ? 'ja' : 'en')
   const mid = Math.floor(g.sections.length / 2)
   const photo = guidePhoto(g)
   const summaryVariant = g.summaryVariant === 'cards' ? 'cards' : 'list'

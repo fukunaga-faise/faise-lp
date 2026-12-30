@@ -40,6 +40,8 @@ export function pattern(s: string): string | undefined {
   if (meta) return `發布於 ${meta[1]}${meta[2] ? `更新於 ${meta[2]}` : ''}閱讀時間 ${meta[3]} 分鐘${meta[4]}作者：${meta[5]}，Faise Inc. 執行長`
   const sources = s.match(/^Show (\d+) sources$/)
   if (sources) return `顯示 ${sources[1]} 個資料來源`
+  const guides = s.match(/^(\d+) guides$/)
+  if (guides) return `${guides[1]} 篇文章`
   if (s === 'One more point') return '再看 1 個重點'
   const more = s.match(/^(\d+) more points$/)
   if (more) return `再看 ${more[1]} 個重點`

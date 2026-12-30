@@ -7,7 +7,8 @@ import GuideCardPhoto from '@/components/guide/GuideCardPhoto'
 import { goalPhoto, guideGoals, guidePhoto, guidesFor } from '@/lib/guide-goals'
 import { GUIDE_BASE, japanGuides } from '@/lib/japan-guides'
 import { SITE_URL } from '@/lib/site'
-import { zhAlternates } from '@/lib/zh-paths'
+import { zhAlternates, type ZhLocale } from '@/lib/zh-paths'
+import { zhLocalGuides } from '@/lib/zh/local-guides'
 
 const title = 'Guides to Marketing and Selling in Japan for Overseas Brands | Faise Japan'
 const description =
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
   twitter: { card: 'summary_large_image', title, description, images: [OG] },
 }
 
-const jsonLd = {
+const jsonLd = (l?: ZhLocale) => ({
   '@context': 'https://schema.org',
   '@graph': [
     {
@@ -32,7 +33,7 @@ const jsonLd = {
       description,
       url: `${SITE_URL}${GUIDE_BASE}`,
       inLanguage: 'en',
-      hasPart: japanGuides.map((g) => ({ '@id': `${SITE_URL}${GUIDE_BASE}/${g.slug}#article` })),
+      hasPart: [...(l ? zhLocalGuides[l] : []), ...japanGuides].map((g) => ({ '@id': `${SITE_URL}${GUIDE_BASE}/${g.slug}#article` })),
     },
     {
       '@type': 'BreadcrumbList',
@@ -42,17 +43,19 @@ const jsonLd = {
       ],
     },
   ],
-}
+})
 
 // 目的のタイル：白黒写真に白い見出し。乗せるとカラーになる
 const tile = 'group relative isolate flex h-full min-h-[176px] flex-col justify-end overflow-hidden p-3.5 text-white sm:min-h-[220px] md:p-5 lg:min-h-[248px]'
 const tileTitle = 'text-balance font-head text-[clamp(19px,1.9vw,27px)] leading-[1.1]'
 const tileFoot = 'mt-3 flex items-center justify-between border-t border-white/40 pt-2.5 text-[14px] md:text-[15px]'
 
-export default function JapanGuideIndex() {
+// params.l は中国語ページから渡される。その地域だけの記事も一覧に入れる
+export default function JapanGuideIndex({ params }: { params?: { l?: ZhLocale } }) {
+  const l = params?.l
   return (
     <main id="main" className="bg-white text-ink">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd(l)) }} />
       <GuideNav />
       <section className="pb-16 pt-28 md:pb-24 md:pt-40">
         <div className="mx-auto w-full max-w-[1400px] px-5 md:px-10">
@@ -69,7 +72,7 @@ export default function JapanGuideIndex() {
                     <Image src={goalPhoto(x.id)} alt="" fill sizes="(min-width: 1024px) 340px, 50vw" className="-z-20 object-cover grayscale transition duration-500 group-hover:scale-[1.04] group-hover:grayscale-0 group-focus-visible:grayscale-0 motion-reduce:transform-none" />
                     <span aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-t from-ink/95 via-ink/50 to-transparent" />
                     <span className={tileTitle}>{x.pick}</span>
-                    <span className={tileFoot}>{guidesFor(x.id).length} guides <span aria-hidden="true" className="text-[20px] leading-none transition-transform group-hover:translate-y-1 motion-reduce:transform-none">↓</span></span>
+                    <span className={tileFoot}>{guidesFor(x.id, l).length} guides <span aria-hidden="true" className="text-[20px] leading-none transition-transform group-hover:translate-y-1 motion-reduce:transform-none">↓</span></span>
                   </a>
                 </li>
               ))}
@@ -89,8 +92,8 @@ export default function JapanGuideIndex() {
                 <p className="mt-2.5 max-w-[24em] text-[16px] leading-[1.5] text-mute md:text-[17px]">{x.text}</p>
               </div>
               <ul className="mt-6 grid gap-5 sm:grid-cols-2 sm:gap-x-6 sm:gap-y-10 lg:mt-0 xl:grid-cols-3">
-                {guidesFor(x.id).map((g) => (
-                  <li key={g.slug}>
+                {guidesFor(x.id, l).map((g) => (
+                  <li key={g.slug} data-zh-local={l && zhLocalGuides[l].includes(g) ? '' : undefined}>
                     {/* スマホは写真を左に小さく置き、見出しを続けて見比べられるようにする */}
                     <Link href={`${GUIDE_BASE}/${g.slug}`} className="group grid grid-cols-[116px_minmax(0,1fr)] items-start gap-4 sm:block">
                       <GuideCardPhoto src={guidePhoto(g).src} sizes="(min-width: 1280px) 320px, (min-width: 640px) 50vw, 232px" />

@@ -11,7 +11,7 @@ import { resolve } from './pages'
 const join = (path: string[]) => path.map(decodeURIComponent).join('/')
 export function zhMetadata(l: ZhLocale, segs: string[]): Metadata {
   const path = join(segs)
-  const r = resolve(path)
+  const r = resolve(path, l)
   setPage(path)
   if (!r) return {}
   const m = r.mod.metadata ?? r.mod.generateMetadata!(r.props)
@@ -29,7 +29,7 @@ export function zhMetadata(l: ZhLocale, segs: string[]): Metadata {
   }
 }
 export default function ZhPage({ l, segs }: { l: ZhLocale; segs: string[] }) {
-  const r = resolve(join(segs))
+  const r = resolve(join(segs), l)
   if (!r) notFound()
   setPage(join(segs))
   const Page = r.mod.default as (p: unknown) => ReactNode

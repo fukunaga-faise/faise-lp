@@ -23,9 +23,12 @@ function miss(s: string) {
   ;(eval('require')('fs') as typeof import('fs')).appendFileSync(out, `${JSON.stringify([page, s])}\n`)
 }
 const norm = (s: string) => s.replace(/\s+/g, ' ').trim()
+// 中国語だけの記事（local-guides.ts）の文。漢字のほうが多ければ、すでに中国語なのでそのまま出す
+const isZh = (s: string) => (s.match(/[\u4e00-\u9fff]/g) ?? []).length >= 2 * (s.match(/[A-Za-z]{2,}/g) ?? []).length
 function find(s: string, l: ZhLocale) {
   const k = norm(s)
   const t = dict[k] ?? dictGuides[k] ?? pattern(k)
+  if (t === undefined && isZh(k)) return k
   if (l === 'tw') return dictTw[k] ?? t
   return dictHk[k] ?? (t === undefined ? undefined : toHk(t))
 }

@@ -42,7 +42,7 @@ export function guideCoverAsset(g: { cover: GuideCover; h1: string; slug: string
     const img = guideImage(g.cover)
     return { src: img.src, w: img.w, h: img.h, alt: img.alt }
   }
-  return { src: `/images/guide/en/${g.slug}.png`, w: 1200, h: 630, alt: g.h1 }
+  return { src: `/images/guide/en/${g.slug}.png`, w: 1200, h: 630, alt: g.h1.replace(/¦/g, '') }
 }
 
 export type GuideBlockKey = 'facts' | 'flow' | 'steps' | 'list' | 'lessons' | 'checklist' | 'table' | 'takeaways'
