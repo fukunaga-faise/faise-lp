@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
+import { useZhText } from '@/lib/zh/context'
 
 // 縦型の画像が斜めの列で流れ続ける。見やすいよう、上に文字や暗い膜を重ねない。画像は代表から受け取った10枚（2026-12-24）を切り分けたもので、イメージ（実際の制作物とは書かない）。
 // 飾りとして読み上げは省き、内容は横の文章で伝える。画面の外では止まり、動きを減らす設定の人には止めて見せる。
@@ -11,7 +12,8 @@ const B = ['cafe', 'camping', 'unboxing', 'beach', 'clinic']
 const turn = (x: string[], n: number) => [...x.slice(n), ...x.slice(0, n)]
 const rows = [A, B, turn(A, 2), turn(B, 2)].map((x) => Array.from({ length: 8 }, () => x).flat())
 
-export default function CreativeWall({ className = '', words = ['Play', 'Pause', ' the moving images'] }: { className?: string; words?: [string, string, string] }) {
+export default function CreativeWall({ className = '' }: { className?: string }) {
+  const tx = useZhText()
   const box = useRef<HTMLDivElement>(null)
   const [seen, setSeen] = useState(false)
   const [paused, setPaused] = useState(false)
@@ -45,7 +47,7 @@ export default function CreativeWall({ className = '', words = ['Play', 'Pause',
         onClick={() => setPaused((p) => !p)}
         className="absolute bottom-4 right-4 inline-flex min-h-[44px] items-center bg-ink px-4 text-[15px] font-semibold text-white hover:bg-accent-deep motion-reduce:hidden md:bottom-6 md:right-6"
       >
-        {paused ? words[0] : words[1]}<span className="sr-only">{words[2]}</span>
+        {paused ? tx('Play', '播放') : tx('Pause', '暫停')}<span className="sr-only">{tx(' the moving images', '流動圖片')}</span>
       </button>
     </div>
   )

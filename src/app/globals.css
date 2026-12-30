@@ -198,6 +198,7 @@ body {
 .font-zh .t-h3 { line-height: 1.35; }
 .font-zh .t-num { letter-spacing: -0.035em; line-height: 1; }
 .font-zh .hero-title { font-size: calc(var(--d) * 0.158); line-height: 1.12; padding-top: calc(var(--top) + var(--d) * 0.3); }
+.font-zh h1:not(.hero-title), .font-zh h2, .font-zh h3 { line-height: 1.22 !important; }
 .font-zh h1, .font-zh h2, .font-zh h3 { word-break: auto-phrase; text-wrap: balance; }
 @media (min-width: 640px) { .font-zh .hero-title { font-size: calc(var(--hh) * 0.172); padding-top: calc(var(--hh) * 0.22); } }
 

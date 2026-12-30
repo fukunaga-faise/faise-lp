@@ -4,16 +4,21 @@ import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import TrackedAnchor from '@/components/TrackedAnchor'
 import { BOOK_HREF, CTA, LP_PATH, nav } from '@/lib/faise-tokyo'
+import { useZh, useZhText } from '@/lib/zh/context'
+import { zhHref } from '@/lib/zh-paths'
 import LanguageSwitch from './LanguageSwitch'
 import Logo from './Logo'
 
-// 中国語ページは文言だけを差し替えて同じヘッダーを使う（zh-content.ts の header）
-export type HeaderText = { home: string; contact: string; skip: string; open: string; close: string; nav: { label: string; href: string }[] }
-const EN: HeaderText = { home: LP_PATH, contact: CTA.contact, skip: 'Skip to content', open: 'Open menu', close: 'Close menu', nav }
+// 中国語ページでも項目と並びは英語版と同じにする（2026-12-30 代表の指示）
+const NAV_ZH: Record<string, string> = { Work: '案例', Services: '服務', About: '關於我們', 'How we work': '合作方式', Insights: '專欄' }
 
 // 固定ヘッダー。予約ボタンはスクロール中もスマホでも常に見える（画面下の固定ボタンは置かず、本文を隠さない）
 // bookHref：サービス一覧ページだけ、同じページのフォーム（#book）へ進める
-export default function Header({ bookHref = BOOK_HREF, t = EN }: { bookHref?: string; t?: HeaderText }) {
+export default function Header({ bookHref = BOOK_HREF }: { bookHref?: string }) {
+  const zh = useZh()
+  const tx = useZhText()
+  const to = (href: string) => (zh ? zhHref(href, zh) : href)
+  const t = { home: to(LP_PATH), contact: tx(CTA.contact, '立即諮詢'), skip: tx('Skip to content', '跳至主要內容'), open: tx('Open menu', '開啟選單'), close: tx('Close menu', '關閉選單'), nav: nav.map((n) => ({ label: tx(n.label, NAV_ZH[n.label] ?? n.label), href: to(n.href) })) }
   const [open, setOpen] = useState(false)
   useEffect(() => {
     if (!open) return
@@ -33,7 +38,7 @@ export default function Header({ bookHref = BOOK_HREF, t = EN }: { bookHref?: st
       </a>
       <header className="fixed inset-x-0 top-0 z-50 bg-paper print:hidden">
         <div className="mx-auto flex h-16 w-full max-w-[1480px] items-center justify-between px-5 md:h-[72px] md:px-10">
-          <Link href={t.home} aria-label="Faise Japan home">
+          <Link href={t.home} aria-label={tx('Faise Japan home', 'Faise Japan 首頁')}>
             <Logo />
           </Link>
           <nav aria-label="Main" className="ml-auto mr-7 hidden lg:block">
@@ -49,7 +54,7 @@ export default function Header({ bookHref = BOOK_HREF, t = EN }: { bookHref?: st
           </nav>
           <div className="flex items-center gap-1.5 md:gap-5">
             <LanguageSwitch />
-            <TrackedAnchor href={bookHref} ctaId="header_book" ctaText={t.contact} placement="header" lpEvent="header_book_call_click" className="inline-flex min-h-[44px] items-center gap-1.5 whitespace-nowrap bg-ink px-2.5 min-[360px]:px-3 min-[440px]:px-4 text-[14px] min-[360px]:text-[15px] font-semibold tracking-[-0.02em] text-white transition-colors hover:bg-accent md:px-5 md:text-[16px]">
+            <TrackedAnchor href={to(bookHref)} ctaId="header_book" ctaText={t.contact} placement="header" lpEvent="header_book_call_click" className="inline-flex min-h-[44px] items-center gap-1.5 whitespace-nowrap bg-ink px-2.5 min-[360px]:px-3 min-[440px]:px-4 text-[14px] min-[360px]:text-[15px] font-semibold tracking-[-0.02em] text-white transition-colors hover:bg-accent md:px-5 md:text-[16px]">
               {t.contact} <span aria-hidden="true" className="hidden min-[440px]:inline">↗</span>
             </TrackedAnchor>
             <button type="button" onClick={() => setOpen((v) => !v)} aria-expanded={open} aria-controls="site-menu" aria-label={open ? t.close : t.open} className="-mr-3 inline-flex h-11 w-11 flex-col items-center justify-center gap-[7px] lg:hidden">

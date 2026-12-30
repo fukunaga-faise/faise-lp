@@ -8,7 +8,8 @@ import { GUIDE_BASE, japanGuides } from '@/lib/japan-guides'
 import { casePath, cases as tokyoCases } from '@/lib/faise-tokyo'
 import { pages as tokyoPages, serviceDetails } from '@/lib/tokyo-pages'
 import { dedicatedEnPages } from '@/lib/phase1-pages'
-import { ZH_LOCALES, zhAlternates, zhPairs, zhPath, type ZhPage } from '@/lib/zh-paths'
+import { ZH_LOCALES, zhAlternates } from '@/lib/zh-paths'
+import { zhPagePaths } from '@/lib/zh/pages'
 
 type Entry = MetadataRoute.Sitemap[number]
 
@@ -24,7 +25,7 @@ function absAlternates(path: string) {
 }
 function chinese(lastModified: Date): Entry[] {
   return ZH_LOCALES.flatMap((l) =>
-    (Object.keys(zhPairs) as ZhPage[]).map((k) => ({ url: `${SITE_URL}${zhPath(l, k)}`, lastModified, changeFrequency: 'monthly' as const, priority: k === 'home' ? 0.8 : 0.7, alternates: { languages: absAlternates(zhPath(l, k)) } })),
+    zhPagePaths().map((p) => ({ url: `${SITE_URL}/zh-${l}/${p}`, lastModified, changeFrequency: 'monthly' as const, priority: p === 'faise-japan' ? 0.8 : 0.6, alternates: { languages: absAlternates(`/zh-${l}/${p}`) } })),
   )
 }
 
