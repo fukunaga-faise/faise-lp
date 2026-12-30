@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react'
 import { X } from 'lucide-react'
 import { trackCtaClick } from '@/lib/analytics'
+import { useZhText } from '@/lib/zh/context'
 
 type Props = {
   label: string
@@ -15,6 +16,7 @@ type Props = {
 
 // ガイド記事のスマホ用。スクロールが全体の約30%を超えたら出し、閉じられる。デスクトップには出さない。
 export default function GuideStickyCta({ label, ctaId, mode, href = '#article-scan', tone = 'faise' }: Props) {
+  const tx = useZhText()
   const [show, setShow] = useState(false)
   const [dismissed, setDismissed] = useState(false)
 
@@ -90,7 +92,7 @@ export default function GuideStickyCta({ label, ctaId, mode, href = '#article-sc
         )}
         <button
           type="button"
-          aria-label={tone === 'ninja' ? 'Dismiss' : '閉じる'}
+          aria-label={tone === 'ninja' ? tx('Dismiss', '關閉') : '閉じる'}
           onClick={() => setDismissed(true)}
           className="flex h-11 w-11 shrink-0 items-center justify-center text-[#666]"
         >

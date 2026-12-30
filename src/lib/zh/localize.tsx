@@ -2,11 +2,13 @@ import { Fragment, cloneElement, isValidElement, type ReactElement, type ReactNo
 import { SITE_URL } from '@/lib/site'
 import { zhHreflang, zhHref, type ZhLocale } from '@/lib/zh-paths'
 import { dict } from './dict'
+import { dictGuides } from './dict-guides'
 import { dictHk, dictTw } from './dict-local'
+import { asIs, pattern } from './patterns'
 import { toHk } from './terms'
 
 // 英語ページをそのまま描き、文章だけを中国語に置き換える。構成・画像・数字は英語版と必ず同じになる。
-// ・訳文は dict.ts（英語の文 → 台湾の中国語）。香港は用語を置き換え、別の文にしたいものだけ dict-local.ts に書く
+// ・訳文は dict.ts と dict-guides.ts（英語の文 → 台湾の中国語）、日付などの決まった形は patterns.ts。香港は用語を置き換え、別の文にしたいものだけ dict-local.ts に書く
 // ・文の途中にリンクや太字があるときは、その位置を {1}{2} と書いた1つの文として引く
 // ・「¦」は改行してよい位置（見出しが単語の途中で折れないように使う）
 // ・訳がない文は英語のまま出る。ZH_MISSING=ファイル名 を付けてビルドすると、訳がない文がそのファイルに書き出される
@@ -15,7 +17,7 @@ let page = ''
 export const setPage = (p: string) => { page = p }
 function miss(s: string) {
   const out = process.env.ZH_MISSING
-  if (!out || missing.has(s)) return
+  if (!out || asIs(s) || missing.has(s)) return
   missing.add(s)
   // eslint-disable-next-line @typescript-eslint/no-require-imports
   ;(eval('require')('fs') as typeof import('fs')).appendFileSync(out, `${JSON.stringify([page, s])}\n`)
@@ -23,8 +25,9 @@ function miss(s: string) {
 const norm = (s: string) => s.replace(/\s+/g, ' ').trim()
 function find(s: string, l: ZhLocale) {
   const k = norm(s)
-  if (l === 'tw') return dictTw[k] ?? dict[k]
-  return dictHk[k] ?? (dict[k] === undefined ? undefined : toHk(dict[k]))
+  const t = dict[k] ?? dictGuides[k] ?? pattern(k)
+  if (l === 'tw') return dictTw[k] ?? t
+  return dictHk[k] ?? (t === undefined ? undefined : toHk(t))
 }
 const hasWords = (s: string) => /[A-Za-z]{2,}|\d[MK]\b/.test(s)
 export function tr(s: string, l: ZhLocale) {
