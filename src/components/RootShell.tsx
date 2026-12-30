@@ -98,9 +98,9 @@ const jsonLd = {
 }
 
 
-export default function RootShell({ lang, fontClassName = '', children }: { lang: Lang; fontClassName?: string; children: ReactNode }) {
+export default function RootShell({ lang, htmlLang = lang, fontClassName = '', children }: { lang: Lang; htmlLang?: string; fontClassName?: string; children: ReactNode }) {
   return (
-    <html lang={lang} className={`${inter.variable} ${fontClassName}`}>
+    <html lang={htmlLang} className={`${inter.variable} ${fontClassName}`}>
       <head>
         {/* 手元の確認やプレビューの操作が GA4 に混ざらないよう、本番のドメイン以外では送らない */}
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-8N1V5BVY4K" />

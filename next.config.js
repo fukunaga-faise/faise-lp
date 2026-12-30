@@ -65,7 +65,9 @@ const nextConfig = {
       { source, destination: '/#contact-form', permanent: true },
       { source: `/en${source}`, destination: '/en/faise-japan#book', permanent: true },
     ])
-    return [...retired, ...renamed, ...englishRetired, ...contact]
+    // 繁体字中国語（台湾・香港）：言語コードだけの URL を中国語トップへ
+    const chinese = ['tw', 'hk'].map((l) => ({ source: `/zh-${l}`, destination: `/zh-${l}/faise-japan`, statusCode: 301 }))
+    return [...chinese, ...retired, ...renamed, ...englishRetired, ...contact]
   },
 }
 

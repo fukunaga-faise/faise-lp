@@ -96,6 +96,26 @@ Faise Inc.
 4-18-25 Oi, Shinagawa-ku, Tokyo
 ${SITE_URL}/en/faise-japan`
 
+// 中国語ページ（/zh-tw・/zh-hk）からのご相談への自動返信。以後のやり取りは英語になることを書いておく
+function zhReply(name: string, page: string) {
+  const hk = page.startsWith('/zh-hk')
+  return {
+    subject: hk ? '我們已收到您的查詢 | Faise Japan' : '我們已收到您的諮詢 | Faise Japan',
+    text: `${name} 您好：
+
+感謝您聯絡 Faise Japan。
+我們已收到您的訊息，會在 2 個工作天內以英文電郵回覆。如果我們能提供協助，會安排線上會議討論您的目標。
+
+如需補充資料，可直接回覆此郵件。
+${hk ? '私隱政策' : '隱私權政策'}（英文）：${SITE_URL}/en/faise-japan/privacy
+
+Faise Japan
+Faise Inc.
+4-18-25 Oi, Shinagawa-ku, Tokyo
+${SITE_URL}/${hk ? 'zh-hk' : 'zh-tw'}/faise-japan`,
+  }
+}
+
 function tokyoReply(name: string, formName: string) {
   const t = TOKYO_NEXT[formName] ?? { subject: 'We received your message', next: 'Thank you for contacting Faise Japan.\nWe will reply within 2 business days.' }
   return { subject: `${t.subject} | Faise Japan`, text: `Hello ${name},\n\n${t.next}\n\n${TOKYO_SIGN}` }
@@ -188,6 +208,8 @@ export async function POST(req: NextRequest) {
   const fromPage = typeof body.page === 'string' && body.page.startsWith('/') ? oneLine(body.page, 300) : '不明'
   const isClinic = /^(\/en)?\/clinic/.test(fromPage)
   const isEnglish = fromPage.startsWith('/en')
+  const isZh = /^\/zh-(tw|hk)(\/|$|\?)/.test(fromPage)
+  const siteLang = isZh ? (fromPage.startsWith('/zh-hk') ? '中国語（香港）' : '中国語（台湾）') : '英語'
   const formName = oneLine(body.form_name, 40)
   const articleSlug = oneLine(body.article_slug, 80)
   const isArticleScan = formName === 'article_scan'
@@ -222,7 +244,7 @@ export async function POST(req: NextRequest) {
   const source = sourceLines(body, fromPage, pageUrl)
   const subject = (
     tokyoForm
-      ? `【Faise Japan・英語】${TOKYO_FORMS[tokyoForm]}：${name} 様${isWebUrl(website) ? `（${new URL(website).hostname}）` : ''}`
+      ? `【Faise Japan・${siteLang}】${TOKYO_FORMS[tokyoForm]}：${name} 様${isWebUrl(website) ? `（${new URL(website).hostname}）` : ''}`
       : isOverviewPdf
       ? `【資料請求・英語】${company || name} 様が Faise Japan の3分資料（PDF）を請求`
       : isArticleScan
@@ -241,7 +263,7 @@ export async function POST(req: NextRequest) {
   ]
   const adminText = tokyoForm
     ? [
-        `問い合わせ種別: ${TOKYO_FORMS[tokyoForm]}（英語サイト Faise Japan）`,
+        `問い合わせ種別: ${TOKYO_FORMS[tokyoForm]}（${siteLang}サイト Faise Japan）`,
         `フォーム: ${tokyoForm}`,
         ...source,
         '',
@@ -331,11 +353,11 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: '送信に失敗しました' }, { status: 500 })
   }
   // 問い合わせ件数の集計用（個人情報は出さない）。毎日の SEO/AIO タスクが Vercel のログで数える
-  console.log(`[contact] received lang=${isEnglish ? 'en' : 'ja'} form=${isJapanLaunch ? 'japan-launch' : formName || 'contact'} page=${fromPage.split('?')[0]}`)
+  console.log(`[contact] received lang=${isZh ? fromPage.slice(1, 6) : isEnglish ? 'en' : 'ja'} form=${isJapanLaunch ? 'japan-launch' : formName || 'contact'} page=${fromPage.split('?')[0]}`)
 
   // 自動返信の失敗は、オーナーへの通知も画面上の成功も壊さない。
   if (sendAutoReply) {
-    const reply = isOverviewPdf ? overviewReply(name) : tokyoForm || isArticleScan || (isEnglish && isJapanLaunch) ? tokyoReply(name, formName) : autoReply({ name, isEnglish, isJapanLaunch })
+    const reply = isZh ? zhReply(name, fromPage) : isOverviewPdf ? overviewReply(name) : tokyoForm || isArticleScan || (isEnglish && isJapanLaunch) ? tokyoReply(name, formName) : autoReply({ name, isEnglish, isJapanLaunch })
     try {
       const result = await resend.emails.send({
         from,

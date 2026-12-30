@@ -8,6 +8,7 @@ import { GUIDE_BASE, japanGuides } from '@/lib/japan-guides'
 import { casePath, cases as tokyoCases } from '@/lib/faise-tokyo'
 import { pages as tokyoPages, serviceDetails } from '@/lib/tokyo-pages'
 import { dedicatedEnPages } from '@/lib/phase1-pages'
+import { ZH_LOCALES, zhAlternates, zhPairs, zhPath, type ZhPage } from '@/lib/zh-paths'
 
 type Entry = MetadataRoute.Sitemap[number]
 
@@ -16,11 +17,22 @@ function page(path: string, priority: number, lastModified: Date): Entry[] {
   return [{ url: `${SITE_URL}${path === '/' ? '' : path}`, lastModified, changeFrequency: 'monthly', priority }]
 }
 
+// 中国語版（台湾・香港）があるページの対応表。中国語版が無ければ undefined
+function absAlternates(path: string) {
+  const a = zhAlternates(path)
+  return a && Object.fromEntries(Object.entries(a).map(([k, v]) => [k, `${SITE_URL}${v}`]))
+}
+function chinese(lastModified: Date): Entry[] {
+  return ZH_LOCALES.flatMap((l) =>
+    (Object.keys(zhPairs) as ZhPage[]).map((k) => ({ url: `${SITE_URL}${zhPath(l, k)}`, lastModified, changeFrequency: 'monthly' as const, priority: k === 'home' ? 0.8 : 0.7, alternates: { languages: absAlternates(zhPath(l, k)) } })),
+  )
+}
+
 // Japan Launch は英語版がメイン（x-default も英語）
 function japanLaunch(lastModified: Date): Entry[] {
   const ja = `${SITE_URL}/japan-launch`
   const en = `${SITE_URL}/en/faise-japan`
-  const alternates = { languages: { en, ja, 'x-default': en } }
+  const alternates = { languages: { ...absAlternates('/en/faise-japan'), ja } }
   return [
     { url: en, lastModified, changeFrequency: 'weekly', priority: 0.9, alternates },
     { url: ja, lastModified, changeFrequency: 'monthly', priority: 0.6, alternates },
@@ -50,6 +62,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...page('/privacy', 0.3, now),
     ...page('/en/faise-japan/privacy', 0.3, now),
     ...japanLaunch(now),
+    ...chinese(now),
     ...services.flatMap((s) => page(`/services/${s.slug}`, 0.7, now)),
     ...cases.filter((c) => c.slug !== 'beauty-clinic').flatMap((c) => page(`/works/${c.slug}`, 0.7, now)),
     // Faise Japan（英語サイト）の下層ページと代理店向けページ
@@ -79,5 +92,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
     })),
   ]
-  return entries.filter((entry) => !entry.url.includes('/en/japan-launch') && !entry.url.includes('/en/launch-ninja'))
+  return entries
+    .filter((entry) => !entry.url.includes('/en/japan-launch') && !entry.url.includes('/en/launch-ninja'))
+    .map((entry) => {
+      const languages = entry.alternates ? undefined : absAlternates(entry.url.slice(SITE_URL.length))
+      return languages ? { ...entry, alternates: { languages } } : entry
+    })
 }

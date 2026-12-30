@@ -1,3 +1,4 @@
+import { zhAlternates } from '@/lib/zh-paths'
 import Backdrop, { backdropHost, type BackdropName } from './Backdrop'
 import type { Metadata } from 'next'
 import Link from 'next/link'
@@ -16,7 +17,7 @@ export function subPageMetadata(p: PageMeta): Metadata {
   return {
     title: { absolute: p.title },
     description: p.description,
-    alternates: { canonical: p.path },
+    alternates: { canonical: p.path, languages: zhAlternates(p.path) },
     openGraph: { title: p.title, description: p.description, type: 'website', locale: 'en_US', url: `${SITE_URL}${p.path}`, siteName: BRAND, images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: BRAND }] },
     twitter: { card: 'summary_large_image', title: p.title, description: p.description, images: [OG_IMAGE] },
   }
