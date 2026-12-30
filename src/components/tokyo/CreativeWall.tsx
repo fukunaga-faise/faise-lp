@@ -11,7 +11,7 @@ const B = ['cafe', 'camping', 'unboxing', 'beach', 'clinic']
 const turn = (x: string[], n: number) => [...x.slice(n), ...x.slice(0, n)]
 const rows = [A, B, turn(A, 2), turn(B, 2)].map((x) => Array.from({ length: 8 }, () => x).flat())
 
-export default function CreativeWall({ className = '' }: { className?: string }) {
+export default function CreativeWall({ className = '', words = ['Play', 'Pause', ' the moving images'] }: { className?: string; words?: [string, string, string] }) {
   const box = useRef<HTMLDivElement>(null)
   const [seen, setSeen] = useState(false)
   const [paused, setPaused] = useState(false)
@@ -45,7 +45,7 @@ export default function CreativeWall({ className = '' }: { className?: string })
         onClick={() => setPaused((p) => !p)}
         className="absolute bottom-4 right-4 inline-flex min-h-[44px] items-center bg-ink px-4 text-[15px] font-semibold text-white hover:bg-accent-deep motion-reduce:hidden md:bottom-6 md:right-6"
       >
-        {paused ? 'Play' : 'Pause'}<span className="sr-only"> the moving images</span>
+        {paused ? words[0] : words[1]}<span className="sr-only">{words[2]}</span>
       </button>
     </div>
   )

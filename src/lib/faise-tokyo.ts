@@ -213,7 +213,7 @@ export const cases: CaseStudy[] = [
     ],
     role: 'Faise worked on the store, messaging, advertising and retention together, from acquisition through purchase.',
     related: 'Some sales are counted in more than one of our case studies, so the results should not be added together.',
-    services: [S.ecom, S.paid, S.creators], workKeys: [],
+    services: [S.ecom, S.paid, S.creators, { label: 'Grow sales in Japan', href: `${LP_PATH}/grow-sales-in-japan` }], workKeys: [],
     links: [{ label: 'Visit luxora.shop', href: 'https://www.luxora.shop/' }],
   },
   {
@@ -232,7 +232,7 @@ export const cases: CaseStudy[] = [
       { title: 'Creator-led ads', body: 'Ran the best creator videos as paid social ads. CPA came in 28% below the brand’s previous ads.' },
     ],
     role: 'Faise handled creator casting and ad operations in Japan.',
-    services: [S.creators, S.paid], workKeys: [],
+    services: [S.creators, S.paid, { label: 'Grow sales in Japan', href: `${LP_PATH}/grow-sales-in-japan` }], workKeys: [],
   },
   {
     slug: 'translation-earbuds', num: '02',
@@ -272,7 +272,7 @@ export const cases: CaseStudy[] = [
       { title: 'Repeated exposure', body: 'One creator across 7 Reels gave the audience many chances to meet the product.' },
     ],
     role: 'Faise handled the ambassador casting and the social media planning that went with it.',
-    services: [S.creators], workKeys: [],
+    services: [S.creators, { label: 'K-beauty and cosmetics marketing', href: `${LP_PATH}/industries/k-beauty-cosmetics-marketing` }], workKeys: [],
   },
   {
     slug: 'seoul-clinic-japanese-patients', num: '05',
@@ -310,7 +310,7 @@ export const cases: CaseStudy[] = [
     ],
     role: 'Faise led the marketing and the online store in Japan: positioning, store, advertising and creators. Cyspera handled shipping.',
     related: 'Some sales are counted in more than one of our case studies, so the results should not be added together.',
-    services: [S.ecom, S.creators, S.paid], workKeys: ['reel-2', 'reel-1', 'reel-3'],
+    services: [S.ecom, S.creators, S.paid, { label: 'K-beauty and cosmetics marketing', href: `${LP_PATH}/industries/k-beauty-cosmetics-marketing` }], workKeys: ['reel-2', 'reel-1', 'reel-3'],
   },
   // 担当は Makuake での売り方など（2026-12-24 確認）。商品の企画はしていないので、そう読める書き方をしない
   {
@@ -493,6 +493,7 @@ export const inquirySteps = [
 
 export const company = [
   { k: 'Company', v: 'Faise Inc. (株式会社Faise)' },
+  { k: 'Corporate Number (Japan)', v: '2010701048839' },
   { k: 'Brand', v: 'Faise Japan' },
   { k: 'Founded', v: 'December 2025' },
   { k: 'Address', v: '4-18-25 Oi, Shinagawa-ku, Tokyo 140-0014, Japan' },

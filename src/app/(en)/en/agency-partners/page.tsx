@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import LeadForm, { agencyForm } from '@/components/tokyo/LeadForm'
 import SubPage, { Block, LinkRows, Lines, Steps, caseLinks, faqLd, subPageMetadata } from '@/components/tokyo/SubPage'
 import { Button, FaqRows, wrap } from '@/components/tokyo/ui'
@@ -29,6 +30,7 @@ export default function Page() {
       page={pages.agency}
       ld={ld}
       cta={false}
+      bookHref="#partner"
       lead={agency.body}
       heroExtra={
         <Button href="#partner" id="agency_hero" placement="agency_page" lpEvent="agency_partner_click" className="mt-9">
@@ -52,14 +54,21 @@ export default function Page() {
       <Block title="How we work with your agency">
         <Steps
           items={[
-            { title: 'Your brand, or ours', body: 'We can work white-label under your name, or be introduced as your Tokyo partner. You decide.' },
-            { title: 'Your client stays yours', body: 'We agree in writing how we communicate with your client, and sign an NDA on request.' },
-            { title: 'English throughout', body: 'Updates and reports come to you in English, ready to share.' },
-            { title: 'Quoted per project', body: 'Tell us the scope and we send a custom quote, for one campaign or ongoing support.' },
+            { title: 'Initial brief', body: 'You share a rough outline of the client project. Haruto replies in English within 2 business days.' },
+            { title: 'Scoping and NDA', body: 'We confirm the scope in writing and sign an NDA on request before you share client details or campaign materials. Each project is quoted in writing. Media spend, creator fees and other external costs are quoted separately.' },
+            { title: 'Tokyo execution', body: 'We run Japanese creator campaigns, localized creative, paid media and product or landing pages in Tokyo, under your agency’s name or as your named Tokyo partner. You decide. Your client stays yours.' },
+            { title: 'English reporting', body: 'Updates and reports come to you in English, ready to share with your client.' },
           ]}
         />
+        <p className="mt-8 max-w-[40em] text-[16px] leading-[1.6] text-mute">
+          Before you share a client brief, you can check the company, our founder and named results on the{' '}
+          <Link href={pages.reviews.path} className="underline decoration-ink/35 underline-offset-4 hover:text-accent-deep hover:decoration-accent">reviews and reputation page</Link>
+          {' '}and read the{' '}
+          <Link href={pages.overview.path} className="underline decoration-ink/35 underline-offset-4 hover:text-accent-deep hover:decoration-accent">3-minute overview</Link>.
+        </p>
       </Block>
       <Block title="Results from Japan" tint>
+        <p className="mb-8 max-w-[40em] text-mute">These are Faise Japan results from brand work we can share. They are not white-label agency cases.</p>
         <LinkRows items={caseLinks().slice(0, 4)} />
       </Block>
       <Block title="Common questions">

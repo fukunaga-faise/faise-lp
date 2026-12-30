@@ -161,7 +161,7 @@ Based on an X article on AI-search site structure (a 3-page site rebuilt into ~2
   - Contact form (contact).
   - Agencies: /en/agency-partners (custom quotes, no price table).
   - 3-minute overview: /en/faise-japan/overview, plus the PDF at public/downloads/faise-japan-overview.pdf.
-  - The PDF is a print of the /en/faise-japan/overview page (Chrome, A4, backgrounds on). Print it again when that page changes.
+  - The PDF is the owner-provided 17-page company overview deck. Replace that file directly when a new deck is supplied; do not regenerate it by printing the HTML overview page.
   - Overview requests arrive as form_name=overview_pdf; follow up on each one personally.
 - Backlog from the article:
   - Comparison pages such as "best Japan market entry agencies" and "Japan marketing agency for overseas brands" (P3).

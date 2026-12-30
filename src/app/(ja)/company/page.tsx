@@ -5,7 +5,7 @@ import Nav from '@/components/Nav'
 import TrackedAnchor from '@/components/TrackedAnchor'
 import CTA from '@/components/CTA'
 import { services } from '@/lib/services'
-import { CONTACT_EMAIL, FOUNDER_LINKEDIN_URL, SITE_URL } from '@/lib/site'
+import { CONTACT_EMAIL, CORPORATE_NUMBER, FOUNDER_LINKEDIN_URL, NTA_CORPORATE_NUMBER_URL, SITE_URL } from '@/lib/site'
 
 const title = '会社概要 | 株式会社Faise'
 const description =
@@ -29,6 +29,7 @@ export const metadata: Metadata = {
 
 const rows: { label: string; value: string; href?: string }[] = [
   { label: '会社名', value: '株式会社Faise（Faise Inc.）' },
+  { label: '法人番号', value: CORPORATE_NUMBER, href: NTA_CORPORATE_NUMBER_URL },
   { label: '代表取締役', value: '福永 遥斗' },
   { label: '設立', value: '2025年12月' },
   { label: '所在地', value: '〒140-0014 東京都品川区大井4-18-25' },
@@ -92,8 +93,10 @@ export default function CompanyPage() {
               <div key={row.label} className="grid grid-cols-[110px_1fr] gap-5 border-b border-[#ecebe7] py-5 md:grid-cols-[180px_1fr]">
                 <dt className="text-[13.5px] tracking-[0.08em] text-brand">{row.label}</dt>
                 <dd className="text-[15px] leading-[1.9] tracking-[0.03em] text-[#111]">
-                  {row.href ? (
+                  {row.href?.startsWith('mailto:') ? (
                     <TrackedAnchor href={row.href} event="contact" ctaText={row.value} className="underline underline-offset-4 hover:text-brand">{row.value}</TrackedAnchor>
+                  ) : row.href ? (
+                    <a href={row.href} className="underline underline-offset-4 hover:text-brand" target="_blank" rel="noopener">{row.value}</a>
                   ) : (
                     row.value
                   )}

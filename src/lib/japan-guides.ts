@@ -145,7 +145,7 @@ export const japanGuides: Guide[] = [
       ],
     },
     published: '2026-12-18',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/cocalero-japan-success-case.jpg',
@@ -326,7 +326,7 @@ export const japanGuides: Guide[] = [
         callout: {
           kind: 'point',
           title: 'Talk to us about your launch',
-          text: 'Planning your own launch in Japan? [Contact us](/en/faise-japan#book) or see [how Faise Japan works](/en/faise-japan). You can also compare this case with how [Yogibo](/en/faise-japan/guide/yogibo-japan-success-case) and [Anker](/en/faise-japan/guide/anker-japan-success-case) sequenced their Japan launches.',
+          text: 'Planning your own launch in Japan? [Contact us](/en/faise-japan#book) or see [how Faise Japan works](/en/faise-japan). For the planning work itself, see [Japan market entry strategy](/en/faise-japan/services/japan-market-entry-strategy). A Faise Japan launch example is [Cyspera, a Swiss skincare brand](/en/faise-japan/case-studies/skincare-launch). You can also compare this case with how [Yogibo](/en/faise-japan/guide/yogibo-japan-success-case) and [Anker](/en/faise-japan/guide/anker-japan-success-case) sequenced their Japan launches.',
         },
       },
       {
@@ -644,7 +644,7 @@ export const japanGuides: Guide[] = [
         body: [
           'Faise Japan is a Tokyo-based marketing agency for overseas consumer brands in gadgets, lifestyle and beauty. We were not part of Anker’s story, but three of its themes are our daily work: choosing where to launch first, building Japanese reviews and word of mouth, and turning Japanese feedback into better messaging.',
           'We run your marketing in Japan, and you keep the product, inventory and sales channels. That covers localization, Japanese creators, ads, and [Amazon Japan and Rakuten](/en/faise-japan/services/amazon-japan-rakuten). If you need help with logistics, import or certification, we can discuss external partners.',
-          'Our network includes more than 5,000 Japanese influencers with over 90 million followers combined. For a portable power station brand, we cast 100+ creators who showed the product in everyday Japanese life, reaching 50M+ views. For [Cyspera, a Swiss skincare brand](/en/faise-japan/case-studies/skincare-launch), we sold more than 10,000 units within six months of launch. Those are past results, not guarantees. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and from Katana, where he led marketing for the Immersive Fort Tokyo theme park.',
+          'Our network includes more than 5,000 Japanese influencers with over 90 million followers combined. For a [portable power station brand](/en/faise-japan/case-studies/power-station), we cast 100+ creators who showed the product in everyday Japanese life, reaching 50M+ views. For [Cyspera, a Swiss skincare brand](/en/faise-japan/case-studies/skincare-launch), we sold more than 10,000 units within six months of launch. Those are past results, not guarantees. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and from Katana, where he led marketing for the Immersive Fort Tokyo theme park. If you are still choosing the first channel, see [Japan market entry strategy](/en/faise-japan/services/japan-market-entry-strategy).',
           'If you are planning a Japan launch, [contact us](/en/faise-japan#book). Tell us about your product and your plans, and we will reply within 2 business days. You can also read our other case studies on [Yogibo](/en/faise-japan/guide/yogibo-japan-success-case) and [Kleiner Feigling](/en/faise-japan/guide/kleiner-feigling-japan-success-case).',
         ],
       },
@@ -709,7 +709,7 @@ export const japanGuides: Guide[] = [
       ],
     },
     published: '2026-12-14',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/japanese-instagram-marketing-overseas-brands.jpg',
@@ -899,7 +899,7 @@ export const japanGuides: Guide[] = [
         body: [
           'Faise Japan is a Tokyo-based marketing agency for overseas brands. **We run Japanese Instagram accounts in-house**, including the Japanese account of a Korean aesthetic clinic aimed at Japanese patients, and we work with a network of more than 5,000 Japanese influencers across Instagram, TikTok, YouTube and X.',
           'Our in-house crew, led by a former film director, shoots ad creatives, and specialists who used to work at Meta and Google run the campaigns. We also manage Amazon Japan and Rakuten listings and support crowdfunding launches on Makuake. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and from Katana, where he led marketing for the Immersive Fort Tokyo theme park.',
-          'For Cyspera, a Swiss skincare brand, we led the Japan launch, including localization, a Japanese online store, ads and influencer marketing, and sold more than 10,000 units within six months of launch. That is one launch, not a result we guarantee.',
+          'For Cyspera, a Swiss skincare brand, we led the Japan launch, including localization, a Japanese online store, ads and influencer marketing, and sold more than 10,000 units within six months of launch. That is one launch, not a result we guarantee. For a Japanese Instagram account run with monthly creator visits, see [Rappoel Clinic](/en/faise-japan/case-studies/seoul-clinic-japanese-patients).',
           'We run your marketing in Japan, and you keep the product, inventory and sales channels. Social media management can be part of a monthly retainer, together with creators, ads and localization. Most brands work with us as an ongoing monthly partnership, or start with a one-time project (see the [ways to work with us](/en/faise-japan#how-we-work)). Media spend and creator fees are quoted separately. To start, [contact us](/en/faise-japan#book). Tell us about your product and your plans, and we will reply within 2 business days. See also [social media marketing in Japan](/en/faise-japan/services/social-media-marketing-japan).',
         ],
         table: {
@@ -970,7 +970,7 @@ export const japanGuides: Guide[] = [
       ],
     },
     published: '2026-12-13',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/yogibo-japan-success-case.jpg',
@@ -1173,7 +1173,7 @@ export const japanGuides: Guide[] = [
           'Faise Japan is a Tokyo-based marketing agency for overseas consumer brands in gadgets, lifestyle and beauty and skincare. Three parts of the Yogibo story overlap with what we do: putting a product into Japanese words and daily-life occasions, planning how people will experience and buy it, and building awareness through Japanese creators, social media and ads.',
           'We run your marketing in Japan, and you keep the product, inventory and sales channels. You keep your current distributor, marketplace listings or online store, and we handle localization, ad creatives and campaigns, and creators in Japan. We can also support Japanese crowdfunding such as Makuake.',
           'Our team works with you in English and does the work in Japanese, with a network of more than 5,000 Japanese influencers across Instagram, TikTok, YouTube and X. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and from Katana, a Japanese marketing firm, where he led marketing for the newly opened Immersive Fort Tokyo theme park. For Cyspera, a Swiss skincare brand, we sold more than 10,000 units within six months of launch, handling localization, the Japanese online store, ad creatives and campaigns, and influencer marketing. That is one launch, not a result we guarantee.',
-          'If you are planning a Japan launch, [contact us](/en/faise-japan#book). Tell us about your product and your plans, and we will reply within 2 business days. You can also read our other case study, [how Kleiner Feigling won in Japan](/en/faise-japan/guide/kleiner-feigling-japan-success-case).',
+          'If you are planning a Japan launch, [contact us](/en/faise-japan#book). Tell us about your product and your plans, and we will reply within 2 business days. For Japanese pages and stores, see [Japanese localization](/en/faise-japan/services/japanese-localization). A Faise Japan launch example is [Cyspera](/en/faise-japan/case-studies/skincare-launch). You can also read our other case study, [how Kleiner Feigling won in Japan](/en/faise-japan/guide/kleiner-feigling-japan-success-case).',
         ],
       },
       {
@@ -1239,7 +1239,7 @@ export const japanGuides: Guide[] = [
       ],
     },
     published: '2026-12-11',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/kleiner-feigling-japan-success-case.jpg',
@@ -1467,7 +1467,7 @@ export const japanGuides: Guide[] = [
           'Faise Japan is a Tokyo-based marketing agency for overseas consumer brands in gadgets, lifestyle and beauty and skincare. Three parts of the Kleiner story overlap with what we do: finding the Japanese words and occasions for a product, building awareness where people first experience it, and creating points of contact through Japanese creators and social media.',
           'We run your marketing in Japan, and you keep the product, inventory and sales channels. You keep your current distributor, marketplace listings or online store, and we handle localization, ad creatives and campaigns, and creators in Japan.',
           'Our team works with you in English and does the work in Japanese, with a network of more than 5,000 Japanese influencers across Instagram, TikTok, YouTube and X. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and Katana, a Japanese marketing firm. For Cyspera, a Swiss skincare brand, we sold more than 10,000 units within six months of launch, handling localization, the Japanese online store, ad creatives and campaigns, and influencer marketing. That is one launch, not a result we guarantee.',
-          'If you are planning a Japan launch, [contact us](/en/faise-japan#book). Tell us about your product and your plans, and we will reply within 2 business days.',
+          'If you are planning a Japan launch, [contact us](/en/faise-japan#book). Tell us about your product and your plans, and we will reply within 2 business days. For Japanese messaging and pages, see [Japanese localization](/en/faise-japan/services/japanese-localization). A Faise Japan launch example is [Cyspera](/en/faise-japan/case-studies/skincare-launch).',
         ],
       },
       {
@@ -1520,7 +1520,7 @@ export const japanGuides: Guide[] = [
       'Exclusivity can be useful, but limit it by product, channel and time.',
     ],
     published: '2026-12-09',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/exclusive-license-vs-marketing-only-japan.jpg',
@@ -1652,7 +1652,7 @@ export const japanGuides: Guide[] = [
           'You keep your current distributor, Amazon listings or online store, and we handle localization, creators, ad creatives and campaigns, and e-commerce improvement in Japan. If you already sell here, we review your current channels first and agree who approves what, so the work fits around your existing partners.',
           'Most brands work with us as an ongoing monthly partnership, or start with a one-time project (see the [ways to work with us](/en/faise-japan#how-we-work)). Media spend and creator fees are quoted separately. We confirm the final scope in a written proposal before you sign.',
           'We work with you in English and do the work in Japanese, with a network of more than 5,000 Japanese influencers across Instagram, TikTok, YouTube and X. Our founder, Haruto Fukunaga, brings marketing experience from Sony and Katana, a Japanese marketing firm. For Cyspera, a Swiss skincare brand, we sold more than 10,000 units within six months of launch, handling localization, the Japanese online store, ad creatives and campaigns, and creators for that launch.',
-          'If you are weighing partner models, [contact us](/en/faise-japan#book). Tell us about your product and your plans, and we will reply within 2 business days.',
+          'If you are weighing partner models, [contact us](/en/faise-japan#book). Tell us about your product and your plans, and we will reply within 2 business days. If you already sell in Japan and growth is slow, start with [grow sales in Japan](/en/faise-japan/grow-sales-in-japan). For a first launch, see [Japan market entry strategy](/en/faise-japan/services/japan-market-entry-strategy). A published Faise Japan result is [Cyspera](/en/faise-japan/case-studies/skincare-launch).',
         ],
         caseStudy: true,
       },
@@ -1681,7 +1681,7 @@ export const japanGuides: Guide[] = [
       'You don’t need a Japanese company to start. Prove demand first, and add fixed costs later.',
     ],
     published: '2026-12-08',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/japan-market-entry-cost.jpg',
@@ -1829,7 +1829,7 @@ export const japanGuides: Guide[] = [
         gist: 'We run your marketing in Japan from Tokyo: localization, creators, ads and marketplaces. You keep the product, the stock and the sales channels, and you talk to us in English.',
         body: [
           'Faise Japan is a Tokyo-based marketing agency for overseas consumer brands. We work with you in English and run the work in Japanese: localization, influencer marketing with a network of more than 5,000 Japanese creators across Instagram, TikTok, YouTube and X, ad creatives and paid campaigns, Amazon Japan and Rakuten management, Japanese online stores and retail expansion. If you need help with import or certification, we can discuss external partners.',
-          'Our CEO, Haruto Fukunaga, brings marketing experience from Sony and Katana, a Japanese marketing firm. For Cyspera, a Swiss skincare brand, we sold more than 10,000 units within six months of launch, handling localization, the Japanese online store, ad creatives and campaigns, and influencer marketing. If you are building a Japan budget, [contact us](/en/faise-japan#book). Tell us about your product and your plans, and we will reply within 2 business days.',
+          'Our CEO, Haruto Fukunaga, brings marketing experience from Sony and Katana, a Japanese marketing firm. For [Cyspera, a Swiss skincare brand](/en/faise-japan/case-studies/skincare-launch), we sold more than 10,000 units within six months of launch, handling localization, the Japanese online store, ad creatives and campaigns, and influencer marketing. If you are building a Japan budget, [contact us](/en/faise-japan#book). Tell us about your product and your plans, and we will reply within 2 business days. For the planning work, see [Japan market entry strategy](/en/faise-japan/services/japan-market-entry-strategy).',
         ],
         caseStudy: true,
       },
@@ -1857,7 +1857,7 @@ export const japanGuides: Guide[] = [
       'Expect about **one and a half months** from application to opening.',
     ],
     published: '2026-12-07',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/sell-on-rakuten-japan.jpg',
@@ -1980,7 +1980,7 @@ export const japanGuides: Guide[] = [
         gist: 'We run your marketing in Japan from Tokyo: localization, creators, ads and marketplaces. You keep the product, the stock and the sales channels, and you talk to us in English.',
         body: [
           'Faise Japan is a Tokyo-based marketing team for overseas brands. We run your marketing in Japan, and you keep the product, inventory and sales channels. We handle localization, creators, content and ads, including Amazon Japan and Rakuten. If you need help with logistics, import or certification, we can discuss external partners.',
-          'For a Rakuten shop, that means Japanese product pages, Amazon and Rakuten management, ad creatives and paid campaigns, and Japanese creators from our network of more than 5,000 influencers who bring buyers to the shop. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and Katana, a Japanese marketing firm. For Cyspera, a Swiss skincare brand, we sold more than 10,000 units within six months of launch. [Contact us](/en/faise-japan#book) and we will discuss how Rakuten could fit your plan.',
+          'For a Rakuten shop, that means Japanese product pages, [Amazon Japan and Rakuten](/en/faise-japan/services/amazon-japan-rakuten) management, ad creatives and paid campaigns, and Japanese creators from our network of more than 5,000 influencers who bring buyers to the shop. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and Katana, a Japanese marketing firm. For [Cyspera, a Swiss skincare brand](/en/faise-japan/case-studies/skincare-launch), we sold more than 10,000 units within six months of launch. If the shop is already live and sales are flat, see [grow sales in Japan](/en/faise-japan/grow-sales-in-japan). [Contact us](/en/faise-japan#book) and we will discuss how Rakuten could fit your plan.',
         ],
         caseStudy: true,
       },
@@ -2014,7 +2014,7 @@ export const japanGuides: Guide[] = [
       body: 'Tell us what it is, what it costs and whether it is already sold in Japan. We’ll reply within 2 business days with an honest view.',
     },
     published: '2026-12-07',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/makuake-japan-launch.jpg',
@@ -2214,7 +2214,7 @@ export const japanGuides: Guide[] = [
         photos: [{ key: 'caseGamingResult', caption: 'The finished page of the second campaign above.' }],
         body: [
           'We plan and run the marketing around a Makuake launch: the Japanese page and message, the social account, creators, ads, and the store that comes afterwards. You keep the product and the stock. We don’t act as your importer, and we can discuss external partners for import and certification.',
-          'See our [PR and crowdfunding service](/en/faise-japan/services/japan-pr-crowdfunding), or [tell us about your product](/en/faise-japan#book) and ask whether Makuake is the right first step.',
+          'See our [PR and crowdfunding service](/en/faise-japan/services/japan-pr-crowdfunding), the [AI translation earbuds case study](/en/faise-japan/case-studies/translation-earbuds), or [tell us about your product](/en/faise-japan#book) and ask whether Makuake is the right first step.',
           'The Makuake conditions in this guide were checked on its official pages on December 25, 2026, and may change.',
           REG_NOTE,
         ],
@@ -2243,7 +2243,7 @@ export const japanGuides: Guide[] = [
       'Start with one channel, earn reviews, and only then scale.',
     ],
     published: '2026-11-12',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/japan-market-entry.jpg',
@@ -2380,7 +2380,7 @@ export const japanGuides: Guide[] = [
         photos: [{ key: 'onlineCart' }],
         body: [
           'You do not need every channel on day one. Pick one or two where your buyers already shop, learn from them, and add channels once you have reviews and a sales record.',
-          'Each channel has its own rules and fees, so check the official seller pages before you commit. Our detailed guides cover each one. For a side-by-side look at Amazon Japan, Rakuten, Qoo10, Yahoo! Shopping, Makuake and your own store, see [Japan e-commerce and crowdfunding channels compared](/en/faise-japan/guide/japan-ecommerce-channels-comparison).',
+          'Each channel has its own rules and fees, so check the official seller pages before you commit. Our detailed guides cover each one. For a side-by-side look at Amazon Japan, Rakuten, Qoo10, Yahoo! Shopping, Makuake and your own store, see [Japan e-commerce and crowdfunding channels compared](/en/faise-japan/guide/japan-ecommerce-channels-comparison). For a step-by-step plan to enter the Japan ecommerce market, read [Japan ecommerce market entry](/en/faise-japan/guide/japan-ecommerce-market-entry).',
         ],
         table: {
           caption: 'Common first channels for overseas consumer brands',
@@ -2470,7 +2470,7 @@ export const japanGuides: Guide[] = [
           'Faise Japan is a Tokyo-based marketing agency for overseas consumer brands in gadgets, lifestyle and beauty. We work with you in English and do the work in Japanese.',
           'We run your marketing in Japan, and you keep the product, inventory and sales channels. We handle localization, ad creatives and campaigns, and creators, with a network of more than 5,000 Japanese influencers across Instagram, TikTok, YouTube and X. If you need help with logistics, import or certification, we can discuss external partners.',
           'Our CEO, Haruto Fukunaga, brings marketing experience from Sony and from Katana, a Japanese marketing firm, where he led marketing for the Immersive Fort Tokyo theme park.',
-          'For Cyspera, a Swiss skincare brand, we sold more than 10,000 units within six months of launch, handling localization and positioning, the Japanese online store, ad creatives and paid campaigns, and influencer marketing.',
+          'For [Cyspera, a Swiss skincare brand](/en/faise-japan/case-studies/skincare-launch), we sold more than 10,000 units within six months of launch, handling localization and positioning, the Japanese online store, ad creatives and paid campaigns, and influencer marketing.',
           'If you are considering Japan, [contact us](/en/faise-japan#book). Tell us about your product and your plans, and we will reply within 2 business days. For the work itself, see [Japan market entry strategy](/en/faise-japan/services/japan-market-entry-strategy).',
         ],
         caseStudy: true,
@@ -2512,7 +2512,7 @@ export const japanGuides: Guide[] = [
       ],
     },
     published: '2026-11-12',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/influencer-marketing-japan.jpg',
@@ -2763,8 +2763,8 @@ export const japanGuides: Guide[] = [
         photos: [{ key: 'crew' }],
         body: [
           'Faise Japan is a Tokyo-based marketing and influencer agency with a network of more than 5,000 Japanese influencers across Instagram, TikTok, YouTube and X. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and from Katana, where he led marketing for the Immersive Fort Tokyo theme park.',
-          'For Cyspera, a Swiss skincare brand, we cast Japanese influencers and managed their content alongside the Japanese online store and paid ads, and sold more than 10,000 units within six months of launch. That is one launch, not a result we guarantee.',
-          'We run your marketing in Japan, and you keep the product, inventory and sales channels. We handle creators together with localization and ads. Most brands work with us as an ongoing monthly partnership, or start with a one-time project (see the [ways to work with us](/en/faise-japan#how-we-work)). Media spend and creator fees are quoted separately. See also our guides on the total cost of entering Japan, marketing in Japan, Makuake and Rakuten.',
+          'For [Cyspera, a Swiss skincare brand](/en/faise-japan/case-studies/skincare-launch), we cast Japanese influencers and managed their content alongside the Japanese online store and paid ads, and sold more than 10,000 units within six months of launch. That is one launch, not a result we guarantee.',
+          'We run your marketing in Japan, and you keep the product, inventory and sales channels. We handle creators together with localization and ads. Most brands work with us as an ongoing monthly partnership, or start with a one-time project (see the [ways to work with us](/en/faise-japan#how-we-work)). Media spend and creator fees are quoted separately. See also [influencer marketing in Japan](/en/faise-japan/influencer-marketing) and our guides on the total cost of entering Japan, marketing in Japan, Makuake and Rakuten.',
           'If you are planning influencer marketing in Japan, [contact us](/en/faise-japan#book). Tell us about your product and your plans, and we will reply within 2 business days.',
         ],
       },
@@ -3296,7 +3296,7 @@ export const japanGuides: Guide[] = [
         photos: [{ key: 'strategyMeeting' }],
         body: [
           'We are a Tokyo team that plans and runs marketing in Japan for overseas brands: strategy, localization, social media, creators, PR, ads and e-commerce. You keep the product, the stock and the sales channels. We work in English with you and in Japanese with the market.',
-          'We have supported more than 40 product launches in Japan and work with more than 5,000 Japanese creators. If Japan looks like a poor fit for your product, we say so before you spend. If you are comparing partners, read [how to choose a marketing agency in Japan](/en/faise-japan/guide/choose-marketing-agency-japan) first, or [tell us about your product](/en/faise-japan#book). Overseas agencies that need a Japan execution partner for their own clients can use our [white-label Japan marketing support](/en/agency-partners).',
+          'We have supported more than 40 product launches in Japan and work with more than 5,000 Japanese creators. If Japan looks like a poor fit for your product, we say so before you spend. If you are comparing partners, read [how to choose a marketing agency in Japan](/en/faise-japan/guide/choose-marketing-agency-japan) first, or [tell us about your product](/en/faise-japan#book). For a first launch plan, see [Japan market entry strategy](/en/faise-japan/services/japan-market-entry-strategy). Overseas agencies that need a Japan execution partner for their own clients can use our [white-label Japan marketing support](/en/agency-partners).',
         ],
       },
     ],
@@ -3512,7 +3512,7 @@ export const japanGuides: Guide[] = [
           'We are the second row of the first table: a small Tokyo team for overseas brands that need strategy, brand marketing, localization, creators, ads and e-commerce from one partner. You talk to us in English, and we do the work in Japanese. You keep your product, stock and sales channels.',
           '**A good fit:** consumer brands in beauty, gadgets and lifestyle that are entering Japan or want to grow sales here.',
           '**Not a good fit:** national television campaigns, brands looking for an importer or a wholesaler, and companies that want a guaranteed sales figure. For import and certification, we can discuss external partners.',
-          'You can see [how we work](/en/faise-japan#how-we-work) and [our case studies](/en/faise-japan/case-studies). If you are still building a shortlist, [send us your brief](/en/faise-japan#book) and score us with the same sheet. If you are an overseas agency and need a white-label Japan execution partner for a client, see [agency partnerships](/en/agency-partners).',
+          'You can see [how we work](/en/faise-japan#how-we-work) and [our case studies](/en/faise-japan/case-studies). If you are still building a shortlist, [send us your brief](/en/faise-japan#book) and score us with the same sheet. The planning work is described on [Japan market entry strategy](/en/faise-japan/services/japan-market-entry-strategy). If you are an overseas agency and need a white-label Japan execution partner for a client, see [agency partnerships](/en/agency-partners).',
         ],
       },
     ],
@@ -3550,7 +3550,7 @@ export const japanGuides: Guide[] = [
       ],
     },
     published: '2026-12-05',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/sell-on-amazon-japan.jpg',
@@ -3775,7 +3775,7 @@ export const japanGuides: Guide[] = [
         body: [
           'Faise Japan is a Tokyo-based marketing agency that helps overseas consumer brands in beauty, skincare, gadgets, home appliances, fashion, and lifestyle enter and grow in Japan. You keep your product, inventory, and sales channels; we act as your Tokyo marketing team — handling strategy, localization, Japanese creator campaigns, paid ads, and [Amazon Japan and Rakuten](/en/faise-japan/services/amazon-japan-rakuten) growth. We do not act as an exclusive distributor or buy wholesale inventory, and for customs, ACP, or regulatory filings we coordinate alongside your external specialist partners.',
           'Our creator network spans more than 5,000 Japanese influencers with over 90 million combined followers. For a portable power station brand, we cast 100+ Japanese creators showing the product in everyday life, reaching 50M+ views; for [Cyspera, a Swiss skincare brand](/en/faise-japan/case-studies/skincare-launch), we sold more than 10,000 units within six months of launch. Those are past results, not guarantees. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and from Katana, where he led marketing for the Immersive Fort Tokyo theme park.',
-          'If you are preparing to launch or improve your sales on Amazon.co.jp, [contact us](/en/faise-japan#book). Share your product and target timeline, and we will reply within 2 business days. You can also explore our [brand localization guide](/en/faise-japan/guide/localize-brand-japan) and [how to enter the Japanese market](/en/faise-japan/guide/japan-market-entry).',
+          'If you are preparing to launch or improve your sales on Amazon.co.jp, [contact us](/en/faise-japan#book). Share your product and target timeline, and we will reply within 2 business days. If you already sell in Japan and growth is slow, see [grow sales in Japan](/en/faise-japan/grow-sales-in-japan). You can also explore our [brand localization guide](/en/faise-japan/guide/localize-brand-japan) and [how to enter the Japanese market](/en/faise-japan/guide/japan-market-entry).',
         ],
       },
       {
@@ -3839,7 +3839,7 @@ export const japanGuides: Guide[] = [
     ],
     summaryVariant: 'cards',
     published: '2026-12-05',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/localize-brand-japan.jpg',
@@ -3868,7 +3868,7 @@ export const japanGuides: Guide[] = [
         body: [
           'When an overseas brand launches in Japan, the first instinct is often to translate the existing English storefront, keep the same product photography and run the same performance ads. That saves time in week one, but it creates quiet friction on every screen that follows.',
           'Japanese consumers are generally careful, comparison-oriented buyers. Before ordering from an unfamiliar overseas brand, they check whether the Japanese reads naturally, whether the price already includes consumption tax, who handles returns in Japan and whether real Japanese users have posted about the product.',
-          'If any of those signals are missing, shoppers rarely complain — they simply leave the page. **Good localization removes that unspoken doubt** before a buyer has to ask. For the broader launch sequence around channel selection and partners, see [How to enter the Japanese market](/en/faise-japan/guide/japan-market-entry). To understand how shoppers decide before they buy, see [Japanese consumer behavior for overseas brands](/en/faise-japan/guide/japanese-consumer-behavior-overseas-brands).',
+          'If any of those signals are missing, shoppers rarely complain — they simply leave the page. **Good localization removes that unspoken doubt** before a buyer has to ask. For the broader launch sequence around channel selection and partners, see [How to enter the Japanese market](/en/faise-japan/guide/japan-market-entry). To understand how shoppers decide before they buy, see [Japanese consumer behavior for overseas brands](/en/faise-japan/guide/japanese-consumer-behavior-overseas-brands). For a detailed example, see [how IKEA adapted its products and service for Japan](/en/faise-japan/guide/ikea-japan-success-case).',
         ],
         facts: {
           caption: 'Three Japan baseline rules and market facts to plan around',
@@ -4065,7 +4065,7 @@ export const japanGuides: Guide[] = [
         body: [
           '[Faise Japan](/en/faise-japan) is the overseas-facing Japan launch practice of Faise Inc., a Tokyo marketing agency led by founder Haruto Fukunaga (former marketing lead for Immersive Fort Tokyo at Katana Inc., and ex-Sony).',
           'Our Tokyo team handles full-funnel Japan localization and marketing for overseas consumer brands — from rewriting Japanese brand stories, websites and product pages to shooting Japanese ad creatives, running Japanese Instagram accounts, casting Japanese creators and supporting Amazon Japan, Rakuten Ichiba and Makuake launches.',
-          'For **Cyspera**, a Swiss skincare brand, Japanese localization and positioning were the foundation of a launch that sold **more than 10,000 units within six months** (see our [case studies](/en/faise-japan/case-studies)). If you want to discuss what your brand needs to localize before spending on Japanese ads, [contact us](/en/faise-japan#book).',
+          'For **Cyspera**, a Swiss skincare brand, Japanese localization and positioning were the foundation of a launch that sold **more than 10,000 units within six months** (see the [Cyspera case study](/en/faise-japan/case-studies/skincare-launch)). The service itself is described on [Japanese localization](/en/faise-japan/services/japanese-localization). If you want to discuss what your brand needs to localize before spending on Japanese ads, [contact us](/en/faise-japan#book).',
         ],
         caseStudy: true,
       },
@@ -4122,7 +4122,7 @@ export const japanGuides: Guide[] = [
     ],
     summaryVariant: 'cards',
     published: '2026-12-05',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/pse-giteki-japan.jpg',
@@ -4354,7 +4354,7 @@ export const japanGuides: Guide[] = [
         body: [
           'Faise Japan is a Tokyo-based marketing agency that helps overseas consumer brands in gadgets, lifestyle and beauty enter and grow in Japan. You keep your product, inventory and sales channels; we run your Japan marketing — localization, Japanese creator campaigns, paid ads, and [Amazon Japan and Rakuten](/en/faise-japan/services/amazon-japan-rakuten) growth. We do not act as an exclusive distributor or buy wholesale inventory, and for PSE, Giteki and import procedures we can coordinate with external specialist partners while preparing your Japanese launch assets in parallel.',
           'Our creator network spans more than 5,000 Japanese influencers with over 90 million combined followers. For a portable power station brand, we cast 100+ Japanese creators showing the product in everyday life, reaching 50M+ views; for [Cyspera, a Swiss skincare brand](/en/faise-japan/case-studies/skincare-launch), we sold more than 10,000 units within six months of launch. Those are past results, not guarantees. Our CEO, Haruto Fukunaga, brings marketing experience from Sony and from Katana, where he led marketing for the Immersive Fort Tokyo theme park.',
-          'If you are preparing a hardware launch in Japan, [contact us](/en/faise-japan#book). Share your product and target timeline, and we will reply within 2 business days. You can also explore our [Anker Japan case study](/en/faise-japan/guide/anker-japan-success-case) and our [Japan market entry cost guide](/en/faise-japan/guide/japan-market-entry-cost).',
+          'If you are preparing a hardware launch in Japan, [contact us](/en/faise-japan#book). Share your product and target timeline, and we will reply within 2 business days. For launch marketing after certification, see [PR and crowdfunding](/en/faise-japan/services/japan-pr-crowdfunding) and the [portable power station case study](/en/faise-japan/case-studies/power-station). You can also explore our [Anker Japan case study](/en/faise-japan/guide/anker-japan-success-case) and our [Japan market entry cost guide](/en/faise-japan/guide/japan-market-entry-cost).',
         ],
       },
       {
@@ -4404,112 +4404,227 @@ export const japanGuides: Guide[] = [
   {
     slug: 'japan-ecommerce-market-entry',
     goal: 'sell',
-    title: 'Best Way to Enter the Japan Ecommerce Market',
-    h1: 'The best way to enter the Japan ecommerce market',
-    description:
-      'The best way for an overseas brand to enter the Japan ecommerce market: the main routes (your own Japanese store, Amazon Japan, Rakuten, a crowdfunding launch), how to choose one, what to prepare first (import, certification, Japanese content, support) and why demand creation matters more than the storefront.',
-    lead: 'There is no single best way into Japanese e-commerce. The right one fits your product, your import and certification status, and whoever will run it in Japanese every day. This guide helps you choose the first channel.',
-    summary: [
-      'The best way to enter Japanese ecommerce is to start with one or two channels you can run well, in natural Japanese, rather than listing everywhere at once.',
-      'The four main routes are your own Japanese online store, Amazon Japan, Rakuten Ichiba and a crowdfunding launch in Japan. They can be combined, usually in stages.',
-      'Before any store opens, settle three things: who imports the stock, whether your product needs Japanese certification, and who answers customers in Japanese.',
-      'A store does not create demand by itself. Japanese creator content, reviews and ads that send buyers to the store decide whether a launch sells.',
-    ],
+    title: 'Japan Ecommerce Market Entry: How Overseas Brands Start Selling Online',
+    h1: 'Japan ecommerce market entry: how overseas brands can start selling online',
+    description: 'How to enter the Japan ecommerce market as an overseas brand: choose a first sales channel, set up importing and delivery, launch a 90-day pilot, and decide when to scale. Updated with official METI data.',
+    lead: 'For most overseas consumer brands, the practical way into Japan’s ecommerce market is a focused pilot: one or two hero products, one primary sales channel and a Japanese-language page. Agree before launch on what results would justify adding inventory and more channels.',
+    summary: ['Match your first channel to how Japanese shoppers are likely to discover your product.', 'Decide who imports, who sells, who ships and who handles returns before opening a store.', 'Calculate your margin per order, including fees, fulfillment, returns and customer acquisition.', 'Run a 90-day pilot and expand only when conversion and order economics hold up.'],
+    summaryVariant: 'cards',
+    cta: {
+      title: 'Planning your first online sales in Japan?',
+      body: 'Send us your product, current markets and preferred launch timing. We will help you work out which channel to pilot and what to prepare before the first order.',
+    },
     published: '2026-12-14',
-    updated: '2026-12-28',
-    cover: { type: 'typographic' },
-    thumbnail: { src: '/images/guide/en/thumbs/japan-ecommerce-market-entry.jpg', alt: 'A shopper in a Tokyo apartment opening a delivery box' },
+    updated: '2026-12-29',
+    cover: {
+      type: 'typographic',
+    },
+    thumbnail: {
+      src: '/images/guide/en/thumbs/japan-ecommerce-market-entry.jpg',
+      alt: 'Hands resting on a plain brown cardboard delivery box on a beige surface',
+      credit: 'Photo: Ron Lach / Pexels (cropped)',
+      sourceLabel: 'Pexels',
+      sourceUrl: 'https://www.pexels.com/photo/9594416/',
+    },
     sections: [
       {
-        h2: '1. The short answer: start small, in Japanese, and build demand',
-        gist: 'Start with one channel that fits your product. Make everything around it properly Japanese. Add more once the pages and reviews are in place.',
-        photos: [{ key: 'platformPhone' }],
-        body: [
-          'Japan ecommerce market entry is the process of getting an overseas brand’s products in front of Japanese shoppers through online channels: your own store, a marketplace or a crowdfunding project. The best way to do it is usually staged: pick the first channel that fits your product, make everything around it genuinely Japanese, and add channels once pages and reviews are in place.',
-          'Brands that struggle tend to do the opposite. They list on every marketplace with a translated English page, no reviews and no plan to bring buyers. Opening a store is the easy part. What decides results is the work around it.',
-        ],
-      },
-      {
-        h2: '2. The four main routes into Japanese ecommerce',
-        gist: 'Most brands choose from four routes: Amazon, Rakuten, their own store or crowdfunding. You can also work through a local partner.',
-        photos: [{ key: 'twoParcels' }],
-
-        table: {
-          caption: 'A rough comparison of the main routes',
-          head: ['Route', 'Best for', 'What it asks of you'],
-          rows: [
-            ['Your own Japanese online store', 'Brands that want control of the brand story, pricing and customer data', 'Japanese site and content, payment and delivery set-up, and your own traffic from creators and ads'],
-            ['Amazon Japan', 'Products that people find by searching, with clear specifications', 'A Japanese listing, an importer of record if you use Amazon fulfillment, early reviews and advertising'],
-            ['Rakuten Ichiba', 'Brands that want their own shop inside a Japanese mall, with campaigns and events', 'Japanese-language operations, logistics to Japanese customers and compliance with Japanese law'],
-            ['A crowdfunding launch in Japan', 'A new product with a story, tested before a full launch', 'A Japanese project page, support and delivery in Japan during the project, and screening by the platform'],
+        h2: '1. How big is the Japan ecommerce market for your product category?',
+        body: ['Japan’s consumer ecommerce market reached **¥27.6 trillion in 2025**, up 5.5% from the previous year, according to the [Ministry of Economy, Trade and Industry](https://www.meti.go.jp/press/2026/10/20261021001.html). Of this, merchandise ecommerce was ¥15.8233 trillion.', '**Category differences.** Electronics brands will compete with detailed specifications and reviews online. If your category still sells mainly in stores, plan links from online campaigns to pop-ups or retail shelves.', 'Shipping orders directly from abroad can be a useful first test with limited inventory. METI estimated that Japanese consumers spent ¥455.3 billion in 2025 on cross-border purchases from businesses in the United States and China combined.', 'Before choosing a channel, search for your product category in Japanese on a search engine and on Amazon Japan. Record competing prices and recurring questions in reviews. Our [Japanese consumer behavior guide](/en/faise-japan/guide/japanese-consumer-behavior-overseas-brands) covers the checks shoppers make before buying an unfamiliar overseas brand.'],
+        facts: {
+          caption: 'Japan consumer ecommerce in 2025 (METI)',
+          items: [
+            {
+              value: '9.80%',
+              label: 'Share of merchandise sales made online',
+              source: 'METI, October 2026',
+              href: 'https://www.meti.go.jp/press/2026/10/20261021001.html',
+            },
+            {
+              value: '43.08%',
+              label: 'Online share for household appliances, AV equipment, PCs and peripherals',
+              source: 'METI, October 2026',
+              href: 'https://www.meti.go.jp/press/2026/10/20261021001.html',
+            },
+            {
+              value: '31.73%',
+              label: 'Online share for household goods, furniture and interior products',
+              source: 'METI, October 2026',
+              href: 'https://www.meti.go.jp/press/2026/10/20261021001.html',
+            },
           ],
         },
-        body: [
-          'Most overseas consumer brands choose from these four, alone or in combination. We cover the marketplace routes in detail in How to sell on Amazon Japan as an overseas brand and How to sell on Rakuten Ichiba as an overseas brand. If you would rather work through a local partner than sell directly, see [how to find a distributor or importer in Japan](/en/faise-japan/guide/find-distributor-in-japan).',
-        ],
       },
       {
-        h2: '3. How to choose your first channel',
-        body: ['Answer these questions in order. The first channel is usually clear after the third.'],
-        ordered: true,
-        list: [
-          'Is the product ready to be sold legally in Japan? Electrical products may need PSE marking, wireless devices need Giteki certification, and cosmetics and food have their own rules. If certification is not done, nothing else can start.',
-          'Does it sell by search or by story? Products people already search for by type suit Amazon. Products that need explaining, such as a new category, suit your own store, Rakuten shop pages or a crowdfunding launch.',
-          'Who will run it every day in Japanese? Pages, customer messages, orders, returns and campaigns all need a Japanese-speaking owner, in-house or at a partner.',
-          'How will buyers find you? If the answer is only that the store exists, add creator content and ads to the plan before you choose.',
-        ],
+        h2: '2. Which Japanese ecommerce channel should you start with?',
+        body: ['**Choose the first channel based on how customers will discover your product.** A product people already search for needs a different starting point from a product that requires explanation. The table below is our planning guidance; for fees and eligibility details, see the separate [Japan e-commerce and crowdfunding channels comparison](/en/faise-japan/guide/japan-ecommerce-channels-comparison).', '**Selling without a Japanese subsidiary.** Starting without a Japanese subsidiary is possible in some cases, but eligibility depends on the platform and on where your company is registered. Rakuten, for example, runs a [portal inviting overseas merchants](https://www.rakuten.co.jp/ec/sellonjapan/) to sell on Rakuten Ichiba. Confirm your own eligibility with each platform before committing to a launch date.', 'Read the detailed guides for [selling on Amazon Japan](/en/faise-japan/guide/sell-on-amazon-japan), [selling on Rakuten Ichiba](/en/faise-japan/guide/sell-on-rakuten-japan) and [launching on Makuake](/en/faise-japan/guide/makuake-japan-launch). If you are torn between marketplaces, our [Amazon Japan vs Rakuten comparison](/en/faise-japan/guide/amazon-japan-vs-rakuten-for-overseas-brands) helps narrow the choice.'],
+        table: {
+          caption: 'Choosing a first channel by launch situation',
+          head: ['Your situation', 'First channel to consider', 'What the pilot should teach you'],
+          rows: [
+            ['Shoppers already search for this product type', 'Amazon Japan', 'Whether your listing and price win against alternatives'],
+            ['You want a branded shop and promotions inside a Japanese mall', 'Rakuten Ichiba', 'Whether your team can manage the shop and repeat purchases'],
+            ['New beauty brand supported by social content', 'Qoo10 Japan', 'Whether social content leads to marketplace sales'],
+            ['New product that needs a story', 'Makuake crowdfunding', 'Whether Japanese backers will pay, and why'],
+            ['Existing audience or direct-to-consumer brand', 'Your own Japanese online store', 'Whether acquisition and repeat sales are profitable'],
+          ],
+        },
       },
       {
-        h2: '4. What to prepare before the store goes live',
-        photos: [{ key: 'laptopDesk' }],
-        body: ['Whichever route you choose, these four items come first:'],
+        h2: '3. Who should sell, import and deliver your products?',
+        body: ['**Settle the operating model before you choose a logistics provider.** The sales channel tells you where customers buy. The operating model tells you who owns the customer relationship, who is responsible for imports and who keeps the margin.', '**Import and product checks.** According to [Japan Customs](https://www.customs.go.jp/english/summary/import.htm), imported goods must be declared and receive an import permit. A person living abroad who needs to carry out customs procedures must first designate a [Customs Procedure Agent](https://www.customs.go.jp/english/c-answer_e/sonota/9601_e.htm) in Japan.', 'Check product rules before producing packaging or shipping stock. Electrical products may need the PSE safety mark, and wireless devices need giteki (技適), the Japanese technical conformity mark; see our [PSE and giteki guide](/en/faise-japan/guide/pse-giteki-japan). Cosmetics and skincare have separate requirements, covered in [launching a beauty brand in Japan](/en/faise-japan/guide/launch-beauty-brand-japan).', 'If you prefer a local seller, read [how to find a distributor or importer in Japan](/en/faise-japan/guide/find-distributor-in-japan) and compare [license, marketing-only and distributor models](/en/faise-japan/guide/exclusive-license-vs-marketing-only-japan). When making that comparison, decide how much control you need over pricing and customer relationships.'],
+        table: {
+          caption: 'Three operating models for selling online in Japan',
+          head: ['Model', 'How it works', 'Main trade-off'],
+          rows: [
+            ['Ship cross-border to each customer', 'Customers order from your overseas or marketplace store and receive parcels from abroad', 'Less inventory committed in Japan; longer delivery and more complicated returns'],
+            ['Sell directly from stock in Japan', 'Your company imports and holds stock, fulfilling orders itself or through a fulfillment service', 'More control over pricing and data; you take on importing, inventory and local support'],
+            ['Sell through a Japanese distributor', 'A Japanese importer or distributor buys or represents your products', 'Local infrastructure from the start; less direct control over channels, pricing and customer data'],
+          ],
+        },
+        image: {
+          src: '/images/guide/en/japan-ecommerce-market-entry/fulfillment-warehouse.jpg',
+          alt: 'Aisle of shelves stocked with books inside an online retail fulfillment warehouse',
+          caption: 'Decide where inventory will sit, and how returns will be handled, before sending stock to Japan. Photo taken in a fulfillment warehouse in Spain.',
+          width: 1600,
+          height: 989,
+          creditText: 'Photo: Álvaro Ibáñez / Wikimedia Commons (CC BY 2.0, resized)',
+          creditUrl: 'https://commons.wikimedia.org/wiki/File:Amazon_Espa%C3%B1a_por_dentro_(16).jpg',
+          licenseUrl: 'https://creativecommons.org/licenses/by/2.0',
+        },
+        callout: {
+          kind: 'caution',
+          title: 'Confirm regulations for your product',
+          text: 'This guide is general information, not legal advice. Rules change and depend on the exact product, so confirm the requirements for your product with a specialist or the relevant Japanese authority before you launch.',
+        },
+      },
+      {
+        h2: '4. How do you set a Japanese price that leaves a profit?',
+        body: ['**Work backwards from the price a Japanese customer will pay, and subtract every cost of getting one order to that customer.** Converting your home-market price into yen usually misses costs. Use your own quotes for freight, duties, storage and returns rather than a generic estimate.', 'Platform costs differ in structure. [Amazon Japan](https://sell.amazon.co.jp/en/pricing) lists an Individual plan at ¥100 per unit sold and a Professional plan at ¥4,900 per month, plus referral fees that it says are mostly between 5% and 15.4%, depending on the category. Fulfillment is charged separately.', '[Makuake](https://www.makuake.co.jp/4307/) charges a fee of 20% excluding tax on the amount raised, with no initial fee; payment processing is included. For a crowdfunding pilot, also budget for manufacturing, shipping rewards and the marketing that brings people to the project page.', 'Separate one-time setup costs, such as compliance checks, Japanese pages, photography and the first inventory shipment, from recurring costs like platform fees, support and advertising. Set a spending limit for the pilot in advance; our [Japan market entry cost guide](/en/faise-japan/guide/japan-market-entry-cost) covers the broader budget.'],
+        flow: {
+          caption: 'Building a per-order margin estimate',
+          items: [
+            {
+              title: 'Japanese selling price',
+              text: 'What the customer pays, separating consumption tax',
+            },
+            {
+              title: 'Landed product cost',
+              text: 'Product, freight, duties and import handling',
+            },
+            {
+              title: 'Selling and delivery costs',
+              text: 'Platform fees, fulfillment, shipping and returns',
+            },
+            {
+              title: 'Customer acquisition',
+              text: 'Advertising, creators and promotions per order',
+            },
+            {
+              title: 'Contribution per order',
+              text: 'What remains to cover setup and fixed costs',
+            },
+          ],
+        },
+      },
+      {
+        h2: '5. What must your Japanese product page show before launch?',
+        body: ['**Write the Japanese product page around the questions a first-time buyer will ask.** Explain who the product is for, how to use it, its size in metric units, what is in the box, and when it will arrive. A direct translation of your home-market page often leaves these questions unanswered.', 'Japan’s [Act on Specified Commercial Transactions](https://www.no-trouble.caa.go.jp/what/mailorder/) (特定商取引法, often shortened to tokushoho) sets out information that mail-order advertisements must include, as explained by the Consumer Affairs Agency. The [Ministry of Finance](https://www.mof.go.jp/tax_policy/summary/consumption/sougakuhyoji_gaiyou.htm) also requires taxable businesses showing prices to consumers to display the total price including consumption tax.', '**Returns.** Under the same law, a mail-order customer can withdraw or cancel within eight days from receiving the goods and return them at the customer’s shipping cost, unless the seller has displayed its own return terms in advance. Publish your terms before launch, and prepare a return address and process that your support team can actually use.', 'Run a test order on a mobile phone from the first click through checkout and delivery tracking. For more detail, see [how to localize your brand for Japan](/en/faise-japan/guide/localize-brand-japan) and [customer support in Japan](/en/faise-japan/guide/customer-support-japan-overseas-brands).'],
+        checklist: {
+          title: 'Pre-launch checklist for a Japanese online store or listing',
+          items: ['Japanese title, description, specifications and images checked by a native reviewer', 'Product claims checked against Japanese rules for the category', 'Tax-inclusive price, shipping charges and other buyer costs', 'Payment timing and methods, and expected delivery timing', 'Seller name, address and telephone number', 'Return and cancellation terms', 'Japanese customer support and warranty contact', 'Tracking for product views, add-to-cart and completed orders'],
+        },
+        image: {
+          src: '/images/guide/en/japan-ecommerce-market-entry/online-checkout.jpg',
+          alt: 'A person’s hands holding a payment card while using a laptop to shop online',
+          caption: 'Check the full buying journey, from the product page to payment confirmation, before sending paid traffic.',
+          width: 1600,
+          height: 1067,
+          creditText: 'Photo: Bogdan Hoyaux / European Commission / Wikimedia Commons (CC BY 4.0, resized)',
+          creditUrl: 'https://commons.wikimedia.org/wiki/File:P059743-366398.jpg',
+          licenseUrl: 'https://creativecommons.org/licenses/by/4.0',
+        },
+      },
+      {
+        h2: '6. How do you run a 90-day Japan ecommerce pilot?',
+        body: ['**Treat the first 90 days as a structured test with a decision at the end.** The schedule below is a suggested plan. Regulated products may need a longer preparation period before this timeline starts.', '**Finding the first buyers.** Plan demand generation at the same time as the store, because a new listing has no Japanese sales history or reviews. Marketplace and search ads can reach people already looking for the product, while creator content and social ads introduce the brand to others. See [online advertising in Japan](/en/faise-japan/guide/online-advertising-japan-overseas-brands).', 'For [Cyspera, a Swiss skincare brand](/en/faise-japan/case-studies/skincare-launch), Faise Japan handled positioning and localization, the Japanese online store, advertising and creators, while Cyspera handled shipping. Cyspera sold more than 10,000 units in Japan within six months of launch.', 'Other products start elsewhere: for [AI translation earbuds](/en/faise-japan/case-studies/translation-earbuds), we combined a Makuake pre-sale that raised ¥32.4 million with Japanese Instagram content and a localized store. For a [Korean beauty brand selling on Qoo10](/en/faise-japan/case-studies/k-beauty-viral-reels), we appointed a creator as ambassador and planned a following social media series.'],
         steps: [
-          { title: 'Import and logistics', text: 'Stock sent into Japan needs an importer of record. Many overseas brands work with a Japanese partner for this rather than setting up their own entity. Decide between shipping from abroad and holding stock in Japan.' },
-          { title: 'Certification and rules', text: 'Check PSE, Giteki, cosmetics and food requirements early, and check every product claim against Japanese advertising rules.' },
-          { title: 'Japanese content', text: 'Product pages, images and a brand story written for Japanese buyers, with full specifications, prices including consumption tax and clear policies. See How to localize your brand for Japan.' },
-          { title: 'Customer support and returns', text: 'Fast, polite support in Japanese and a clear returns policy. These affect reviews as much as the product does.' },
+          {
+            title: 'Days 1–30: Prepare',
+            text: 'Choose one or two hero products, confirm import and compliance arrangements, publish the Japanese pages and place a test order.',
+          },
+          {
+            title: 'Days 31–60: Launch and learn',
+            text: 'Open the primary channel with creator content, social media and a limited paid test, sending campaigns to the same main product page.',
+          },
+          {
+            title: 'Days 61–90: Improve and decide',
+            text: 'Improve pages where visitors leave, review margin, returns and repeat purchases, and decide whether to expand, adjust or stop.',
+          },
         ],
-        callout: { kind: 'caution', title: 'Regulations', text: REG_NOTE },
+        callout: {
+          kind: 'point',
+          title: 'Label sponsored content',
+          text: 'Since October 1, 2023, stealth marketing has been regulated under Japan’s Act against Unjustifiable Premiums and Misleading Representations, according to the [Consumer Affairs Agency](https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing/). Make paid or sponsored creator posts clearly identifiable as advertising, and rely on genuine customer feedback for reviews. See [influencer disclosure rules in Japan](/en/faise-japan/guide/influencer-disclosure-rules-japan).',
+        },
       },
       {
-        h2: '5. Create demand: reviews, creators and ads',
-        photos: [{ key: 'homeCreator' }],
-        body: [
-          'Japanese shoppers read reviews and product pages closely before they buy. A new store with no reviews and no traffic rarely sells, however well it is built. For the checks shoppers make before they order, see [Japanese consumer behavior for overseas brands](/en/faise-japan/guide/japanese-consumer-behavior-overseas-brands). A public hardware example that started with a Makuake demand test is [how EcoFlow won in Japan](/en/faise-japan/guide/ecoflow-japan-success-case). The usual way to start the loop is to combine three things:',
-        ],
-        list: [
-          'Content from Japanese creators on Instagram, TikTok, YouTube and X, which introduces the product and sends interested people to the store.',
-          'Genuine early reviews from real buyers. Never offer rewards in exchange for reviews.',
-          'Paid ads that reuse the best creator content and Japanese creatives, with sponsored posts clearly disclosed under Japan’s stealth marketing rules.',
-        ],
+        h2: '7. When should you add another channel or scale up?',
+        body: ['**Add a channel when the first one shows repeatable sales at an acceptable margin and your team can support more volume.** Diagnose the weak point before increasing the budget. Low sales can come from too few visitors, an unconvincing page or delivery problems, and each needs a different fix.', '**Improving an existing store.** If you already sell in Japan, fixing conversion may come before opening another storefront. For [Luxora, a Japanese skincare and cosmetics online store](/en/faise-japan/case-studies/luxora), we worked on the purchase flow, messaging, advertising and retention. Its conversion rate rose from 0.65% to 3.03%.', 'When you expand, give each new channel a specific job, keep prices consistent and assign one owner to inventory. A public hardware example that began with crowdfunding is [how EcoFlow won in Japan](/en/faise-japan/guide/ecoflow-japan-success-case).'],
+        table: {
+          caption: 'Pilot diagnostics: what to check and what to do',
+          head: ['What you observe', 'Likely area to investigate', 'Next action'],
+          rows: [
+            ['Few visitors reach the product page', 'Discovery and traffic', 'Test new search terms, creator content or ad messages'],
+            ['Visitors arrive but few add to cart', 'Offer, price, product explanation or trust', 'Rewrite the page, add usage images and clarify the value'],
+            ['Shoppers add to cart but do not pay', 'Shipping charges, delivery time or checkout', 'Review checkout, payment options and how costs are displayed'],
+            ['Orders arrive but profit is low', 'Fees, fulfillment, discounts or acquisition cost', 'Adjust price, bundles or channel mix'],
+          ],
+        },
       },
       {
-        h2: '6. Common mistakes to avoid',
-        body: [],
-        list: [
-          'Listing a translated English page instead of Japanese copy written for Japanese buyers.',
-          'Opening several channels at once without the people to run them.',
-          'Setting different prices on different channels so that one undercuts the others.',
-          'Skipping certification checks until after the stock is produced.',
-          'Treating the store as the finish line instead of the start of the demand work.',
-        ],
+        h2: '8. Should you run Japan ecommerce yourself or hire a local partner?',
+        body: ['**Run the pilot in-house if you have Japanese-speaking staff who can manage listings, campaigns and customer questions every day.** A local partner is an alternative when headquarters cannot follow those tasks closely. Compare selection criteria in [how to choose a marketing agency in Japan](/en/faise-japan/guide/choose-marketing-agency-japan).', 'Whichever route you choose, agree in writing who owns the seller accounts, inventory, creative assets and customer data. Ask which pilot tasks each candidate covers and which remain with logistics or regulatory specialists.'],
       },
       {
-        h2: '7. How Faise Japan helps',
-        gist: 'We run your marketing in Japan from Tokyo: localization, creators, ads and marketplaces. You keep the product, the stock and the sales channels, and you talk to us in English.',
-        body: [
-          'Faise Japan is a Tokyo-based marketing team for overseas brands. One bilingual team handles Japanese creators, localization, PR and crowdfunding, paid media, and Amazon, Rakuten and online store marketing. We run your marketing in Japan, and you keep the product, inventory and sales channels. If you need help with logistics, import or certification, we can discuss external partners. In our network are more than 5,000 Japanese influencers with 90M+ combined followers, and we have supported 40+ product launches in Japan.',
-          'For Cyspera, a Swiss skincare brand, we led the Japan launch, covering localization, the Japanese online store, ads and influencers, and sold more than 10,000 units within six months of launch. If you are not sure which channel fits, [contact us](/en/faise-japan#book).',
-        ],
-        caseStudy: true,
+        h2: '9. How can Faise Japan support your Japan ecommerce launch?',
+        body: ['Faise Japan is the Tokyo-based marketing and business growth partner of Faise Inc. for overseas consumer brands. One team covers market research, brand positioning, localization, creators, social media, ad creative, paid media and ecommerce conversion. You keep your products, inventory and pricing, and we work with you in English.', 'Depending on your stage, start with [Japan market entry strategy](/en/faise-japan/services/japan-market-entry-strategy), [Amazon Japan and Rakuten marketing](/en/faise-japan/services/amazon-japan-rakuten), [Japanese localization](/en/faise-japan/services/japanese-localization) or [PR and crowdfunding](/en/faise-japan/services/japan-pr-crowdfunding). Overseas agencies that need a local execution team can also work with our [white-label partner team](/en/agency-partners).'],
+        callout: {
+          kind: 'tip',
+          title: 'Planning a Japan ecommerce pilot?',
+          text: 'Tell us which products you want to launch, where you sell them today and whether you already have stock or a partner in Japan. Faise Japan will discuss a first channel and a pilot plan with you. [Book a free consultation on your Japan ecommerce launch](https://www.faise-inc.com/en/faise-japan#book).',
+        },
+      },
+      {
+        h2: 'Sources & photo credits',
+        body: ['Sources checked December 29, 2026. Platform fees and rules change, so confirm current details before launch.', 'Ministry of Economy, Trade and Industry: [Results of the FY2025 E-Commerce Market Survey](https://www.meti.go.jp/press/2026/10/20261021001.html) (October 21, 2026; updated November 11, 2026) and [full report PDF](https://www.meti.go.jp/files/000006536.pdf)', 'Japan Customs: [Import Procedures](https://www.customs.go.jp/english/summary/import.htm) and [FAQ 9601, Customs Procedure Agent](https://www.customs.go.jp/english/c-answer_e/sonota/9601_e.htm)', 'Consumer Affairs Agency: [Mail-order sales under the Act on Specified Commercial Transactions](https://www.no-trouble.caa.go.jp/what/mailorder/) and [stealth marketing regulation](https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing/)', 'Ministry of Finance: [Overview of total price display](https://www.mof.go.jp/tax_policy/summary/consumption/sougakuhyoji_gaiyou.htm)', 'Amazon Japan: [Selling plans, referral fees and fulfillment costs](https://sell.amazon.co.jp/en/pricing)', 'Rakuten Ichiba: [Portal for overseas merchants](https://www.rakuten.co.jp/ec/sellonjapan/)', 'Makuake, Inc.: [Notice of fee revision for project creators](https://www.makuake.co.jp/4307/)', 'Photos (no AI-generated images): Thumbnail by [Ron Lach / Pexels](https://www.pexels.com/photo/9594416/), [Pexels License](https://www.pexels.com/license/), cropped; warehouse by [Álvaro Ibáñez / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Amazon_Espa%C3%B1a_por_dentro_%2816%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), resized; online checkout by [Bogdan Hoyaux / European Commission / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:P059743-366398.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), resized. The use of these photos does not imply endorsement by the photographers or by the European Commission.'],
       },
     ],
+    closing: {
+      title: 'Key takeaways',
+      items: ['Start with a small product range on one primary channel.', 'Settle importing, delivery, returns and account ownership before launch.', 'Measure contribution per order, then use the pilot to decide your next step.'],
+      variant: 'cards',
+    },
     faq: [
-      { q: 'What is the best way to enter the Japan ecommerce market?', a: 'Start with one or two channels that fit your product and that you can run well in Japanese, then add more. The main routes are your own Japanese online store, Amazon Japan, Rakuten Ichiba and a crowdfunding launch. Import, certification, Japanese content and demand creation matter more than which storefront you pick.' },
-      { q: 'Do we need a Japanese company to sell online in Japan?', a: 'Not to start. Many overseas brands begin with a Japanese partner that acts as importer and seller, or ship to Japanese customers from abroad. Each marketplace has its own conditions for overseas sellers, so check them before you apply.' },
-      { q: 'Should an overseas brand start with Amazon Japan or Rakuten?', a: 'It depends on the product and your team. Amazon suits products people find by searching and that have clear specifications. Rakuten suits brands that want their own shop and campaigns and can operate in Japanese. Many brands start with one marketplace plus their own store.' },
-      { q: 'How do we get our first sales on a Japanese ecommerce channel?', a: 'Bring buyers to the page. Content from Japanese creators, genuine early reviews and ads that reuse the best creator posts are the usual combination. A store on its own rarely produces sales.' },
-      { q: 'Can Faise Japan run our Japan ecommerce launch?', a: 'Yes. We are a Tokyo-based marketing agency that runs Japanese listings, Amazon, Rakuten and online store operations, creators and ads. You keep the store accounts and the inventory. To start, send us a message through the contact form on the Faise Japan page. We reply within 2 business days.' },
+      {
+        q: 'What is the best way to enter the Japan ecommerce market?',
+        a: 'For most overseas consumer brands, a focused pilot is the practical approach: start with one or two products on one primary channel, prepare a Japanese product page and bring in visitors through content and ads. Expand after reviewing conversion, margin, returns and customer feedback.',
+      },
+      {
+        q: 'Can a foreign company sell products online in Japan without a Japanese subsidiary?',
+        a: 'Some channels accept overseas sellers; Rakuten Ichiba, for example, invites overseas merchants to sell there. Each platform sets its own conditions. If you are based abroad and need to carry out customs procedures in Japan, check the requirement to designate a Customs Procedure Agent.',
+      },
+      {
+        q: 'Should an overseas brand start with Amazon Japan or Rakuten?',
+        a: 'Amazon Japan is usually a suitable starting point for products people find by searching and compare by specifications. Rakuten Ichiba suits brands that want to build their own shop inside a Japanese mall and can manage Japanese store content and promotions.',
+      },
+      {
+        q: 'How much does it cost to start selling online in Japan?',
+        a: 'Costs depend on the channel, product and fulfillment setup. Budget for setup, inventory and importing, platform fees, delivery and returns, and marketing. For example, Amazon Japan lists a Professional selling plan at ¥4,900 per month plus referral fees, with fulfillment charged separately.',
+      },
+      {
+        q: 'Does Faise Japan buy inventory or act as a distributor?',
+        a: 'No. Faise Japan provides marketing and ecommerce growth support for overseas brands. Brands keep their products, inventory and pricing. Importing, logistics and certification arrangements should be agreed separately with the appropriate providers.',
+      },
     ],
   },
   {
@@ -4526,7 +4641,7 @@ export const japanGuides: Guide[] = [
       'Already selling at scale? A country manager who directs agencies is often the right next step.',
     ],
     published: '2026-12-15',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: { src: '/images/guide/en/thumbs/marketing-agency-vs-country-manager-japan.jpg', alt: 'Two business people comparing two plans by a window over Tokyo' },
     sections: [
@@ -4609,7 +4724,7 @@ export const japanGuides: Guide[] = [
         gist: 'We are a small Tokyo team that does this work every week, in Japanese for the market and in English for you. You keep the product, the stock and the sales channels.',
         body: [
           'Faise Japan is a Tokyo-based marketing team for overseas brands. One bilingual team handles Japanese creators, localization, PR and crowdfunding, paid media, and Amazon, Rakuten and online store marketing. We run your marketing in Japan, and you keep the product, inventory and sales channels. If you need help with logistics, import or certification, we can discuss external partners. In our network are more than 5,000 Japanese influencers with 90M+ combined followers, and we have supported 40+ product launches in Japan.',
-          'For Cyspera, a Swiss skincare brand, we led the Japan launch, covering localization, the Japanese online store, ads and influencers, and sold more than 10,000 units within six months of launch. If you are weighing an agency against a hire, [ask us](/en/faise-japan#book) what we would do in your first 90 days. For how to compare agencies, see [Marketing agencies in Japan: how to choose](/en/faise-japan/guide/choose-marketing-agency-japan) and [what to look for in an English-speaking agency](/en/faise-japan/guide/english-speaking-marketing-agency-japan).',
+          'For [Cyspera, a Swiss skincare brand](/en/faise-japan/case-studies/skincare-launch), we led the Japan launch, covering localization, the Japanese online store, ads and influencers, and sold more than 10,000 units within six months of launch. If you are weighing an agency against a hire, [ask us](/en/faise-japan#book) what we would do in your first 90 days. For the planning work, see [Japan market entry strategy](/en/faise-japan/services/japan-market-entry-strategy). For how to compare agencies, see [Marketing agencies in Japan: how to choose](/en/faise-japan/guide/choose-marketing-agency-japan) and [what to look for in an English-speaking agency](/en/faise-japan/guide/english-speaking-marketing-agency-japan).',
         ],
         caseStudy: true,
       },
@@ -4638,7 +4753,7 @@ export const japanGuides: Guide[] = [
       'Read support messages and reviews every week. The same question asked three times is a product page that needs fixing.',
     ],
     published: '2026-12-16',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: { src: '/images/guide/en/thumbs/customer-support-japan-overseas-brands.jpg', alt: 'A customer support specialist with a headset at a desk in Tokyo' },
     sections: [
@@ -4717,7 +4832,7 @@ export const japanGuides: Guide[] = [
         gist: 'We run your marketing in Japan from Tokyo: localization, creators, ads and marketplaces. You keep the product, the stock and the sales channels, and you talk to us in English.',
         body: [
           'Faise Japan is a Tokyo-based marketing team for overseas brands. One bilingual team handles Japanese creators, localization, PR and crowdfunding, paid media, and Amazon, Rakuten and online store marketing. We run your marketing in Japan, and you keep the product, inventory and sales channels. If you need help with logistics, import or certification, we can discuss external partners. In our network are more than 5,000 Japanese influencers with 90M+ combined followers, and we have supported 40+ product launches in Japan.',
-          'Want a second opinion on your Japan setup? Send us your product with the form below, and we will reply within 2 business days.',
+          'Want a second opinion on your Japan setup? Send us your product with the form below, and we will reply within 2 business days. Product-page work is described on [Japanese localization](/en/faise-japan/services/japanese-localization). If the store is already live, see [grow sales in Japan](/en/faise-japan/grow-sales-in-japan). A published store result is [Luxora](/en/faise-japan/case-studies/luxora).',
         ],
         caseStudy: true,
       },
@@ -4745,7 +4860,7 @@ export const japanGuides: Guide[] = [
       'Put the ad label, usage rights and claims limits in the brief. **The advertiser, not the creator, is the regulated party** under Japan’s stealth marketing rule.',
     ],
     published: '2026-12-17',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: { src: '/images/guide/en/thumbs/find-influencers-in-japan-for-brands.jpg', alt: 'A marketer sorting portrait photos into a shortlist at a cafe table' },
     sections: [
@@ -4846,7 +4961,7 @@ export const japanGuides: Guide[] = [
         h2: '7. How Faise Japan helps',
         gist: 'Our network has more than 5,000 Japanese influencers. We choose for audience fit, brief in Japanese, check the labels and report to you in English.',
         body: [
-          'Faise Japan is a Tokyo-based marketing agency for overseas brands. Our network includes more than 5,000 Japanese influencers with 90M+ combined followers across Instagram, TikTok, YouTube and X, and we have supported 40+ product launches in Japan. We choose creators for audience fit, brief them in Japanese, check content and ad labels, and report to you in English. You can hire us for influencer marketing alone or as part of a full launch. See also [how to choose a marketing agency in Japan](/en/faise-japan/guide/choose-marketing-agency-japan).',
+          'Faise Japan is a Tokyo-based marketing agency for overseas brands. Our network includes more than 5,000 Japanese influencers with 90M+ combined followers across Instagram, TikTok, YouTube and X, and we have supported 40+ product launches in Japan. We choose creators for audience fit, brief them in Japanese, check content and ad labels, and report to you in English. You can hire us for influencer marketing alone or as part of a full launch. See [influencer marketing in Japan](/en/faise-japan/influencer-marketing) and [how to choose a marketing agency in Japan](/en/faise-japan/guide/choose-marketing-agency-japan).',
           'Want to discuss your product and the Japanese market? Send us a message with the form below.',
         ],
         caseStudy: true,
@@ -4876,7 +4991,7 @@ export const japanGuides: Guide[] = [
       'Before you sign, settle exclusivity, term, minimum purchases and **who does the marketing**.',
     ],
     published: '2026-12-18',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: { src: '/images/guide/en/thumbs/find-distributor-in-japan.jpg', alt: 'Two business people talking in a warehouse aisle' },
     sections: [
@@ -4963,7 +5078,7 @@ export const japanGuides: Guide[] = [
         gist: 'We are not a trading company and don’t buy your stock. We run the marketing next to your distributor, in Japanese, and report to you in English.',
         body: [
           'Faise Japan is a Tokyo-based marketing team for overseas brands, with 40+ product launches supported in Japan and a network of more than 5,000 Japanese influencers. We are not a trading company and do not buy your stock. We run the marketing alongside your distributor. If you need help with logistics, import or certification, we can discuss external partners. We work in English and respond within 2 business days.',
-          'If you want to talk through your plan before you approach distributors, send us a message with the form below.',
+          'If you want to talk through your plan before you approach distributors, send us a message with the form below. For the marketing plan itself, see [Japan market entry strategy](/en/faise-japan/services/japan-market-entry-strategy). A published crowdfunding test is the [AI translation earbuds case study](/en/faise-japan/case-studies/translation-earbuds).',
         ],
         caseStudy: true,
       },
@@ -4991,7 +5106,7 @@ export const japanGuides: Guide[] = [
       'Ask for a small pilot before any long or exclusive contract.',
     ],
     published: '2026-12-19',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: { src: '/images/guide/en/thumbs/japan-market-entry-agency.jpg', alt: 'Three colleagues planning around a map of Japan' },
     sections: [
@@ -5067,7 +5182,7 @@ export const japanGuides: Guide[] = [
         gist: 'We work in English, know consumer brands and have supported 40+ launches. We don’t buy your stock, and we are not a legal or tax adviser.',
         body: [
           'Faise Japan is a Tokyo-based marketing agency for overseas consumer brands, with 40+ product launches supported in Japan and a network of more than 5,000 Japanese influencers across genres including beauty, gadgets, travel, fashion, cooking, food, lifestyle, parenting and sports. We work in English and respond within 2 business days. We are not a trading company and do not buy your stock, and we are not a legal or tax adviser.',
-          'To compare us with other agencies, send us a message with the form below. We reply within 2 business days.',
+          'To compare us with other agencies, send us a message with the form below. We reply within 2 business days. The planning work is described on [Japan market entry strategy](/en/faise-japan/services/japan-market-entry-strategy). A published launch result is [Cyspera](/en/faise-japan/case-studies/skincare-launch).',
         ],
         caseStudy: true,
       },
@@ -5108,7 +5223,7 @@ export const japanGuides: Guide[] = [
       ],
     },
     published: '2026-12-20',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/blue-bottle-coffee-japan-success-case.jpg',
@@ -5376,7 +5491,7 @@ export const japanGuides: Guide[] = [
         body: [
           '**Short answer: If you want to build real Japanese demand without the upfront cost of a subsidiary or flagship stores, Faise Japan handles Japanese localization, influencer campaigns, paid ads, and full-funnel growth from Tokyo.**',
           '[Faise Japan](/en/faise-japan) is a Tokyo-based marketing partner for overseas consumer brands, led by founder Haruto Fukunaga (former marketing lead at Katana for Immersive Fort Tokyo, ex-Sony). We specialize in translating what makes an overseas brand special—your "what"—into Japanese creative, creator partnerships, and purchase funnels—the "how"—that Japanese buyers actually trust.',
-          'For example, in our [Japan launch of Cyspera, a Swiss skincare brand](/en/faise-japan/case-studies/skincare-launch), we handled localization, official e-commerce, paid ads and influencer marketing, helping the brand sell **10,000+ units in Japan within six months of launch**.',
+          'For example, in our [Japan launch of Cyspera, a Swiss skincare brand](/en/faise-japan/case-studies/skincare-launch), we handled localization, official e-commerce, paid ads and influencer marketing, helping the brand sell **10,000+ units in Japan within six months of launch**. For a first launch plan, see [Japan market entry strategy](/en/faise-japan/services/japan-market-entry-strategy).',
           'There are three ways to start:',
         ],
         list: [
@@ -5564,7 +5679,7 @@ export const japanGuides: Guide[] = [
       'Put the wording in the Japanese brief, check posts after they go live, and keep a record. Product claims for cosmetics and health goods have their own limits.',
     ],
     published: '2026-12-21',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: { src: '/images/guide/en/thumbs/influencer-disclosure-rules-japan.jpg', alt: 'Hands holding a phone showing a cream jar, next to a checklist' },
     sections: [
@@ -5644,7 +5759,7 @@ export const japanGuides: Guide[] = [
         gist: 'We write the label into every Japanese brief, check each post before and after it goes live, and report to you in English.',
         photos: [{ key: 'crew' }],
         body: [
-          'We brief creators in Japanese, write the label into every brief, check content and ad labels before and after posts go live, and report to you in English. Our network includes more than 5,000 Japanese influencers with 90M+ combined followers, and we have supported 40+ product launches in Japan, including a portable power station campaign with 100+ creators and 50M+ views. See [how to find influencers in Japan](/en/faise-japan/guide/find-influencers-in-japan-for-brands) for vetting, and [influencer marketing in Japan](/en/faise-japan/guide/influencer-marketing-japan) for costs, platforms and usage rights.',
+          'We brief creators in Japanese, write the label into every brief, check content and ad labels before and after posts go live, and report to you in English. Our network includes more than 5,000 Japanese influencers with 90M+ combined followers, and we have supported 40+ product launches in Japan, including a [portable power station campaign](/en/faise-japan/case-studies/power-station) with 100+ creators and 50M+ views. See [influencer marketing in Japan](/en/faise-japan/influencer-marketing), [how to find influencers in Japan](/en/faise-japan/guide/find-influencers-in-japan-for-brands) for vetting, and [influencer marketing in Japan: costs and platforms](/en/faise-japan/guide/influencer-marketing-japan) for costs, platforms and usage rights.',
           'Not sure whether your planned campaign meets the rule? Tell us about the plan with the form below.',
         ],
         caseStudy: true,
@@ -5685,7 +5800,7 @@ export const japanGuides: Guide[] = [
       'Many brands start with one and add the other once pages and reviews are in place.',
     ],
     published: '2026-12-22',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: { src: '/images/guide/en/thumbs/amazon-japan-vs-rakuten-for-overseas-brands.jpg', alt: 'Two different parcels side by side on a doorstep in Tokyo' },
     sections: [
@@ -5768,7 +5883,7 @@ export const japanGuides: Guide[] = [
         h2: '8. How Faise Japan helps',
         gist: 'We write the Japanese listings, run Amazon and Rakuten, make the ads and cast the creators. You keep the product, the stock and the sales channels.',
         body: [
-          'Faise Japan writes Japanese listings, runs Amazon Japan and Rakuten, produces ad creatives, runs paid campaigns and casts Japanese creators from a network of more than 5,000 influencers with 90M+ combined followers. You keep the product, inventory and sales channels. For Cyspera, a Swiss skincare brand, we sold more than 10,000 units within six months of launch.',
+          'Faise Japan writes Japanese listings, runs [Amazon Japan and Rakuten](/en/faise-japan/services/amazon-japan-rakuten), produces ad creatives, runs paid campaigns and casts Japanese creators from a network of more than 5,000 influencers with 90M+ combined followers. You keep the product, inventory and sales channels. For [Cyspera, a Swiss skincare brand](/en/faise-japan/case-studies/skincare-launch), we sold more than 10,000 units within six months of launch. If you already sell on these marketplaces and growth is slow, see [grow sales in Japan](/en/faise-japan/grow-sales-in-japan).',
           'Not sure which marketplace fits your product? Tell us about the product with the form below.',
         ],
         caseStudy: true,
@@ -5808,7 +5923,7 @@ export const japanGuides: Guide[] = [
       'Test with a small paid pilot and a written scope, not with a credentials deck.',
     ],
     published: '2026-12-23',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: { src: '/images/guide/en/thumbs/english-speaking-marketing-agency-japan.jpg', alt: 'A marketer in Tokyo on a video call with overseas colleagues' },
     sections: [
@@ -5889,7 +6004,7 @@ export const japanGuides: Guide[] = [
         gist: 'Calls, messages and reports are in English. The work itself is done in Japanese. You don’t need a Japanese company or anyone who speaks Japanese.',
         body: [
           'Faise Japan is a Tokyo-based, founder-led marketing team for overseas consumer brands. Calls, messages and reports are in English, and the work itself, from creator briefs to product pages, is done in Japanese. You do not need a Japanese subsidiary or a Japanese-speaking team. We have supported 40+ product launches in Japan and work with a network of more than 5,000 Japanese influencers with 90M+ combined followers. You keep the product, the inventory and the sales channels; we run the marketing. We are not a trading company and do not buy your stock.',
-          'If you want to see how we communicate before you commit, send us a message with the form below. We reply in English. For an overview of the team and how we work, see [Faise Japan](/en/faise-japan).',
+          'If you want to see how we communicate before you commit, send us a message with the form below. We reply in English. For an overview of the team and how we work, see [Faise Japan](/en/faise-japan). For a first launch plan, see [Japan market entry strategy](/en/faise-japan/services/japan-market-entry-strategy). Overseas agencies that need a Japan execution partner can use [agency partnerships](/en/agency-partners). A published launch result is [Cyspera](/en/faise-japan/case-studies/skincare-launch).',
         ],
         caseStudy: true,
       },
@@ -5919,7 +6034,7 @@ export const japanGuides: Guide[] = [
       '**Prepare the page, the checkout and the support before spending on awareness.** Then use Japanese creators and ads to send interested people to a page that is ready.',
     ],
     published: '2026-12-24',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: { src: '/images/guide/en/thumbs/japanese-consumer-behavior-overseas-brands.jpg', alt: 'A shopper comparing two skincare bottles in a drugstore' },
     sections: [
@@ -6017,7 +6132,7 @@ export const japanGuides: Guide[] = [
         h2: '9. How Faise Japan helps',
         gist: 'We rewrite product pages in Japanese, cast creators, run ads and marketplaces, and report to you in English. You keep the product and the sales channels.',
         body: [
-          'Faise Japan rewrites product pages in Japanese, casts creators from a network of more than 5,000 Japanese influencers with 90M+ combined followers, runs ads and marketplaces, and reports to you in English. You keep the product, inventory and sales channels. For Cyspera, a Swiss skincare brand, we led the Japan launch and sold more than 10,000 units within six months of launch.',
+          'Faise Japan rewrites product pages in Japanese, casts creators from a network of more than 5,000 Japanese influencers with 90M+ combined followers, runs ads and marketplaces, and reports to you in English. You keep the product, inventory and sales channels. For [Cyspera, a Swiss skincare brand](/en/faise-japan/case-studies/skincare-launch), we led the Japan launch and sold more than 10,000 units within six months of launch. Page work is described on [Japanese localization](/en/faise-japan/services/japanese-localization). If you already sell in Japan, see [grow sales in Japan](/en/faise-japan/grow-sales-in-japan).',
           'Want to know how your product page reads to a Japanese shopper? Tell us about the page with the form below.',
         ],
         caseStudy: true,
@@ -6058,7 +6173,7 @@ export const japanGuides: Guide[] = [
       '**Regular visits keep stories fresh.** A clinic in Seoul went from 5–6 to 21 Japanese patients.',
     ],
     published: '2026-12-25',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: { src: '/images/guide/en/thumbs/influencer-marketing-examples-japan.jpg', alt: 'Creators filming a skincare scene in a bright studio' },
     sections: [
@@ -6146,7 +6261,7 @@ export const japanGuides: Guide[] = [
         gist: 'We cast the creators, brief them in Japanese, check the labels, put ads behind the best videos and report to you in English.',
         photos: [{ key: 'crew' }],
         body: [
-          'Faise Japan casts creators from a network of more than 5,000 Japanese influencers with 90M+ combined followers, briefs them in Japanese, checks ad labels and content, runs the paid media behind the best videos and reports to you in English. You keep the product, inventory and sales channels. Scope and cost are confirmed in a written proposal; media spend and creator fees are quoted separately.',
+          'Faise Japan casts creators from a network of more than 5,000 Japanese influencers with 90M+ combined followers, briefs them in Japanese, checks ad labels and content, runs the paid media behind the best videos and reports to you in English. You keep the product, inventory and sales channels. Scope and cost are confirmed in a written proposal; media spend and creator fees are quoted separately. See [influencer marketing in Japan](/en/faise-japan/influencer-marketing) for how a campaign is run.',
           'Want to see which of these examples fits your product? Tell us about it with the form below.',
         ],
         caseStudy: true,
@@ -6187,7 +6302,7 @@ export const japanGuides: Guide[] = [
       ],
     },
     published: '2026-12-22',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/korean-cosme-japan-success-case.jpg',
@@ -6381,7 +6496,7 @@ export const japanGuides: Guide[] = [
         body: [
           '**Short answer: You do not need to open a Tokyo subsidiary on day one to run a disciplined Japan launch. Faise Japan handles Japanese localization, influencer campaigns, paid ads, and full-funnel e-commerce growth from Tokyo.**',
           '[Faise Japan](/en/faise-japan) is a Tokyo-based marketing partner for overseas consumer brands, led by founder Haruto Fukunaga (former marketing lead at Katana for Immersive Fort Tokyo, ex-Sony). We help overseas brands build real Japanese social proof—across Japanese Instagram, creator seeding, paid acquisition, and marketplace or D2C conversion—so you can validate demand before committing to heavy fixed overhead.',
-          'For example, in our [Japan launch of Cyspera, a Swiss skincare brand](/en/faise-japan/case-studies/skincare-launch), we handled Japanese localization, official e-commerce, paid ads and influencer marketing, helping the skincare brand sell **10,000+ units in Japan within six months of launch**.',
+          'For example, in our [Japan launch of Cyspera, a Swiss skincare brand](/en/faise-japan/case-studies/skincare-launch), we handled Japanese localization, official e-commerce, paid ads and influencer marketing, helping the skincare brand sell **10,000+ units in Japan within six months of launch**. For beauty and cosmetics work in Japan, see [K-beauty and cosmetics marketing](/en/faise-japan/industries/k-beauty-cosmetics-marketing). Faise Inc. has no relationship with VT COSMETICS.',
           'There are three ways to start:',
         ],
         list: [
@@ -6470,7 +6585,7 @@ export const japanGuides: Guide[] = [
       ],
     },
     published: '2026-12-24',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/ecoflow-japan-success-case.jpg',
@@ -6660,7 +6775,7 @@ export const japanGuides: Guide[] = [
         body: [
           '**Short answer: You do not need to build a full Tokyo subsidiary before proving demand. Faise Japan acts as your local marketing team in Tokyo—handling Japanese crowdfunding PR, creator campaigns, paid media, localization, and e-commerce growth while you keep full control of your product and channels.**',
           '[Faise Japan](/en/faise-japan) is a founder-led marketing partner in Tokyo for overseas consumer brands, led by founder Haruto Fukunaga (former Executive Director of Marketing at Katana for Immersive Fort Tokyo, ex-Sony). We do not buy inventory or lock brands into exclusive distributor agreements; instead, we run the Japanese marketing engine that turns a great product into local demand.',
-          'Our hands-on work in Japan includes hardware, gadgets, and crowdfunding launches—such as a [portable power station creator campaign](/en/faise-japan/case-studies/power-station) that coordinated **100+ Japanese creators, generated 50M+ views, and lowered CPA by 28%**, an [AI translation earbuds crowdfunding pre-sale](/en/faise-japan/case-studies/translation-earbuds) that raised **¥32.4M from 630 backers**, and the [Cyspera launch](/en/faise-japan/case-studies/skincare-launch) that sold **10,000+ units within six months**.',
+          'Our hands-on work in Japan includes hardware, gadgets, and crowdfunding launches—such as a [portable power station creator campaign](/en/faise-japan/case-studies/power-station) that coordinated **100+ Japanese creators, generated 50M+ views, and lowered CPA by 28%**, an [AI translation earbuds crowdfunding pre-sale](/en/faise-japan/case-studies/translation-earbuds) that raised **¥32.4M from 630 backers**, and the [Cyspera launch](/en/faise-japan/case-studies/skincare-launch) that sold **10,000+ units within six months**. For that launch work, see [PR and crowdfunding](/en/faise-japan/services/japan-pr-crowdfunding).',
           'There are two ways overseas brands work with us:',
         ],
         list: [
@@ -6739,7 +6854,7 @@ export const japanGuides: Guide[] = [
       ],
     },
     published: '2026-12-25',
-    updated: '2026-12-25',
+    updated: '2026-12-28',
     cover: { type: 'typographic' },
     thumbnail: {
       src: '/images/guide/en/thumbs/japan-ecommerce-channels-comparison.jpg',
@@ -6998,7 +7113,7 @@ export const japanGuides: Guide[] = [
           items: [
             'Faise Japan (Faise Inc., Tokyo) supports overseas brands with **Japan market-entry strategy, Amazon Japan / Rakuten / Makuake launch support, Japanese Instagram management, influencer casting and campaigns, and paid media**.',
             'Led by founder Haruto Fukunaga (formerly Executive Director of Marketing at Katana Marketing for Immersive Fort Tokyo, and previously in sales and retail marketing at Sony), our team helps foreign brands choose the right first channel and build full-funnel demand in Japan.',
-            'Review our [Japan e-commerce market entry guide](/en/faise-japan/guide/japan-ecommerce-market-entry), explore [Faise Japan services](/en/faise-japan), or [get in touch](/en/faise-japan#book) to discuss your category and timeline.',
+            'Review our [Japan e-commerce market entry guide](/en/faise-japan/guide/japan-ecommerce-market-entry), see [Amazon Japan and Rakuten marketing](/en/faise-japan/services/amazon-japan-rakuten) and [grow sales in Japan](/en/faise-japan/grow-sales-in-japan), explore [Faise Japan services](/en/faise-japan), or [get in touch](/en/faise-japan#book) to discuss your category and timeline. A published store result is [Luxora](/en/faise-japan/case-studies/luxora).',
           ],
         },
       },
@@ -7849,6 +7964,326 @@ export const japanGuides: Guide[] = [
       {
         q: 'Was Faise Japan involved in POP MART’s expansion in Japan?',
         a: 'No. Faise Inc. has no relationship, involvement, or affiliation with POP MART or POP MART JAPAN Co., Ltd. This article is an independent analysis based only on public sources. Overseas brands looking for Japan marketing support can book a consultation on the Faise Japan page.',
+      },
+    ],
+  },
+  {
+    slug: 'ikea-japan-success-case',
+    goal: 'cases',
+    title: 'How IKEA Won in Japan: Lessons for Overseas Brands',
+    h1: 'How IKEA won in Japan: why it left in 1986 and what changed when it returned in 2006',
+    description: 'IKEA left Japan in 1986 and returned in 2006 after visiting more than 100 homes in Tokyo. Compare its two Japan market entry strategies and see how your brand can test product fit, service and delivery.',
+    lead: 'IKEA succeeded in Japan on its second attempt by studying how people lived, narrowing its product range and adding delivery and support. Its first attempt, which ended in 1986, had translated the brand\'s marketing into Japanese while keeping the same standardized offer.',
+    note: 'Faise Inc. has no relationship, involvement, or affiliation with IKEA or IKEA Japan K.K. This case study is based on public sources.',
+    summary: [
+      'IKEA\'s first stay in Japan ran from **1974 to 1986**. Shoppers liked the design, but sizes and self-service clashed with daily life.',
+      'Before reopening in **2006**, IKEA visited **more than 100 homes in Tokyo** and adapted its range, showrooms and delivery.',
+      'A smaller brand can copy the method: **observe real use, launch a focused range, and fix problems found after purchase.**',
+    ],
+    summaryVariant: 'cards',
+    closing: {
+      title: 'What to take from IKEA\'s two attempts in Japan',
+      items: [
+        'Test the product in customers\' homes, even when early reactions to the design are favorable.',
+        'Give local partners and staff a way to influence the product, range and service.',
+        'Budget for delivery and after-sales support, and keep learning from customers after launch.',
+      ],
+      variant: 'cards',
+    },
+    cta: {
+      title: 'Does your product fit life in Japan?',
+      body: 'Tell us which products you want to sell in Japan and what you already know about your buyers. Faise Japan will help you plan a focused launch test, from positioning to Japanese product pages and ads.',
+    },
+    published: '2026-12-30',
+    updated: '2026-12-30',
+    cover: {
+      type: 'typographic',
+    },
+    thumbnail: {
+      src: '/images/guide/en/thumbs/ikea-japan-success-case.jpg',
+      alt: 'Self-service area inside the IKEA Sendai store in Japan, with flat-packed furniture and boxes on display',
+      credit: 'Photo: Kirakiraouji / Wikimedia Commons, CC BY-SA 3.0 (cropped)',
+      sourceLabel: 'Wikimedia Commons',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:IKEA-Sendai-_Japan02.JPG',
+      licenseLabel: 'CC BY-SA 3.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0',
+    },
+    sections: [
+      {
+        h2: '1. Why did IKEA leave Japan in 1986?',
+        body: [
+          '**IKEA\'s first Japanese business ended in 1986 after several difficulties, including limited capital and limited understanding of how Japanese customers lived.** IKEA is a Swedish home furnishing company founded by Ingvar Kamprad in 1943. Since 1953 it has used flat packs, which let customers carry furniture home and assemble it themselves ([IKEA heritage](https://www.ikea.com/jp/ja/this-is-ikea/about-us/our-heritage-pubad29a981/)).',
+          'In 1974, a Japanese franchise holder opened small IKEA Corners inside department stores such as Tokyu and Meitetsu. Newspaper ads, subway posters and a Japanese catalogue supported the launch, according to the [IKEA Museum\'s account of the first attempt](https://ikeamuseum.com/en/explore/the-story-of-ikea/too-big-in-japan/).',
+          '**Customers responded to the design but often found the furniture too bulky.** The export manager at the time recalled that people liked the shape of the KONTIKI easy chair, but that it was far too big. Many city residents also relied on public transport, which made large flat packs difficult to take home.',
+          'The franchise holder had warned early on that some adaptation to Japanese living conditions might be needed. IKEA declined at the time because its strategy was to replicate the same concept and range. IKEA took over the Japanese business itself in 1983, and all of its Japanese retail sites closed in 1986.',
+        ],
+        callout: {
+          kind: 'point',
+          title: 'A translated campaign is not the same as a localized offer',
+          text: 'IKEA already had Japanese advertising and a Japanese catalogue in the 1970s. What stayed unchanged was the product range and the way customers were expected to receive and assemble the furniture.',
+        },
+      },
+      {
+        h2: '2. How did IKEA prepare for its return to Japan?',
+        body: [
+          '**IKEA spent several years preparing before it reopened in Japan.** IKEA Japan was founded in July 2002, and its first store in this new period opened in Funabashi, Chiba, on April 24, 2006 ([IKEA Japan](https://prtimes.jp/main/html/rd/p/000000402.000065734.html)). The [IKEA Museum](https://ikeamuseum.com/en/explore/the-story-of-ikea/retail-revival-in-japan/) says an opening had originally been planned for around 2005, but Kamprad urged the team not to rush.',
+          'IKEA hired Tommy Kullberg, a business advisor who had lived in Japan since 1988; he became CEO of IKEA Japan. It also recruited people who knew both Swedish and Japanese culture to work with local employees.',
+          'Before the launch, the team made more than 100 home visits in Tokyo. They visited people living alone, families with children, young urban couples and suburban households, measuring rooms and looking inside wardrobes and kitchens. IKEA also studied more than 40,000 photographs from Japanese homes.',
+        ],
+        image: {
+          src: '/images/guide/en/ikea-japan-success-case/measuring-for-home.jpg',
+          alt: 'Measuring tape and a pen lying on top of an architectural floor plan on a wooden table',
+          caption: 'Illustrative stock photo. Before returning to Japan, IKEA measured rooms in customers\' homes to understand how its furniture would be used.',
+          width: 1600,
+          height: 1068,
+          creditText: 'Photo: Anete Lusina / Pexels (resized)',
+          creditUrl: 'https://www.pexels.com/photo/instruments-prepared-for-measurements-in-house-4792479/',
+          licenseUrl: 'https://www.pexels.com/license/',
+        },
+      },
+      {
+        h2: '3. What did IKEA change between its first and second attempts?',
+        body: [
+          '**IKEA kept its core idea of affordable furniture but changed the range, the displays and the service around it.** The IKEA Museum describes low ceilings, residents who did not like drilling into walls, and a large need for smart organization and storage ([IKEA Museum](https://ikeamuseum.com/en/explore/the-story-of-ikea/retail-revival-in-japan/)).',
+          'The first store in 2006 offered a filtered selection from IKEA\'s usual 10,000 products, with fewer three-seater sofas and huge wardrobes. A few years later, the Japanese range was down to 7,500 products, and some bookcases and wardrobes had been made shorter.',
+        ],
+        table: {
+          caption: 'IKEA in Japan: 1974–1986 compared with the return from 2006',
+          head: [
+            'Area',
+            'First attempt (1974–1986)',
+            'Second attempt (from 2006)',
+          ],
+          rows: [
+            [
+              'Operating model',
+              'Started with a Japanese franchise holder; IKEA took over in 1983',
+              'IKEA Japan founded in 2002 to run the business',
+            ],
+            [
+              'Customer research',
+              'Local partner\'s suggestion to adapt was declined',
+              'More than 100 home visits in Tokyo; more than 40,000 photographs studied',
+            ],
+            [
+              'Product range',
+              'Same range strategy as other markets',
+              'Filtered selection from the usual 10,000 products, later 7,500',
+            ],
+            [
+              'Product presentation',
+              'Department store corners and Japanese catalogues',
+              'Around 70 room settings customized to Japanese conditions at opening',
+            ],
+            [
+              'Delivery and assembly',
+              'Customers were expected to carry and assemble products',
+              'Delivery offered for smaller and larger items; most customers requested delivery and assembly help',
+            ],
+            [
+              'In-store service',
+              'Do-it-yourself concept conflicted with expectations of service',
+              'More employees than in other countries, though some global service practices remained',
+            ],
+          ],
+        },
+      },
+      {
+        h2: '4. How did IKEA show its products and expand its sales channels?',
+        body: [
+          '**At its 2006 opening, IKEA displayed furniture in rooms sized like Japanese homes.** Swedish and Japanese interior decorators built around 70 room settings, including 4.5-tatami rooms. A tatami (畳) mat is a traditional Japanese floor mat, and room size in Japan is often expressed in tatami units ([IKEA Museum](https://ikeamuseum.com/en/explore/the-story-of-ikea/retail-revival-in-japan/)).',
+          'Not every presentation choice worked immediately. The decorators initially painted the walls in bright colors, then repainted them white and beige, and later brought back brighter colors once consumers were used to them. The pre-launch billboard campaign also drew criticism: some people read messages about staying at home as encouraging people not to go to work.',
+          'After the Funabashi opening, which drew 35,000 visitors on its first day, IKEA added stores and then digital channels. The milestones below come from [IKEA Japan\'s official timeline](https://www.ikea.com/jp/ja/files/pdf/cb/14/cb145554/ikea_japan_timeline_20th_a3_jp.pdf) and the [IKEA Museum](https://ikeamuseum.com/en/explore/the-story-of-ikea/retail-revival-in-japan/).',
+        ],
+        steps: [
+          {
+            title: 'April 2006: customer support, then the first store',
+            text: 'The customer support center opened on April 3. IKEA Tokyo-Bay in Funabashi followed on April 24.',
+          },
+          {
+            title: '2006–2014: more large stores across Japan',
+            text: 'Yokohama opened in September 2006, followed by stores in other regions, including Fukuoka in 2012 and Sendai in 2014.',
+          },
+          {
+            title: '2017: online store',
+            text: 'IKEA Japan launched its online store on April 21, 2017.',
+          },
+          {
+            title: '2020–2026: city stores, pop-ups and more locations',
+            text: 'IKEA released its app and opened its first Japanese city store in Harajuku in 2020. It began expanding pop-ups nationwide in 2021, and IKEA Okayama opened in April 2026.',
+          },
+        ],
+      },
+      {
+        h2: '5. What did IKEA learn after the 2006 launch?',
+        body: [
+          '**Even after years of research, IKEA had to correct problems that appeared once customers started using the products.** Early on, many items were returned because furniture would not fit through narrow doorways or into small lifts. IKEA responded with measuring instructions for customers and changed some assembly instructions ([IKEA Museum](https://ikeamuseum.com/en/explore/the-story-of-ikea/retail-revival-in-japan/)).',
+          'For example, some wardrobes had to be assembled while standing, because customers could not always lift them upright afterward. IKEA also tried to present self-assembly as a warm family activity. According to the museum, though, the do-it-yourself concept did not catch on in Japan, even though resistance was lower than in 1974.',
+          'IKEA Japan says it continues regular home visits in each area and reflects what it learns in store displays. It also acted on customer feedback for the RÅSKOG utility cart: launched in 2012, the cart gained a more compact size in 2018 ([IKEA Japan, March 2026](https://prtimes.jp/main/html/rd/p/000000402.000065734.html)). The same release reported 14 stores and about 800 pickup locations across Japan as of March 2026.',
+        ],
+        image: {
+          src: '/images/guide/en/ikea-japan-success-case/ikea-harajuku-bedroom.jpg',
+          alt: 'Several beds and mattresses displayed in a furniture showroom at the former IKEA Harajuku store',
+          caption: 'Bed display at IKEA Harajuku, photographed in July 2020. IKEA Harajuku was the company\'s first city store in Japan and closed in February 2026.',
+          width: 1600,
+          height: 1045,
+          creditText: 'Photo: Real Estate Japan / Wikimedia Commons (CC BY 2.0, resized)',
+          creditUrl: 'https://commons.wikimedia.org/wiki/File:IKEA_Harajuku_Tokyo_(50064990872).jpg',
+          licenseUrl: 'https://creativecommons.org/licenses/by/2.0',
+        },
+      },
+      {
+        h2: '6. Five lessons for your own Japan market entry strategy',
+        body: [
+          '**The reusable part of this story is IKEA\'s process of observing, selecting and adjusting.** Our reading of the public record is that awareness alone did not solve the problems of the first attempt. Japanese media were interested from the beginning, yet the offer still did not fit customers\' circumstances.',
+          'The same questions apply outside furniture. A cosmetics brand can check how much storage space a bottle needs, while a gadget brand can watch someone unbox and set up a device. See [Japanese consumer behavior](/en/faise-japan/guide/japanese-consumer-behavior-overseas-brands) for more on how shoppers evaluate unfamiliar overseas brands.',
+        ],
+        lessons: {
+          caption: 'From IKEA\'s experience to your launch plan',
+          items: [
+            {
+              title: 'Observe how customers use the product',
+              text: 'Watch Japanese customers use your product or a competing one in their normal setting, and record where they hesitate.',
+            },
+            {
+              title: 'Act on feedback from local partners',
+              text: 'Agree before launch on who reviews local feedback and who at headquarters can approve changes.',
+            },
+            {
+              title: 'Launch with a focused range',
+              text: 'Choose the products whose size, price and use fit Japan first, instead of bringing your entire catalogue.',
+            },
+            {
+              title: 'Market the complete customer experience',
+              text: 'Include delivery, setup and support in your offer, and show these details on Japanese product pages and in ads.',
+            },
+            {
+              title: 'Treat returns and questions as research',
+              text: 'Group customer questions and return reasons every week during the pilot, and fix the product page or the product itself.',
+            },
+          ],
+        },
+        table: {
+          caption: 'Applying the lessons by product category',
+          head: [
+            'Category',
+            'What to test with Japanese users',
+            'What to show on the Japanese product page',
+          ],
+          rows: [
+            [
+              'Furniture and home goods',
+              'Fit within the room, entryway and storage space',
+              'Dimensions in a familiar Japanese room, package size, delivery and assembly options',
+            ],
+            [
+              'Beauty and cosmetics',
+              'Packaging, quantity, storage and daily routine',
+              'Product size, how to use it, and approved product information',
+            ],
+            [
+              'Gadgets and electronics',
+              'Setup, storage, compatibility and charging',
+              'Japanese setup steps, included accessories and support contacts',
+            ],
+          ],
+        },
+      },
+      {
+        h2: '7. How can a smaller overseas brand run a similar Japan pilot?',
+        body: [
+          '**You do not need to open stores or spend years preparing to test whether your product fits Japan.** The 90-day plan and budget checklist below are our suggestions for a smaller brand; IKEA\'s public accounts do not provide a launch budget you could reuse.',
+          'If you work with a distributor, make sure the agreement gives you access to sales data, reviews and customer feedback. Our guides on [finding a distributor in Japan](/en/faise-japan/guide/find-distributor-in-japan) and [choosing between a license, a distributor and marketing-only support](/en/faise-japan/guide/exclusive-license-vs-marketing-only-japan) cover those decisions.',
+        ],
+        flow: {
+          caption: 'A suggested 90-day Japan fit pilot',
+          items: [
+            {
+              title: 'Days 1–30: observe',
+              text: 'Interview or observe Japanese users, review competitors and select a few products.',
+            },
+            {
+              title: 'Days 31–45: adapt',
+              text: 'Create Japanese product pages, photos in Japanese settings, ads and support answers.',
+            },
+            {
+              title: 'Days 46–75: sell',
+              text: 'Launch through one or two channels and record sales, questions and returns.',
+            },
+            {
+              title: 'Days 76–90: decide',
+              text: 'Keep, change or drop each product before adding channels or inventory.',
+            },
+          ],
+        },
+        checklist: {
+          title: 'Before you approve a Japan pilot budget',
+          items: [
+            'Customer research and a review of competing products',
+            'Changes to product size, packaging, accessories or instructions',
+            'Japanese copy, photos and video showing the product in use',
+            'Social media, creators, PR and paid ads for the first channel',
+            'Channel fees, delivery, setup, returns and Japanese-language customer support',
+            'Decision criteria for sales, margin and feedback before expanding',
+          ],
+        },
+        callout: {
+          kind: 'caution',
+          title: 'Do not copy IKEA\'s channel sequence directly',
+          text: 'IKEA returned with large physical stores in 2006 and added an online store in Japan in 2017. A new overseas brand today may find it more practical to begin online, through a marketplace, its own store or crowdfunding. Choose channels based on your product, resources and customers.',
+        },
+      },
+      {
+        h2: '8. How can Faise Japan help you adapt and launch your brand?',
+        body: [
+          'Faise Inc. had no involvement in IKEA\'s business in Japan. [Faise Japan](/en/faise-japan/services), the Tokyo-based team of Faise Inc., is a comprehensive marketing and business growth partner covering market research, brand marketing, localization, creators, social media, creative production, paid ads, e-commerce and crowdfunding. You keep your products, inventory and pricing.',
+          'We can start with [Japan market entry strategy](/en/faise-japan/services/japan-market-entry-strategy), then connect [Japanese localization](/en/faise-japan/services/japanese-localization), [social media marketing](/en/faise-japan/services/social-media-marketing-japan) and [Amazon Japan and Rakuten marketing](/en/faise-japan/services/amazon-japan-rakuten). Overseas agencies can use our [white-label support](/en/agency-partners).',
+          '**Examples from our own, separate work.** For [AI translation earbuds launched on Makuake](/en/faise-japan/case-studies/translation-earbuds), we ran a pre-sale, a Japanese Instagram account and a localized store together; the campaign raised ¥32.4M from 630 backers. For [Luxora](/en/faise-japan/case-studies/luxora), a Japanese skincare and cosmetics online store, we worked on purchase flow, messaging, advertising and retention.',
+          'For next steps, read our guides to [entering the Japanese market step by step](/en/faise-japan/guide/japan-market-entry), [localizing your brand for Japan](/en/faise-japan/guide/localize-brand-japan) and [Japan ecommerce market entry](/en/faise-japan/guide/japan-ecommerce-market-entry). You can also compare [how Anker won in Japan](/en/faise-japan/guide/anker-japan-success-case) and [how EcoFlow won in Japan](/en/faise-japan/guide/ecoflow-japan-success-case).',
+          'If you are unsure which products or messages to adapt, or an earlier attempt in Japan stalled, we can help you design a pilot that connects research, localized content, marketing and sales. [Book a free consultation with our Tokyo-based team about your Japan launch or relaunch](https://www.faise-inc.com/en/faise-japan#book).',
+        ],
+      },
+      {
+        h2: 'Sources & photo credits',
+        list: [
+          'IKEA Museum: [The first attempt on the Japanese market — Too big in Japan](https://ikeamuseum.com/en/explore/the-story-of-ikea/too-big-in-japan/)',
+          'IKEA Museum: [Story of the second try to make it in Japan — Retail revival in Japan](https://ikeamuseum.com/en/explore/the-story-of-ikea/retail-revival-in-japan/)',
+          'IKEA Japan: [IKEA history and heritage](https://www.ikea.com/jp/ja/this-is-ikea/about-us/our-heritage-pubad29a981/) (Japanese)',
+          'IKEA Japan (March 2026): [IKEA Japan timeline for its 20th anniversary](https://www.ikea.com/jp/ja/files/pdf/cb/14/cb145554/ikea_japan_timeline_20th_a3_jp.pdf) (PDF, Japanese)',
+          'IKEA Japan (March 31, 2026): [IKEA Japan 20th anniversary press release](https://prtimes.jp/main/html/rd/p/000000402.000065734.html) (PR TIMES, Japanese)',
+          'Photo: Kirakiraouji / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IKEA-Sendai-_Japan02.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.en). Cropped and resized; the adapted image is available under the same license.',
+          'Photo: Real Estate Japan / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IKEA_Harajuku_Tokyo_%2850064990872%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Resized.',
+          'Photo: Anete Lusina / [Pexels](https://www.pexels.com/photo/instruments-prepared-for-measurements-in-house-4792479/), [Pexels License](https://www.pexels.com/license/). Resized.',
+        ],
+        body: [
+          'Sources were checked on December 30, 2026 (JST). Faise Inc. has no relationship, involvement, or affiliation with IKEA or IKEA Japan K.K. All trademarks belong to their respective owners.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Why did IKEA leave Japan in 1986?',
+        a: 'The IKEA Museum cites several factors, from a lack of capital to a lack of insight into Japanese society. Customers often found the furniture too bulky, and carrying and assembling it themselves did not match their expectations.',
+      },
+      {
+        q: 'When did IKEA return to Japan?',
+        a: 'IKEA Japan was founded in July 2002, and IKEA Tokyo-Bay opened in Funabashi, Chiba, on April 24, 2006. IKEA Japan reported 35,000 visitors on the opening day.',
+      },
+      {
+        q: 'Is IKEA a Japanese brand?',
+        a: 'No. IKEA is a Swedish home furnishing company founded by Ingvar Kamprad in 1943. IKEA Japan K.K., founded in 2002, operates its business in Japan.',
+      },
+      {
+        q: 'How did IKEA adapt its products to Japan?',
+        a: 'After visiting Japanese homes, IKEA offered fewer large sofas and wardrobes and reduced the height of some products. It also adapted its showrooms and offered home delivery, and it kept making changes after launch.',
+      },
+      {
+        q: 'What can a smaller overseas brand learn from IKEA in Japan?',
+        a: 'A smaller brand can observe how Japanese customers use similar products, launch a limited selection and test delivery and support before scaling. A short online or crowdfunding pilot can provide much of this feedback without opening a physical store.',
+      },
+      {
+        q: 'Was Faise Japan involved in IKEA\'s Japan expansion?',
+        a: 'No. Faise Inc. has no relationship, involvement, or affiliation with IKEA or IKEA Japan K.K. This article is an independent analysis of public sources.',
       },
     ],
   },

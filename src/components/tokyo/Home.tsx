@@ -7,6 +7,7 @@ import { FOUNDER_ID, FOUNDER_LINKEDIN_URL, ORG_ID, SITE_URL } from '@/lib/site'
 import TrackedAnchor from '@/components/TrackedAnchor'
 import { photos, type Photo } from '@/lib/tokyo-photos'
 import { PREVIEW } from '@/lib/preview'
+import { zhAlternates } from '@/lib/zh-paths'
 import Backdrop, { backdropHost } from './Backdrop'
 import { PhotoFill } from './CaseVisual'
 import { CreatorNetwork } from './Creative'
@@ -27,7 +28,7 @@ export function homeMetadata(): Metadata {
   return {
     title: { absolute: title },
     description,
-    alternates: { canonical: LP_PATH, languages: { en: LP_PATH, ja: '/japan-launch', 'x-default': LP_PATH } },
+    alternates: { canonical: LP_PATH, languages: { ...zhAlternates(LP_PATH), ja: '/japan-launch' } },
     openGraph: { title, description, type: 'website', locale: 'en_US', url: `${SITE_URL}${LP_PATH}`, siteName: BRAND, images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: `${BRAND}: ${BRAND_LINE}` }] },
     twitter: { card: 'summary_large_image', title, description, images: [OG_IMAGE] },
   }
@@ -79,8 +80,9 @@ function Pic({ w, className = '', priority = false, sizes, pos = 'object-top' }:
 }
 
 // ---- ヒーロー：モノクロの渋谷に赤だけ。赤い円（CSS）と見出し（HTML）を写真に重ねる。PC とスマホで構図の違う写真を使う
-function HeroSection() {
-  const common = { alt: photos.hero.alt, sizes: '100vw', priority: true, quality: 55 }
+export function HeroSection({ t }: { t?: { h1: string[]; lead: string; sub: string; alt: string; contact: string } }) {
+  const alt = t?.alt ?? photos.hero.alt
+  const common = { alt, sizes: '100vw', priority: true, quality: 55 }
   const { props: pc } = getImageProps({ ...common, src: photos.hero.src, width: 2103, height: 1402 })
   const { props: sp } = getImageProps({ ...common, src: photos.heroMobile.src, width: 1122, height: 1402 })
   return (
@@ -88,12 +90,12 @@ function HeroSection() {
       <div className="hero-stage relative overflow-hidden bg-ink">
         <picture>
           <source media="(min-width: 640px)" srcSet={pc.srcSet} sizes="100vw" />
-          <img {...sp} alt={photos.hero.alt} className="hero-photo absolute inset-0 h-full w-full object-cover" />
+          <img {...sp} alt={alt} className="hero-photo absolute inset-0 h-full w-full object-cover" />
         </picture>
         <div className={`${wrap} relative h-full`}>
           <span aria-hidden="true" className="hero-disc absolute rounded-full" />
           <h1 className="hero-title relative text-white">
-            <span className="block">Grow your</span> <span className="block">brand in</span> <span className="block">Japan.</span>
+            {t ? t.h1.map((l) => <span key={l} className="block">{l}</span>) : <><span className="block">Grow your</span> <span className="block">brand in</span> <span className="block">Japan.</span></>}
           </h1>
         </div>
       </div>
@@ -101,10 +103,10 @@ function HeroSection() {
       <div className="on-dark bg-ink text-white">
         <div className={`${wrap} flex flex-col gap-3.5 py-4 sm:min-h-[106px] sm:flex-row sm:items-center sm:justify-between sm:gap-8 sm:py-4`}>
           <p className="text-[15px] leading-[1.4] tracking-[-0.01em] text-white/80 min-[380px]:text-[16px] md:text-[18px]">
-            <span className="block text-[17px] font-semibold min-[380px]:text-[19px] tracking-[-0.025em] text-white md:text-[23px]">{hero.lead}</span>
-            {keepHyphens(hero.sub)}
+            <span className="block text-[17px] font-semibold min-[380px]:text-[19px] tracking-[-0.025em] text-white md:text-[23px]">{t?.lead ?? hero.lead}</span>
+            {keepHyphens(t?.sub ?? hero.sub)}
           </p>
-          <Button id="hero_book" placement="hero" lpEvent="hero_book_call_click" arrow className="shrink-0">{CTA.contact}</Button>
+          <Button id="hero_book" placement="hero" lpEvent="hero_book_call_click" arrow className="shrink-0" href={t ? '#book' : undefined}>{t?.contact ?? CTA.contact}</Button>
         </div>
       </div>
     </section>
@@ -113,10 +115,10 @@ function HeroSection() {
 
 // ---- クライアントのロゴ。端から端まで横に流れ続ける。同じ並びを4回つなげ、半分（2回分）進むと元の位置に重なるので、つなぎ目が見えない。
 // 読み上げは1回分だけ。カーソルを乗せると止まり、動きを減らす設定の人には止めて折り返して見せる
-function ClientLogos() {
+export function ClientLogos({ t }: { t?: { h2: string; sub: string } }) {
   return (
     <section id="clients" aria-labelledby="clients-title" className="overflow-hidden border-b border-line bg-white py-7 md:py-9">
-      <h2 id="clients-title" className="text-center text-[15px] font-semibold leading-none">Our clients <span className="font-normal text-mute">/ {BRANDS_SUPPORTED}</span></h2>
+      <h2 id="clients-title" className="text-center text-[15px] font-semibold leading-none">{t?.h2 ?? 'Our clients'} <span className="font-normal text-mute">/ {t?.sub ?? BRANDS_SUPPORTED}</span></h2>
       <div className="faise-anim mt-6 flex w-max [animation:faiseMarqueeL_55s_linear_infinite] hover:[animation-play-state:paused] motion-reduce:w-auto">
         {[0, 1, 2, 3].map((n) => (
           <ul key={n} aria-hidden={n > 0 || undefined} className={`flex shrink-0 items-center ${n ? 'motion-reduce:hidden' : 'motion-reduce:w-full motion-reduce:flex-wrap motion-reduce:justify-center motion-reduce:gap-y-6'}`}>
@@ -163,10 +165,10 @@ function FounderSection() {
             </ul>
           </div>
           {founderVideo && <VideoPlayer video={founderVideo} event="founder_video_play" className="mt-8 aspect-video" />}
-          <p className="mt-4 max-w-[36em] text-[16px] leading-[1.5] text-mute">Haruto spent seven years growing up in the United States, then built his marketing career in Japan at Sony and Katana.</p>
           <div className="mt-6 flex flex-wrap items-center gap-x-7 gap-y-3">
             <Button id="founder_book" placement="founder" lpEvent="founder_book_call_click" tone="ink" arrow>{CTA.contact}</Button>
             <TextLink href={`${LP_PATH}/founder`} id="founder_profile" placement="founder">Founder profile</TextLink>
+            <TextLink href={`${LP_PATH}/reviews`} id="founder_reviews" placement="founder">What you can verify</TextLink>
             <TextLink href={FOUNDER_LINKEDIN_URL} id="founder_linkedin" placement="founder">LinkedIn</TextLink>
           </div>
         </div>
@@ -189,10 +191,10 @@ const visuals: Record<string, { photo?: Photo; work?: string; pos?: string }> = 
   'white-label': { photo: photos.dusk },
 }
 // サービスの写真（一覧ページと共用）
-export function ServiceVisual({ id, className = '', sizes }: { id: string; className?: string; sizes: string }) {
+export function ServiceVisual({ id, className = '', sizes, decorative = false }: { id: string; className?: string; sizes: string; decorative?: boolean }) {
   const t = visuals[id]
   const w = t.work ? workItem(t.work) : undefined
-  return w ? <Pic w={w} sizes={sizes} pos={t.pos} className={className} /> : <div className={`relative overflow-hidden ${className}`}><PhotoFill p={t.photo!} sizes={sizes} /></div>
+  return w ? <Pic w={decorative ? { ...w, alt: '' } : w} sizes={sizes} pos={t.pos} className={className} /> : <div className={`relative overflow-hidden ${className}`}><PhotoFill p={t.photo!} sizes={sizes} decorative={decorative} /></div>
 }
 function ServicesSection() {
   return (
@@ -386,7 +388,7 @@ export default function Home() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <Header />
+      <Header bookHref="#book" />
       <main id="main" className="bg-paper text-ink">
         <HeroSection />
         <ClientLogos />
@@ -401,7 +403,7 @@ export default function Home() {
         <FaqSection />
         <FinalCta />
       </main>
-      <Footer />
+      <Footer bookHref="#book" />
     </>
   )
 }
