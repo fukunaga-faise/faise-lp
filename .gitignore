@@ -19,3 +19,7 @@ Thumbs.db
 # 仮素材のコピー先（scripts/placeholders.mjs がプレビュー時だけ作る）
 /public/placeholders/
 .vercel
+
+# scripts/zh.mjs
+/.next-zh-raw.txt
+/zh-work/
