@@ -3097,215 +3097,395 @@ export const japanGuides: Guide[] = [
   {
     slug: 'marketing-in-japan',
     goal: 'promote',
-    title: 'Marketing in Japan: Channels, Data and a 90-Day Plan',
-    h1: 'Marketing in Japan: channels, data and a 90-day plan',
-    description:
-      'Marketing in Japan for overseas brands: which platforms reach which ages (2025 government data), what to fix before you buy ads, and a 90-day plan.',
-    lead: 'Make your product easy to understand and trust in Japanese. Choose one platform by the age of your buyer. Sell in one place before you add more. Advertising comes after that.',
+    title: 'Marketing in Japan for Overseas Brands: Strategy, Channels & 90-Day Plan',
+    h1: 'Marketing in Japan: how overseas brands build a strategy and choose channels for 2027',
+    description: 'How to market products in Japan: define your message, compare LINE, YouTube, Instagram and other channels, plan Japanese content, set a test budget and review results over 90 days.',
+    lead: 'An effective Japan marketing strategy explains how your product fits into everyday life in Japan, then tests that message with one product, one main promotional channel and one place to buy. Add channels once Japanese shoppers understand the offer and start purchasing.',
     summary: [
-      'Choose the platform by age. In the government’s 2025 survey, 82.6% of people in their 20s used Instagram and 36.1% of people in their 60s did. YouTube reached 72.6% of the same older group.',
-      'Fix the page before you buy traffic. For our client Luxora, conversion rose from 0.65% to 3.03%, so the same number of visits brought more than four times as many orders.',
-      'Start from your situation. An unknown brand, a product that needs explaining and a store with traffic but few sales each need a different first move.',
-      'The advertiser is responsible for hidden advertising. Japan’s Consumer Affairs Agency applies the 2023 stealth marketing rule to the brand, not to the creator it hired.',
-      'Spend the first 30 days on the message, the page and the claims, the next 30 on small tests, and the last 30 on what worked.',
+      '**Start with the Japanese customer.** Explain the everyday use and how your product differs from local alternatives.',
+      '**Choose channels by role.** Use social and video platforms to introduce the product, and LINE or email to bring buyers back.',
+      '**Test for 90 days.** Prepare the Japanese sales page, run small tests, and expand only what produces sales.'
     ],
+    summaryVariant: 'cards',
     cta: {
-      title: 'Which channel should you start with in Japan?',
-      body: 'Tell us what you sell, who buys it and whether you already sell in Japan. We’ll reply within 2 business days with where we would start.',
+      title: 'Planning your 2027 marketing in Japan?',
+      body: 'Tell us about your product, your target customer and whether you already sell in Japan. Faise Japan can help you turn these into a first-quarter marketing plan.'
     },
     published: '2026-11-23',
-    updated: '2026-12-28',
-    cover: { type: 'typographic' },
-    thumbnail: {
-      src: '/images/guide/en/thumbs/marketing-in-japan.jpg',
-      alt: 'Top view of a marketing workspace on a woven rug: laptop, printed charts, sticky notes, markers and a green apple',
-      credit: 'Photo: Monstera Production / Pexels',
-      sourceLabel: 'Pexels',
-      sourceUrl: 'https://www.pexels.com/photo/materials-on-a-straw-carpet-9433331/',
+    updated: '2026-12-31',
+    cover: {
+      type: 'typographic'
     },
     sections: [
       {
-        h2: 'The market in four numbers',
-        gist: 'Japan is a large online market where most shopping still happens offline. Competition for attention online is strong, so think about shops later, but do think about them.',
-        photos: [{ key: 'screens' }],
+        h2: '1. What should a Japan marketing strategy include?',
         body: [
-          'Japan is a large online market where most shopping still happens offline. Advertising money has moved online faster than shopping has. For a new brand, that means strong competition for attention online, and a real reason to think about shops later.',
+          'A Japan marketing strategy needs four decisions: who the product is for, why that person would choose it over a product already sold in Japan, where to reach them, and where they can buy it. Write these down before moving your overseas campaigns into Japanese.',
+          'A photo taken in a large overseas kitchen, for example, may not show how an appliance fits on a Japanese countertop. Show your product in a setting Japanese buyers recognize, and explain how it differs from what they use now.',
+          'Compare your product with several alternatives sold to Japanese customers. Read their Japanese product pages and reviews, and note the questions shoppers raise about size, use, price, delivery and support. Those questions become the basis for your message and your content. See [Japanese consumer behavior](/en/faise-japan/guide/japanese-consumer-behavior-overseas-brands) for more on how shoppers evaluate unfamiliar overseas brands.'
         ],
-        facts: {
-          caption: 'All figures are for 2025',
+        flow: {
+          caption: 'Four steps in a first Japan marketing plan',
           items: [
-            { value: '¥27.6 trillion', label: 'Consumer e-commerce in Japan, up 5.5% in a year', source: 'METI, October 2026', href: 'https://www.meti.go.jp/press/2026/10/20261021001.html' },
-            { value: '9.80%', label: 'Share of goods sales that happen online', source: 'METI, October 2026', href: 'https://www.meti.go.jp/press/2026/10/20261021001.html' },
-            { value: '50.2%', label: 'Internet share of all advertising spending, over half for the first time', source: 'Dentsu, March 2026', href: 'https://www.dentsu.co.jp/knowledge/ad_cost/2025/' },
-            { value: '¥1.31 trillion', label: 'Social media advertising, up 18.7% in a year', source: 'Dentsu, March 2026', href: 'https://www.dentsu.co.jp/news/release/2026/0305-011004.html' },
-          ],
-        },
+            {
+              title: 'Define the buyer',
+              text: 'Choose one customer group and one everyday situation.'
+            },
+            {
+              title: 'Set the message',
+              text: 'State the everyday benefit and the difference from alternatives.'
+            },
+            {
+              title: 'Prepare the sale',
+              text: 'Open one sales channel with a complete Japanese product page.'
+            },
+            {
+              title: 'Test demand',
+              text: 'Reach the buyer through one main promotional channel.'
+            }
+          ]
+        }
       },
       {
-        h2: 'Which platforms reach your buyer',
-        gist: 'Start with your buyer’s age, not with the platform you know best. The numbers come from a government survey of 1,800 people; the last column is our advice.',
-        photos: [{ key: 'phoneCoffee' }],
+        h2: '2. Should you focus on online or offline marketing in Japan?',
         body: [
-          'Start with your buyer’s age, not with the platform you know best. The table uses the government’s survey of 1,800 people aged 13 to 79, [published by the Ministry of Internal Affairs and Communications](https://www.soumu.go.jp/main_content/001079136.pdf) in June 2026. The last column is our advice, not part of the survey.',
-          'Two things stand out. Instagram and TikTok lose more than half of their reach between the 20s and the 60s, while YouTube keeps about three quarters. And X deserves a place in the plan for younger buyers: 73.4% of people in their 20s use it.',
-          'Women use Instagram more than men (63.4% and 46.2%). That is one reason it is the usual first choice for beauty. See [Instagram marketing in Japan](/en/faise-japan/guide/japanese-instagram-marketing-overseas-brands) for how to run an account.',
+          'Most new overseas consumer brands can begin online and consider physical stores later. [Dentsu](https://www.dentsu.co.jp/knowledge/ad_cost/2025/index.html) reports that internet advertising reached ¥4,045.9 billion in 2025, up 10.8%. Its share of total advertising spending was 50.2%, exceeding half for the first time.',
+          'Purchases have moved online more slowly. The [Ministry of Economy, Trade and Industry (METI)](https://www.meti.go.jp/press/2026/10/20261021001.html) estimates Japan\'s consumer e-commerce market at ¥27.6 trillion in 2025, up 5.5%. Online sales were 9.80% of sales in the physical-goods categories used for that calculation.',
+          'The online share also varies by category, at 43.08% for household appliances, audio-visual equipment, PCs and peripherals. Check your own category before dividing effort between e-commerce, pop-ups and retailers.'
+        ],
+        facts: {
+          caption: 'Japan\'s advertising and e-commerce market in 2025',
+          items: [
+            {
+              value: '50.2%',
+              label: 'Internet share of total advertising spending in Japan',
+              source: 'Dentsu, 2025 advertising data',
+              href: 'https://www.dentsu.co.jp/knowledge/ad_cost/2025/index.html'
+            },
+            {
+              value: '¥27.6 trillion',
+              label: 'Consumer e-commerce in Japan, up 5.5% year on year',
+              source: 'METI, October 2026',
+              href: 'https://www.meti.go.jp/press/2026/10/20261021001.html'
+            },
+            {
+              value: '9.80%',
+              label: 'Online share of sales in the physical-goods categories covered by METI',
+              source: 'METI, October 2026',
+              href: 'https://www.meti.go.jp/press/2026/10/20261021001.html'
+            },
+            {
+              value: '43.08%',
+              label: 'Online share for household appliances, AV equipment, PCs and peripherals',
+              source: 'METI, October 2026',
+              href: 'https://www.meti.go.jp/press/2026/10/20261021001.html'
+            }
+          ]
+        }
+      },
+      {
+        h2: '3. Which digital marketing channels should you use in Japan?',
+        body: [
+          'Choose your first promotional channel by asking how your customers need to discover and understand the product. The table uses a survey of 1,800 people aged 13 to 79 from December 2025, released in June 2026 by [Japan\'s Ministry of Internal Affairs and Communications](https://www.soumu.go.jp/main_content/001079136.pdf). The suggested uses are our recommendations.',
+          'Instagram usage was 82.6% among people in their 20s and 36.1% among people in their 60s. YouTube remained at 72.6% among people in their 60s. LINE was used by 92.9% of all respondents, which makes it useful for staying in touch with customers of many ages.',
+          'Buyers may also search for your brand after seeing an ad or a video. Read our guide to [online advertising in Japan](/en/faise-japan/guide/online-advertising-japan-overseas-brands) for search and social ad setup.'
         ],
         table: {
-          caption: 'Share of people in Japan who use each service, 2025 survey',
-          head: ['Service', 'All ages', '20s', '40s', '60s', 'What we would use it for'],
-          rows: [
-            ['LINE', '92.9%', '97.7%', '96.6%', '92.0%', 'Bringing customers back after a first purchase'],
-            ['YouTube', '81.5%', '96.3%', '91.6%', '72.6%', 'Products that need explaining, and buyers over 50'],
-            ['Instagram', '54.8%', '82.6%', '67.1%', '36.1%', 'Beauty, fashion, food and home'],
-            ['X', '44.7%', '73.4%', '57.0%', '24.8%', 'Launch news, gadgets and fan communities'],
-            ['TikTok', '36.7%', '61.5%', '42.6%', '21.2%', 'Products whose effect shows in a few seconds'],
-            ['Facebook', '27.0%', '23.4%', '38.9%', '22.6%', 'Rarely the first choice for a consumer brand'],
+          caption: 'Platform usage in Japan and suggested roles (usage data: December 2025)',
+          head: [
+            'Platform',
+            'All ages',
+            '20s',
+            '60s',
+            'Suggested role'
           ],
+          rows: [
+            [
+              'LINE',
+              '92.9%',
+              '97.7%',
+              '92.0%',
+              'Customer questions, launch notices and repeat purchases'
+            ],
+            [
+              'YouTube',
+              '81.5%',
+              '96.3%',
+              '72.6%',
+              'Longer demonstrations and comparisons; older buyers'
+            ],
+            [
+              'Instagram',
+              '54.8%',
+              '82.6%',
+              '36.1%',
+              'Everyday scenes for beauty, fashion, food and home products'
+            ],
+            [
+              'TikTok',
+              '36.7%',
+              '61.5%',
+              '21.2%',
+              'Short demonstrations for younger buyers'
+            ]
+          ]
         },
         callout: {
           kind: 'tip',
-          title: 'A quick rule',
-          text: 'Buyers under 40: start with Instagram or TikTok. Buyers over 50: start with YouTube. In both cases, plan LINE for the second purchase.',
-        },
-      },
-      {
-        h2: 'Fix the page before you buy traffic',
-        gist: 'Don’t send paid traffic to a page Japanese shoppers don’t trust. For the online store Luxora, purchases per visit rose from 0.65% to 3.03%, and monthly sales from ¥3M to ¥30M in 12 months.',
-        body: [
-          'The most expensive mistake is sending paid traffic to a page that Japanese shoppers don’t trust. When we worked with the online store [Luxora](/en/faise-japan/case-studies/luxora), the share of visits that ended in a purchase rose from 0.65% to 3.03%. Monthly sales grew from ¥3M to ¥30M in 12 months.',
-          'So check your page against the list below first. The table after it shows why: the same ad budget buys far more orders on a page that convinces people. Its click price is a round number for the arithmetic, not a quote. For the checks shoppers make before they order, see [Japanese consumer behavior for overseas brands](/en/faise-japan/guide/japanese-consumer-behavior-overseas-brands).',
-        ],
-        table: {
-          caption: 'What 1,000 clicks buy at an example price of ¥100 a click',
-          head: ['', 'At 0.65% conversion', 'At 3.03% conversion'],
-          rows: [
-            ['Ad cost', '¥100,000', '¥100,000'],
-            ['Orders', '6.5', '30.3'],
-            ['Ad cost for each order', 'About ¥15,400', 'About ¥3,300'],
-          ],
-        },
-        checklist: {
-          title: 'What a Japanese product page needs before you advertise',
-          items: [
-            'A main message written for Japanese buyers, not a translated tagline.',
-            'Size, materials or ingredients, how to use it, and what is in the box.',
-            'Delivery time, returns and payment options, easy to find.',
-            'A way to ask questions in Japanese.',
-            'Real reviews, or a plan to earn the first ones.',
-            'Claims checked against Japanese rules.',
-          ],
+          title: 'Match the channel to your starting point',
+          text: 'If shoppers already search for your product type, test search ads or a marketplace. If the product is unfamiliar, start with video or social media demonstrations.'
         },
         image: {
-          src: '/images/japan-launch/lifestyle.jpg',
-          alt: 'Lifestyle goods on the veranda of a Japanese house',
-          caption: 'Show the product where a Japanese customer would use it.',
-        },
+          src: '/images/guide/en/marketing-in-japan-2027/laptop-smartphone-desktop.jpg',
+          alt: 'Overhead view of a laptop, a smartphone, wired earphones and a bank card on a light gray desk',
+          caption: 'Illustrative stock photo. Check your Japanese pages on both phones and computers before sending traffic to them.',
+          width: 1600,
+          height: 1067,
+          creditText: 'Photo: Mikhail Nilov / Pexels (resized)',
+          creditUrl: 'https://www.pexels.com/photo/high-angle-shot-of-a-laptop-and-smartphone-on-the-table-6613955/',
+          licenseUrl: 'https://www.pexels.com/license/'
+        }
       },
       {
-        h2: 'Where to start, by situation',
-        gist: 'There is no single best channel. Find what is stopping people from buying today, and start there. Every row comes from a case we have published.',
-        photos: [{ key: 'caseLuxora', caption: 'Luxora, an online store in Japan we worked with.' }],
+        h2: '4. How should you plan content marketing in Japan?',
         body: [
-          'There is no single best channel. The right first move depends on what is stopping people from buying today. Every row in the table comes from a case we have published, and the links go to the full stories.',
-          'These are single projects, not promises. Use them to compare the thinking, not to forecast your own numbers.',
+          'Plan Japanese content around the questions customers ask before ordering and after receiving the product.',
+          'Start with a Japanese product page, then adapt it into videos, social posts, FAQs and material for distributors. See our [brand localization guide](/en/faise-japan/guide/localize-brand-japan) for advice on wording and visuals.',
+          'For beauty products, show where the item fits in an existing routine without adding unapproved efficacy claims. For gadgets, show setup and what is included.'
         ],
         table: {
-          caption: 'First move by situation, with a published example',
-          head: ['Your situation', 'What to do first', 'What to leave for later', 'Published example'],
-          rows: [
-            ['New gadget, no reviews in Japan', 'A pre-sale on Makuake', 'Retail', '¥32.4M raised from 630 backers'],
-            ['Unknown brand in a crowded category', 'One ambassador, seen many times', 'Many one-off sponsored posts', '100M+ views across 7 Reels'],
-            ['Product people need to see in use', 'Many creators, then ads from the best videos', 'Celebrity advertising', '28% lower cost per acquisition'],
-            ['Traffic but few sales', 'The product page and the path to purchase', 'A larger ad budget', 'Conversion from 0.65% to 3.03%'],
+          caption: 'A Japanese content plan organized by customer question',
+          head: [
+            'Customer question',
+            'Content to prepare',
+            'Where to use it'
           ],
+          rows: [
+            [
+              'What is this, and is it for me?',
+              'A short demonstration in an everyday Japanese setting',
+              'Instagram, TikTok, YouTube and ads'
+            ],
+            [
+              'How is it different from what I use now?',
+              'A factual comparison with supported claims',
+              'Product page, search landing page and retailer sheets'
+            ],
+            [
+              'What happens if I have a problem?',
+              'Delivery, payment, return and contact information',
+              'Product page, FAQ and marketplace listing'
+            ],
+            [
+              'How do I get the most from it?',
+              'Setup guides, usage tips and care instructions',
+              'Email, LINE and customer support'
+            ]
+          ]
+        }
+      },
+      {
+        h2: '5. Where should your marketing send Japanese customers?',
+        body: [
+          'Send your first campaigns to one main sales channel so you can see which messages lead to orders. Each additional channel needs its own listings, inventory planning, customer support and reviews.',
+          '[Amazon Japan](/en/faise-japan/guide/sell-on-amazon-japan) is a candidate when shoppers already search for your type of product. [Rakuten Ichiba](/en/faise-japan/guide/sell-on-rakuten-japan) suits brands that can maintain a detailed shop page and take part in sales events. Your own store gives you direct customer data, but you need to bring visitors to it yourself.',
+          'For an unfamiliar product, [Makuake crowdfunding](/en/faise-japan/guide/makuake-japan-launch) can test interest before a wider launch. When we launched [AI translation earbuds on Makuake](/en/faise-japan/case-studies/translation-earbuds), we combined the pre-sale with a Japanese Instagram account and a localized store. The campaign raised ¥32.4M from 630 backers.',
+          'Compare Qoo10 and other options in our [Japanese e-commerce channel comparison](/en/faise-japan/guide/japan-ecommerce-channels-comparison).'
+        ],
+        checklist: {
+          title: 'Check your Japanese sales page before buying traffic',
+          items: [
+            'The opening message explains the everyday benefit and the difference from alternatives.',
+            'Size, materials or ingredients, usage instructions and package contents are listed in Japanese.',
+            'Price, shipping costs, payment methods, delivery timing and return terms are easy to find.',
+            'Customers can ask a question in Japanese.',
+            'Product claims have been checked, and purchase tracking has been tested on mobile and desktop.'
+          ]
         },
-        list: [
-          '[AI translation earbuds on Makuake](/en/faise-japan/case-studies/translation-earbuds)',
-          '[K-beauty brand with one ambassador](/en/faise-japan/case-studies/k-beauty-viral-reels)',
-          '[Portable power station with creator ads](/en/faise-japan/case-studies/power-station)',
-          '[Luxora’s online store](/en/faise-japan/case-studies/luxora)',
-        ],
+        image: {
+          src: '/images/guide/en/marketing-in-japan-2027/delivery-boxes.jpg',
+          alt: 'Two cardboard delivery boxes with shipping labels stacked beside a potted plant',
+          caption: 'Illustrative stock photo. Delivery timing, shipping costs and returns are part of the offer customers evaluate.',
+          width: 1600,
+          height: 1067,
+          creditText: 'Photo: Polina Tankilevitch / Pexels (resized)',
+          creditUrl: 'https://www.pexels.com/photo/delivery-boxes-with-postal-card-details-4440883/',
+          licenseUrl: 'https://www.pexels.com/license/'
+        }
       },
       {
-        h2: 'Where to sell',
+        h2: '6. How should you budget for marketing in Japan?',
         body: [
-          'Choose one or two places to sell. Each one you add needs its own page, stock, customer support and reviews. For a beauty example of reviews, creators and later retail in Japan, see [how Korean cosmetics won in Japan](/en/faise-japan/guide/korean-cosme-japan-success-case).',
-          '[Amazon Japan](/en/faise-japan/guide/sell-on-amazon-japan) suits products people already search for by type. [Rakuten Ichiba](/en/faise-japan/guide/sell-on-rakuten-japan) suits brands that can run a shop page and join its sales events. Qoo10 is strong for beauty among younger shoppers. Your own store gives you the customer data, but you have to bring every visitor yourself. [Makuake](/en/faise-japan/guide/makuake-japan-launch) tests a new product before a wider launch.',
-          'For fees and entry rules side by side, use our [comparison of Japanese sales channels](/en/faise-japan/guide/japan-ecommerce-channels-comparison).',
+          'Split your budget into preparation, customer acquisition and ongoing customer care. Comparing proposals only by advertising fees can hide the cost of producing Japanese content or improving the sales page.',
+          'Set a test limit before launch, based on your selling price, gross margin, marketplace fees and shipping costs. Ask each partner for an itemized proposal, and see our [Japan market entry cost guide](/en/faise-japan/guide/japan-market-entry-cost) for other expenses.'
         ],
-        figure: { img: 'tokyo', caption: 'More than 90% of goods sales in Japan still happen offline. Shops usually want to see online demand first.' },
+        table: {
+          caption: 'Budget categories for a first Japan marketing test',
+          head: [
+            'Category',
+            'Typical items',
+            'Question to settle before approving'
+          ],
+          rows: [
+            [
+              'Localization and production',
+              'Japanese copy, product photos, videos and sales pages',
+              'Can the same assets be reused across shops and ads?'
+            ],
+            [
+              'Customer acquisition',
+              'Search ads, social ads, creators and PR',
+              'Which audience and message will each test evaluate?'
+            ],
+            [
+              'Sales operations',
+              'Marketplace fees, samples, fulfillment, returns and Japanese support',
+              'What remains after these costs are deducted from each sale?'
+            ]
+          ]
+        }
       },
       {
-        h2: 'Advertising rules that catch overseas brands',
+        h2: '7. What does a 90-day Japan marketing plan look like?',
         body: [
-          'Three rules come up for almost every consumer brand.',
-          '**Hidden advertising.** Since October 2023, a post that the brand arranged must be clearly recognizable as advertising. The Consumer Affairs Agency’s [official Q&A](https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/stealth_marketing/) says the rule applies to the advertiser. A creator who was only hired to post is generally outside it. In other words, if a creator forgets the label, the order goes to the brand. The same Q&A says that giving a chosen creator a free product can count as advertising too, depending on the relationship.',
-          '**Older posts count.** Posts from before October 2023 that are still online can also break the rule if they are not clearly labeled. Check what your brand or a former distributor left behind.',
-          '**Cosmetics and health claims.** Article 66 of the Pharmaceutical and Medical Device Act bans false or exaggerated claims by anyone, not only by the company that holds the licence. The Ministry of Health, Labour and Welfare publishes [the law and its advertising standards](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/koukokukisei/index.html). A claim that is normal at home may need rewriting.',
-          'For wording and examples, see our guide to [disclosure rules in Japan](/en/faise-japan/guide/influencer-disclosure-rules-japan).',
-          REG_NOTE,
-        ],
-      },
-      {
-        h2: 'A 90-day plan',
-        gist: 'One product, one platform, one place to buy. If certification isn’t finished, use the first month for the message and the page.',
-        body: [
-          'Use one product, one platform and one place to buy. If your product still needs certification, use the first month for the message and the page, and don’t announce a sales date yet.',
+          'Use the first month to prepare, the second to run small tests and the third to decide what to continue. This schedule is a suggested plan; allow more time if your product needs certification or import arrangements.',
+          'Name one person at headquarters who can approve Japanese wording and one person who reviews weekly results.'
         ],
         steps: [
-          { title: 'Days 1 to 30: get the page ready', text: 'Write down the one reason to choose you. Check claims and certification. Rewrite the main product page. Ask five Japanese people in your target group what they still want to know, and answer it on the page.' },
-          { title: 'Days 31 to 60: run small tests', text: 'Work with a few creators, with every post labeled. Run two or three ad messages with a small budget. Watch conversion before you watch reach.' },
-          { title: 'Days 61 to 90: keep what sold', text: 'Turn the best creator videos into ads, if your agreement allows it. Stop the messages that brought clicks but no orders. Set up LINE or email for the second purchase. Only then choose the next channel.' },
-        ],
+          {
+            title: 'Days 1–30: prepare',
+            text: 'Review competitors and customer reviews, define one message, check claims, and complete the Japanese sales page. Ask a few Japanese people in your target group what is still unclear.'
+          },
+          {
+            title: 'Days 31–60: test',
+            text: 'Run two or three messages through one main channel with paid ads, labeled creator posts or both. Use the same landing page so you can compare the messages.'
+          },
+          {
+            title: 'Days 61–90: decide',
+            text: 'Keep the messages that lead to profitable orders and revise or stop the others. Set up follow-up through LINE or email, and decide whether to add a channel in the next quarter.'
+          }
+        ]
       },
       {
-        h2: 'What to measure, and what to ignore',
-        gist: 'Views are easy to buy and tell you little. In our power station case, the number that changed the budget was cost per acquisition, which fell by 28%.',
-        photos: [{ key: 'casePower' }],
+        h2: '8. How do you know whether your marketing in Japan is working?',
         body: [
-          'Decide the numbers before the first post. Views are the easiest to buy and the weakest guide. In our [power station case](/en/faise-japan/case-studies/power-station), one Reel brought 38.1M of more than 50M views. The number that changed the budget was cost per acquisition, which fell by 28%.',
+          'Review purchases and acquisition costs before views, using the same weekly report across your team.',
+          'For [Luxora](/en/faise-japan/case-studies/luxora), a Japanese online store for skincare and cosmetics, we worked on the purchase flow, messaging, advertising and retention. Its conversion rate rose from 0.65% to 3.03%, and monthly sales grew from ¥3M to ¥30M in 12 months. This was one project, and results will differ for other products.',
+          'If many people watch a video but few click, clarify the offer. If visitors leave the product page, check its price, delivery terms and details before increasing ad spend.'
         ],
         table: {
-          caption: 'Read the numbers in this order',
-          head: ['Number', 'What it tells you', 'If it is weak'],
-          rows: [
-            ['Conversion rate', 'Whether the page convinces people', 'Fix the page before anything else'],
-            ['Cost per acquisition', 'Whether the ads can pay for themselves', 'Change the message or the video, not only the budget'],
-            ['Repeat purchase', 'Whether you can afford to win new customers', 'Improve LINE, email and the product experience'],
-            ['Saves, comments and searches for your name', 'Whether interest is building', 'Change the creators or the angle'],
-            ['Views and followers', 'How many people passed by', 'Don’t decide on this number alone'],
+          caption: 'What to measure and how to respond',
+          head: [
+            'Metric',
+            'What it tells you',
+            'First response if it is weak'
           ],
-        },
+          rows: [
+            [
+              'Click-through rate',
+              'Whether the ad or post makes people want to learn more',
+              'Change the opening image or message'
+            ],
+            [
+              'Conversion rate',
+              'Whether the Japanese sales page persuades visitors',
+              'Add missing details, evidence or clearer delivery terms'
+            ],
+            [
+              'Cost per acquisition',
+              'Whether advertising costs fit your margin',
+              'Stop weak ads and test a different audience or creative'
+            ],
+            [
+              'Repeat purchases',
+              'Whether customers come back after trying the product',
+              'Review the product experience and follow-up messages'
+            ],
+            [
+              'Searches for your brand',
+              'Whether awareness is carrying beyond the first contact',
+              'Check that official Japanese pages are easy to find'
+            ]
+          ]
+        }
       },
       {
-        h2: 'Common mistakes',
-        body: [],
-        list: [
-          'Opening five channels at once with one translated text.',
-          'Buying ads while the page still has no reviews, sizes or delivery information.',
-          'Choosing creators by follower count alone.',
-          'Letting a distributor, an agency and head office each tell a different story.',
-          'Stopping after one month because reach was high and sales were low, without checking the page.',
-        ],
-      },
-      {
-        h2: 'How Faise Japan works on this',
-        gist: 'We are a small Tokyo team that does this work every week, in Japanese for the market and in English for you. You keep the product, the stock and the sales channels.',
-        photos: [{ key: 'strategyMeeting' }],
+        h2: '9. Which advertising rules should overseas brands check?',
         body: [
-          'We are a Tokyo team that plans and runs marketing in Japan for overseas brands: strategy, localization, social media, creators, PR, ads and e-commerce. You keep the product, the stock and the sales channels. We work in English with you and in Japanese with the market.',
-          'We have supported more than 40 product launches in Japan and work with more than 5,000 Japanese creators. If Japan looks like a poor fit for your product, we say so before you spend. If you are comparing partners, read [how to choose a marketing agency in Japan](/en/faise-japan/guide/choose-marketing-agency-japan) first, or [tell us about your product](/en/faise-japan#book). For a first launch plan, see [Japan market entry strategy](/en/faise-japan/services/japan-market-entry-strategy). Overseas agencies that need a Japan execution partner for their own clients can use our [white-label Japan marketing support](/en/agency-partners).',
+          'Check product claims and advertising disclosures before anything goes live. Under [Japan\'s Act against Unjustifiable Premiums and Misleading Representations](https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation), businesses must not mislead consumers about a product\'s quality or the terms of a transaction.',
+          'Since October 1, 2023, hidden advertising has also been regulated, including older posts still online. The [Consumer Affairs Agency\'s Q&A](https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/stealth_marketing/) says the rule applies to advertisers involved in deciding the content; see our [disclosure guide](/en/faise-japan/guide/influencer-disclosure-rules-japan).',
+          'Cosmetics have additional restrictions on claims, published by the [Ministry of Health, Labour and Welfare](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/koukokukisei/index.html). For online sales, the Consumer Affairs Agency lists [information required in mail-order advertising](https://www.no-trouble.caa.go.jp/what/mailorder/), including price, shipping costs, payment, delivery timing and returns.'
         ],
+        callout: {
+          kind: 'caution',
+          title: 'Review claims with a specialist',
+          text: 'This guide is general information, not legal advice. Rules change and depend on the exact product, so confirm the requirements for your product with a specialist or the relevant Japanese authority before you launch.'
+        }
       },
+      {
+        h2: '10. How can Faise Japan help you market your products in Japan?',
+        body: [
+          '[Faise Japan](/en/faise-japan/services), the Tokyo-based team of Faise Inc., is a comprehensive marketing and business growth partner covering market research, brand marketing, localization, creators, social media, creative production, paid ads, e-commerce and crowdfunding. You keep your products, inventory and pricing.',
+          'We can begin with [Japan market entry strategy](/en/faise-japan/services/japan-market-entry-strategy) and [Japanese localization](/en/faise-japan/services/japanese-localization), then run [social media marketing](/en/faise-japan/services/social-media-marketing-japan), [digital advertising](/en/faise-japan/services/japan-ads-management) and [Amazon Japan and Rakuten marketing](/en/faise-japan/services/amazon-japan-rakuten).',
+          'Overseas agencies can use our [white-label support](/en/agency-partners).',
+          'If your team needs to decide where to start in 2027, bring us your product details and any Japanese sales results you already have. We will use them to discuss which message, promotional channel and sales channel to test first. [Book a free consultation with our Tokyo-based team about your Japan marketing plan](https://www.faise-inc.com/en/faise-japan#book).'
+        ]
+      },
+      {
+        h2: 'Sources & photo credits',
+        body: [
+          'Sources were checked on December 31, 2026 (JST).'
+        ],
+        list: [
+          'Dentsu: [Advertising expenditures in Japan in 2025](https://www.dentsu.co.jp/knowledge/ad_cost/2025/index.html) (Japanese)',
+          'METI (October 2026): [Survey on the e-commerce market](https://www.meti.go.jp/press/2026/10/20261021001.html) (Japanese)',
+          'Ministry of Internal Affairs and Communications (June 2026): [Survey on information and communications media usage](https://www.soumu.go.jp/main_content/001079136.pdf) (PDF, Japanese)',
+          'Consumer Affairs Agency: [Overview of regulations on misleading representations](https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation) (Japanese)',
+          'Consumer Affairs Agency: [Q&A on stealth marketing](https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/stealth_marketing/) (Japanese)',
+          'Consumer Affairs Agency: [Rules for mail-order sales](https://www.no-trouble.caa.go.jp/what/mailorder/) (Japanese)',
+          'Ministry of Health, Labour and Welfare: [Pharmaceutical and medical device advertising regulations](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/koukokukisei/index.html) (Japanese)',
+          'Photo: Ryan McBride / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nighttime_on_the_shotengai_%28238464174%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Cropped and resized.',
+          'Photo: Mikhail Nilov / [Pexels](https://www.pexels.com/photo/high-angle-shot-of-a-laptop-and-smartphone-on-the-table-6613955/), [Pexels License](https://www.pexels.com/license/). Resized.',
+          'Photo: Polina Tankilevitch / [Pexels](https://www.pexels.com/photo/delivery-boxes-with-postal-card-details-4440883/), [Pexels License](https://www.pexels.com/license/). Resized.'
+        ]
+      }
     ],
+    thumbnail: {
+      src: '/images/guide/en/thumbs/marketing-in-japan.jpg',
+      alt: 'Evening view of a Japanese shopping street lined with small shops, books and produce displays',
+      credit: 'Photo: Ryan McBride / Wikimedia Commons, CC BY 2.0 (cropped)',
+      sourceLabel: 'Wikimedia Commons',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Nighttime_on_the_shotengai_%28238464174%29.jpg',
+      licenseLabel: 'CC BY 2.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by/2.0'
+    },
+    closing: {
+      title: 'Your Japan marketing plan in brief',
+      items: [
+        'Write down who your Japanese customer is, how the product fits into daily life, and how it differs from alternatives.',
+        'Prepare one Japanese sales page and choose one main promotional channel for the first test.',
+        'Agree on budget categories and weekly metrics before launch, then use 90 days of results to decide what to expand.'
+      ],
+      variant: 'cards'
+    },
     faq: [
-      { q: 'How do you market a product in Japan as a foreign brand?', a: 'Rewrite the product page for Japanese buyers, choose one platform by the age of your customer, and sell in one place first. Test with a few labeled creator posts and small ads. Add budget once visitors start to buy.' },
-      { q: 'Which social media platform is most popular in Japan?', a: 'LINE is used by 92.9% of people aged 13 to 79 and YouTube by 81.5%, according to the government’s 2025 survey. Instagram follows at 54.8%, X at 44.7% and TikTok at 36.7%. LINE is mainly a messaging app, so brands use it to bring customers back.' },
-      { q: 'Is Facebook useful for marketing in Japan?', a: 'Rarely as a first channel for consumer products. 27.0% of people use it, and the share is highest among people in their 40s at 38.9%. Instagram, YouTube or X reach more people in most age groups.' },
-      { q: 'Who is responsible if an influencer does not label an ad in Japan?', a: 'The advertiser. The Consumer Affairs Agency applies the stealth marketing rule to the business that had a part in deciding the content. A creator who was only hired to post is generally outside the rule. This is general information, not legal advice.' },
-      { q: 'How long does it take to see results in Japan?', a: 'Plan 90 days to learn which message and channel work, not to reach your final sales level. The first month usually goes to the page, the claims and the preparation.' },
-      { q: 'How much does marketing in Japan cost?', a: 'It depends on the channel and the scope. Ask for separate lines for localization, creators, ad production, media spend and marketplace fees, so that you can see what you are paying for and compare proposals.' },
-    ],
+      {
+        q: 'How do you market a product in Japan as a foreign brand?',
+        a: 'Explain how the product fits into everyday life in Japan and how it differs from available alternatives. Prepare a Japanese sales page, test a few messages through one main channel, and expand after you see which messages lead to purchases.'
+      },
+      {
+        q: 'Which social media platform is most used in Japan?',
+        a: 'In the government\'s December 2025 survey, 92.9% of respondents used LINE and 81.5% used YouTube. Instagram followed at 54.8%. Choose among them based on your customers and the kind of content your product needs.'
+      },
+      {
+        q: 'How should overseas brands approach content marketing in Japan?',
+        a: 'Create Japanese content that answers questions about use, differences from other products, trust, delivery and after-sales support. Reuse the same core explanation on product pages, social media and in materials for retailers or distributors.'
+      },
+      {
+        q: 'How much should a brand budget for marketing in Japan?',
+        a: 'The amount depends on the product, channels and amount of content required. Include research, localization, production, media, sales operations and retention, and set a limit for the initial test.'
+      }
+    ]
   },
   {
     slug: 'choose-marketing-agency-japan',
