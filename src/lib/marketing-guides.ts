@@ -5159,6 +5159,7 @@ export const marketingGuides: MarketingGuide[] = [
             ],
           },
           { t: 'p', text: '個別の記事はこちらです。[クライナー](/guide/kleiner-feigling-japan-success-case)、[Yogibo](/guide/yogibo-japan-success-case)、[Anker](/guide/anker-japan-success-case)、[コカレロ](/guide/cocalero-japan-success-case)、[ブルーボトルコーヒー](/guide/blue-bottle-coffee-japan-success-case)、[韓国コスメ・VT](/guide/korean-cosme-japan-success-case)、[EcoFlow](/guide/ecoflow-japan-success-case)。' },
+          { t: 'p', text: 'ほかの事例記事として、[ゴンチャの日本展開の事例](/guide/gong-cha-japan-success-case)、[ポップマートの日本展開の事例](/guide/pop-mart-japan-success-case)、[イケアの日本展開の事例](/guide/ikea-japan-success-case)、[ハーゲンダッツの日本展開の事例](/guide/haagen-dazs-japan-success-case)もご覧ください。' },
           {
             t: 'note',
             title: '比較の前提',

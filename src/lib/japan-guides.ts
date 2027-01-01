@@ -2028,7 +2028,7 @@ export const japanGuides: Guide[] = [
         photos: [{ key: 'unboxing' }],
         body: [
           'Makuake is a Japanese site where people pay in advance for products that are not on general sale yet. A project runs for a fixed period, and the maker delivers afterwards. For an overseas brand, it answers a question that surveys can’t: will people in Japan pay for this?',
-          'The result is also public. Anyone can see how much a project raised and how many people backed it, which helps later when you talk to shops, media and distributors.',
+          'The result is also public. Anyone can see how much a project raised and how many people backed it, which helps later when you talk to shops, media and distributors. For how to write and send a Japanese press release, see [PR in Japan for overseas brands](/en/faise-japan/guide/pr-in-japan-for-overseas-brands).',
         ],
         facts: {
           caption: 'Makuake in numbers (members, projects and total as of March 2026)',
@@ -3522,7 +3522,7 @@ export const japanGuides: Guide[] = [
         h2: 'Which type of agency fits your situation',
         photos: [{ key: 'comparePlans' }],
         body: [
-          'Most disappointing projects start with the wrong type of firm, not with a bad one. Find your situation in the table first. These are general tendencies, and many firms cover more than one row.',
+          'Most disappointing projects start with the wrong type of firm, not with a bad one. Find your situation in the table first. These are general tendencies, and many firms cover more than one row. If you are choosing a firm to help you start selling in Japan, see [how to choose a Japan market entry agency](/en/faise-japan/guide/japan-market-entry-agency).',
           'Look at where advertisers put their money, too. Internet advertising was 50.2% of all advertising spending in Japan in 2025, according to [Dentsu’s annual estimate](https://www.dentsu.co.jp/knowledge/ad_cost/2025/), and television was about 22%. A brand with a first-year budget rarely needs a firm built around television.',
         ],
         table: {
@@ -5683,6 +5683,7 @@ export const japanGuides: Guide[] = [
             '[How Anker Won in Japan: Lessons for Overseas Brands](/en/faise-japan/guide/anker-japan-success-case)',
             '[How Yogibo Won in Japan: Lessons for Overseas Brands](/en/faise-japan/guide/yogibo-japan-success-case)',
             '[How Kleiner Feigling Won in Japan: Lessons for Overseas Brands](/en/faise-japan/guide/kleiner-feigling-japan-success-case)',
+            '[How Häagen-Dazs Won in Japan: Lessons for Overseas Brands](/en/faise-japan/guide/haagen-dazs-japan-success-case)',
           ],
         },
       },
@@ -6286,7 +6287,7 @@ export const japanGuides: Guide[] = [
         gist: 'Yogibo let people sit on the sofa. Kleiner Feigling made small bottles people love to photograph. Both gave shoppers something to do before they bought.',
         photos: [{ key: 'shoppingStreet' }],
         body: [
-          'Two public cases show the same idea from different sides. Yogibo put its stress on where Japanese consumers would first experience the product and where they would buy it, and grew awareness spending in step with distribution. Kleiner Feigling’s colorful 20 ml miniature bottles and wide range of flavors gave people something to photograph and choose between. Both are described in our guides on [Yogibo](/en/faise-japan/guide/yogibo-japan-success-case) and [Kleiner Feigling](/en/faise-japan/guide/kleiner-feigling-japan-success-case), based on public sources.',
+          'Two public cases show the same idea from different sides. Yogibo put its stress on where Japanese consumers would first experience the product and where they would buy it, and grew awareness spending in step with distribution. Kleiner Feigling’s colorful 20 ml miniature bottles and wide range of flavors gave people something to photograph and choose between. Both are described in our guides on [Yogibo](/en/faise-japan/guide/yogibo-japan-success-case) and [Kleiner Feigling](/en/faise-japan/guide/kleiner-feigling-japan-success-case), based on public sources. For two further Japan case studies, see [How Häagen-Dazs won in Japan](/en/faise-japan/guide/haagen-dazs-japan-success-case) and [How IKEA won in Japan](/en/faise-japan/guide/ikea-japan-success-case).',
           'For your own launch, ask: where will a Japanese shopper first touch the product, and what would they want to show a friend?',
         ],
       },
@@ -7416,7 +7417,7 @@ export const japanGuides: Guide[] = [
         h2: '2. The four phases of Gong cha’s Japan expansion (2015–2026)',
         gist: 'Public timelines and executive interviews show a clear sequence: flagship validation in Tokyo, regional hub expansion, post-boom repositioning, and omnichannel scale.',
         body: [
-          'For overseas brands studying [how to enter the Japanese market](/en/faise-japan/guide/japan-market-entry), Gong cha’s decade in Japan is useful precisely because it was not a smooth straight line. Like many foreign lifestyle and beverage brands—including [Blue Bottle Coffee](/en/faise-japan/guide/blue-bottle-coffee-japan-success-case)—it started with a single culturally visible Tokyo neighborhood before scaling nationwide.',
+          'For overseas brands studying [how to enter the Japanese market](/en/faise-japan/guide/japan-market-entry), Gong cha’s decade in Japan is useful precisely because it was not a smooth straight line. Like many foreign lifestyle and beverage brands—including [Blue Bottle Coffee](/en/faise-japan/guide/blue-bottle-coffee-japan-success-case)—it started with a single culturally visible Tokyo neighborhood before scaling nationwide. For another overseas brand case study, see [How POP MART won in Japan](/en/faise-japan/guide/pop-mart-japan-success-case).',
           'What sets Gong cha apart is how it handled the post-hype trough. In a June 2025 PRESIDENT Online essay, President Jun Tsunoda (who joined in 2021 after leading Subway Japan) described arriving when the tapioca boom had ended and pandemic restrictions had pushed sales down. Rather than chasing another short-term dessert trend, leadership consolidated headquarters teams onto one floor in Shinbashi and aligned the organization around a single identity: a specialty tea café brand.',
         ],
         steps: [
