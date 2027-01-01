@@ -51,4 +51,6 @@ export const dictHk: Record<string, string> = {
   "Prepare one Japanese sales page and choose one main promotional channel for the first test.": "為第一次測試準備一個日文銷售頁面，並選擇一個主要推廣渠道。",
   "Explain how the product fits into everyday life in Japan and how it differs from available alternatives. Prepare a Japanese sales page, test a few messages through one main channel, and expand after you see which messages lead to purchases.": "說明商品如何融入日本日常生活，以及它與現有選擇有何不同。準備日文銷售頁面，透過一個主要渠道測試幾個訊息，確認哪些訊息能帶來購買後再擴大。",
   "The amount depends on the product, channels and amount of content required. Include research, localization, production, media, sales operations and retention, and set a limit for the initial test.": "金額取決於商品、渠道和所需的內容數量。預算應包含調查、本地化、製作、媒體投放、銷售營運和顧客回購，並設定初期測試的上限。",
+  "Agree with each new retailer on storage, pricing, product information and responsibility for customer support.": "與每一家新零售商約定儲存方式、價格、產品資訊，以及客戶服務由誰負責。",
+  "No single public source gives one complete explanation. The record shows a clear position as ice cream for adults, single-serving mini cups for Japan, expansion into convenience stores and new flavors developed locally, together with ongoing customer support.": "沒有任何單一公開資料能提供完整解釋。從紀錄可以看出，它明確定位為成人冰淇淋，推出日本專屬的單人份迷你杯，擴展至便利店，並在當地開發新口味，同時持續提供客戶服務。",
 }

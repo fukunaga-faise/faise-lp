@@ -8464,6 +8464,354 @@ export const japanGuides: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'haagen-dazs-japan-success-case',
+    goal: 'cases',
+    title: 'How Häagen-Dazs Won in Japan: Lessons for Overseas Brands',
+    h1: 'How Häagen-Dazs won in Japan: from a premium launch to everyday shopping',
+    description: 'Häagen-Dazs entered Japan in 1984 as ice cream for adults, introduced single-serving cups in 1985 and began selling in convenience stores in 1990. See how its Japan market entry strategy can inform your launch.',
+    lead: 'Häagen-Dazs succeeded in Japan by first building a premium image among adults, then changing the size of its product and widening distribution. The American ice cream brand began selling in Japan in 1984, and several products later developed by its Japanese team also found customers overseas.',
+    note: 'Faise Inc. has no relationship, involvement, or affiliation with Häagen-Dazs, Häagen-Dazs Japan or its shareholders. This case study is based on public sources.',
+    summary: [
+      'Häagen-Dazs started in **department stores, upscale supermarkets and its own shops**, presenting ice cream as a treat for adults.',
+      'Its **mini cup for Japan arrived in March 1985**, about five years before convenience store sales began in 1990.',
+      'A smaller brand can follow the same order: **define one occasion, make a first trial easy, then expand with consistent service.**',
+    ],
+    summaryVariant: 'cards',
+    closing: {
+      title: 'What to take from Häagen-Dazs in Japan',
+      items: [
+        'Decide who the product is for in Japan and which daily moment it belongs to.',
+        'Give first-time buyers an easy way to try the product without relying on discounts.',
+        'Collect customer feedback from launch, and widen distribution when your team can maintain quality.',
+      ],
+      variant: 'cards',
+    },
+    cta: {
+      title: 'Planning to launch a premium product in Japan?',
+      body: 'Tell us what you sell, where you sell it today and which Japanese customers you want to reach. Faise Japan can help you choose your first sales channel and prepare the Japanese message, product page and campaign around it.',
+    },
+    published: '2027-01-01',
+    updated: '2027-01-01',
+    cover: {
+      type: 'typographic',
+    },
+    thumbnail: {
+      src: '/images/guide/en/thumbs/haagen-dazs-japan-success-case.jpg',
+      alt: 'Rows of Häagen-Dazs mini cups on shelves inside a convenience store freezer in Okinawa, Japan',
+      credit: 'Photo: Naha Mama Pavilionz / Wikimedia Commons, CC0 1.0 (cropped)',
+      sourceLabel: 'Wikimedia Commons',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E6%B2%96%E7%B9%A9_OKINAWA_%E4%BE%BF%E5%88%A9%E5%95%86%E5%BA%97_Lawson_stores_%E5%95%86%E5%93%81_January_2025_R12S_04.jpg',
+      licenseLabel: 'CC0 1.0',
+      licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/',
+    },
+    sections: [
+      {
+        h2: '1. Is Häagen-Dazs a Japanese brand?',
+        body: [
+          '**No. Häagen-Dazs is an American brand that Reuben Mattus founded in New York in 1961.** According to the [official history of Häagen-Dazs Japan](https://www.haagen-dazs.co.jp/company/aboutus/history), he wanted to make high-quality ice cream that adults would also enjoy. The company still describes its approach as using simple ingredients ([Häagen-Dazs Japan on quality](https://www.haagen-dazs.co.jp/company/commitment/quality)).',
+          'The Japanese business has two Japanese shareholders. The [Häagen-Dazs Japan company profile](https://www.haagen-dazs.co.jp/company/aboutus/overview) lists Häagen-Dazs Nederland B.V. with 50%, Suntory Holdings with 40% and Takanashi Milk Products with 10%. The same profile reports sales of ¥55.6 billion for 2025.',
+          'These are the current shareholders listed by the company. An overseas brand planning its own launch should separately decide which partner, if any, will handle importing, sales and marketing, and which decisions it will keep.',
+        ],
+        facts: {
+          caption: 'Häagen-Dazs in Japan at a glance',
+          items: [
+            {
+              value: '1961',
+              label: 'Brand founded in New York, United States',
+              source: 'Häagen-Dazs Japan history',
+              href: 'https://www.haagen-dazs.co.jp/company/aboutus/history',
+            },
+            {
+              value: '1984',
+              label: 'Sales start in Japan; Häagen-Dazs Japan established in August',
+              source: 'Häagen-Dazs Japan history',
+              href: 'https://www.haagen-dazs.co.jp/company/aboutus/history',
+            },
+            {
+              value: '¥55.6 billion',
+              label: 'Häagen-Dazs Japan sales in 2025',
+              source: 'Häagen-Dazs Japan company profile',
+              href: 'https://www.haagen-dazs.co.jp/company/aboutus/overview',
+            },
+            {
+              value: '2013',
+              label: 'End of the original branded shop network in Japan',
+              source: 'Häagen-Dazs Japan history',
+              href: 'https://www.haagen-dazs.co.jp/company/aboutus/history',
+            },
+          ],
+        },
+      },
+      {
+        h2: '2. How did Häagen-Dazs introduce itself to Japan in 1984?',
+        body: [
+          '**Häagen-Dazs positioned itself as ice cream for adults and began in a limited set of places.** [Nikkei Xtrend reported in 2025](https://xtrend.nikkei.com/atcl/contents/18/00385/00056/) that, when the brand arrived, many people in Japan associated ice cream with children eating it in summer. There were few premium ice cream choices.',
+          'The company deliberately limited its early distribution to department stores and upscale supermarkets, and used events with celebrities to shape its image, according to the same report. In October 1984 it released pint products in five flavors: vanilla, strawberry, rum raisin, Swiss almond chocolate and coffee chip ([Häagen-Dazs Japan history](https://www.haagen-dazs.co.jp/company/aboutus/history)).',
+          'The following month, the first Häagen-Dazs shop in Japan opened in Aoyama, Tokyo. The company recalls long lines day after day at that time. [Nikkei BizGate](https://bizgate.nikkei.com/article/DGXZQOLM293ZT029052026000000) notes that adults queuing for ice cream made the difference from the earlier image of a children\'s snack easy to see.',
+          'Our reading is that the choice of location did part of the work of advertising. Where a customer first encounters an unfamiliar brand gives them a clue about its price and who it is for.',
+        ],
+        image: {
+          src: '/images/guide/en/haagen-dazs-japan-success-case/haagen-dazs-shop-umeda-2012.jpg',
+          alt: 'Häagen-Dazs ice cream shop in Umeda Station, Osaka, with two people standing at the counter seen from behind',
+          caption: 'A Häagen-Dazs shop in Umeda Station, Osaka, photographed in November 2012. The company ended its branded shop business in Japan in April 2013.',
+          width: 1600,
+          height: 1200,
+          creditText: 'Photo: Tokumeigakarinoaoshima / Wikimedia Commons (CC0 1.0, resized)',
+          creditUrl: 'https://commons.wikimedia.org/wiki/File:H%C3%A4agen-Dazs_shop_in_Umeda_station.JPG',
+          licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/',
+        },
+      },
+      {
+        h2: '3. Why did Häagen-Dazs create mini cups for Japan?',
+        body: [
+          '**The mini cup gave Japanese customers a portion designed to be finished by one person.** Häagen-Dazs Japan launched vanilla and chocolate mini cups in March 1985, describing them today as a standard size created for the Japanese market ([Häagen-Dazs Japan history](https://www.haagen-dazs.co.jp/company/aboutus/history)).',
+          'Nikkei Xtrend contrasts this format with the larger pint, which was the mainstream size in the United States. Häagen-Dazs Japan added ice cream gifts in 1986 and a six-pack of mini cups in 1994, another format tailored to Japan.',
+          'The timeline suggests that changing the portion was a separate decision from changing the flavor. A brand entering Japan can keep its core product and still test whether the pack size, bundle or gift option suits local buying habits.',
+        ],
+        image: {
+          src: '/images/guide/en/haagen-dazs-japan-success-case/haagen-dazs-milk-tea-cup.jpg',
+          alt: 'A Häagen-Dazs mini cup of English Milk Tea ice cream with English and Japanese labeling',
+          caption: 'A Häagen-Dazs English Milk Tea mini cup photographed in Japan in September 2009.',
+          width: 1600,
+          height: 1200,
+          creditText: 'Photo: David Pursehouse / Wikimedia Commons (CC BY 2.0, resized)',
+          creditUrl: 'https://commons.wikimedia.org/wiki/File:H%C3%A4agen-Dazs_English_Milk_Tea_Ice_Cream_(4007562759).jpg',
+          licenseUrl: 'https://creativecommons.org/licenses/by/2.0/',
+        },
+      },
+      {
+        h2: '4. When did Häagen-Dazs expand into Japanese convenience stores?',
+        body: [
+          '**Häagen-Dazs began selling in Japanese convenience stores in March 1990, more than five years after its Japan launch.** Nikkei Xtrend says the brand moved into mainstream supermarkets and convenience stores after establishing its premium image, and used television advertising to reach more people.',
+          'Japan lifted its restrictions on ice cream imports in 1990, and Häagen-Dazs began importing ice cream bars that April. In a [2026 interview with Nikkei BizGate](https://bizgate.nikkei.com/article/DGXZQOLM051FQ005062026000000), Kazuo Kitagawa, then head of marketing at Häagen-Dazs Japan, recalled that starting to sell through convenience stores made a major contribution to spreading the brand.',
+          'In May 1991, Japan saw the first television commercial for the Häagen-Dazs brand anywhere in the world, known as the Horse Race commercial ([Häagen-Dazs Japan history](https://www.haagen-dazs.co.jp/company/aboutus/history)). Advertising to a broad audience therefore came after the product was easier to buy.',
+        ],
+        flow: {
+          caption: 'How Häagen-Dazs widened its distribution in Japan',
+          items: [
+            {
+              title: '1984: Selective launch',
+              text: 'Department stores, upscale supermarkets and the first shop in Aoyama',
+            },
+            {
+              title: '1985: Mini cups',
+              text: 'Single-serving size created for Japan',
+            },
+            {
+              title: '1990: Everyday retail',
+              text: 'Convenience store sales begin',
+            },
+            {
+              title: '2001: Online shop',
+              text: 'Official online shop opens',
+            },
+            {
+              title: '2013: Focus on retail',
+              text: 'Branded shop network closes; sales concentrate on retailers',
+            },
+          ],
+        },
+      },
+      {
+        h2: '5. Which products did Häagen-Dazs develop in Japan?',
+        body: [
+          '**The first flavor Häagen-Dazs developed in Japan was Green Tea, launched in 1996.** The company says development took seven years and began from a desire to offer a distinctive flavor to Japanese customers ([Häagen-Dazs Japan on quality](https://www.haagen-dazs.co.jp/company/commitment/quality)). It had opened an R&D center for the Japanese market in 1995, and Green Tea was released in Singapore in 1998 ([Häagen-Dazs Japan history](https://www.haagen-dazs.co.jp/company/aboutus/history)).',
+          'In 2001, the Japanese team introduced Crispy Sand, which puts ice cream between wafers. Häagen-Dazs Japan says this new format is now also enjoyed overseas. Azuki, a red bean mini cup, followed as another Japanese-style flavor in 2003.',
+          'Deeper product changes therefore came well after the initial launch. These dates show that the company started with products it already knew, adjusted packaging early, and only later invested in new flavors. A new brand does not necessarily need to redesign its whole range before the first sale.',
+        ],
+        table: {
+          caption: 'What Häagen-Dazs kept and what it adapted for Japan',
+          head: [
+            'Element',
+            'Decision in Japan',
+            'Question for your brand',
+          ],
+          rows: [
+            [
+              'Brand origin and name',
+              'Kept the Häagen-Dazs name of the brand founded in New York',
+              'Which parts of your identity should stay the same in every market?',
+            ],
+            [
+              'Target customer and occasion',
+              'Presented ice cream as a treat for adults',
+              'Who will use your product in Japan, and when?',
+            ],
+            [
+              'Pack size',
+              'Added single-serving mini cups in 1985 and six-packs in 1994',
+              'Is your home-market size convenient for a first Japanese purchase?',
+            ],
+            [
+              'Flavors and formats',
+              'Developed Green Tea in 1996 and Crispy Sand in 2001',
+              'Which new version is worth developing after you have local feedback?',
+            ],
+            [
+              'Sales channels',
+              'Moved from selective retail and own shops to wider retail and online',
+              'Where should customers first discover and later repurchase the product?',
+            ],
+          ],
+        },
+      },
+      {
+        h2: '6. How did Häagen-Dazs build trust after the first purchase?',
+        body: [
+          '**Häagen-Dazs Japan set up ways to hear from customers and monitored product handling through distribution.** It placed customer feedback cards in all its shops in 1988 and opened a customer consultation office in 1989. In 1994, it began printing the office\'s toll-free number on packaging ([Häagen-Dazs Japan history](https://www.haagen-dazs.co.jp/company/aboutus/history)).',
+          'The company describes ice cream as very sensitive to temperature changes. Its [quality page](https://www.haagen-dazs.co.jp/company/commitment/quality) explains that it sets temperature controls, audits warehouses and asks wholesalers and retailers to follow handling rules such as first-in, first-out.',
+          'Later, it also paid attention to conversations started by customers. In 2016, it opened a special website about the Häagen Heart, a heart-shaped hollow that sometimes appears in a mini cup and had become a topic among customers. For its 40th anniversary in 2024, trains featuring customers\' memories of the brand ran in Tokyo, Osaka and Nagoya.',
+          'This suggests a practical role for social media: listen for what customers already notice, then decide whether it deserves a response. For more on how Japanese shoppers assess unfamiliar companies, see our guide to [Japanese consumer behavior](/en/faise-japan/guide/japanese-consumer-behavior-overseas-brands).',
+        ],
+        callout: {
+          kind: 'point',
+          title: 'The first channel does not have to last forever',
+          text: 'The branded shops peaked at 95 locations in 1994. As supermarkets and convenience stores grew, sales of cup products increased, and the company closed its last branded shop in April 2013. It told [Nikkei](https://www.nikkei.com/article/DGXNASDD190D2_Z10C13A4TJ2000/) that the shops had finished their role as places to introduce the brand. Häagen-Dazs Japan still lists a separate Gotemba outlet store for leftover stock.',
+        },
+      },
+      {
+        h2: '7. How can overseas brands apply these lessons in Japan?',
+        body: [
+          '**Start with a narrow, clearly explained offer, and decide in advance what would justify expanding it.** The following steps are our suggestions for a current launch; they are not a record of what Häagen-Dazs did.',
+          'Few brands today need to open their own Tokyo shop. A beauty, food, consumer goods or D2C brand could begin with a limited online release, a pop-up or a crowdfunding campaign. Compare the options in our guides to [Japan ecommerce market entry](/en/faise-japan/guide/japan-ecommerce-market-entry) and [crowdfunding on Makuake](/en/faise-japan/guide/makuake-japan-launch).',
+        ],
+        steps: [
+          {
+            title: 'Define the Japanese occasion',
+            text: 'Write one sentence describing who uses the product, at what moment of the day, and how it differs from alternatives in Japan.',
+          },
+          {
+            title: 'Choose a low-risk first purchase',
+            text: 'Test a smaller size, a starter set or a gift set. Calculate margin after import, storage, platform fees and delivery.',
+          },
+          {
+            title: 'Launch in a channel that supports your positioning',
+            text: 'Select a first retailer, marketplace or event, and prepare Japanese photos and copy that show everyday use.',
+          },
+          {
+            title: 'Review orders and questions',
+            text: 'Track purchases, repeat orders, returns and customer questions before adding channels or increasing ad spending.',
+          },
+          {
+            title: 'Expand with the same standards',
+            text: 'Agree with each new retailer on storage, pricing, product information and responsibility for customer support.',
+          },
+        ],
+        table: {
+          caption: 'Adapting a premium launch by product category',
+          head: [
+            'Category',
+            'Possible first purchase',
+            'What to explain in Japanese',
+          ],
+          rows: [
+            [
+              'Food and beverages',
+              'Tasting set or small gift box',
+              'Ingredients, allergens, storage conditions and when people enjoy it',
+            ],
+            [
+              'Beauty and skincare',
+              'Starter set within your existing range',
+              'Where the product fits in a daily routine and how it is used',
+            ],
+            [
+              'Consumer goods and D2C',
+              'Single item before a larger bundle',
+              'Size, materials, everyday use and gift options',
+            ],
+            [
+              'Gadgets',
+              'One core model with Japanese instructions',
+              'Compatibility, setup, warranty and support',
+            ],
+          ],
+        },
+      },
+      {
+        h2: '8. What should food and beverage brands check before promoting in Japan?',
+        body: [
+          '**Food brands should confirm import, labeling and advertising requirements before announcing a launch.** The Japanese [Ministry of Health, Labour and Welfare](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/yunyu_kanshi/index_00017.html) requires importers to submit an import notification under the Food Sanitation Act. Imported foods are checked for compliance at quarantine stations.',
+          'Review packaging and online product descriptions with your importer, including ingredients, allergens and storage. Advertising also falls under Japan\'s Act against Unjustifiable Premiums and Misleading Representations; the [Consumer Affairs Agency](https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation) explains the rules on misleading claims about quality and prices.',
+          'If you pay or give products to creators, make the commercial relationship clear. The Consumer Affairs Agency\'s rules on [stealth marketing](https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/stealth_marketing/) took effect in October 2023. Our [guide to influencer disclosure rules in Japan](/en/faise-japan/guide/influencer-disclosure-rules-japan) covers this in more detail.',
+        ],
+        checklist: {
+          title: 'Before you move from a Japan pilot to wider distribution',
+          items: [
+            'Japanese customers can explain who the product is for and when to use it.',
+            'The first-purchase size or set leaves enough margin after all costs.',
+            'Japanese labels, product pages and ads have been reviewed together.',
+            'Someone on the team answers customer questions in Japanese and shares recurring issues with product owners.',
+            'You have agreed on the sales, repeat-purchase and feedback results needed to expand.',
+            'Partners understand which party controls pricing, inventory and customer data.',
+          ],
+        },
+        callout: {
+          kind: 'caution',
+          title: 'Do not treat this history as a timetable',
+          text: 'Häagen-Dazs entered Japan in 1984, long before today\'s online marketplaces and social platforms, and its expansion unfolded over decades. Use the sequence as a way to order your decisions, and set your own timing from the results of your pilot. This article is general information, not legal advice.',
+        },
+      },
+      {
+        h2: '9. How can Faise Japan help you launch and grow in Japan?',
+        body: [
+          'Faise Inc. had no involvement in the business of Häagen-Dazs in Japan. [Faise Japan](/en/faise-japan/services) is the Tokyo-based team of Faise Inc. and a comprehensive marketing and business growth partner for overseas brands. We cover market research, branding, localization, creators, social media, creative production, paid advertising, e-commerce and crowdfunding.',
+          'We can begin with [Japan market entry strategy](/en/faise-japan/services/japan-market-entry-strategy) to decide on positioning and the first channel. From there, the same team can handle [Japanese localization](/en/faise-japan/services/japanese-localization), [social media marketing](/en/faise-japan/services/social-media-marketing-japan) and [advertising management](/en/faise-japan/services/japan-ads-management), or prepare a launch through [PR and crowdfunding](/en/faise-japan/services/japan-pr-crowdfunding). You keep your products, inventory and pricing.',
+          '**Separate examples from our own work.** For [Cyspera](/en/faise-japan/case-studies/skincare-launch), a Swiss skincare brand, we led the Japan launch from positioning to product pages, ads and creators, starting by confirming which claims were permitted. For [AI translation earbuds](/en/faise-japan/case-studies/translation-earbuds), we combined a Makuake pre-sale, a Japanese Instagram account and a localized store.',
+          'To compare approaches, read about [Blue Bottle Coffee in Japan](/en/faise-japan/guide/blue-bottle-coffee-japan-success-case), [Gong cha in Japan](/en/faise-japan/guide/gong-cha-japan-success-case) and [how to find a distributor in Japan](/en/faise-japan/guide/find-distributor-in-japan). If you are deciding between partners, our guide to [exclusive licenses, distributors and marketing-only support](/en/faise-japan/guide/exclusive-license-vs-marketing-only-japan) explains the options.',
+          'If you are considering which product or size to introduce first, or your current Japanese sales page needs a clearer message, we can help you plan the next step. [Book a free consultation with our Tokyo-based team about your premium product launch in Japan](https://www.faise-inc.com/en/faise-japan#book).',
+        ],
+      },
+      {
+        h2: 'Sources & photo credits',
+        list: [
+          'Häagen-Dazs Japan: [Company history](https://www.haagen-dazs.co.jp/company/aboutus/history) (Japanese)',
+          'Häagen-Dazs Japan: [Company profile](https://www.haagen-dazs.co.jp/company/aboutus/overview) (Japanese)',
+          'Häagen-Dazs Japan: [Commitment to quality](https://www.haagen-dazs.co.jp/company/commitment/quality) (Japanese)',
+          'Nikkei Xtrend (November 17, 2025): [The source of the Häagen-Dazs brand, insights into core customers](https://xtrend.nikkei.com/atcl/contents/18/00385/00056/) (Japanese)',
+          'Nikkei BizGate (June 3, 2026): [Häagen-Dazs, part one: the origin of the name](https://bizgate.nikkei.com/article/DGXZQOLM293ZT029052026000000) (Japanese)',
+          'Nikkei BizGate (June 10, 2026): [Hits developed in Japan go overseas](https://bizgate.nikkei.com/article/DGXZQOLM051FQ005062026000000) (Japanese)',
+          'Nikkei (April 19, 2013): [Häagen-Dazs to focus on ice cream for retail](https://www.nikkei.com/article/DGXNASDD190D2_Z10C13A4TJ2000/) (Japanese)',
+          'Ministry of Health, Labour and Welfare: [Imported food safety](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/yunyu_kanshi/index_00017.html)',
+          'Consumer Affairs Agency: [Misleading representations](https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation) (Japanese)',
+          'Consumer Affairs Agency: [Questions and answers on stealth marketing](https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/stealth_marketing/) (Japanese)',
+          'Photo: Naha Mama Pavilionz / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E6%B2%96%E7%B9%A9_OKINAWA_%E4%BE%BF%E5%88%A9%E5%95%86%E5%BA%97_Lawson_stores_%E5%95%86%E5%93%81_January_2025_R12S_04.jpg), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Cropped and resized.',
+          'Photo: Tokumeigakarinoaoshima / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:H%C3%A4agen-Dazs_shop_in_Umeda_station.JPG), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Resized.',
+          'Photo: David Pursehouse / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:H%C3%A4agen-Dazs_English_Milk_Tea_Ice_Cream_%284007562759%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Resized.',
+        ],
+        body: [
+          'Sources were checked on January 1, 2027 (JST). Faise Inc. has no relationship, involvement, or affiliation with Häagen-Dazs, Häagen-Dazs Japan or its shareholders. All trademarks belong to their respective owners.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Where is Häagen-Dazs from?',
+        a: 'Häagen-Dazs is from the United States. Reuben Mattus founded it in New York in 1961, and Häagen-Dazs Japan began selling the brand in Japan in 1984.',
+      },
+      {
+        q: 'Who owns Häagen-Dazs Japan?',
+        a: 'The company profile lists Häagen-Dazs Nederland B.V. (50%), Suntory Holdings (40%) and Takanashi Milk Products (10%) as shareholders.',
+      },
+      {
+        q: 'Why is Häagen-Dazs popular in Japan?',
+        a: 'No single public source gives one complete explanation. The record shows a clear position as ice cream for adults, single-serving mini cups for Japan, expansion into convenience stores and new flavors developed locally, together with ongoing customer support.',
+      },
+      {
+        q: 'Can you buy Häagen-Dazs at convenience stores in Japan?',
+        a: 'Yes, convenience stores are one of its retail channels in Japan. Häagen-Dazs Japan began convenience store sales in March 1990.',
+      },
+      {
+        q: 'Are there still Häagen-Dazs ice cream shops in Japan?',
+        a: 'Häagen-Dazs Japan closed the last shop in its branded shop network in April 2013 and has since held some limited-time shops and events. Its company profile also lists a Gotemba outlet store selling leftover stock, where it does not serve cones or cups of scooped ice cream.',
+      },
+      {
+        q: 'Was Faise Japan involved in the success of Häagen-Dazs in Japan?',
+        a: 'No. Faise Inc. has no relationship, involvement, or affiliation with Häagen-Dazs, Häagen-Dazs Japan or its shareholders. This article is an independent analysis of public sources.',
+      },
+    ],
+  },
 ]
 
 export const japanGuideBySlug = (slug: string) => japanGuides.find((g) => g.slug === slug)

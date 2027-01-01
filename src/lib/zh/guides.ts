@@ -37,4 +37,5 @@ export const zhGuides: string[] = [
   'online-advertising-japan-overseas-brands',
   'pop-mart-japan-success-case',
   'ikea-japan-success-case',
+  'haagen-dazs-japan-success-case',
 ]
