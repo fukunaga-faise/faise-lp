@@ -5856,4 +5856,11 @@ export const dictGuides: Record<string, string> = {
   "A Häagen-Dazs English Milk Tea mini cup photographed in Japan in September 2009.{1}": "2009 年 9 月在日本拍攝的 Häagen-Dazs 英式奶茶迷你杯。{1}",
   "Recap: what to take from häagen-dazs in japan": "重點回顧：從 Häagen-Dazs 的日本經驗中學到什麼",
   "11 guides": "11 篇文章",
+  "The result is also public. Anyone can see how much a project raised and how many people backed it, which helps later when you talk to shops, media and distributors. For how to write and send a Japanese press release, see {1}.": "結果也是公開的。任何人都能看到專案募得多少、有多少人支持，這對之後與店家、媒體與經銷商洽談很有幫助。日文新聞稿的撰寫與發送方式，請見{1}。",
+  "Most disappointing projects start with the wrong type of firm, not with a bad one. Find your situation in the table first. These are general tendencies, and many firms cover more than one row. If you are choosing a firm to help you start selling in Japan, see {1}.": "多數令人失望的專案，問題不是遇到不好的公司，而是一開始就選錯類型。請先在表中找到您的情況。這些是一般傾向，許多公司涵蓋不只一列。如果您正在選擇協助在日本開始銷售的公司，請見{1}。",
+  "Two public cases show the same idea from different sides. Yogibo put its stress on where Japanese consumers would first experience the product and where they would buy it, and grew awareness spending in step with distribution. Kleiner Feigling’s colorful 20 ml miniature bottles and wide range of flavors gave people something to photograph and choose between. Both are described in our guides on {1} and {2}, based on public sources. For two further Japan case studies, see {3} and {4}.": "兩個公開案例從不同角度說明同一個想法。Yogibo 重視日本消費者首次體驗商品的地方與購買的地方，並隨著鋪貨擴大知名度支出。Kleiner Feigling 色彩繽紛的 20 ml 迷你瓶與豐富口味，給了人們可以拍照與挑選的東西。兩者的說明請見我們依公開資料整理的{1}與{2}指南。另外兩個日本案例，請見{3}與{4}。",
+  "For overseas brands studying {1}, Gong cha’s decade in Japan is useful precisely because it was not a smooth straight line. Like many foreign lifestyle and beverage brands—including {2}—it started with a single culturally visible Tokyo neighborhood before scaling nationwide. For another overseas brand case study, see {3}.": "對研究{1}的海外品牌來說，貢茶在日本的十年之所以有用，正是因為並非一路順遂。與許多外國生活與飲料品牌（包括 {2}）一樣，它從東京一個具有文化能見度的街區開始，再擴大到全國。另一個海外品牌案例，請見{3}。",
+  "How Häagen-Dazs won in Japan": "Häagen-Dazs 如何在日本成功",
+  "How IKEA won in Japan": "IKEA 如何在日本成功",
+  "How POP MART won in Japan": "POP MART 如何在日本成功",
 }
