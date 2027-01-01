@@ -1135,6 +1135,7 @@ export const dictGuides: Record<string, string> = {
   "Frequently asked questions": "常見問題",
   "Talk to us about Japan": "與我們談談日本市場",
   "Tell us about your brand and what you’d like to do in Japan.": "請告訴我們您的品牌，以及您想在日本做什麼。",
+  "After you submit, our Tokyo team will reply by email.": "送出後，東京團隊會以電子郵件回覆。",
   "About the author": "關於作者",
   "Haruto worked at Sony in marketing and business development (2021–2023) and at Katana Inc. (2023–2025), then founded Faise in 2025. Haruto lived in the United States for seven years and works with overseas brands in English.": "Haruto 曾任職於 Sony 的行銷與事業開發（2021–2023）及 Katana Inc.（2023–2025），並於 2025 年創立 Faise。Haruto 曾在美國居住七年，並以英文與海外品牌合作。",
   "How we make these guides:": "我們如何製作這些指南：",

@@ -9,6 +9,7 @@ export default function ArticleScanForm({ slug }: { slug: string }) {
       </h2>
       <p className="mb-6 mt-4 text-[17px] leading-[1.6] text-mute">Tell us about your brand and what you’d like to do in Japan.</p>
       <InquirySteps className="mb-8" />
+      <p className="mb-8 text-[16px] leading-[1.6] text-mute">After you submit, our Tokyo team will reply by email.</p>
       <LeadForm def={articleForm} extra={{ article_slug: slug }} labelledBy="article-scan-title" />
     </section>
   )

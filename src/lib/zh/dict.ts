@@ -639,6 +639,7 @@ export const dict: Record<string, string> = {
   "View case": "查看案例",
   "Creator partnerships and social media": "創作者合作與社群媒體",
   "Tell us about your product and your goals in Japan. Our Tokyo-based team will reply by email with the best next steps.": "請告訴我們您的商品與在日本的目標。東京團隊會以電子郵件回覆最合適的下一步。",
+  "After you submit, Haruto will reply by email.": "送出後，Haruto 會以電子郵件回覆。",
   "20K": "2 萬",
   "A Japan-based marketing agency adapts your brand for Japanese buyers and runs the marketing that drives sales here. At Faise, that means localizing your story and product pages, casting Japanese creators, producing ad creatives, running paid campaigns and improving your store, Amazon Japan or Rakuten pages.": "位於日本的行銷公司，會讓您的品牌貼近日本消費者，並執行帶動當地銷售的行銷。在 Faise，這包括故事與商品頁的在地化、日本創作者選角、廣告素材製作、付費廣告執行，以及改善您的商店、日本 Amazon 或樂天頁面。",
   "Rappoel Clinic, Seoul": "Rappoel Clinic（首爾）",

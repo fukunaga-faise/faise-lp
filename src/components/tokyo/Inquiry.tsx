@@ -40,6 +40,7 @@ export default function Inquiry() {
           <button type="button" onClick={() => setPlan('')} className="min-h-[44px] underline underline-offset-4">{tx('Remove', '移除')}</button>
         </p>
       )}
+      <p className="mb-7 max-w-[36em] text-[16px] leading-[1.6] text-mute">{tx('After you submit, Haruto will reply by email.', '送出後，Haruto 會以電子郵件回覆。')}</p>
       <LeadForm def={contactForm} extra={{ plan }} labelledBy="contact-form-title" />
     </div>
   )
