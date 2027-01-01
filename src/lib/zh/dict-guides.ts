@@ -5855,4 +5855,5 @@ export const dictGuides: Record<string, string> = {
   "A Häagen-Dazs shop in Umeda Station, Osaka, photographed in November 2012. The company ended its branded shop business in Japan in April 2013.{1}": "2012 年 11 月拍攝的大阪梅田站內 Häagen-Dazs 專賣店。該公司於 2013 年 4 月結束日本的品牌專賣店業務。{1}",
   "A Häagen-Dazs English Milk Tea mini cup photographed in Japan in September 2009.{1}": "2009 年 9 月在日本拍攝的 Häagen-Dazs 英式奶茶迷你杯。{1}",
   "Recap: what to take from häagen-dazs in japan": "重點回顧：從 Häagen-Dazs 的日本經驗中學到什麼",
+  "11 guides": "11 篇文章",
 }

@@ -682,6 +682,7 @@ export const dict: Record<string, string> = {
   "Gaming power bank": "遊戲行動電源",
   "108× the funding goal on Makuake.": "達成 Makuake¦募資目標的 108 倍。",
   "© 2026 Faise Inc.": "© 2026 Faise Inc.",
+  "© 2027 Faise Inc.": "© 2027 Faise Inc.",
   "Amazon Japan and Rakuten marketing": "日本 Amazon 與樂天行銷",
   "What are the influencer disclosure rules in Japan? How the stealth marketing rule works for overseas brands, which posts need a label, wording that works, and a checklist for the brief and for posts after they go live.": "日本的網紅廣告揭露規範是什麼？隱性行銷規範如何適用於海外品牌、哪些貼文需要標示、有效的標示文字，以及說明資料與上線後貼文的檢查清單。",
   "Cyspera: 10,000+ units sold in Japan within six months of launch": "Cyspera：上市 6 個月內在日本售出 10,000 件以上",
