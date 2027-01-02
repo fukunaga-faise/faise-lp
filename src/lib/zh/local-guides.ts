@@ -29,8 +29,8 @@ const taiwanMakuake: Guide = {
     '同一商品在回饋全部送達之前，不能在日本的其他通路販售。',
   ],
   cta: { title: '你的商品適合 Makuake 嗎？', body: '告訴我們商品內容、預計售價，以及是否已在日本販售。我們會在 2 個工作天內以英文回覆。' },
-  published: '2026-12-30',
-  updated: '2026-12-30',
+  published: '2027-01-02',
+  updated: '2027-01-02',
   cover: { type: 'typographic' },
   thumbnail: { src: '/images/guide/en/thumbs/taiwan-brand-makuake-launch.jpg', alt: '在工作室裡包裝商品樣品的品牌負責人' },
   sections: [
@@ -225,8 +225,8 @@ const hongKongBud: Guide = {
     '申請時要提交日本的商標和認證證明，所以要先處理這兩項。',
   ],
   cta: { title: '想先釐清日本的營銷計劃？', body: '告訴我們你的產品，以及想在日本做到甚麼。我們會在 2 個工作天內以英文回覆。' },
-  published: '2026-12-30',
-  updated: '2026-12-30',
+  published: '2027-01-02',
+  updated: '2027-01-02',
   cover: { type: 'typographic' },
   thumbnail: { src: '/images/guide/en/thumbs/bud-fund-japan-market.jpg', alt: '在香港辦公室檢視預算和計劃的企業負責人' },
   sections: [
