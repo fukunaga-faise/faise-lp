@@ -6102,8 +6102,8 @@ export const dictGuides: Record<string, string> = {
   "Thumbnail: William J Sisti, {1}, Wikimedia Commons, {2}, cropped": "縮圖：William J Sisti，{1}，Wikimedia Commons，{2}，已裁切",
   "Shibuya Crossing, Tokyo": "Shibuya Crossing, Tokyo",
   "Photos: Gu Ko, {1} (cropped), and MART PRODUCTION, {2}, Pexels, {3}": "照片：Gu Ko，{1}（已裁切），以及 MART PRODUCTION，{2}，Pexels，{3}",
-  "Commuters on Tokyo Train Engaged with Devices": "Commuters on Tokyo Train Engaged with Devices",
-  "Person Using a Smartphone While Riding a Train": "Person Using a Smartphone While Riding a Train",
+  "Commuters on Tokyo Train Engaged with Devices": "東京電車上低頭使用裝置的通勤族",
+  "Person Using a Smartphone While Riding a Train": "在電車上使用智慧型手機的人",
   "What is the most used social media platform in Japan?": "日本使用率最高的社群平台是什麼？",
   "LINE. In MIC's FY2025 survey, 92.9% of people aged 13 to 79 said they use LINE, followed by YouTube at 81.5%, Instagram at 54.8%, X at 44.7%, TikTok at 36.7% and Facebook at 27.0%.": "LINE。在日本總務省 2025 年度調查中，13 至 79 歲的民眾有 92.9% 表示使用 LINE，其次是 YouTube 81.5%、Instagram 54.8%、X 44.7%、TikTok 36.7% 與 Facebook 27.0%。",
   "MIC's FY2025 survey found that 54.8% of people aged 13 to 79 use Instagram. Usage is highest among people in their 20s (82.6%) and higher among women (63.4%) than men (46.2%).": "日本總務省 2025 年度調查顯示，13 至 79 歲的民眾有 54.8% 使用 Instagram。使用率在 20 多歲族群中最高（82.6%），且女性（63.4%）高於男性（46.2%）。",
@@ -6126,4 +6126,5 @@ export const dictGuides: Record<string, string> = {
   "How can Faise Japan help you act on this data?": "Faise Japan 如何協助你根據這些數據採取行動？",
   "Commuters on a Tokyo train. LINE and YouTube are used by more than 90% of people aged 13 to 49 in Japan.{1}": "東京電車上的通勤者。在日本 13 至 49 歲的民眾中，超過 90% 使用 LINE 與 YouTube。{1}",
   "Social media ads and video ads each grew by more than 18% in Japan in 2025.{1}": "2025 年日本的社群媒體廣告與影音廣告都成長超過 18%。{1}",
+  "9 guides": "9 篇文章",
 }
