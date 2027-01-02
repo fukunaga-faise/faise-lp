@@ -301,7 +301,7 @@ export default function Nav({
         )}
         <button
           onClick={() => setOpen(!open)}
-          className="xl:hidden flex flex-col gap-1.5 p-2 -mr-2"
+          className="xl:hidden flex h-11 w-11 flex-col items-center justify-center gap-1.5 -mr-2"
           aria-label="menu"
           aria-expanded={open}
         >

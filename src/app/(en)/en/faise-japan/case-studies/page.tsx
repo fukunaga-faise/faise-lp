@@ -2,7 +2,8 @@ import CaseMedia from '@/components/tokyo/CaseMedia'
 import SubPage, { subPageMetadata } from '@/components/tokyo/SubPage'
 import { TextLink, keepHyphens, wrap } from '@/components/tokyo/ui'
 import { caseDepth } from '@/lib/case-depth'
-import { casePath, orderedCases } from '@/lib/faise-tokyo'
+import { INFLUENCER_PATH, LP_PATH, SERVICES_PATH, casePath, orderedCases } from '@/lib/faise-tokyo'
+import { GROW_SALES_PATH, KBEAUTY_PATH } from '@/lib/phase1-pages'
 import { pages } from '@/lib/tokyo-pages'
 import { SITE_URL } from '@/lib/site'
 
@@ -18,6 +19,13 @@ export default function Page() {
     <SubPage page={pages.cases} pageType="CollectionPage" ld={ld} lead="We have supported more than 40 product launches in Japan. These are the results we can share. Most client names are kept confidential, so we describe the product instead.">
       <section className="bg-white py-14 md:py-24">
         <div className={`${wrap} space-y-16 md:space-y-24`}>
+          <p className="flex flex-wrap gap-x-6 gap-y-2">
+            <TextLink href={KBEAUTY_PATH} id="cases_kbeauty" placement="cases_index">Beauty and cosmetics</TextLink>
+            <TextLink href={GROW_SALES_PATH} id="cases_grow" placement="cases_index">E-commerce growth</TextLink>
+            <TextLink href={`${SERVICES_PATH}/japan-pr-crowdfunding`} id="cases_launch" placement="cases_index">Crowdfunding launches</TextLink>
+            <TextLink href={INFLUENCER_PATH} id="cases_creators" placement="cases_index">Creator campaigns</TextLink>
+            <TextLink href={`${LP_PATH}/reviews`} id="cases_reviews" placement="cases_index">What you can verify</TextLink>
+          </p>
           {cases.map((c) => (
             <article key={c.slug} className="grid gap-8 lg:grid-cols-12 lg:gap-12">
               <CaseMedia slug={c.slug} sizes="(min-width: 1024px) 58vw, 100vw" className="-mx-5 md:mx-0 lg:col-span-7 lg:self-start" />

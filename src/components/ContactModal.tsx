@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import { motion, AnimatePresence } from 'framer-motion'
 import { X, ArrowRight, Loader2, CheckCircle } from 'lucide-react'
@@ -32,6 +32,10 @@ const t = {
   message: { ja: 'お問い合わせ内容', en: 'Message' },
   messagePlaceholder: { ja: '現在の課題やご相談内容をお聞かせください', en: 'Tell us about your current challenges or what you’d like to discuss' },
   error: { ja: '送信に失敗しました。時間をおいて再度お試しください。', en: 'Something went wrong. Please try again in a moment.' },
+  nameError: { ja: 'お名前を入力してください。', en: 'Please enter your name.' },
+  emailError: { ja: 'メールアドレスを入力してください。', en: 'Please enter your email.' },
+  emailInvalid: { ja: 'メールアドレスの形式を確認してください。', en: 'This email doesn’t look right.' },
+  messageError: { ja: 'お問い合わせ内容を入力してください。', en: 'Please enter your message.' },
   sending: { ja: '送信中...', en: 'Sending...' },
   send: { ja: '送信する', en: 'Send' },
   privacyBefore: { ja: '送信をもって、', en: 'By sending, you agree to our ' },
@@ -42,12 +46,36 @@ const t = {
 export default function ContactModal({ isOpen, onClose }: Props) {
   const [form, setForm] = useState({ name: '', company: '', email: '', phone: '', message: '' })
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle')
+  const [fieldErrors, setFieldErrors] = useState<{ name?: string; email?: string; message?: string }>({})
   const { lang } = useLanguage()
   useFormOpen('contact', isOpen)
   const onStart = useFormStart('contact', isOpen)
 
+  useEffect(() => {
+    if (!isOpen) {
+      setFieldErrors({})
+      return
+    }
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose()
+    }
+    document.addEventListener('keydown', onKey)
+    return () => document.removeEventListener('keydown', onKey)
+  }, [isOpen, onClose])
+
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
+    const nextErrors: { name?: string; email?: string; message?: string } = {}
+    if (!form.name.trim()) nextErrors.name = t.nameError[lang]
+    if (!form.email.trim()) nextErrors.email = t.emailError[lang]
+    else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim())) nextErrors.email = t.emailInvalid[lang]
+    if (!form.message.trim()) nextErrors.message = t.messageError[lang]
+    setFieldErrors(nextErrors)
+    const first = (['name', 'email', 'message'] as const).find((k) => nextErrors[k])
+    if (first) {
+      document.getElementById(`contact-${first}`)?.focus()
+      return
+    }
     setStatus('loading')
     try {
       // どのページから問い合わせたか（/clinic など）と、最初の訪問の流入を記録する
@@ -93,11 +121,16 @@ export default function ContactModal({ isOpen, onClose }: Props) {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: 40 }}
             transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
-            className="fixed inset-x-4 md:inset-x-auto md:left-1/2 md:-translate-x-1/2 top-4 bottom-4 md:top-8 md:bottom-8 w-full md:w-[760px] bg-white border border-[#e8e8e8] rounded-sm z-50 p-7 md:p-14 overflow-y-auto shadow-[0_8px_40px_rgba(0,0,0,0.12)]"
+            className="fixed left-4 right-4 md:left-1/2 md:right-auto md:-translate-x-1/2 top-4 bottom-4 md:top-8 md:bottom-8 w-auto md:w-[760px] bg-white border border-[#e8e8e8] rounded-sm z-50 p-7 md:p-14 overflow-y-auto shadow-[0_8px_40px_rgba(0,0,0,0.12)]"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="contact-modal-title"
           >
             <button
+              type="button"
               onClick={onClose}
-              className="absolute top-4 right-4 text-[#bbb] hover:text-[#555] transition-colors"
+              aria-label={t.close[lang]}
+              className="absolute top-2 right-2 inline-flex h-11 w-11 items-center justify-center text-[#bbb] hover:text-[#555] transition-colors"
             >
               <X size={18} />
             </button>
@@ -120,30 +153,42 @@ export default function ContactModal({ isOpen, onClose }: Props) {
             ) : (
               <>
                 <p className="font-inter text-[11px] tracking-[0.3em] uppercase text-[#4d7fff] mb-3">Contact</p>
-                <h2 className="text-3xl font-black mb-2 text-[#0f0f0f]">{t.heading[lang]}</h2>
+                <h2 id="contact-modal-title" className="text-3xl font-black mb-2 text-[#0f0f0f]">{t.heading[lang]}</h2>
                 <p className="text-sm text-[#999] mb-8 leading-relaxed">
                   {t.intro[lang]}
                 </p>
 
-                <form onSubmit={handleSubmit} onFocus={onStart} className="flex flex-col gap-3">
-                  <div className="grid grid-cols-2 gap-3">
+                <form id="form-ja-contact" onSubmit={handleSubmit} onFocus={onStart} noValidate className="flex flex-col gap-3">
+                  <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                     <div>
-                      <label className="text-[12px] text-[#999] mb-1.5 block tracking-wide">
+                      <label htmlFor="contact-name" className="text-[12px] text-[#999] mb-1.5 block tracking-wide">
                         {t.name[lang]} <span className="text-[#0050d0]">*</span>
                       </label>
                       <input
+                        id="contact-name"
+                        name="name"
+                        autoComplete="name"
                         required
                         placeholder={t.namePlaceholder[lang]}
                         value={form.name}
-                        onChange={e => setForm(p => ({ ...p, name: e.target.value }))}
+                        aria-invalid={fieldErrors.name ? true : undefined}
+                        aria-describedby={fieldErrors.name ? 'contact-name-err' : undefined}
+                        onChange={e => {
+                          setForm(p => ({ ...p, name: e.target.value }))
+                          if (fieldErrors.name) setFieldErrors(p => ({ ...p, name: undefined }))
+                        }}
                         className={inputClass}
                       />
+                      {fieldErrors.name && <p id="contact-name-err" className="mt-1.5 text-[13px] text-red-500">{fieldErrors.name}</p>}
                     </div>
                     <div>
-                      <label className="text-[12px] text-[#999] mb-1.5 block tracking-wide">
+                      <label htmlFor="contact-company" className="text-[12px] text-[#999] mb-1.5 block tracking-wide">
                         {t.company[lang]}
                       </label>
                       <input
+                        id="contact-company"
+                        name="company"
+                        autoComplete="organization"
                         placeholder={t.companyPlaceholder[lang]}
                         value={form.company}
                         onChange={e => setForm(p => ({ ...p, company: e.target.value }))}
@@ -152,21 +197,33 @@ export default function ContactModal({ isOpen, onClose }: Props) {
                     </div>
                   </div>
                   <div>
-                    <label className="text-[10px] text-[#999] mb-1.5 block tracking-wide">
+                    <label htmlFor="contact-email" className="text-[10px] text-[#999] mb-1.5 block tracking-wide">
                       {t.email[lang]} <span className="text-[#0050d0]">*</span>
                     </label>
                     <input
+                      id="contact-email"
+                      name="email"
                       required
                       type="email"
+                      autoComplete="email"
                       placeholder="example@email.com"
                       value={form.email}
-                      onChange={e => setForm(p => ({ ...p, email: e.target.value }))}
+                      aria-invalid={fieldErrors.email ? true : undefined}
+                      aria-describedby={fieldErrors.email ? 'contact-email-err' : undefined}
+                      onChange={e => {
+                        setForm(p => ({ ...p, email: e.target.value }))
+                        if (fieldErrors.email) setFieldErrors(p => ({ ...p, email: undefined }))
+                      }}
                       className={inputClass}
                     />
+                    {fieldErrors.email && <p id="contact-email-err" className="mt-1.5 text-[13px] text-red-500">{fieldErrors.email}</p>}
                   </div>
                   <div>
-                    <label className="text-[10px] text-[#999] mb-1.5 block tracking-wide">{t.phone[lang]}</label>
+                    <label htmlFor="contact-phone" className="text-[10px] text-[#999] mb-1.5 block tracking-wide">{t.phone[lang]}</label>
                     <input
+                      id="contact-phone"
+                      name="phone"
+                      autoComplete="tel"
                       placeholder={t.phonePlaceholder[lang]}
                       value={form.phone}
                       onChange={e => setForm(p => ({ ...p, phone: e.target.value }))}
@@ -174,17 +231,25 @@ export default function ContactModal({ isOpen, onClose }: Props) {
                     />
                   </div>
                   <div>
-                    <label className="text-[10px] text-[#999] mb-1.5 block tracking-wide">
+                    <label htmlFor="contact-message" className="text-[10px] text-[#999] mb-1.5 block tracking-wide">
                       {t.message[lang]} <span className="text-[#0050d0]">*</span>
                     </label>
                     <textarea
+                      id="contact-message"
+                      name="message"
                       required
                       rows={4}
                       placeholder={t.messagePlaceholder[lang]}
                       value={form.message}
-                      onChange={e => setForm(p => ({ ...p, message: e.target.value }))}
+                      aria-invalid={fieldErrors.message ? true : undefined}
+                      aria-describedby={fieldErrors.message ? 'contact-message-err' : undefined}
+                      onChange={e => {
+                        setForm(p => ({ ...p, message: e.target.value }))
+                        if (fieldErrors.message) setFieldErrors(p => ({ ...p, message: undefined }))
+                      }}
                       className={`${inputClass} resize-none`}
                     />
+                    {fieldErrors.message && <p id="contact-message-err" className="mt-1.5 text-[13px] text-red-500">{fieldErrors.message}</p>}
                   </div>
 
                   {status === 'error' && (

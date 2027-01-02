@@ -1,3 +1,4 @@
+import { zhAlternates } from '@/lib/zh-paths'
 import { Fragment, type ReactNode } from 'react'
 import type { Metadata } from 'next'
 import Link from 'next/link'
@@ -67,7 +68,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   return {
     title: { absolute: g.title },
     description: g.description,
-    alternates: { canonical: path },
+    alternates: { canonical: path, languages: zhAlternates(path) },
     openGraph: {
       title: g.title,
       description: g.description,

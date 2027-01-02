@@ -1,11 +1,13 @@
 'use client'
 
 import { useCallback, useEffect, useRef, useState, type KeyboardEvent, type ReactNode } from 'react'
+import { useZhText } from '@/lib/zh/context'
 
 // 横に並べたカードの列。動きは CSS の scroll-snap が基本で、矢印・現在地・キーボード・マウスのドラッグだけをここで足す（枚数と幅は globals.css の .rail）。
 // 自動では動かさない。ループもしない。current は左端に見えているカードの番号で、右端まで来たら最後の番号にする。
 // children は <li> の並び。count は総数（末尾の「一覧へ」のカードは数えない）
 export default function Rail({ label, count, heading, link, className = '', children }: { label: string; count: number; heading: ReactNode; link?: ReactNode; className?: string; children: ReactNode }) {
+  const tx = useZhText()
   const box = useRef<HTMLDivElement>(null)
   const [pos, setPos] = useState({ i: 0, start: true, end: false })
 
@@ -145,7 +147,7 @@ export default function Rail({ label, count, heading, link, className = '', chil
   const arrow = (dir: 1 | -1, off: boolean) => (
     <button
       type="button"
-      aria-label={`${dir > 0 ? 'Next' : 'Previous'}: ${label}`}
+      aria-label={`${dir > 0 ? tx('Next', '下一個') : tx('Previous', '上一個')}: ${label}`}
       aria-disabled={off}
       onClick={() => !off && move(dir)}
       className="inline-flex h-11 w-11 items-center justify-center border border-ink text-[20px] leading-none transition-colors hover:bg-ink hover:text-white aria-disabled:cursor-not-allowed aria-disabled:border-line aria-disabled:bg-transparent aria-disabled:text-[#A3A3A0] motion-reduce:transition-none"
@@ -163,7 +165,7 @@ export default function Rail({ label, count, heading, link, className = '', chil
           <div className="flex items-center gap-2">
             <p className="whitespace-nowrap text-[16px] md:mr-2 font-semibold tabular-nums">
               <span aria-hidden="true">{pos.i + 1} / {count}</span>
-              <span className="sr-only" aria-live="polite">{`${pos.i + 1} of ${count}`}</span>
+              <span className="sr-only" aria-live="polite">{tx(`${pos.i + 1} of ${count}`, `${count} 之 ${pos.i + 1}`)}</span>
             </p>
             {arrow(-1, pos.start)}
             {arrow(1, pos.end)}

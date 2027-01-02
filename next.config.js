@@ -65,7 +65,14 @@ const nextConfig = {
       { source, destination: '/#contact-form', permanent: true },
       { source: `/en${source}`, destination: '/en/faise-japan#book', permanent: true },
     ])
-    return [...retired, ...renamed, ...englishRetired, ...contact]
+    // 繁体字中国語（台湾・香港）：言語コードだけの URL を中国語トップへ
+    const chinese = ['tw', 'hk'].flatMap((l) => [
+      { source: `/zh-${l}`, destination: `/zh-${l}/faise-japan`, statusCode: 301 },
+      // 2026-12-30 の数時間だけ公開した URL。英語版と同じ構成に作り直した
+      { source: `/zh-${l}/faise-japan/japan-market-entry`, destination: `/zh-${l}/faise-japan/services/japan-market-entry-strategy`, statusCode: 301 },
+      { source: `/zh-${l}/faise-japan/makuake`, destination: `/zh-${l}/faise-japan/services/japan-pr-crowdfunding`, statusCode: 301 },
+    ])
+    return [...chinese, ...retired, ...renamed, ...englishRetired, ...contact]
   },
 }
 

@@ -1,9 +1,10 @@
 import LeadForm, { overviewForm } from '@/components/tokyo/LeadForm'
 import SubPage, { Block, Lines, LinkRows, Stats, Steps, caseLinks, subPageMetadata } from '@/components/tokyo/SubPage'
+import { TextLink } from '@/components/tokyo/ui'
 import { capabilities, challenges, founder, lpMeta, model, plans, results, ways } from '@/lib/faise-tokyo'
 import { pages } from '@/lib/tokyo-pages'
 
-// 3分でわかる資料（HTML 版）。「まだ相談するほどではない人」の入口。同じ内容の PDF は scripts/build-overview-pdf.mjs で作る
+// 3分でわかる資料（HTML 版）。「まだ相談するほどではない人」の入口。配布する PDF はオーナー提供の会社概要デッキ（public/downloads/faise-japan-overview.pdf）
 export const metadata = subPageMetadata(pages.overview)
 
 export default function Page() {
@@ -43,6 +44,9 @@ export default function Page() {
             {p}
           </p>
         ))}
+        <TextLink href={pages.reviews.path} id="overview_reviews" placement="overview" className="mt-6">
+          What you can verify
+        </TextLink>
       </Block>
     </SubPage>
   )

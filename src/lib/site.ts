@@ -14,3 +14,7 @@ export function copyrightYear() {
 export const PRTIMES_COMPANY_URL = 'https://prtimes.jp/main/html/searchrlp/company_id/190735'
 export const FOUNDER_LINKEDIN_URL = 'https://www.linkedin.com/in/haruto-fukunaga'
 export const COMPANY_LINKEDIN_URL = 'https://www.linkedin.com/company/144162900/'
+
+// 国税庁の法人番号公表サイト（構造化データの identifier / sameAs と、会社概要のリンクで共通利用）
+export const CORPORATE_NUMBER = '2010701048839'
+export const NTA_CORPORATE_NUMBER_URL = 'https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2010701048839'

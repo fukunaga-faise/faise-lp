@@ -5,6 +5,9 @@ import Link from 'next/link'
 import { contactContext, trackFormOpen, trackFormStart, trackGenerateLead, trackLpEvent, type LpEvent } from '@/lib/analytics'
 import { LAST_CTA_KEY } from '@/components/TrackedAnchor'
 import { CTA, LP_PATH, inquirySteps } from '@/lib/faise-tokyo'
+import { useZh } from '@/lib/zh/context'
+import { zhDef, zhFormText, zhSteps } from '@/lib/zh/form'
+import { zhHref } from '@/lib/zh-paths'
 
 // 英語サイトの問い合わせフォーム（ご相談・代理店・記事・資料請求）を、項目の定義だけ変えて1つの部品で作る。
 // 送信先は既存の /api/contact（Resend で通知）。ハニーポット・二重送信の防止・入力保持・流入元の送付は以前のフォームから引き継ぐ。
@@ -15,6 +18,7 @@ export type Field = {
   type: 'text' | 'email' | 'url' | 'textarea' | 'select'
   required?: boolean
   options?: string[]
+  optionLabels?: string[] // 中国語ページ用。画面の表示だけを変え、送る値は options（英語）のまま
   placeholder?: string
   hint?: string
   autoComplete?: string
@@ -26,6 +30,21 @@ export type FormDef = {
   submit: string
   done: LpEvent
   thanks: { title: string; body: string; link?: { label: string; href: string } }
+}
+
+// 画面の文言。中国語ページでは zh/form.ts の文言に替わる
+export type FormText = {
+  required: string; choose: string; emailEmpty: string; urlEmpty: string; emailBad: string; urlBad: string
+  optional: string; chooseOne: string; failed: string; network: string; sending: string; hp: string; next: string; lang: string
+  privacy: [string, string, string]; pdfNote: string; replyNote: string
+}
+const EN_TEXT: FormText = {
+  required: 'Please fill this in.', choose: 'Please choose one.', emailEmpty: 'Please enter your work email.', urlEmpty: 'Please enter a web address.',
+  emailBad: 'This email doesn’t look right. Example: name@brand.com', urlBad: 'Please enter a valid address. Example: brand.com',
+  optional: '(optional)', chooseOne: 'Choose one', sending: 'Sending…', hp: 'Leave this field empty', next: 'What happens next', lang: 'en',
+  failed: 'Your message was not sent. Please check the fields and try again, or email fukunaga@faise-inc.com.',
+  network: 'We couldn’t reach our server. Please check your connection and try again. Your answers are still here.',
+  privacy: ['See our ', 'privacy policy', '.'], pdfNote: 'We’ll also email you the link. ', replyNote: 'We reply within 2 business days. ',
 }
 
 const FULL_NAME: Field = { name: 'name', label: 'Full name', type: 'text', required: true, autoComplete: 'name', half: true }
@@ -84,20 +103,23 @@ function isUrl(v: string) {
     return false
   }
 }
-function check(f: Field, raw: string) {
+function check(f: Field, raw: string, t: FormText) {
   const v = raw.trim()
-  if (!v) return f.required ? (f.type === 'select' ? 'Please choose one.' : f.type === 'email' ? 'Please enter your work email.' : f.type === 'url' ? 'Please enter a web address.' : 'Please fill this in.') : ''
-  if (f.type === 'email' && (v.length > 200 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v))) return 'This email doesn’t look right. Example: name@brand.com'
+  if (!v) return f.required ? (f.type === 'select' ? t.choose : f.type === 'email' ? t.emailEmpty : f.type === 'url' ? t.urlEmpty : t.required) : ''
+  if (f.type === 'email' && (v.length > 200 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v))) return t.emailBad
   // 任意の URL 欄は「N/A」「Not yet」などと書かれても止めない。書かれたまま届ける
-  if (f.type === 'url' && f.required && !isUrl(normalizeUrl(v))) return 'Please enter a valid address. Example: brand.com'
+  if (f.type === 'url' && f.required && !isUrl(normalizeUrl(v))) return t.urlBad
   return ''
 }
 
 // 送信後の流れ。ご相談フォームの見出しのすぐ下に置く（スマホは縦、PC は横に3つ）
 export function InquirySteps({ className = '' }: { className?: string }) {
+  const zh = useZh()
+  const steps = zh ? zhSteps(zh) : inquirySteps
+  const label = zh ? zhFormText(zh).next : EN_TEXT.next
   return (
-    <ol aria-label="What happens next" className={`grid gap-x-5 gap-y-3 border-y border-line py-5 sm:grid-cols-3 ${className}`}>
-      {inquirySteps.map((s, i) => (
+    <ol aria-label={label} className={`grid gap-x-5 gap-y-3 border-y border-line py-5 sm:grid-cols-3 ${className}`}>
+      {steps.map((s, i) => (
         <li key={s.title} className="grid grid-cols-[22px_1fr] sm:block">
           <span aria-hidden="true" className="font-head text-[18px] leading-[1.35] text-accent-deep sm:text-[22px]">{i + 1}</span>
           <p className="text-[15px] leading-[1.4]"><span className="font-semibold">{s.title}</span>{s.body && <span className="text-mute"> {s.body}</span>}</p>
@@ -107,7 +129,10 @@ export function InquirySteps({ className = '' }: { className?: string }) {
   )
 }
 
-export default function LeadForm({ def, extra = {}, labelledBy }: { def: FormDef; extra?: Record<string, string>; labelledBy?: string }) {
+export default function LeadForm({ def: enDef, extra = {}, labelledBy }: { def: FormDef; extra?: Record<string, string>; labelledBy?: string }) {
+  const zh = useZh()
+  const t = zh ? zhFormText(zh) : EN_TEXT
+  const def = zh ? zhDef(enDef, zh) : enDef
   const [v, setV] = useState<Record<string, string>>({})
   const [errs, setErrs] = useState<Record<string, string>>({})
   const [hp, setHp] = useState('') // スパム対策のハニーポット（人には見えない）
@@ -171,7 +196,7 @@ export default function LeadForm({ def, extra = {}, labelledBy }: { def: FormDef
     if (busy.current) return
     const now = { ...v, ...read() }
     setV(now)
-    const bad = Object.fromEntries(def.fields.map((f) => [f.name, check(f, now[f.name] ?? '')]).filter(([, m]) => m))
+    const bad = Object.fromEntries(def.fields.map((f) => [f.name, check(f, now[f.name] ?? '', t)]).filter(([, m]) => m))
     setErrs(bad)
     const first = def.fields.find((f) => bad[f.name])
     if (first) {
@@ -192,12 +217,12 @@ export default function LeadForm({ def, extra = {}, labelledBy }: { def: FormDef
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ ...now, ...extra, cta, website: isUrl(normalizeUrl(site)) ? normalizeUrl(site) : site, hp_field: hp, form_name: def.id, ...contactContext() }),
       })
-      if (!res.ok) return error(res.status === 400 ? 'rejected' : 'server', 'Your message was not sent. Please check the fields and try again, or email fukunaga@faise-inc.com.')
+      if (!res.ok) return error(res.status === 400 ? 'rejected' : 'server', t.failed)
       setStatus('success')
       trackLpEvent(def.done, { form_name: def.id })
-      trackGenerateLead({ form_name: def.id, lead_source_page: window.location.pathname, lead_category: def.id === 'agency_partner' ? 'agency' : 'brand', lead_language: 'en' })
+      trackGenerateLead({ form_name: def.id, lead_source_page: window.location.pathname, lead_category: def.id === 'agency_partner' ? 'agency' : 'brand', lead_language: t.lang })
     } catch {
-      error('network', 'We couldn’t reach our server. Please check your connection and try again. Your answers are still here.')
+      error('network', t.network)
     }
   }
 
@@ -227,21 +252,21 @@ export default function LeadForm({ def, extra = {}, labelledBy }: { def: FormDef
       onChange: (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
         const value = e.target.value
         setV((p) => ({ ...p, [f.name]: value }))
-        if (msg) setErrs((p) => ({ ...p, [f.name]: check(f, value) }))
+        if (msg) setErrs((p) => ({ ...p, [f.name]: check(f, value, t) }))
       },
     }
     return (
       <div key={f.name} className={f.half ? '' : 'sm:col-span-2'}>
         <label htmlFor={props.id} className="mb-2 block text-[15px] font-medium text-ink">
-          {f.label} {!f.required && <span className="font-normal text-mute">(optional)</span>}
+          {f.label} {!f.required && <span className="font-normal text-mute">{t.optional}</span>}
         </label>
         {f.type === 'textarea' ? (
           <textarea {...props} rows={5} placeholder={f.placeholder} className={`${box} resize-y`} />
         ) : f.type === 'select' ? (
           <select {...props} className={`${box} tokyo-select appearance-none pr-12`}>
-            <option value="">Choose one</option>
-            {f.options!.map((o) => (
-              <option key={o}>{o}</option>
+            <option value="">{t.chooseOne}</option>
+            {f.options!.map((o, i) => (
+              <option key={o} value={o}>{f.optionLabels?.[i] ?? o}</option>
             ))}
           </select>
         ) : (
@@ -256,6 +281,7 @@ export default function LeadForm({ def, extra = {}, labelledBy }: { def: FormDef
   return (
     <form
       ref={root}
+      id={`form-${def.id}`}
       onSubmit={submit}
       onFocus={() => {
         if (started.current) return
@@ -270,7 +296,7 @@ export default function LeadForm({ def, extra = {}, labelledBy }: { def: FormDef
       {def.fields.map(row)}
       {/* ハニーポット：画面にも読み上げにも出さない */}
       <div aria-hidden="true" className="absolute -left-[9999px] h-px w-px overflow-hidden">
-        <label htmlFor={key('hp')}>Leave this field empty</label>
+        <label htmlFor={key('hp')}>{t.hp}</label>
         <input id={key('hp')} name="hp_field" tabIndex={-1} autoComplete="off" value={hp} onChange={(e) => setHp(e.target.value)} />
       </div>
       {status === 'error' && fail && (
@@ -280,14 +306,14 @@ export default function LeadForm({ def, extra = {}, labelledBy }: { def: FormDef
       )}
       <div className="sm:col-span-2">
         <button type="submit" disabled={status === 'loading'} aria-busy={status === 'loading'} className="inline-flex min-h-[56px] w-full items-center justify-center bg-accent px-8 text-[17px] font-semibold tracking-[-0.02em] text-white transition-colors hover:bg-accent-deep disabled:cursor-wait disabled:opacity-70 sm:w-auto">
-          {status === 'loading' ? 'Sending…' : def.submit}
+          {status === 'loading' ? t.sending : def.submit}
         </button>
         <p className="mt-4 text-[14px] leading-[1.6] text-mute">
-          {def.id === 'overview_pdf' ? 'We’ll also email you the link. ' : def.id === 'agency_partner' ? 'We reply within 2 business days. ' : ''}See our{' '}
-          <Link href={`${LP_PATH}/privacy`} className="underline underline-offset-2 hover:text-ink">
-            privacy policy
+          {def.id === 'overview_pdf' ? t.pdfNote : def.id === 'agency_partner' ? t.replyNote : ''}{t.privacy[0]}
+          <Link href={zh ? zhHref(`${LP_PATH}/privacy`, zh) : `${LP_PATH}/privacy`} className="underline underline-offset-2 hover:text-ink">
+            {t.privacy[1]}
           </Link>
-          .
+          {t.privacy[2]}
         </p>
       </div>
     </form>

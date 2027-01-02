@@ -2,7 +2,7 @@ import { Inter } from 'next/font/google'
 import type { ReactNode } from 'react'
 import AttributionCapture from '@/components/AttributionCapture'
 import { LanguageProvider, type Lang } from '@/lib/language'
-import { SITE_URL, ORG_ID, FOUNDER_ID, PRTIMES_COMPANY_URL, COMPANY_LINKEDIN_URL, FOUNDER_LINKEDIN_URL, CONTACT_EMAIL } from '@/lib/site'
+import { SITE_URL, ORG_ID, FOUNDER_ID, PRTIMES_COMPANY_URL, COMPANY_LINKEDIN_URL, FOUNDER_LINKEDIN_URL, CONTACT_EMAIL, CORPORATE_NUMBER, NTA_CORPORATE_NUMBER_URL } from '@/lib/site'
 import '@/app/globals.css'
 
 // 日本語（/）と英語（/en）の2つのルートレイアウトで共通の <html> 骨組み。
@@ -24,13 +24,14 @@ const jsonLd = {
       '@type': ['Organization', 'ProfessionalService'],
       '@id': ORG_ID,
       name: '株式会社Faise',
-      alternateName: 'Faise Inc.',
+      alternateName: ['Faise Inc.', 'Faise Japan'],
       url: SITE_URL,
       logo: `${SITE_URL}/logo-mark.png`,
       email: CONTACT_EMAIL,
       foundingDate: '2025-12',
       founder: { '@id': FOUNDER_ID },
-      sameAs: [PRTIMES_COMPANY_URL, COMPANY_LINKEDIN_URL],
+      identifier: { '@type': 'PropertyValue', propertyID: 'Japan Corporate Number', value: CORPORATE_NUMBER },
+      sameAs: [PRTIMES_COMPANY_URL, COMPANY_LINKEDIN_URL, NTA_CORPORATE_NUMBER_URL],
       address: {
         '@type': 'PostalAddress',
         postalCode: '140-0014',
@@ -97,9 +98,9 @@ const jsonLd = {
 }
 
 
-export default function RootShell({ lang, fontClassName = '', children }: { lang: Lang; fontClassName?: string; children: ReactNode }) {
+export default function RootShell({ lang, htmlLang = lang, fontClassName = '', children }: { lang: Lang; htmlLang?: string; fontClassName?: string; children: ReactNode }) {
   return (
-    <html lang={lang} className={`${inter.variable} ${fontClassName}`}>
+    <html lang={htmlLang} className={`${inter.variable} ${fontClassName}`}>
       <head>
         {/* 手元の確認やプレビューの操作が GA4 に混ざらないよう、本番のドメイン以外では送らない */}
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-8N1V5BVY4K" />

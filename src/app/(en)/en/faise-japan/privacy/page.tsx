@@ -7,6 +7,7 @@ import { Breadcrumb } from '@/components/tokyo/SubPage'
 import { Footer } from '@/components/tokyo/ui'
 import { BRAND, LP_PATH } from '@/lib/faise-tokyo'
 import { CONTACT_EMAIL, SITE_URL } from '@/lib/site'
+import { zhAlternates } from '@/lib/zh-paths'
 
 const PATH = '/en/faise-japan/privacy'
 const title = 'Privacy policy | Faise Japan'
@@ -18,7 +19,7 @@ export const metadata: Metadata = {
   description,
   alternates: {
     canonical: PATH,
-    languages: { ja: '/privacy', en: PATH },
+    languages: { ...zhAlternates(PATH), ja: '/privacy' },
   },
   openGraph: {
     title,
