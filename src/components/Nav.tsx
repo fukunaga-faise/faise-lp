@@ -1,12 +1,14 @@
 'use client'
 
-import { useEffect, useState } from 'react'
-import { motion, AnimatePresence } from 'framer-motion'
+import { useEffect, useId, useState } from 'react'
+import { motion } from 'framer-motion'
 import { ArrowRight } from 'lucide-react'
 import ContactModal from './ContactModal'
 import { usePathname } from 'next/navigation'
 import { trackCtaClick } from '@/lib/analytics'
 import { alternatePath, useLanguage } from '@/lib/language'
+import { jaHeaderServices } from '@/lib/header-services'
+import { useHeaderDropdown } from '@/components/useHeaderDropdown'
 
 const links = [
   { label: 'About', href: '#mission' },
@@ -23,6 +25,148 @@ const t = {
 }
 
 type NavLink = { label: string; href: string }
+
+function isServiceLink(link: NavLink) {
+  return link.href === '#service' || link.href.endsWith('#service') || link.href.endsWith('/#service')
+}
+
+function Chevron({ open }: { open: boolean }) {
+  return (
+    <svg aria-hidden="true" viewBox="0 0 12 12" className={`h-3 w-3 transition-transform duration-200 ${open ? 'rotate-180' : ''}`}>
+      <path d="M2.2 4.2 6 8l3.8-3.8" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  )
+}
+
+function JaServicesPanel({ id, open, panelRef }: { id: string; open: boolean; panelRef: React.Ref<HTMLDivElement> }) {
+  return (
+    <div
+      ref={panelRef}
+      id={id}
+      className={`absolute left-0 top-full z-[60] w-[min(34rem,calc(100vw-2rem))] pt-4 transition duration-200 ease-out ${
+        open ? 'visible translate-y-0 opacity-100' : 'invisible pointer-events-none -translate-y-1 opacity-0'
+      }`}
+    >
+      <div className="border border-[#ecebe7] bg-white p-5 shadow-[0_18px_40px_-24px_rgba(17,17,17,0.4)]">
+        <div className="grid grid-cols-2 gap-x-8">
+          <div>
+            <p className="mb-3 font-inter text-[11px] font-medium uppercase tracking-[0.18em] text-[#111]/45">サービス</p>
+            <ul>
+              {jaHeaderServices.services.map((item) => (
+                <li key={item.href}>
+                  <a href={item.href} className="block py-1.5 text-[14px] font-medium tracking-[0.02em] text-[#111]/80 transition-colors hover:text-brand">
+                    {item.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <p className="mb-3 font-inter text-[11px] font-medium uppercase tracking-[0.18em] text-[#111]/45">関連ページ</p>
+            <ul>
+              {jaHeaderServices.related.map((item) => (
+                <li key={item.href}>
+                  <a href={item.href} className="block py-1.5 text-[14px] font-medium tracking-[0.02em] text-[#111]/80 transition-colors hover:text-brand">
+                    {item.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  )
+}
+
+function DesktopServicesItem({ href, label }: { href: string; label: string }) {
+  const menu = useHeaderDropdown()
+
+  return (
+    <li
+      ref={menu.wrapRef}
+      className="relative"
+      onMouseEnter={menu.onMouseEnter}
+      onMouseLeave={menu.onMouseLeave}
+      onFocus={menu.onFocus}
+      onBlur={(e) => menu.onBlur(e.relatedTarget)}
+    >
+      <div className="flex items-center gap-1.5">
+        <a
+          href={href}
+          className="relative font-inter text-[14px] 2xl:text-[15px] font-medium tracking-[0.18em] uppercase text-[#111]/75 hover:text-brand transition-colors duration-300 after:absolute after:-bottom-1.5 after:left-0 after:h-px after:w-full after:origin-left after:scale-x-0 after:bg-brand after:transition-transform after:duration-500 hover:after:scale-x-100"
+        >
+          {label}
+        </a>
+        <button
+          ref={menu.triggerRef}
+          type="button"
+          className="inline-flex h-8 w-8 items-center justify-center text-[#111]/70 hover:text-brand"
+          aria-expanded={menu.open}
+          aria-controls={menu.panelId}
+          aria-haspopup="true"
+          aria-label={menu.open ? 'サービスメニューを閉じる' : 'サービスメニューを開く'}
+          onClick={menu.onTriggerClick}
+        >
+          <Chevron open={menu.open} />
+        </button>
+      </div>
+      <JaServicesPanel id={menu.panelId} open={menu.open} panelRef={menu.panelRef} />
+    </li>
+  )
+}
+
+function MobileServicesItem({ href, label, onNavigate }: { href: string; label: string; onNavigate: () => void }) {
+  const [open, setOpen] = useState(false)
+  const panelId = useId()
+
+  return (
+    <div className="flex w-full max-w-sm flex-col items-center">
+      <div className="flex items-center gap-2">
+        <a
+          href={href}
+          onClick={onNavigate}
+          className="font-inter text-[22px] font-medium tracking-[0.18em] uppercase text-[#111]/80 hover:text-brand transition-colors"
+        >
+          {label}
+        </a>
+        <button
+          type="button"
+          className="inline-flex h-11 w-11 items-center justify-center text-[#111]/70"
+          aria-expanded={open}
+          aria-controls={panelId}
+          aria-label={open ? 'サービス一覧を閉じる' : 'サービス一覧を開く'}
+          onClick={() => setOpen((v) => !v)}
+        >
+          <Chevron open={open} />
+        </button>
+      </div>
+      <div
+        id={panelId}
+        className={`w-full overflow-hidden transition-[max-height,opacity] duration-200 ${open ? 'mt-3 max-h-[28rem] opacity-100' : 'max-h-0 opacity-0'}`}
+      >
+        <ul className="space-y-1 text-center">
+          {jaHeaderServices.services.map((item) => (
+            <li key={item.href}>
+              <a href={item.href} onClick={onNavigate} className="flex min-h-[44px] items-center justify-center py-2 text-[16px] font-medium tracking-[0.04em] text-[#111]/75 hover:text-brand">
+                {item.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+        <ul className="mt-3 space-y-1 border-t border-[#ecebe7] pt-3 text-center">
+          {jaHeaderServices.related.map((item) => (
+            <li key={item.href}>
+              <a href={item.href} onClick={onNavigate} className="flex min-h-[44px] items-center justify-center py-2 text-[15px] tracking-[0.04em] text-[#111]/55 hover:text-brand">
+                {item.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  )
+}
 
 // links / contactHref を渡すと、そのページ専用のメニューになる（Japan Launch LP 用）。
 // 渡さない場合は会社サイトのメニュー（base のトップの各セクション）と、問い合わせモーダル。
@@ -44,8 +188,10 @@ export default function Nav({
 }) {
   const { lang } = useLanguage()
   // 日本語サイトはマーケティングガイドへのリンクを Company の前に入れる
-  const baseLinks = lang === 'ja' ? [...links.slice(0, -1), { label: 'Guide', href: '/guide' }, links[links.length - 1]] : links
+  const labeledLinks = links.map((l) => (l.href === '#service' && lang === 'ja' ? { ...l, label: jaHeaderServices.parentLabel } : l))
+  const baseLinks = lang === 'ja' ? [...labeledLinks.slice(0, -1), { label: 'Guide', href: '/guide' }, labeledLinks[labeledLinks.length - 1]] : labeledLinks
   const items = pageLinks ?? baseLinks.map((l) => ({ label: l.label, href: l.href.startsWith('/') ? l.href : `${base}${l.href}` }))
+  const showServicesMenu = !pageLinks
   const [scrolled, setScrolled] = useState(false)
   const [open, setOpen] = useState(false)
   const [modalOpen, setModalOpen] = useState(false)
@@ -82,6 +228,13 @@ export default function Nav({
     return () => window.removeEventListener('hashchange', openFromHash)
   }, [])
 
+  useEffect(() => {
+    if (!open) return
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setOpen(false)
+    document.addEventListener('keydown', onKey)
+    return () => document.removeEventListener('keydown', onKey)
+  }, [open])
+
   return (
     <>
       <motion.nav
@@ -98,16 +251,20 @@ export default function Nav({
         </a>
 
         <ul className="hidden xl:flex items-center gap-9 2xl:gap-12">
-          {items.map((l) => (
-            <li key={l.label}>
-              <a
-                href={l.href}
-                className="relative font-inter text-[14px] 2xl:text-[15px] font-medium tracking-[0.18em] uppercase text-[#111]/75 hover:text-brand transition-colors duration-300 after:absolute after:-bottom-1.5 after:left-0 after:h-px after:w-full after:origin-left after:scale-x-0 after:bg-brand after:transition-transform after:duration-500 hover:after:scale-x-100"
-              >
-                {l.label}
-              </a>
-            </li>
-          ))}
+          {items.map((l) =>
+            showServicesMenu && isServiceLink(l) ? (
+              <DesktopServicesItem key={l.label} href={l.href} label={l.label} />
+            ) : (
+              <li key={l.label}>
+                <a
+                  href={l.href}
+                  className="relative font-inter text-[14px] 2xl:text-[15px] font-medium tracking-[0.18em] uppercase text-[#111]/75 hover:text-brand transition-colors duration-300 after:absolute after:-bottom-1.5 after:left-0 after:h-px after:w-full after:origin-left after:scale-x-0 after:bg-brand after:transition-transform after:duration-500 hover:after:scale-x-100"
+                >
+                  {l.label}
+                </a>
+              </li>
+            ),
+          )}
         </ul>
 
         <div className="hidden xl:flex items-center gap-6">
@@ -154,52 +311,43 @@ export default function Nav({
         </button>
       </motion.nav>
 
-      <AnimatePresence>
-        {open && (
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: 0.3 }}
-            className="fixed inset-0 z-40 bg-white flex flex-col items-center justify-center gap-7 xl:hidden"
-          >
-            {items.map((l, i) => (
-              <motion.a
+      {/* モバイルメニューは閉じているときもHTMLに残し、サービスリンクをクローラーが辿れるようにする */}
+      <div
+        hidden={!open}
+        className="fixed inset-0 z-40 overflow-y-auto bg-white xl:hidden"
+      >
+        <div className="flex min-h-full flex-col items-center justify-center gap-7 px-6 py-24">
+          {items.map((l) =>
+            showServicesMenu && isServiceLink(l) ? (
+              <MobileServicesItem key={l.label} href={l.href} label={l.label} onNavigate={() => setOpen(false)} />
+            ) : (
+              <a
                 key={l.label}
                 href={l.href}
                 onClick={() => setOpen(false)}
-                initial={{ opacity: 0, y: 12 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: i * 0.05 }}
                 className="font-inter text-[22px] font-medium tracking-[0.18em] uppercase text-[#111]/80 hover:text-brand transition-colors"
               >
                 {l.label}
-              </motion.a>
-            ))}
-            <motion.button
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.35 }}
-              onClick={() => { setOpen(false); openContact(contactLabel ?? t.mobileCta[lang]) }}
-              className={`mt-4 inline-flex items-center gap-3 rounded-full text-white font-inter text-[12px] font-medium px-9 py-4 ${ctaTone === 'beni' ? 'bg-beni tracking-[0.04em]' : 'bg-gradient-to-r from-brand-sky via-brand to-brand-navy tracking-[0.2em] uppercase'}`}
-            >
-              {contactLabel ?? t.mobileCta[lang]}
-              <ArrowRight size={15} strokeWidth={1.25} />
-            </motion.button>
+              </a>
+            ),
+          )}
+          <button
+            onClick={() => { setOpen(false); openContact(contactLabel ?? t.mobileCta[lang]) }}
+            className={`mt-4 inline-flex items-center gap-3 rounded-full text-white font-inter text-[12px] font-medium px-9 py-4 ${ctaTone === 'beni' ? 'bg-beni tracking-[0.04em]' : 'bg-gradient-to-r from-brand-sky via-brand to-brand-navy tracking-[0.2em] uppercase'}`}
+          >
+            {contactLabel ?? t.mobileCta[lang]}
+            <ArrowRight size={15} strokeWidth={1.25} />
+          </button>
 
-            <motion.a
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.42 }}
-              href={altHref}
-              hrefLang={lang === 'ja' ? 'en' : 'ja'}
-              className="font-inter text-[12px] font-medium uppercase tracking-[0.2em] text-[#111]/50 hover:text-[#111] transition-colors duration-300"
-            >
-              {lang === 'ja' ? 'English' : '日本語'}
-            </motion.a>
-          </motion.div>
-        )}
-      </AnimatePresence>
+          <a
+            href={altHref}
+            hrefLang={lang === 'ja' ? 'en' : 'ja'}
+            className="font-inter text-[12px] font-medium uppercase tracking-[0.2em] text-[#111]/50 hover:text-[#111] transition-colors duration-300"
+          >
+            {lang === 'ja' ? 'English' : '日本語'}
+          </a>
+        </div>
+      </div>
 
       <ContactModal
         isOpen={modalOpen}
