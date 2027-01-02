@@ -38,4 +38,5 @@ export const zhGuides: string[] = [
   'pop-mart-japan-success-case',
   'ikea-japan-success-case',
   'haagen-dazs-japan-success-case',
+  'japan-social-media-statistics',
 ]

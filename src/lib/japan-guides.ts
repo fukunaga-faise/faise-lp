@@ -8813,6 +8813,481 @@ export const japanGuides: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'japan-social-media-statistics',
+    goal: 'promote',
+    title: 'Japan Social Media & Digital Marketing Statistics (2026 Reference)',
+    h1: 'Japan social media and digital marketing statistics: a 2026 reference for overseas brands',
+    description: 'Japan social media usage by platform and age, time spent online, digital ad spend and e-commerce figures from MIC, Dentsu and METI, with what the numbers mean for overseas brands.',
+    lead: 'LINE and YouTube reach most people in Japan, while Instagram, X and TikTok depend heavily on age. This reference collects the latest official figures in one place and shows how to use them in a Japan marketing plan.',
+    summary: [
+      '**92.9%** of people aged 13–79 use LINE and **81.5%** use YouTube (MIC, FY2025).',
+      'Internet advertising reached **50.2%** of Japan\'s ad spend in 2025, led by social and video (Dentsu).',
+      'Only **9.80%** of goods are bought online, so most categories still sell mainly offline (METI).',
+    ],
+    summaryVariant: 'cards',
+    closing: {
+      title: 'Key takeaways',
+      items: [
+        'Pick platforms by age and gender first. Instagram is strongest among people in their 20s and women; TikTok among teenagers; YouTube across all ages under 60.',
+        'Treat LINE as the channel for customers you already have, not only as a place to find new ones.',
+        'Plan for social and video ads. Each grew by more than 18% in 2025, far faster than total ad spend (+5.1%).',
+        'Check the online share of your category before you commit all of your budget to e-commerce.',
+      ],
+      variant: 'cards',
+    },
+    cta: {
+      title: 'Turning these numbers into a Japan plan?',
+      body: 'Tell us your category, your target customer in Japan and where you sell today. Our Tokyo team will suggest which platforms, ad formats and sales channels to test first, based on data like this.',
+    },
+    published: '2027-01-02',
+    updated: '2027-01-02',
+    cover: {
+      type: 'typographic',
+    },
+    thumbnail: {
+      src: '/images/guide/en/thumbs/japan-social-media-statistics.jpg',
+      alt: 'Crowds of pedestrians walking across Shibuya Crossing in Tokyo on a sunny winter day, seen from above, with a green tram carriage on the right',
+      credit: 'Photo: William J Sisti / Wikimedia Commons, CC BY-SA 2.0 (cropped)',
+      sourceLabel: 'Wikimedia Commons',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Shibuya_Crossing,_Tokyo_%2813002022755%29.jpg',
+      licenseLabel: 'CC BY-SA 2.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/',
+    },
+    sections: [
+      {
+        h2: '1. What are the key social media and digital marketing numbers for Japan?',
+        body: [
+          '**Almost everyone in Japan uses LINE and YouTube, internet advertising now takes half of all ad spend, and online shopping is still under 10% of goods sales.** The figures below come from three official or primary sources, all published in 2026.',
+          'The Ministry of Internal Affairs and Communications (MIC) surveys media use every year. Its FY2025 survey asked 1,800 people aged 13 to 79 in December 2025. Dentsu publishes Japan\'s standard advertising spend estimate, and the Ministry of Economy, Trade and Industry (METI) publishes the official e-commerce market survey.',
+        ],
+        facts: {
+          caption: 'Japan at a glance: latest official figures',
+          items: [
+            {
+              value: '92.9%',
+              label: 'of people aged 13–79 use LINE',
+              source: 'MIC, FY2025 survey',
+              href: 'https://www.soumu.go.jp/main_content/001079136.pdf',
+            },
+            {
+              value: '81.5%',
+              label: 'use YouTube; Instagram 54.8%, X 44.7%, TikTok 36.7%',
+              source: 'MIC, FY2025 survey',
+              href: 'https://www.soumu.go.jp/main_content/001079136.pdf',
+            },
+            {
+              value: '50.2%',
+              label: 'internet share of Japan\'s total advertising spend in 2025',
+              source: 'Dentsu, 2025 Advertising Expenditures in Japan',
+              href: 'https://www.dentsu.co.jp/knowledge/ad_cost/2025/index.html',
+            },
+            {
+              value: '¥27.6 trillion',
+              label: 'consumer e-commerce in Japan in 2025, up 5.5% year on year',
+              source: 'METI, October 2026',
+              href: 'https://www.meti.go.jp/press/2026/10/20261021001.html',
+            },
+          ],
+        },
+      },
+      {
+        h2: '2. Which social media platforms do people in Japan use, by age?',
+        body: [
+          '**LINE is used by more than 90% of people in every age group from 13 to 69, while Instagram, X and TikTok fall sharply with age.** MIC counts a person as a user if they answered that they use the service.',
+          'Instagram peaks at **82.6%** among people in their 20s, and X peaks at **73.4%** in the same group. TikTok is highest among teenagers at **67.9%**. YouTube is above 90% for everyone aged 13 to 49.',
+          'Gender matters too. **63.4%** of women use Instagram, compared with 46.2% of men. TikTok is also used more by women (41.7%) than men (31.8%), while YouTube is used more by men (84.4%) than women (78.6%).',
+          'For a deeper look at one platform, see our guide to [Instagram marketing in Japan](/en/faise-japan/guide/japanese-instagram-marketing-overseas-brands).',
+        ],
+        table: {
+          caption: 'Social media usage rate in Japan by age group (MIC, FY2025 survey, December 2025)',
+          head: [
+            'Platform',
+            'All (13–79)',
+            '13–19',
+            '20s',
+            '30s',
+            '40s',
+            '50s',
+            '60s',
+            '70s',
+          ],
+          rows: [
+            [
+              'LINE',
+              '92.9%',
+              '96.4%',
+              '97.7%',
+              '97.9%',
+              '96.6%',
+              '95.6%',
+              '92.0%',
+              '77.8%',
+            ],
+            [
+              'YouTube',
+              '81.5%',
+              '95.0%',
+              '96.3%',
+              '94.0%',
+              '91.6%',
+              '84.9%',
+              '72.6%',
+              '48.5%',
+            ],
+            [
+              'Instagram',
+              '54.8%',
+              '69.3%',
+              '82.6%',
+              '76.6%',
+              '67.1%',
+              '54.4%',
+              '36.1%',
+              '15.8%',
+            ],
+            [
+              'X (formerly Twitter)',
+              '44.7%',
+              '56.4%',
+              '73.4%',
+              '67.7%',
+              '57.0%',
+              '40.2%',
+              '24.8%',
+              '10.8%',
+            ],
+            [
+              'TikTok',
+              '36.7%',
+              '67.9%',
+              '61.5%',
+              '44.7%',
+              '42.6%',
+              '32.2%',
+              '21.2%',
+              '11.1%',
+            ],
+            [
+              'Facebook',
+              '27.0%',
+              '14.3%',
+              '23.4%',
+              '37.4%',
+              '38.9%',
+              '33.1%',
+              '22.6%',
+              '12.5%',
+            ],
+            [
+              'Niconico',
+              '12.1%',
+              '19.3%',
+              '22.9%',
+              '20.0%',
+              '13.1%',
+              '5.9%',
+              '7.3%',
+              '4.7%',
+            ],
+          ],
+        },
+        image: {
+          src: '/images/guide/en/japan-social-media-statistics/tokyo-train-commuters-smartphones.jpg',
+          alt: 'Two commuters looking at smartphones, seen through the window of a Tokyo train door with a Japanese safety sticker',
+          caption: 'Commuters on a Tokyo train. LINE and YouTube are used by more than 90% of people aged 13 to 49 in Japan.',
+          width: 1600,
+          height: 2000,
+          creditText: 'Photo: Gu Ko / Pexels (cropped)',
+          creditUrl: 'https://www.pexels.com/photo/commuters-on-tokyo-train-engaged-with-devices-31593669/',
+        },
+      },
+      {
+        h2: '3. How large are LINE and the other platforms in user numbers?',
+        body: [
+          '**LY Corporation, which operates LINE, reported more than 100 million monthly users in Japan as of the end of December 2025.** It counts smartphone-linked accounts on iOS and Android that opened LINE at least once in a month.',
+          'This is a company figure with its own definition, so do not compare it directly with the MIC usage rates. Use MIC\'s survey to compare platforms by age, and use each company\'s own figures only for that platform.',
+        ],
+        callout: {
+          kind: 'caution',
+          title: 'Do not mix survey figures and company figures',
+          text: 'MIC\'s usage rates come from a questionnaire of 1,800 people. Company user counts such as LINE\'s are based on accounts. Each source answers a different question, so quote them separately and always name the source and date.',
+        },
+      },
+      {
+        h2: '4. How much time do people in Japan spend online compared with TV?',
+        body: [
+          '**People in Japan now spend more time on the internet than watching live TV, on both weekdays and weekends.** In MIC\'s FY2025 survey, average internet use was 183.9 minutes on a weekday, compared with 156.1 minutes of real-time TV.',
+          'On days off, internet use was 192.9 minutes and real-time TV 189.2 minutes, so the gap is small. TV still matters, especially for older viewers.',
+          'The same survey shows how people choose media for different needs. To find information about hobbies and entertainment, 70.8% of people mainly use the internet. To get reliable information about news and events, 50.3% mainly use TV.',
+        ],
+        facts: {
+          caption: 'Media habits in Japan (MIC, FY2025 survey)',
+          items: [
+            {
+              value: '183.9 min',
+              label: 'average internet use on a weekday, vs 156.1 minutes of real-time TV',
+              source: 'MIC, FY2025 survey',
+              href: 'https://www.soumu.go.jp/main_content/001079136.pdf',
+            },
+            {
+              value: '95.9%',
+              label: 'of people aged 13–79 use a smartphone',
+              source: 'MIC, FY2025 survey',
+              href: 'https://www.soumu.go.jp/main_content/001079136.pdf',
+            },
+            {
+              value: '70.8%',
+              label: 'mainly use the internet to find information about hobbies and entertainment',
+              source: 'MIC, FY2025 survey',
+              href: 'https://www.soumu.go.jp/main_content/001079136.pdf',
+            },
+            {
+              value: '65.6%',
+              label: 'of social media users use it to look up things they want to know',
+              source: 'MIC, Communications Usage Trend Survey 2025',
+              href: 'https://www.soumu.go.jp/johotsusintokei/statistics/pdf/HR202500_001.pdf',
+            },
+          ],
+        },
+      },
+      {
+        h2: '5. How big is digital advertising in Japan?',
+        body: [
+          '**Japan\'s total advertising spend reached ¥8.0623 trillion in 2025, and internet advertising was ¥4.0459 trillion, or 50.2% of the total.** It was the first time internet advertising passed half of all spend, according to Dentsu.',
+          'Within internet ad media spend of ¥3.3093 trillion, social media ads reached **¥1.3067 trillion**, up 18.7%, and made up 39.5% of the total. Video ads passed ¥1 trillion for the first time, at ¥1.0275 trillion. Dentsu and its partners forecast internet ad media spend of ¥3.584 trillion in 2026.',
+          'Most digital spend is bought in real time. Programmatic (auction-based) ads were ¥2.9352 trillion, or 88.7% of internet ad media spend. For a practical setup on each ad platform, read [online advertising in Japan](/en/faise-japan/guide/online-advertising-japan-overseas-brands).',
+        ],
+        table: {
+          caption: 'Advertising spend in Japan, 2025 (Dentsu)',
+          head: [
+            'Category',
+            '2025 spend',
+            'Change vs 2024',
+          ],
+          rows: [
+            [
+              'Total advertising spend',
+              '¥8.0623 trillion',
+              '+5.1%',
+            ],
+            [
+              'Internet advertising (50.2% of total)',
+              '¥4.0459 trillion',
+              '+10.8%',
+            ],
+            [
+              'Social media ads (part of internet ad media spend)',
+              '¥1.3067 trillion',
+              '+18.7%',
+            ],
+            [
+              'Video ads (part of internet ad media spend)',
+              '¥1.0275 trillion',
+              '+21.8%',
+            ],
+            [
+              'Ads on e-commerce platforms',
+              '¥244.4 billion',
+              '+12.5%',
+            ],
+            [
+              'TV (terrestrial and satellite)',
+              '¥1.7556 trillion',
+              '−0.3%',
+            ],
+            [
+              'Newspapers, magazines, radio and TV combined',
+              '¥2.298 trillion',
+              '−1.6%',
+            ],
+            [
+              'Promotional media (outdoor, transit, events and more)',
+              '¥1.7184 trillion',
+              '+2.0%',
+            ],
+          ],
+        },
+        image: {
+          src: '/images/guide/en/japan-social-media-statistics/commuter-smartphone-train.jpg',
+          alt: 'A commuter in a dark coat holding a train handrail and scrolling on a smartphone',
+          caption: 'Social media ads and video ads each grew by more than 18% in Japan in 2025.',
+          width: 1600,
+          height: 1067,
+          creditText: 'Photo: MART PRODUCTION / Pexels',
+          creditUrl: 'https://www.pexels.com/photo/person-using-a-smartphone-while-riding-a-train-7251087/',
+        },
+      },
+      {
+        h2: '6. How big is e-commerce in Japan, and how do people pay online?',
+        body: [
+          '**Consumer e-commerce in Japan reached ¥27.6 trillion in 2025, but only 9.80% of physical goods were bought online.** The online share varies widely by category, so check yours before you plan channels.',
+          'METI reports the highest online shares for books, video and music (57.93%), home appliances, AV equipment and PCs (43.08%), and household goods, furniture and interiors (31.73%). The largest categories by value were food, beverages and alcohol (¥3.3332 trillion) and clothing and accessories (¥2.8941 trillion).',
+          'When people aged 15 and over buy online, 79.7% pay by credit card, 45.8% use electronic money such as QR code payments, and 35.2% pay at convenience stores (MIC). Offering the payment methods customers expect is part of localization.',
+          'We compare marketplaces, crowdfunding and your own store in our [Japan e-commerce channels reference](/en/faise-japan/guide/japan-ecommerce-channels-comparison).',
+        ],
+        facts: {
+          caption: 'E-commerce and payments in Japan',
+          items: [
+            {
+              value: '9.80%',
+              label: 'share of physical goods sold online in 2025',
+              source: 'METI, October 2026',
+              href: 'https://www.meti.go.jp/press/2026/10/20261021001.html',
+            },
+            {
+              value: '43.08%',
+              label: 'online share for home appliances, AV equipment and PCs',
+              source: 'METI, October 2026',
+              href: 'https://www.meti.go.jp/press/2026/10/20261021001.html',
+            },
+            {
+              value: '79.7%',
+              label: 'of online shoppers aged 15+ pay by credit card',
+              source: 'MIC, Communications Usage Trend Survey 2025',
+              href: 'https://www.soumu.go.jp/johotsusintokei/statistics/pdf/HR202500_001.pdf',
+            },
+            {
+              value: '45.8%',
+              label: 'use electronic money, including QR code payments',
+              source: 'MIC, Communications Usage Trend Survey 2025',
+              href: 'https://www.soumu.go.jp/johotsusintokei/statistics/pdf/HR202500_001.pdf',
+            },
+          ],
+        },
+      },
+      {
+        h2: '7. What do these numbers mean for beauty, gadget and D2C brands?',
+        body: [
+          '**Use the data to choose where to start, not to copy the biggest platform.** The right mix depends on who buys your product and how they buy it in Japan.',
+          'The table below links each finding to a planning decision. Test each choice with a small budget before you scale it.',
+        ],
+        table: {
+          caption: 'From statistics to planning decisions',
+          head: [
+            'What the data shows',
+            'Planning question for your brand',
+          ],
+          rows: [
+            [
+              'Instagram reaches 82.6% of people in their 20s and 63.4% of women',
+              'For beauty and lifestyle brands aimed at women under 40, is Instagram your main discovery channel?',
+            ],
+            [
+              'TikTok reaches 67.9% of teenagers and 61.5% of people in their 20s',
+              'Does your product suit short video, and is your buyer young enough for TikTok to matter?',
+            ],
+            [
+              'YouTube is above 90% for ages 13–49',
+              'For gadgets that need a demonstration, where do longer review and how-to videos fit?',
+            ],
+            [
+              'LINE reaches 92.9% of people, across all ages',
+              'After the first purchase, how will you keep in touch with customers?',
+            ],
+            [
+              'Social ads grew 18.7% and video ads 21.8% in 2025',
+              'Do you have Japanese video creative for paid social, not only translated stills?',
+            ],
+            [
+              '43.08% of appliance and PC sales are online, but only 9.80% overall',
+              'Does your category sell mostly online or mostly in stores in Japan?',
+            ],
+          ],
+        },
+      },
+      {
+        h2: '8. How do you use these statistics in a Japan marketing plan?',
+        body: [
+          '**Start from your target customer, then choose channels, then set a small test budget.** Statistics narrow the options. Your own test results decide what to scale.',
+        ],
+        steps: [
+          {
+            title: 'Define the customer in Japan',
+            text: 'Write down the age range, gender and buying situation of your first customer group.',
+          },
+          {
+            title: 'Shortlist two or three platforms',
+            text: 'Use the MIC usage rates by age to choose where that customer is most likely to be.',
+          },
+          {
+            title: 'Check your category\'s online share',
+            text: 'Use METI\'s category data to decide how much to rely on e-commerce versus retail.',
+          },
+          {
+            title: 'Prepare Japanese creative',
+            text: 'Make video and images for Japan, with Japanese copy and disclosure labels where needed.',
+          },
+          {
+            title: 'Run a small paid test, then scale',
+            text: 'Compare cost per result across platforms and move budget to what works.',
+          },
+        ],
+        checklist: {
+          title: 'Before you quote Japan statistics in a plan or pitch',
+          items: [
+            'Each figure has a named source and survey date',
+            'Survey rates and company user counts are kept separate',
+            'The age range of each survey is stated (MIC\'s media survey covers ages 13–79)',
+            'Ad spend figures are in yen and for the correct year',
+            'Category data matches your product, not all retail',
+            'Figures are checked again when a new annual survey is published',
+          ],
+        },
+      },
+      {
+        h2: '9. How can Faise Japan help you act on this data?',
+        body: [
+          '[Faise Japan](/en/faise-japan/services) is the Tokyo-based team of Faise Inc. and a comprehensive marketing and business growth partner for overseas brands. We can turn data like this into a plan, starting with [Japan market entry strategy](/en/faise-japan/services/japan-market-entry-strategy), then running [social media marketing](/en/faise-japan/services/social-media-marketing-japan), [advertising management](/en/faise-japan/services/japan-ads-management) and [Amazon Japan and Rakuten](/en/faise-japan/services/amazon-japan-rakuten) growth. You keep your products, inventory and pricing.',
+          'Some examples from our work: a K-beauty brand with no awareness in Japan reached #3 overall on Qoo10 Japan with a brand ambassador and seven Instagram Reels ([case study](/en/faise-japan/case-studies/k-beauty-viral-reels)). A portable power station brand cut CPA by 28% by running creator videos as paid social ads ([case study](/en/faise-japan/case-studies/power-station)). Cyspera, a Swiss skincare brand, sold 10,000+ units within six months of its Japan launch ([case study](/en/faise-japan/case-studies/skincare-launch)).',
+          'If you are still deciding how to enter Japan, start with our [guide to marketing in Japan](/en/faise-japan/guide/marketing-in-japan).',
+        ],
+      },
+      {
+        h2: 'Sources & photo credits',
+        body: [
+          'Sources were checked on January 2, 2027 (JST). Figures are quoted as published. Percentages from different surveys are not comparable with each other.',
+        ],
+        list: [
+          'Ministry of Internal Affairs and Communications, Institute for Information and Communications Policy: [Survey on usage time of information and communication media and information behavior, FY2025 report](https://www.soumu.go.jp/main_content/001079136.pdf) (June 2026, Japanese)',
+          'Ministry of Internal Affairs and Communications: [Communications Usage Trend Survey 2025, household report](https://www.soumu.go.jp/johotsusintokei/statistics/pdf/HR202500_001.pdf) (Japanese)',
+          'Dentsu: [2025 Advertising Expenditures in Japan](https://www.dentsu.co.jp/knowledge/ad_cost/2025/index.html) (March 2026, Japanese)',
+          'Dentsu: [Press release on 2025 Advertising Expenditures in Japan](https://www.dentsu.co.jp/news/release/2026/0305-011003.html) (March 5, 2026, Japanese)',
+          'CARTA HOLDINGS, Dentsu, Dentsu Digital and Septeni: [Detailed analysis of 2025 internet advertising media spend](https://www.dentsu.co.jp/news/release/2026/0305-011004.html) (March 5, 2026, Japanese)',
+          'Ministry of Economy, Trade and Industry: [FY2025 e-commerce market survey results](https://www.meti.go.jp/press/2026/10/20261021001.html) (October 21, 2026, updated November 11, 2026, Japanese)',
+          'LY Corporation: [LINE passes 100 million monthly users in Japan](https://prtimes.jp/main/html/rd/p/000001600.000129774.html) (January 29, 2026, Japanese)',
+          'Thumbnail: William J Sisti, [Shibuya Crossing, Tokyo](https://commons.wikimedia.org/wiki/File:Shibuya_Crossing,_Tokyo_%2813002022755%29.jpg), Wikimedia Commons, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), cropped',
+          'Photos: Gu Ko, [Commuters on Tokyo Train Engaged with Devices](https://www.pexels.com/photo/commuters-on-tokyo-train-engaged-with-devices-31593669/) (cropped), and MART PRODUCTION, [Person Using a Smartphone While Riding a Train](https://www.pexels.com/photo/person-using-a-smartphone-while-riding-a-train-7251087/), Pexels, [Pexels License](https://www.pexels.com/license/)',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What is the most used social media platform in Japan?',
+        a: 'LINE. In MIC\'s FY2025 survey, 92.9% of people aged 13 to 79 said they use LINE, followed by YouTube at 81.5%, Instagram at 54.8%, X at 44.7%, TikTok at 36.7% and Facebook at 27.0%.',
+      },
+      {
+        q: 'How many people use Instagram in Japan?',
+        a: 'MIC\'s FY2025 survey found that 54.8% of people aged 13 to 79 use Instagram. Usage is highest among people in their 20s (82.6%) and higher among women (63.4%) than men (46.2%).',
+      },
+      {
+        q: 'Is TikTok popular in Japan?',
+        a: 'Mainly with younger people. 67.9% of people aged 13 to 19 and 61.5% of people in their 20s use TikTok, compared with 36.7% across all ages, according to MIC\'s FY2025 survey.',
+      },
+      {
+        q: 'How big is the digital advertising market in Japan?',
+        a: 'Dentsu estimates internet advertising in Japan at ¥4.0459 trillion in 2025, or 50.2% of total advertising spend of ¥8.0623 trillion. Social media ads were ¥1.3067 trillion and video ads ¥1.0275 trillion.',
+      },
+      {
+        q: 'What share of shopping in Japan happens online?',
+        a: 'METI reports that 9.80% of physical goods were bought online in 2025. The share is much higher in some categories, such as home appliances, AV equipment and PCs at 43.08%.',
+      },
+      {
+        q: 'Is Facebook worth using for marketing in Japan?',
+        a: 'It depends on your audience. Facebook is used by 27.0% of people overall, and most by people in their 30s and 40s (37.4% and 38.9%). For consumer brands aimed at younger people, Instagram, TikTok and YouTube reach more of them.',
+      },
+    ],
+  },
 ]
 
 export const japanGuideBySlug = (slug: string) => japanGuides.find((g) => g.slug === slug)
